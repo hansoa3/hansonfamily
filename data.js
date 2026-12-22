@@ -6,54 +6,60 @@ window.FAMILY_DATA = {
     "totalSources": 41,
     "totalArtifacts": 10,
     "totalGenerations": 13,
-    "yearSpan": "1471–2017"
+    "totalFanSlots": 163,
+    "yearSpan": "1471 – 2017"
   },
   "branches": {
     "all": {
-      "label": "All 4 Families",
+      "label": "All Families",
       "short": "All",
-      "color": "#8C5A2B",
-      "bg": "#F6EFE6"
+      "color": "#26231F",
+      "fill": "#ECE8DF",
+      "accent": "#7C6244"
     },
     "hanson": {
-      "label": "Hanson & Fonley (Norway → IA)",
-      "short": "Hanson / Norway",
-      "color": "#1D4ED8",
-      "bg": "#EFF6FF"
+      "label": "Hanson & Fonley (Norway)",
+      "short": "Hanson · Norway",
+      "color": "#8E6F46",
+      "fill": "#E7DFD0",
+      "accent": "#8E6F46"
     },
     "albright": {
-      "label": "Albright, Horton & Myers (PA/MD → IL)",
-      "short": "Albright / PA & IL",
-      "color": "#9F1239",
-      "bg": "#FFF1F2"
+      "label": "Albright, Myers & Horton (PA/MD → IL)",
+      "short": "Albright · PA & IL",
+      "color": "#53755E",
+      "fill": "#D4E3D6",
+      "accent": "#53755E"
     },
     "parsons": {
-      "label": "Parsons, Damon & Brewster (Mayflower / VA → WA)",
-      "short": "Parsons / Mayflower",
-      "color": "#B45309",
-      "bg": "#FFFBEB"
+      "label": "Parsons, Damon & Brewster (Mayflower / VA)",
+      "short": "Parsons · Mayflower",
+      "color": "#4F6D8A",
+      "fill": "#D2DEE9",
+      "accent": "#4F6D8A"
     },
     "tulk": {
-      "label": "Tulk, Davis & Norris (England → Newfoundland)",
-      "short": "Tulk / Newfoundland",
-      "color": "#0F766E",
-      "bg": "#F0FDFA"
+      "label": "Tulk, Davis & Norris (Newfoundland)",
+      "short": "Tulk · Newfoundland",
+      "color": "#9B6257",
+      "fill": "#E9D6D0",
+      "accent": "#9B6257"
     }
   },
   "genLabels": {
-    "0": "Grandparents (1928–1936)",
-    "1": "Great-Grandparents (1888–1911)",
-    "2": "2× Great-Grandparents (1855–1882)",
-    "3": "3× Great-Grandparents (1818–1858)",
-    "4": "4× Great-Grandparents (1764–1830)",
-    "5": "5× Great-Grandparents (1736–1802)",
-    "6": "6× Great-Grandparents (1714–1770)",
-    "7": "7× Great-Grandparents (1685–1741)",
-    "8": "8× Great-Grandparents (1658–1717)",
-    "9": "9× Great-Grandparents (1676–1686)",
-    "10": "10× Great-Grandparents (1645–1650)",
-    "11": "11× Great-Grandparents (c. 1611)",
-    "12": "12× Great-Grandparents (Mayflower 1620)"
+    "0": "Grandparents",
+    "1": "Great-Grandparents",
+    "2": "2nd Great-Grandparents",
+    "3": "3rd Great-Grandparents",
+    "4": "4th Great-Grandparents",
+    "5": "5th Great-Grandparents",
+    "6": "6th Great-Grandparents",
+    "7": "7th Great-Grandparents",
+    "8": "8th Great-Grandparents",
+    "9": "9th Great-Grandparents",
+    "10": "10th Great-Grandparents",
+    "11": "11th Great-Grandparents",
+    "12": "12th Great-Grandparents (1620)"
   },
   "genOrder": {
     "0": [
@@ -229,6 +235,1312 @@ window.FAMILY_DATA = {
       "I49"
     ]
   },
+  "fanSlots": [
+    {
+      "id": "I1",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 0,
+      "idx": 0,
+      "total": 1
+    },
+    {
+      "id": "I5",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 1,
+      "idx": 0,
+      "total": 2
+    },
+    {
+      "id": "I14",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 2,
+      "idx": 0,
+      "total": 4
+    },
+    {
+      "id": "I50",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 3,
+      "idx": 0,
+      "total": 8
+    },
+    {
+      "id": "I51",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 3,
+      "idx": 1,
+      "total": 8
+    },
+    {
+      "id": "I82",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 4,
+      "idx": 2,
+      "total": 16
+    },
+    {
+      "id": "I83",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 4,
+      "idx": 3,
+      "total": 16
+    },
+    {
+      "id": "I84",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 5,
+      "idx": 6,
+      "total": 32
+    },
+    {
+      "id": "I86",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 6,
+      "idx": 12,
+      "total": 64
+    },
+    {
+      "id": "I112",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 7,
+      "idx": 24,
+      "total": 128
+    },
+    {
+      "id": "I114",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 8,
+      "idx": 48,
+      "total": 256
+    },
+    {
+      "id": "I115",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 8,
+      "idx": 49,
+      "total": 256
+    },
+    {
+      "id": "I113",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 7,
+      "idx": 25,
+      "total": 128
+    },
+    {
+      "id": "I116",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 8,
+      "idx": 50,
+      "total": 256
+    },
+    {
+      "id": "I117",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 8,
+      "idx": 51,
+      "total": 256
+    },
+    {
+      "id": "I87",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 6,
+      "idx": 13,
+      "total": 64
+    },
+    {
+      "id": "I118",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 7,
+      "idx": 26,
+      "total": 128
+    },
+    {
+      "id": "I119",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 7,
+      "idx": 27,
+      "total": 128
+    },
+    {
+      "id": "I120",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 8,
+      "idx": 54,
+      "total": 256
+    },
+    {
+      "id": "I121",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 8,
+      "idx": 55,
+      "total": 256
+    },
+    {
+      "id": "I85",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 5,
+      "idx": 7,
+      "total": 32
+    },
+    {
+      "id": "I15",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 2,
+      "idx": 1,
+      "total": 4
+    },
+    {
+      "id": "I16",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 3,
+      "idx": 2,
+      "total": 8
+    },
+    {
+      "id": "I52",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 4,
+      "idx": 4,
+      "total": 16
+    },
+    {
+      "id": "I88",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 4,
+      "idx": 5,
+      "total": 16
+    },
+    {
+      "id": "I17",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 3,
+      "idx": 3,
+      "total": 8
+    },
+    {
+      "id": "I6",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 1,
+      "idx": 1,
+      "total": 2
+    },
+    {
+      "id": "I7",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 2,
+      "idx": 2,
+      "total": 4
+    },
+    {
+      "id": "I8",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 3,
+      "idx": 4,
+      "total": 8
+    },
+    {
+      "id": "I9",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 3,
+      "idx": 5,
+      "total": 8
+    },
+    {
+      "id": "I2",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 0,
+      "idx": 0,
+      "total": 1
+    },
+    {
+      "id": "I10",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 1,
+      "idx": 0,
+      "total": 2
+    },
+    {
+      "id": "I122",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 2,
+      "idx": 0,
+      "total": 4
+    },
+    {
+      "id": "I126",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 3,
+      "idx": 0,
+      "total": 8
+    },
+    {
+      "id": "I128",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 4,
+      "idx": 0,
+      "total": 16
+    },
+    {
+      "id": "I129",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 4,
+      "idx": 1,
+      "total": 16
+    },
+    {
+      "id": "I130",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 5,
+      "idx": 2,
+      "total": 32
+    },
+    {
+      "id": "I131",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 5,
+      "idx": 3,
+      "total": 32
+    },
+    {
+      "id": "I127",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 3,
+      "idx": 1,
+      "total": 8
+    },
+    {
+      "id": "I132",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 4,
+      "idx": 2,
+      "total": 16
+    },
+    {
+      "id": "I133",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 4,
+      "idx": 3,
+      "total": 16
+    },
+    {
+      "id": "I134",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 5,
+      "idx": 6,
+      "total": 32
+    },
+    {
+      "id": "I136",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 6,
+      "idx": 12,
+      "total": 64
+    },
+    {
+      "id": "I137",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 6,
+      "idx": 13,
+      "total": 64
+    },
+    {
+      "id": "I138",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 7,
+      "idx": 26,
+      "total": 128
+    },
+    {
+      "id": "I139",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 7,
+      "idx": 27,
+      "total": 128
+    },
+    {
+      "id": "I135",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 5,
+      "idx": 7,
+      "total": 32
+    },
+    {
+      "id": "I123",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 2,
+      "idx": 1,
+      "total": 4
+    },
+    {
+      "id": "I124",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 3,
+      "idx": 2,
+      "total": 8
+    },
+    {
+      "id": "I11",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 1,
+      "idx": 1,
+      "total": 2
+    },
+    {
+      "id": "I140",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 2,
+      "idx": 2,
+      "total": 4
+    },
+    {
+      "id": "I125",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 2,
+      "idx": 3,
+      "total": 4
+    },
+    {
+      "id": "I141",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 3,
+      "idx": 6,
+      "total": 8
+    },
+    {
+      "id": "I143",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 4,
+      "idx": 12,
+      "total": 16
+    },
+    {
+      "id": "I144",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 4,
+      "idx": 13,
+      "total": 16
+    },
+    {
+      "id": "I145",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 5,
+      "idx": 26,
+      "total": 32
+    },
+    {
+      "id": "I146",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 5,
+      "idx": 27,
+      "total": 32
+    },
+    {
+      "id": "I142",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 3,
+      "idx": 7,
+      "total": 8
+    },
+    {
+      "id": "I3",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 0,
+      "idx": 0,
+      "total": 1
+    },
+    {
+      "id": "I12",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 1,
+      "idx": 0,
+      "total": 2
+    },
+    {
+      "id": "I18",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 2,
+      "idx": 0,
+      "total": 4
+    },
+    {
+      "id": "I53",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 3,
+      "idx": 0,
+      "total": 8
+    },
+    {
+      "id": "I55",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 4,
+      "idx": 0,
+      "total": 16
+    },
+    {
+      "id": "I57",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 0,
+      "total": 32
+    },
+    {
+      "id": "I102",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 6,
+      "idx": 0,
+      "total": 64
+    },
+    {
+      "id": "I103",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 6,
+      "idx": 1,
+      "total": 64
+    },
+    {
+      "id": "I104",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 7,
+      "idx": 2,
+      "total": 128
+    },
+    {
+      "id": "I105",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 7,
+      "idx": 3,
+      "total": 128
+    },
+    {
+      "id": "I58",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 1,
+      "total": 32
+    },
+    {
+      "id": "I56",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 4,
+      "idx": 1,
+      "total": 16
+    },
+    {
+      "id": "I59",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 2,
+      "total": 32
+    },
+    {
+      "id": "I60",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 3,
+      "total": 32
+    },
+    {
+      "id": "I106",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 6,
+      "idx": 6,
+      "total": 64
+    },
+    {
+      "id": "I108",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 7,
+      "idx": 12,
+      "total": 128
+    },
+    {
+      "id": "I109",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 7,
+      "idx": 13,
+      "total": 128
+    },
+    {
+      "id": "I107",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 6,
+      "idx": 7,
+      "total": 64
+    },
+    {
+      "id": "I110",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 7,
+      "idx": 14,
+      "total": 128
+    },
+    {
+      "id": "I111",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 7,
+      "idx": 15,
+      "total": 128
+    },
+    {
+      "id": "I54",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 3,
+      "idx": 1,
+      "total": 8
+    },
+    {
+      "id": "I61",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 4,
+      "idx": 2,
+      "total": 16
+    },
+    {
+      "id": "I62",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 4,
+      "idx": 3,
+      "total": 16
+    },
+    {
+      "id": "I19",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 2,
+      "idx": 1,
+      "total": 4
+    },
+    {
+      "id": "I13",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 1,
+      "idx": 1,
+      "total": 2
+    },
+    {
+      "id": "I20",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 2,
+      "idx": 2,
+      "total": 4
+    },
+    {
+      "id": "I63",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 3,
+      "idx": 4,
+      "total": 8
+    },
+    {
+      "id": "I64",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 3,
+      "idx": 5,
+      "total": 8
+    },
+    {
+      "id": "I65",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 4,
+      "idx": 11,
+      "total": 16
+    },
+    {
+      "id": "I21",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 2,
+      "idx": 3,
+      "total": 4
+    },
+    {
+      "id": "I22",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 3,
+      "idx": 6,
+      "total": 8
+    },
+    {
+      "id": "I24",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 4,
+      "idx": 12,
+      "total": 16
+    },
+    {
+      "id": "I30",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 24,
+      "total": 32
+    },
+    {
+      "id": "I32",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 6,
+      "idx": 48,
+      "total": 64
+    },
+    {
+      "id": "I33",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 6,
+      "idx": 49,
+      "total": 64
+    },
+    {
+      "id": "I34",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 7,
+      "idx": 98,
+      "total": 128
+    },
+    {
+      "id": "I36",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 8,
+      "idx": 196,
+      "total": 256
+    },
+    {
+      "id": "I38",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 9,
+      "idx": 392,
+      "total": 512
+    },
+    {
+      "id": "I40",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 10,
+      "idx": 784,
+      "total": 1024
+    },
+    {
+      "id": "I42",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 11,
+      "idx": 1568,
+      "total": 2048
+    },
+    {
+      "id": "I48",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 12,
+      "idx": 3136,
+      "total": 4096
+    },
+    {
+      "id": "I49",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 12,
+      "idx": 3137,
+      "total": 4096
+    },
+    {
+      "id": "I43",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 11,
+      "idx": 1569,
+      "total": 2048
+    },
+    {
+      "id": "I41",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 10,
+      "idx": 785,
+      "total": 1024
+    },
+    {
+      "id": "I39",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 9,
+      "idx": 393,
+      "total": 512
+    },
+    {
+      "id": "I37",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 8,
+      "idx": 197,
+      "total": 256
+    },
+    {
+      "id": "I35",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 7,
+      "idx": 99,
+      "total": 128
+    },
+    {
+      "id": "I44",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 8,
+      "idx": 198,
+      "total": 256
+    },
+    {
+      "id": "I45",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 8,
+      "idx": 199,
+      "total": 256
+    },
+    {
+      "id": "I46",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 9,
+      "idx": 398,
+      "total": 512
+    },
+    {
+      "id": "I40",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 10,
+      "idx": 796,
+      "total": 1024
+    },
+    {
+      "id": "I42",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 11,
+      "idx": 1592,
+      "total": 2048
+    },
+    {
+      "id": "I48",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 12,
+      "idx": 3184,
+      "total": 4096
+    },
+    {
+      "id": "I49",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 12,
+      "idx": 3185,
+      "total": 4096
+    },
+    {
+      "id": "I43",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 11,
+      "idx": 1593,
+      "total": 2048
+    },
+    {
+      "id": "I41",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 10,
+      "idx": 797,
+      "total": 1024
+    },
+    {
+      "id": "I47",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 9,
+      "idx": 399,
+      "total": 512
+    },
+    {
+      "id": "I31",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 25,
+      "total": 32
+    },
+    {
+      "id": "I26",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 4,
+      "idx": 13,
+      "total": 16
+    },
+    {
+      "id": "I23",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 3,
+      "idx": 7,
+      "total": 8
+    },
+    {
+      "id": "I25",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 4,
+      "idx": 14,
+      "total": 16
+    },
+    {
+      "id": "I28",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 28,
+      "total": 32
+    },
+    {
+      "id": "I29",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 29,
+      "total": 32
+    },
+    {
+      "id": "I27",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 4,
+      "idx": 15,
+      "total": 16
+    },
+    {
+      "id": "I4",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 0,
+      "idx": 0,
+      "total": 1
+    },
+    {
+      "id": "I66",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 1,
+      "idx": 0,
+      "total": 2
+    },
+    {
+      "id": "I68",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 2,
+      "idx": 0,
+      "total": 4
+    },
+    {
+      "id": "I89",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 3,
+      "idx": 0,
+      "total": 8
+    },
+    {
+      "id": "I80",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 4,
+      "idx": 0,
+      "total": 16
+    },
+    {
+      "id": "I93",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 5,
+      "idx": 0,
+      "total": 32
+    },
+    {
+      "id": "I94",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 5,
+      "idx": 1,
+      "total": 32
+    },
+    {
+      "id": "I81",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 4,
+      "idx": 1,
+      "total": 16
+    },
+    {
+      "id": "I95",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 5,
+      "idx": 2,
+      "total": 32
+    },
+    {
+      "id": "I97",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 6,
+      "idx": 4,
+      "total": 64
+    },
+    {
+      "id": "I96",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 5,
+      "idx": 3,
+      "total": 32
+    },
+    {
+      "id": "I100",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 6,
+      "idx": 6,
+      "total": 64
+    },
+    {
+      "id": "I101",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 6,
+      "idx": 7,
+      "total": 64
+    },
+    {
+      "id": "I90",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 3,
+      "idx": 1,
+      "total": 8
+    },
+    {
+      "id": "I91",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 4,
+      "idx": 2,
+      "total": 16
+    },
+    {
+      "id": "I92",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 4,
+      "idx": 3,
+      "total": 16
+    },
+    {
+      "id": "I69",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 2,
+      "idx": 1,
+      "total": 4
+    },
+    {
+      "id": "I67",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 1,
+      "idx": 1,
+      "total": 2
+    },
+    {
+      "id": "I70",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 2,
+      "idx": 2,
+      "total": 4
+    },
+    {
+      "id": "I72",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 3,
+      "idx": 4,
+      "total": 8
+    },
+    {
+      "id": "I74",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 4,
+      "idx": 8,
+      "total": 16
+    },
+    {
+      "id": "I75",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 4,
+      "idx": 9,
+      "total": 16
+    },
+    {
+      "id": "I73",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 3,
+      "idx": 5,
+      "total": 8
+    },
+    {
+      "id": "I76",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 4,
+      "idx": 10,
+      "total": 16
+    },
+    {
+      "id": "I77",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 4,
+      "idx": 11,
+      "total": 16
+    },
+    {
+      "id": "I71",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 2,
+      "idx": 3,
+      "total": 4
+    },
+    {
+      "id": "I78",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 3,
+      "idx": 6,
+      "total": 8
+    },
+    {
+      "id": "I98",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 4,
+      "idx": 12,
+      "total": 16
+    },
+    {
+      "id": "I100",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 5,
+      "idx": 24,
+      "total": 32
+    },
+    {
+      "id": "I101",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 5,
+      "idx": 25,
+      "total": 32
+    },
+    {
+      "id": "I99",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 4,
+      "idx": 13,
+      "total": 16
+    },
+    {
+      "id": "I79",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 3,
+      "idx": 7,
+      "total": 8
+    },
+    {
+      "id": "I80",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 4,
+      "idx": 14,
+      "total": 16
+    },
+    {
+      "id": "I93",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 5,
+      "idx": 28,
+      "total": 32
+    },
+    {
+      "id": "I94",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 5,
+      "idx": 29,
+      "total": 32
+    },
+    {
+      "id": "I81",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 4,
+      "idx": 15,
+      "total": 16
+    },
+    {
+      "id": "I95",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 5,
+      "idx": 30,
+      "total": 32
+    },
+    {
+      "id": "I97",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 6,
+      "idx": 60,
+      "total": 64
+    },
+    {
+      "id": "I96",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 5,
+      "idx": 31,
+      "total": 32
+    },
+    {
+      "id": "I100",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 6,
+      "idx": 62,
+      "total": 64
+    },
+    {
+      "id": "I101",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 6,
+      "idx": 63,
+      "total": 64
+    }
+  ],
   "people": {
     "I1": {
       "id": "I1",
@@ -255,16 +1567,46 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 0,
-      "relations": [
-        "Anchor Grandparent (Jim Hanson)"
-      ],
       "note": "U.S. Navy veteran (Korean Conflict, 1947-1951).",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "U.S. Navy"
-      ],
-      "artifactIds": []
+      "paths": [],
+      "relationSummary": "Grandparent",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "7 Feb 1930",
+          "place": "Linn Grove, Buena Vista, Iowa, USA",
+          "detail": "Born 7 Feb 1930 in Linn Grove, Buena Vista, Iowa, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "7 Jun 1952",
+          "place": "Oregon, Ogle, Illinois, USA",
+          "detail": "Married Virginia Albright in Oregon, Ogle, Illinois, USA",
+          "targetId": "I2"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Barber; Worth County Treasurer (20 years)"
+        },
+        {
+          "type": "Death",
+          "date": "2 Nov 2008",
+          "place": "Northwood, Worth, Iowa, USA",
+          "detail": "Passed away 2 Nov 2008 in Northwood, Worth, Iowa, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "London Deer Creek Cemetery, rural Northwood, Worth, Iowa, USA",
+          "detail": "Buried at London Deer Creek Cemetery, rural Northwood, Worth, Iowa, USA"
+        }
+      ]
     },
     "I2": {
       "id": "I2",
@@ -291,16 +1633,46 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 0,
-      "relations": [
-        "Anchor Grandparent (Virginia Albright)"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "Registered Nurse"
-      ],
-      "artifactIds": []
+      "paths": [],
+      "relationSummary": "Grandparent",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "25 Mar 1928",
+          "place": "Polo, Ogle, Illinois, USA",
+          "detail": "Born 25 Mar 1928 in Polo, Ogle, Illinois, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "7 Jun 1952",
+          "place": "Oregon, Ogle, Illinois, USA",
+          "detail": "Married James Allen Hanson in Oregon, Ogle, Illinois, USA",
+          "targetId": "I1"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Registered Nurse"
+        },
+        {
+          "type": "Death",
+          "date": "2 Nov 2003",
+          "place": "Northwood, Worth, Iowa, USA",
+          "detail": "Passed away 2 Nov 2003 in Northwood, Worth, Iowa, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "London Deer Creek Cemetery, rural Northwood, Worth, Iowa, USA",
+          "detail": "Buried at London Deer Creek Cemetery, rural Northwood, Worth, Iowa, USA"
+        }
+      ]
     },
     "I3": {
       "id": "I3",
@@ -327,17 +1699,46 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 0,
-      "relations": [
-        "Anchor Grandparent (Graeson Parsons)"
-      ],
       "note": "U.S. Air Force (joined 1954; stationed in St. John's, Newfoundland). First name echoes Grayson County, VA ancestral roots; middle name honors grandfather Rev. Herbert Milton Damon.",
       "mayflower": true,
       "nlConvergence": false,
-      "badges": [
-        "U.S. Air Force",
-        "Mayflower Line"
-      ],
-      "artifactIds": []
+      "paths": [],
+      "relationSummary": "Grandparent",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "19 Nov 1936",
+          "place": "Cloverland, Asotin, Washington, USA",
+          "detail": "Born 19 Nov 1936 in Cloverland, Asotin, Washington, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Beatrice Lorraine Tulk",
+          "targetId": "I4"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Farmer; Dairy worker; Potlatch Corp"
+        },
+        {
+          "type": "Death",
+          "date": "31 Jul 2017",
+          "place": "",
+          "detail": "Passed away 31 Jul 2017"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Lake Cemetery, Cloverland, Asotin, Washington, USA",
+          "detail": "Buried at Lake Cemetery, Cloverland, Asotin, Washington, USA"
+        }
+      ]
     },
     "I4": {
       "id": "I4",
@@ -364,16 +1765,28 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 0,
-      "relations": [
-        "Anchor Grandparent (Lorraine Tulk)"
-      ],
       "note": "Recorded age 4 months in the 1935 Newfoundland Census (Newtown, Bonavista Bay); confirmed in 1945 Census and The Tulk Families (MUN Digital Archives) as marrying Graeson Parsons.",
       "mayflower": false,
       "nlConvergence": true,
-      "badges": [
-        "Newtown, NL"
-      ],
-      "artifactIds": []
+      "paths": [],
+      "relationSummary": "Grandparent",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1935",
+          "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1935 in Newtown, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Graeson Herbert Parsons",
+          "targetId": "I3"
+        }
+      ]
     },
     "I5": {
       "id": "I5",
@@ -400,14 +1813,51 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 1,
-      "relations": [
-        "Jim Hanson's Father"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 1,
+          "label": "Father",
+          "chain": [
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "Father to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1905",
+          "place": "",
+          "detail": "Born 1905"
+        },
+        {
+          "type": "Marriage",
+          "date": "22 Aug 1927",
+          "place": "Slayton, Murray, Minnesota, USA",
+          "detail": "Married Agnes Laurine Fonley in Slayton, Murray, Minnesota, USA",
+          "targetId": "I6"
+        },
+        {
+          "type": "Death",
+          "date": "1954",
+          "place": "",
+          "detail": "Passed away 1954"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA",
+          "detail": "Buried at Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA"
+        }
+      ]
     },
     "I6": {
       "id": "I6",
@@ -434,14 +1884,51 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 1,
-      "relations": [
-        "Jim Hanson's Mother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 1,
+          "label": "Mother",
+          "chain": [
+            "I6",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "Mother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1906",
+          "place": "",
+          "detail": "Born 1906"
+        },
+        {
+          "type": "Marriage",
+          "date": "22 Aug 1927",
+          "place": "Slayton, Murray, Minnesota, USA",
+          "detail": "Married Hiram Royal Hanson in Slayton, Murray, Minnesota, USA",
+          "targetId": "I5"
+        },
+        {
+          "type": "Death",
+          "date": "2000",
+          "place": "",
+          "detail": "Passed away 2000"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA",
+          "detail": "Buried at Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA"
+        }
+      ]
     },
     "I7": {
       "id": "I7",
@@ -468,14 +1955,33 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 2,
-      "relations": [
-        "Jim Hanson's Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 2,
+          "label": "Grandfather",
+          "chain": [
+            "I7",
+            "I6",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "Grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "Date unknown",
+          "place": "Linn Grove, Buena Vista, Iowa, USA",
+          "detail": "Born  in Linn Grove, Buena Vista, Iowa, USA"
+        }
+      ]
     },
     "I8": {
       "id": "I8",
@@ -501,17 +2007,54 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 3,
-      "relations": [
-        "Jim Hanson's Great-Grandfather"
-      ],
       "note": "Recorded as Halvor Sigurdsen Fonnli in Hjartdal historielag (Jensen Moestue) 1871 emigration list; farmed in Rock Run, IL before moving to Brooke Township, Buena Vista County, IA around 1879.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "Hjartdal, Norway"
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 3,
+          "label": "Great-grandfather",
+          "chain": [
+            "I8",
+            "I7",
+            "I6",
+            "I1"
+          ]
+        }
       ],
+      "relationSummary": "Great-grandfather to Jim",
+      "portrait": "",
       "artifactIds": [
         "art-risvolloftet"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1843",
+          "place": "Fonnli, Hjartdal, Telemark, Norway",
+          "detail": "Born abt 1843 in Fonnli, Hjartdal, Telemark, Norway"
+        },
+        {
+          "type": "Immigration",
+          "date": "1871",
+          "place": "Rock Run, Stephenson, Illinois, USA",
+          "detail": "Arrived 1871 at Rock Run, Stephenson, Illinois, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1871",
+          "place": "Hjartdal, Telemark, Norway",
+          "detail": "Married Anne Olsdatter Risvoll in Hjartdal, Telemark, Norway",
+          "targetId": "I9"
+        },
+        {
+          "type": "Death",
+          "date": "1899",
+          "place": "Buena Vista, Iowa, USA",
+          "detail": "Passed away 1899 in Buena Vista, Iowa, USA"
+        }
       ]
     },
     "I9": {
@@ -538,17 +2081,54 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 3,
-      "relations": [
-        "Jim Hanson's Great-Grandmother"
-      ],
       "note": "Emigrated in 1871 from Hjartdal, Telemark with husband Halvor Sigurdsen Fonnli (\"Jertdal\" in Iowa obituaries was her birthplace Hjartdal, and Risvoll is the historic farm in Nordbygdi, Hjartdal).",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "1471 Risvolloftet"
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 3,
+          "label": "Great-grandmother",
+          "chain": [
+            "I9",
+            "I7",
+            "I6",
+            "I1"
+          ]
+        }
       ],
+      "relationSummary": "Great-grandmother to Jim",
+      "portrait": "",
       "artifactIds": [
         "art-risvolloftet"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "23 Dec 1845",
+          "place": "Risvoll, Hjartdal, Telemark, Norway",
+          "detail": "Born 23 Dec 1845 in Risvoll, Hjartdal, Telemark, Norway"
+        },
+        {
+          "type": "Immigration",
+          "date": "1871",
+          "place": "Rock Run, Stephenson, Illinois, USA",
+          "detail": "Arrived 1871 at Rock Run, Stephenson, Illinois, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1871",
+          "place": "Hjartdal, Telemark, Norway",
+          "detail": "Married Halvor Sigurdsen Fonnli in Hjartdal, Telemark, Norway",
+          "targetId": "I8"
+        },
+        {
+          "type": "Death",
+          "date": "27 Jun 1927",
+          "place": "Linn Grove, Buena Vista, Iowa, USA",
+          "detail": "Passed away 27 Jun 1927 in Linn Grove, Buena Vista, Iowa, USA"
+        }
       ]
     },
     "I10": {
@@ -576,17 +2156,52 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 1,
-      "relations": [
-        "Virginia Albright's Father"
-      ],
       "note": "WikiTree Albright-2732. Born 9 days after his uncle George S. Albright was murdered near Polo on 14 Mar 1888—likely named in his uncle's memory.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "1888 Polo Story"
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 1,
+          "label": "Father",
+          "chain": [
+            "I10",
+            "I2"
+          ]
+        }
       ],
+      "relationSummary": "Father to Virginia",
+      "portrait": "",
       "artifactIds": [
         "art-polo-1888"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "23 Mar 1888",
+          "place": "Polo, Ogle, Illinois, USA",
+          "detail": "Born 23 Mar 1888 in Polo, Ogle, Illinois, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Eva Mae Horton",
+          "targetId": "I11"
+        },
+        {
+          "type": "Death",
+          "date": "30 Jan 1970",
+          "place": "Ogle, Illinois, USA",
+          "detail": "Passed away 30 Jan 1970 in Ogle, Illinois, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Fairmount Cemetery, Polo, Ogle, Illinois, USA",
+          "detail": "Buried at Fairmount Cemetery, Polo, Ogle, Illinois, USA"
+        }
       ]
     },
     "I11": {
@@ -614,14 +2229,51 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 1,
-      "relations": [
-        "Virginia Albright's Mother"
-      ],
       "note": "WikiTree Horton-10354; Illinois Deaths 1937 (N3G7-ZH6) records full name Eva Mae Albright. Enumerated in 1910 US Census in household of Florence Horton, Polo Ward 3, Ogle Co., IL.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 1,
+          "label": "Mother",
+          "chain": [
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "Mother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "5 Jul 1891",
+          "place": "Ogle, Illinois, USA",
+          "detail": "Born 5 Jul 1891 in Ogle, Illinois, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married George D. Albright",
+          "targetId": "I10"
+        },
+        {
+          "type": "Death",
+          "date": "17 Apr 1937",
+          "place": "Polo, Ogle, Illinois, USA",
+          "detail": "Passed away 17 Apr 1937 in Polo, Ogle, Illinois, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Fairmount Cemetery, Polo, Ogle, Illinois, USA",
+          "detail": "Buried at Fairmount Cemetery, Polo, Ogle, Illinois, USA"
+        }
+      ]
     },
     "I12": {
       "id": "I12",
@@ -648,14 +2300,51 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 1,
-      "relations": [
-        "Graeson Parsons's Father"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 1,
+          "label": "Father",
+          "chain": [
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "Father to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1900",
+          "place": "",
+          "detail": "Born 1900"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Clara Myrtle Damon",
+          "targetId": "I13"
+        },
+        {
+          "type": "Death",
+          "date": "1976",
+          "place": "",
+          "detail": "Passed away 1976"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Lake Cemetery, Asotin, Washington, USA",
+          "detail": "Buried at Lake Cemetery, Asotin, Washington, USA"
+        }
+      ]
     },
     "I13": {
       "id": "I13",
@@ -682,16 +2371,51 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 1,
-      "relations": [
-        "Graeson Parsons's Mother"
-      ],
       "note": "",
       "mayflower": true,
       "nlConvergence": false,
-      "badges": [
-        "Mayflower Line"
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 1,
+          "label": "Mother",
+          "chain": [
+            "I13",
+            "I3"
+          ]
+        }
       ],
-      "artifactIds": []
+      "relationSummary": "Mother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1911",
+          "place": "",
+          "detail": "Born 1911"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married John McCoy Parsons",
+          "targetId": "I12"
+        },
+        {
+          "type": "Death",
+          "date": "1999",
+          "place": "",
+          "detail": "Passed away 1999"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Lake Cemetery, Asotin, Washington, USA",
+          "detail": "Buried at Lake Cemetery, Asotin, Washington, USA"
+        }
+      ]
     },
     "I14": {
       "id": "I14",
@@ -720,17 +2444,59 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 2,
-      "relations": [
-        "Jim Hanson's Grandfather"
-      ],
       "note": "Born in the Storesund log cabin near Baker, IL; oldest child of Eli Serena Eriksdatter Aursland's second marriage (to John Hanson Osteinstad).",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "Ikdal Book"
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 2,
+          "label": "Grandfather",
+          "chain": [
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
       ],
+      "relationSummary": "Grandfather to Jim",
+      "portrait": "",
       "artifactIds": [
         "art-ikdal-book"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1 Apr 1859",
+          "place": "Baker, LaSalle, Illinois, USA",
+          "detail": "Born 1 Apr 1859 in Baker, LaSalle, Illinois, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "19 Feb 1889",
+          "place": "",
+          "detail": "Married Rachel Bergeson",
+          "targetId": "I15"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Farmer; livestock buyer and shipper"
+        },
+        {
+          "type": "Death",
+          "date": "26 Oct 1915",
+          "place": "Linn Grove, Buena Vista, Iowa, USA",
+          "detail": "Passed away 26 Oct 1915 in Linn Grove, Buena Vista, Iowa, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA",
+          "detail": "Buried at Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA"
+        }
       ]
     },
     "I15": {
@@ -758,15 +2524,53 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 2,
-      "relations": [
-        "Jim Hanson's Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 2,
+          "label": "Grandmother",
+          "chain": [
+            "I15",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "Grandmother to Jim",
+      "portrait": "",
       "artifactIds": [
         "art-ikdal-book"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "18 Apr 1867",
+          "place": "Baker, LaSalle, Illinois, USA",
+          "detail": "Born 18 Apr 1867 in Baker, LaSalle, Illinois, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "19 Feb 1889",
+          "place": "",
+          "detail": "Married Hans Ole Hanson",
+          "targetId": "I14"
+        },
+        {
+          "type": "Death",
+          "date": "1954",
+          "place": "Linn Grove, Buena Vista, Iowa, USA",
+          "detail": "Passed away 1954 in Linn Grove, Buena Vista, Iowa, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA",
+          "detail": "Buried at Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA"
+        }
       ]
     },
     "I16": {
@@ -795,16 +2599,53 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 3,
-      "relations": [
-        "Jim Hanson's Great-Grandfather"
-      ],
       "note": "Born at the Ur farm by the Ardalsfjord in Ardal, Hjelmeland, Rogaland (variably recorded as 19, 24, or 25 Jun 1822). Emigrated ~1858 to Earl Township, LaSalle County, IL.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "Årdal, Norway"
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 3,
+          "label": "Great-grandfather",
+          "chain": [
+            "I16",
+            "I15",
+            "I5",
+            "I1"
+          ]
+        }
       ],
-      "artifactIds": []
+      "relationSummary": "Great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "19 Jun 1822",
+          "place": "Ur, Ardal, Hjelmeland, Rogaland, Norway",
+          "detail": "Born 19 Jun 1822 in Ur, Ardal, Hjelmeland, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Augusta Agatha Stockland",
+          "targetId": "I17"
+        },
+        {
+          "type": "Death",
+          "date": "22 Apr 1902",
+          "place": "Earl Township, LaSalle, Illinois, USA",
+          "detail": "Passed away 22 Apr 1902 in Earl Township, LaSalle, Illinois, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Baker Cemetery, Leland, LaSalle, Illinois, USA",
+          "detail": "Buried at Baker Cemetery, Leland, LaSalle, Illinois, USA"
+        }
+      ]
     },
     "I17": {
       "id": "I17",
@@ -829,14 +2670,47 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 3,
-      "relations": [
-        "Jim Hanson's Great-Grandmother"
-      ],
       "note": "Recorded as Augusta Stockland Bergeson (1842-1932); born in Norway; second wife of Ole Bergeson.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 3,
+          "label": "Great-grandmother",
+          "chain": [
+            "I17",
+            "I15",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1842",
+          "place": "Norway",
+          "detail": "Born 1842 in Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Ole Bergeson",
+          "targetId": "I16"
+        },
+        {
+          "type": "Death",
+          "date": "1932",
+          "place": "Illinois, USA",
+          "detail": "Passed away 1932 in Illinois, USA"
+        }
+      ]
     },
     "I18": {
       "id": "I18",
@@ -864,16 +2738,52 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 2,
-      "relations": [
-        "Graeson Parsons's Grandfather"
-      ],
       "note": "Born in Grayson County, VA; migrated west to Asotin County, WA.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "VA → WA Pioneer"
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 2,
+          "label": "Grandfather",
+          "chain": [
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
       ],
-      "artifactIds": []
+      "relationSummary": "Grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "20 Dec 1872",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Born 20 Dec 1872 in Mouth of Wilson, Grayson, Virginia, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Alice Edna Halsey",
+          "targetId": "I19"
+        },
+        {
+          "type": "Death",
+          "date": "1957",
+          "place": "",
+          "detail": "Passed away 1957"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Lake Cemetery, Asotin, Washington, USA",
+          "detail": "Buried at Lake Cemetery, Asotin, Washington, USA"
+        }
+      ]
     },
     "I19": {
       "id": "I19",
@@ -898,14 +2808,52 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 2,
-      "relations": [
-        "Graeson Parsons's Grandmother"
-      ],
       "note": "FamilySearch ID LHFK-VKJ.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 2,
+          "label": "Grandmother",
+          "chain": [
+            "I19",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "Grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1875",
+          "place": "",
+          "detail": "Born 1875"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Charles Thomas Parsons",
+          "targetId": "I18"
+        },
+        {
+          "type": "Death",
+          "date": "1902",
+          "place": "",
+          "detail": "Passed away 1902"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Lake Cemetery, Asotin, Washington, USA",
+          "detail": "Buried at Lake Cemetery, Asotin, Washington, USA"
+        }
+      ]
     },
     "I20": {
       "id": "I20",
@@ -933,17 +2881,53 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 2,
-      "relations": [
-        "Graeson Parsons's Grandfather"
-      ],
       "note": "Brother of Rev. Albert Charles Damon; sailed Nov 1909 as Free Methodist missionary to Berar, India.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "India Missionary"
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 2,
+          "label": "Grandfather",
+          "chain": [
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
       ],
+      "relationSummary": "Grandfather to Graeson",
+      "portrait": "",
       "artifactIds": [
         "art-damon-book"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1875",
+          "place": "",
+          "detail": "Born abt 1875"
+        },
+        {
+          "type": "Marriage",
+          "date": "28 Jun 1905",
+          "place": "Greenville, Bond, Illinois, USA",
+          "detail": "Married Edna Marietta Sherman in Greenville, Bond, Illinois, USA",
+          "targetId": "I21"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Free Methodist Minister and Missionary"
+        },
+        {
+          "type": "Death",
+          "date": "1924",
+          "place": "",
+          "detail": "Passed away 1924"
+        }
       ]
     },
     "I21": {
@@ -972,16 +2956,46 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 2,
-      "relations": [
-        "Graeson Parsons's Grandmother"
-      ],
       "note": "FamilySearch ID L4QP-3LQ. Documented in The Brewster Genealogy (1566-1907).",
       "mayflower": true,
       "nlConvergence": false,
-      "badges": [
-        "Mayflower Line"
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 2,
+          "label": "Grandmother",
+          "chain": [
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
       ],
-      "artifactIds": []
+      "relationSummary": "Grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "28 Sep 1882",
+          "place": "Grand Ledge, Eaton, Michigan, USA",
+          "detail": "Born 28 Sep 1882 in Grand Ledge, Eaton, Michigan, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "28 Jun 1905",
+          "place": "Greenville, Bond, Illinois, USA",
+          "detail": "Married Herbert Milton Damon in Greenville, Bond, Illinois, USA",
+          "targetId": "I20"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1974",
+          "place": "",
+          "detail": "Passed away abt 1974"
+        }
+      ]
     },
     "I22": {
       "id": "I22",
@@ -1008,14 +3022,53 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 3,
-      "relations": [
-        "Graeson Parsons's Great-Grandfather"
-      ],
       "note": "",
       "mayflower": true,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 3,
+          "label": "Great-grandfather",
+          "chain": [
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "28 Oct 1855",
+          "place": "Ingham, Michigan, USA",
+          "detail": "Born 28 Oct 1855 in Ingham, Michigan, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "18 Jun 1879",
+          "place": "Grand Ledge, Eaton, Michigan, USA",
+          "detail": "Married Mary Marguerite Guilford in Grand Ledge, Eaton, Michigan, USA",
+          "targetId": "I23"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Farmer"
+        },
+        {
+          "type": "Death",
+          "date": "1922",
+          "place": "",
+          "detail": "Passed away 1922"
+        }
+      ]
     },
     "I23": {
       "id": "I23",
@@ -1042,15 +3095,54 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 3,
-      "relations": [
-        "Graeson Parsons's Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 3,
+          "label": "Great-grandmother",
+          "chain": [
+            "I23",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandmother to Graeson",
+      "portrait": "",
       "artifactIds": [
         "art-guilford-ride"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "13 Jun 1858",
+          "place": "Eaton, Michigan, USA",
+          "detail": "Born 13 Jun 1858 in Eaton, Michigan, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "18 Jun 1879",
+          "place": "Grand Ledge, Eaton, Michigan, USA",
+          "detail": "Married Warren Sherman in Grand Ledge, Eaton, Michigan, USA",
+          "targetId": "I22"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Music teacher"
+        },
+        {
+          "type": "Death",
+          "date": "1918",
+          "place": "",
+          "detail": "Passed away 1918"
+        }
       ]
     },
     "I24": {
@@ -1078,14 +3170,48 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 4,
-      "relations": [
-        "Graeson Parsons's 2× Great-Grandfather"
-      ],
       "note": "Birth day variably recorded as Aug 15 (Whitney Family), Aug 18 (Brewster Genealogy), or Aug 22 (WikiTree).",
       "mayflower": true,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "18 Aug 1822",
+          "place": "New York, USA",
+          "detail": "Born 18 Aug 1822 in New York, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "1 Feb 1852",
+          "place": "Ingham Centre (Dansville), Ingham, Michigan, USA",
+          "detail": "Married Charlotte Esther Cobb in Ingham Centre (Dansville), Ingham, Michigan, USA",
+          "targetId": "I26"
+        },
+        {
+          "type": "Death",
+          "date": "2 May 1900",
+          "place": "Michigan, USA",
+          "detail": "Passed away 2 May 1900 in Michigan, USA"
+        }
+      ]
     },
     "I25": {
       "id": "I25",
@@ -1112,17 +3238,49 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 4,
-      "relations": [
-        "Graeson Parsons's 2× Great-Grandfather"
-      ],
       "note": "Nephew of William Miller (founder of the Millerite/Adventist movement).",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "1831 Ride Story"
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I25",
+            "I23",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
       ],
+      "relationSummary": "2nd great-grandfather to Graeson",
+      "portrait": "",
       "artifactIds": [
         "art-guilford-ride"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "14 Sep 1813",
+          "place": "Low Hampton, Washington, New York, USA",
+          "detail": "Born 14 Sep 1813 in Low Hampton, Washington, New York, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "12 Nov 1843",
+          "place": "Norway, Herkimer, New York, USA",
+          "detail": "Married Marritta Reynolds in Norway, Herkimer, New York, USA",
+          "targetId": "I27"
+        },
+        {
+          "type": "Death",
+          "date": "7 Jul 1897",
+          "place": "Oneida, Eaton, Michigan, USA",
+          "detail": "Passed away 7 Jul 1897 in Oneida, Eaton, Michigan, USA"
+        }
       ]
     },
     "I26": {
@@ -1148,14 +3306,42 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 4,
-      "relations": [
-        "Graeson Parsons's 2× Great-Grandmother"
-      ],
       "note": "Daughter of Dr. Daniel Johns Cobb and Charlotte Hoyt; documented in The Whitney Family of Connecticut.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I26",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1828",
+          "place": "",
+          "detail": "Born 1828"
+        },
+        {
+          "type": "Marriage",
+          "date": "1 Feb 1852",
+          "place": "Ingham Centre (Dansville), Ingham, Michigan, USA",
+          "detail": "Married William Sherman in Ingham Centre (Dansville), Ingham, Michigan, USA",
+          "targetId": "I24"
+        }
+      ]
     },
     "I27": {
       "id": "I27",
@@ -1180,14 +3366,48 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 4,
-      "relations": [
-        "Graeson Parsons's 2× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I27",
+            "I23",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "8 Jun 1823",
+          "place": "Norway, Herkimer, New York, USA",
+          "detail": "Born 8 Jun 1823 in Norway, Herkimer, New York, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "12 Nov 1843",
+          "place": "Norway, Herkimer, New York, USA",
+          "detail": "Married Irving Crosby Guilford in Norway, Herkimer, New York, USA",
+          "targetId": "I25"
+        },
+        {
+          "type": "Death",
+          "date": "10 Oct 1891",
+          "place": "Oneida, Eaton, Michigan, USA",
+          "detail": "Passed away 10 Oct 1891 in Oneida, Eaton, Michigan, USA"
+        }
+      ]
     },
     "I28": {
       "id": "I28",
@@ -1212,14 +3432,49 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 5,
-      "relations": [
-        "Graeson Parsons's 3× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I28",
+            "I25",
+            "I23",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1777",
+          "place": "",
+          "detail": "Born 1777"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Sylvia Miller",
+          "targetId": "I29"
+        },
+        {
+          "type": "Death",
+          "date": "1848",
+          "place": "",
+          "detail": "Passed away 1848"
+        }
+      ]
     },
     "I29": {
       "id": "I29",
@@ -1242,15 +3497,38 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 5,
-      "relations": [
-        "Graeson Parsons's 3× Great-Grandmother"
-      ],
       "note": "Sister of William Miller (Adventist movement founder).",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I29",
+            "I25",
+            "I23",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Graeson",
+      "portrait": "",
       "artifactIds": [
         "art-guilford-ride"
+      ],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Silas Franklin Guilford",
+          "targetId": "I28"
+        }
       ]
     },
     "I30": {
@@ -1278,18 +3556,56 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 5,
-      "relations": [
-        "Graeson Parsons's 3× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": true,
       "nlConvergence": false,
-      "badges": [
-        "Museum Coverlets",
-        "Mayflower Line"
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
       ],
+      "relationSummary": "3rd great-grandfather to Graeson",
+      "portrait": "",
       "artifactIds": [
         "art-sherman-coverlets"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "26 May 1800",
+          "place": "Rome, Oneida, New York, USA",
+          "detail": "Born 26 May 1800 in Rome, Oneida, New York, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "1 Mar 1821",
+          "place": "Cortland, Cortland, New York, USA",
+          "detail": "Married Ruth Carr in Cortland, Cortland, New York, USA",
+          "targetId": "I31"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Methodist Episcopal local preacher; farmer; coverlet weaver"
+        },
+        {
+          "type": "Death",
+          "date": "11 Nov 1881",
+          "place": "Wheatfield, Ingham, Michigan, USA",
+          "detail": "Passed away 11 Nov 1881 in Wheatfield, Ingham, Michigan, USA"
+        }
       ]
     },
     "I31": {
@@ -1315,15 +3631,50 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 5,
-      "relations": [
-        "Graeson Parsons's 3× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I31",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Graeson",
+      "portrait": "",
       "artifactIds": [
         "art-sherman-coverlets"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "29 Mar 1802",
+          "place": "",
+          "detail": "Born 29 Mar 1802"
+        },
+        {
+          "type": "Marriage",
+          "date": "1 Mar 1821",
+          "place": "Cortland, Cortland, New York, USA",
+          "detail": "Married Josiah Sherman in Cortland, Cortland, New York, USA",
+          "targetId": "I30"
+        },
+        {
+          "type": "Death",
+          "date": "27 Feb 1879",
+          "place": "",
+          "detail": "Passed away 27 Feb 1879"
+        }
       ]
     },
     "I32": {
@@ -1349,16 +3700,50 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 6,
-      "relations": [
-        "Graeson Parsons's 4× Great-Grandfather"
-      ],
       "note": "Revolutionary War soldier (DAR/SAR patriot). Descendant of Philip Sherman of Rhode Island.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "Rev. War Soldier"
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I32",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
       ],
-      "artifactIds": []
+      "relationSummary": "4th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "17 Jul 1762",
+          "place": "South Kingstown, Washington, Rhode Island, USA",
+          "detail": "Born 17 Jul 1762 in South Kingstown, Washington, Rhode Island, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1788",
+          "place": "",
+          "detail": "Married Ruth E. Brewster",
+          "targetId": "I33"
+        },
+        {
+          "type": "Death",
+          "date": "12 Jan 1839",
+          "place": "Moravia, Cayuga, New York, USA",
+          "detail": "Passed away 12 Jan 1839 in Moravia, Cayuga, New York, USA"
+        }
+      ]
     },
     "I33": {
       "id": "I33",
@@ -1385,16 +3770,50 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 6,
-      "relations": [
-        "Graeson Parsons's 4× Great-Grandmother"
-      ],
       "note": "Double descendant of Mayflower passenger Elder William Brewster via both parents (2nd cousins).",
       "mayflower": true,
       "nlConvergence": false,
-      "badges": [
-        "Double Mayflower"
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 6,
+          "label": "4th great-grandmother",
+          "chain": [
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
       ],
-      "artifactIds": []
+      "relationSummary": "4th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "25 Oct 1764",
+          "place": "Lebanon, New London, Connecticut, USA",
+          "detail": "Born 25 Oct 1764 in Lebanon, New London, Connecticut, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1788",
+          "place": "",
+          "detail": "Married James Sherman",
+          "targetId": "I32"
+        },
+        {
+          "type": "Death",
+          "date": "1 Feb 1845",
+          "place": "",
+          "detail": "Passed away 1 Feb 1845"
+        }
+      ]
     },
     "I34": {
       "id": "I34",
@@ -1421,16 +3840,51 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 7,
-      "relations": [
-        "Graeson Parsons's 5× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": true,
       "nlConvergence": false,
-      "badges": [
-        "Mayflower Path A"
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I34",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
       ],
-      "artifactIds": []
+      "relationSummary": "5th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "13 Aug 1741",
+          "place": "Pembroke, Plymouth, Massachusetts, USA",
+          "detail": "Born 13 Aug 1741 in Pembroke, Plymouth, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "4 Nov 1761",
+          "place": "Preston, New London, Connecticut, USA",
+          "detail": "Married Olive Morgan in Preston, New London, Connecticut, USA",
+          "targetId": "I35"
+        },
+        {
+          "type": "Death",
+          "date": "10 Jul 1821",
+          "place": "Rome, Oneida, New York, USA",
+          "detail": "Passed away 10 Jul 1821 in Rome, Oneida, New York, USA"
+        }
+      ]
     },
     "I35": {
       "id": "I35",
@@ -1457,16 +3911,51 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 7,
-      "relations": [
-        "Graeson Parsons's 5× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": true,
       "nlConvergence": false,
-      "badges": [
-        "Mayflower Path B"
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I35",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
       ],
-      "artifactIds": []
+      "relationSummary": "5th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "8 May 1737",
+          "place": "Preston, New London, Connecticut, USA",
+          "detail": "Born 8 May 1737 in Preston, New London, Connecticut, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "4 Nov 1761",
+          "place": "Preston, New London, Connecticut, USA",
+          "detail": "Married William Brewster in Preston, New London, Connecticut, USA",
+          "targetId": "I34"
+        },
+        {
+          "type": "Death",
+          "date": "1775",
+          "place": "",
+          "detail": "Passed away 1775"
+        }
+      ]
     },
     "I36": {
       "id": "I36",
@@ -1493,14 +3982,52 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 8,
-      "relations": [
-        "Graeson Parsons's 6× Great-Grandfather"
-      ],
       "note": "Old Style double-date: 15 Jan 1710/11.",
       "mayflower": true,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I36",
+            "I34",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "15 Jan 1711",
+          "place": "Duxbury, Plymouth, Massachusetts, USA",
+          "detail": "Born 15 Jan 1711 in Duxbury, Plymouth, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "1735",
+          "place": "Pembroke, Plymouth, Massachusetts, USA",
+          "detail": "Married Lydia Barstow in Pembroke, Plymouth, Massachusetts, USA",
+          "targetId": "I37"
+        },
+        {
+          "type": "Death",
+          "date": "27 Jul 1797",
+          "place": "Lebanon, New London, Connecticut, USA",
+          "detail": "Passed away 27 Jul 1797 in Lebanon, New London, Connecticut, USA"
+        }
+      ]
     },
     "I37": {
       "id": "I37",
@@ -1525,14 +4052,46 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 8,
-      "relations": [
-        "Graeson Parsons's 6× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I37",
+            "I34",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1 Apr 1717",
+          "place": "",
+          "detail": "Born 1 Apr 1717"
+        },
+        {
+          "type": "Marriage",
+          "date": "1735",
+          "place": "Pembroke, Plymouth, Massachusetts, USA",
+          "detail": "Married Ichabod Brewster in Pembroke, Plymouth, Massachusetts, USA",
+          "targetId": "I36"
+        }
+      ]
     },
     "I38": {
       "id": "I38",
@@ -1559,14 +4118,53 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 9,
-      "relations": [
-        "Graeson Parsons's 7× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": true,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I38",
+            "I36",
+            "I34",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "4 May 1683",
+          "place": "Duxbury, Plymouth, Massachusetts, USA",
+          "detail": "Born 4 May 1683 in Duxbury, Plymouth, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "20 May 1708",
+          "place": "Duxbury, Plymouth, Massachusetts, USA",
+          "detail": "Married Hopestill Wadsworth in Duxbury, Plymouth, Massachusetts, USA",
+          "targetId": "I39"
+        },
+        {
+          "type": "Death",
+          "date": "26 Dec 1768",
+          "place": "Lebanon, New London, Connecticut, USA",
+          "detail": "Passed away 26 Dec 1768 in Lebanon, New London, Connecticut, USA"
+        }
+      ]
     },
     "I39": {
       "id": "I39",
@@ -1591,14 +4189,53 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 9,
-      "relations": [
-        "Graeson Parsons's 7× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I39",
+            "I36",
+            "I34",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "16 Mar 1686",
+          "place": "Duxbury, Plymouth, Massachusetts, USA",
+          "detail": "Born 16 Mar 1686 in Duxbury, Plymouth, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "20 May 1708",
+          "place": "Duxbury, Plymouth, Massachusetts, USA",
+          "detail": "Married William Brewster in Duxbury, Plymouth, Massachusetts, USA",
+          "targetId": "I38"
+        },
+        {
+          "type": "Death",
+          "date": "25 Mar 1773",
+          "place": "Lebanon, New London, Connecticut, USA",
+          "detail": "Passed away 25 Mar 1773 in Lebanon, New London, Connecticut, USA"
+        }
+      ]
     },
     "I40": {
       "id": "I40",
@@ -1625,17 +4262,74 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 10,
-      "relations": [
-        "Graeson Parsons's 8× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": true,
       "nlConvergence": false,
-      "badges": [
-        "Double Convergence"
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 10,
+          "label": "8th great-grandfather",
+          "chain": [
+            "I40",
+            "I38",
+            "I36",
+            "I34",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        },
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 10,
+          "label": "8th great-grandfather",
+          "chain": [
+            "I40",
+            "I46",
+            "I45",
+            "I35",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
       ],
+      "relationSummary": "8th great-grandfather (2 paths to Graeson)",
+      "portrait": "",
       "artifactIds": [
         "art-brewster-chair"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1645",
+          "place": "Duxbury, Plymouth Colony",
+          "detail": "Born abt 1645 in Duxbury, Plymouth Colony"
+        },
+        {
+          "type": "Marriage",
+          "date": "2 Jan 1672",
+          "place": "Duxbury, Plymouth Colony",
+          "detail": "Married Lydia Partridge in Duxbury, Plymouth Colony",
+          "targetId": "I41"
+        },
+        {
+          "type": "Death",
+          "date": "1723",
+          "place": "Duxbury, Plymouth, Massachusetts",
+          "detail": "Passed away 1723 in Duxbury, Plymouth, Massachusetts"
+        }
       ]
     },
     "I41": {
@@ -1661,14 +4355,73 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 10,
-      "relations": [
-        "Graeson Parsons's 8× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": true,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 10,
+          "label": "8th great-grandmother",
+          "chain": [
+            "I41",
+            "I38",
+            "I36",
+            "I34",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        },
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 10,
+          "label": "8th great-grandmother",
+          "chain": [
+            "I41",
+            "I46",
+            "I45",
+            "I35",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandmother (2 paths to Graeson)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1650",
+          "place": "",
+          "detail": "Born abt 1650"
+        },
+        {
+          "type": "Marriage",
+          "date": "2 Jan 1672",
+          "place": "Duxbury, Plymouth Colony",
+          "detail": "Married William Brewster in Duxbury, Plymouth Colony",
+          "targetId": "I40"
+        },
+        {
+          "type": "Death",
+          "date": "1743",
+          "place": "",
+          "detail": "Passed away 1743"
+        }
+      ]
     },
     "I42": {
       "id": "I42",
@@ -1695,17 +4448,76 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 11,
-      "relations": [
-        "Graeson Parsons's 9× Great-Grandfather"
-      ],
       "note": "Mayflower passenger (1620) as a child with his parents Elder William and Mary Brewster.",
       "mayflower": true,
       "nlConvergence": false,
-      "badges": [
-        "Mayflower 1620"
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 11,
+          "label": "9th great-grandfather",
+          "chain": [
+            "I42",
+            "I40",
+            "I38",
+            "I36",
+            "I34",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        },
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 11,
+          "label": "9th great-grandfather",
+          "chain": [
+            "I42",
+            "I40",
+            "I46",
+            "I45",
+            "I35",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
       ],
+      "relationSummary": "9th great-grandfather (2 paths to Graeson)",
+      "portrait": "",
       "artifactIds": [
         "art-brewster-chair"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1611",
+          "place": "Leiden, South Holland, Netherlands",
+          "detail": "Born abt 1611 in Leiden, South Holland, Netherlands"
+        },
+        {
+          "type": "Marriage",
+          "date": "15 May 1634",
+          "place": "Plymouth, Plymouth Colony",
+          "detail": "Married Sarah Collier in Plymouth, Plymouth Colony",
+          "targetId": "I43"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1650",
+          "place": "Duxbury, Plymouth Colony",
+          "detail": "Passed away abt 1650 in Duxbury, Plymouth Colony"
+        }
       ]
     },
     "I43": {
@@ -1729,14 +4541,63 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 11,
-      "relations": [
-        "Graeson Parsons's 9× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 11,
+          "label": "9th great-grandmother",
+          "chain": [
+            "I43",
+            "I40",
+            "I38",
+            "I36",
+            "I34",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        },
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 11,
+          "label": "9th great-grandmother",
+          "chain": [
+            "I43",
+            "I40",
+            "I46",
+            "I45",
+            "I35",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "9th great-grandmother (2 paths to Graeson)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "15 May 1634",
+          "place": "Plymouth, Plymouth Colony",
+          "detail": "Married Love Brewster in Plymouth, Plymouth Colony",
+          "targetId": "I42"
+        }
+      ]
     },
     "I44": {
       "id": "I44",
@@ -1759,14 +4620,40 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 8,
-      "relations": [
-        "Graeson Parsons's 6× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I44",
+            "I35",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "8 May 1735",
+          "place": "Duxbury, Plymouth, Massachusetts, USA",
+          "detail": "Married Ruth Brewster in Duxbury, Plymouth, Massachusetts, USA",
+          "targetId": "I45"
+        }
+      ]
     },
     "I45": {
       "id": "I45",
@@ -1793,14 +4680,52 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 8,
-      "relations": [
-        "Graeson Parsons's 6× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": true,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I45",
+            "I35",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "9 Dec 1711",
+          "place": "Duxbury, Plymouth, Massachusetts, USA",
+          "detail": "Born 9 Dec 1711 in Duxbury, Plymouth, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "8 May 1735",
+          "place": "Duxbury, Plymouth, Massachusetts, USA",
+          "detail": "Married Joseph Morgan in Duxbury, Plymouth, Massachusetts, USA",
+          "targetId": "I44"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1807",
+          "place": "Canaan, Litchfield, Connecticut, USA",
+          "detail": "Passed away abt 1807 in Canaan, Litchfield, Connecticut, USA"
+        }
+      ]
     },
     "I46": {
       "id": "I46",
@@ -1827,14 +4752,53 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 9,
-      "relations": [
-        "Graeson Parsons's 7× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": true,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I46",
+            "I45",
+            "I35",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "8 Nov 1676",
+          "place": "Duxbury, Plymouth Colony",
+          "detail": "Born 8 Nov 1676 in Duxbury, Plymouth Colony"
+        },
+        {
+          "type": "Marriage",
+          "date": "24 Dec 1705",
+          "place": "Duxbury, Plymouth, Massachusetts, USA",
+          "detail": "Married Mary Dwelley in Duxbury, Plymouth, Massachusetts, USA",
+          "targetId": "I47"
+        },
+        {
+          "type": "Death",
+          "date": "1755",
+          "place": "Duxbury, Plymouth, Massachusetts",
+          "detail": "Passed away 1755 in Duxbury, Plymouth, Massachusetts"
+        }
+      ]
     },
     "I47": {
       "id": "I47",
@@ -1859,14 +4823,53 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 9,
-      "relations": [
-        "Graeson Parsons's 7× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I47",
+            "I45",
+            "I35",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "29 Mar 1684",
+          "place": "Scituate, Plymouth Colony",
+          "detail": "Born 29 Mar 1684 in Scituate, Plymouth Colony"
+        },
+        {
+          "type": "Marriage",
+          "date": "24 Dec 1705",
+          "place": "Duxbury, Plymouth, Massachusetts, USA",
+          "detail": "Married Nathaniel Brewster in Duxbury, Plymouth, Massachusetts, USA",
+          "targetId": "I46"
+        },
+        {
+          "type": "Death",
+          "date": "29 Jul 1764",
+          "place": "Duxbury, Plymouth, Massachusetts",
+          "detail": "Passed away 29 Jul 1764 in Duxbury, Plymouth, Massachusetts"
+        }
+      ]
     },
     "I48": {
       "id": "I48",
@@ -1891,18 +4894,78 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 12,
-      "relations": [
-        "Graeson Parsons's 10× Great-Grandfather"
-      ],
       "note": "Mayflower passenger (1620), signer of the Mayflower Compact, and ruling elder of Plymouth Colony.",
       "mayflower": true,
       "nlConvergence": false,
-      "badges": [
-        "Mayflower 1620",
-        "Brewster Chair"
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 12,
+          "label": "10th great-grandfather",
+          "chain": [
+            "I48",
+            "I42",
+            "I40",
+            "I38",
+            "I36",
+            "I34",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        },
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 12,
+          "label": "10th great-grandfather",
+          "chain": [
+            "I48",
+            "I42",
+            "I40",
+            "I46",
+            "I45",
+            "I35",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
       ],
+      "relationSummary": "10th great-grandfather (2 paths to Graeson)",
+      "portrait": "",
       "artifactIds": [
         "art-brewster-chair"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1566",
+          "place": "Scrooby, Nottinghamshire, England",
+          "detail": "Born abt 1566 in Scrooby, Nottinghamshire, England"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Mary",
+          "targetId": "I49"
+        },
+        {
+          "type": "Death",
+          "date": "10 Apr 1644",
+          "place": "Plymouth, Plymouth Colony",
+          "detail": "Passed away 10 Apr 1644 in Plymouth, Plymouth Colony"
+        }
       ]
     },
     "I49": {
@@ -1928,16 +4991,71 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 12,
-      "relations": [
-        "Graeson Parsons's 10× Great-Grandmother"
-      ],
       "note": "Mayflower passenger (1620), wife of Elder William Brewster.",
       "mayflower": true,
       "nlConvergence": false,
-      "badges": [
-        "Mayflower 1620"
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 12,
+          "label": "10th great-grandmother",
+          "chain": [
+            "I49",
+            "I42",
+            "I40",
+            "I38",
+            "I36",
+            "I34",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        },
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 12,
+          "label": "10th great-grandmother",
+          "chain": [
+            "I49",
+            "I42",
+            "I40",
+            "I46",
+            "I45",
+            "I35",
+            "I33",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
       ],
-      "artifactIds": []
+      "relationSummary": "10th great-grandmother (2 paths to Graeson)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married William Brewster",
+          "targetId": "I48"
+        },
+        {
+          "type": "Death",
+          "date": "17 Apr 1627",
+          "place": "Plymouth, Plymouth Colony",
+          "detail": "Passed away 17 Apr 1627 in Plymouth, Plymouth Colony"
+        }
+      ]
     },
     "I50": {
       "id": "I50",
@@ -1963,15 +5081,48 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 3,
-      "relations": [
-        "Jim Hanson's Great-Grandfather"
-      ],
       "note": "Also spelled Ostenstad / Oysteinstad; emigrated from western Norway ~1854; married Eli Serena Eriksdatter Aursland on 18 Dec 1858 near Baker, IL.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 3,
+          "label": "Great-grandfather",
+          "chain": [
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandfather to Jim",
+      "portrait": "",
       "artifactIds": [
         "art-ikdal-book"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "Date unknown",
+          "place": "Rogaland, Norway",
+          "detail": "Born  in Rogaland, Norway"
+        },
+        {
+          "type": "Immigration",
+          "date": "abt 1854",
+          "place": "Illinois, USA",
+          "detail": "Arrived abt 1854 at Illinois, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "18 Dec 1858",
+          "place": "Baker, LaSalle, Illinois, USA",
+          "detail": "Married Eli Serena Eriksdatter Aursland in Baker, LaSalle, Illinois, USA",
+          "targetId": "I51"
+        }
       ]
     },
     "I51": {
@@ -1999,15 +5150,42 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 3,
-      "relations": [
-        "Jim Hanson's Great-Grandmother"
-      ],
       "note": "First married Ole Nelson Storesund (emigrated from Avaldsnes/Karmoy area); remarried John Hanson Osteinstad on 18 Dec 1858 near Baker, IL.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 3,
+          "label": "Great-grandmother",
+          "chain": [
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandmother to Jim",
+      "portrait": "",
       "artifactIds": [
         "art-ikdal-book"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "Date unknown",
+          "place": "Aursland, Skjold, Rogaland, Norway",
+          "detail": "Born  in Aursland, Skjold, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "18 Dec 1858",
+          "place": "Baker, LaSalle, Illinois, USA",
+          "detail": "Married John Hanson Osteinstad in Baker, LaSalle, Illinois, USA",
+          "targetId": "I50"
+        }
       ]
     },
     "I52": {
@@ -2033,14 +5211,48 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 4,
-      "relations": [
-        "Jim Hanson's 2× Great-Grandfather"
-      ],
       "note": "Lived at the Ur (Uhr) farm by the Ardalsfjord in Ardal, Hjelmeland, Rogaland.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I52",
+            "I16",
+            "I15",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1 Dec 1789",
+          "place": "Ur, Ardal, Hjelmeland, Rogaland, Norway",
+          "detail": "Born 1 Dec 1789 in Ur, Ardal, Hjelmeland, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "27 Feb 1814",
+          "place": "Hjelmeland, Rogaland, Norway",
+          "detail": "Married Malene Olsdatter Dovik in Hjelmeland, Rogaland, Norway",
+          "targetId": "I88"
+        },
+        {
+          "type": "Death",
+          "date": "1869",
+          "place": "Ardal, Hjelmeland, Rogaland, Norway",
+          "detail": "Passed away 1869 in Ardal, Hjelmeland, Rogaland, Norway"
+        }
+      ]
     },
     "I53": {
       "id": "I53",
@@ -2067,17 +5279,60 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 3,
-      "relations": [
-        "Graeson Parsons's Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "VA Delegate"
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 3,
+          "label": "Great-grandfather",
+          "chain": [
+            "I53",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
       ],
+      "relationSummary": "Great-grandfather to Graeson",
+      "portrait": "",
       "artifactIds": [
         "art-parsons-house"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "9 Jun 1818",
+          "place": "Grayson, Virginia, USA",
+          "detail": "Born 9 Jun 1818 in Grayson, Virginia, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Narcissus Canzada Davis",
+          "targetId": "I54"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Farmer; miller; Virginia House of Delegates"
+        },
+        {
+          "type": "Death",
+          "date": "31 Jul 1900",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Passed away 31 Jul 1900 in Mouth of Wilson, Grayson, Virginia, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Robert Parsons Family Cemetery, Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Buried at Robert Parsons Family Cemetery, Mouth of Wilson, Grayson, Virginia, USA"
+        }
       ]
     },
     "I54": {
@@ -2105,15 +5360,54 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 3,
-      "relations": [
-        "Graeson Parsons's Great-Grandmother"
-      ],
       "note": "Died three weeks after giving birth to Charles Thomas Parsons.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 3,
+          "label": "Great-grandmother",
+          "chain": [
+            "I54",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandmother to Graeson",
+      "portrait": "",
       "artifactIds": [
         "art-parsons-house"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1854",
+          "place": "",
+          "detail": "Born 1854"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married John Welborn Parsons",
+          "targetId": "I53"
+        },
+        {
+          "type": "Death",
+          "date": "11 Jan 1873",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Passed away 11 Jan 1873 in Mouth of Wilson, Grayson, Virginia, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Robert Parsons Family Cemetery, Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Buried at Robert Parsons Family Cemetery, Mouth of Wilson, Grayson, Virginia, USA"
+        }
       ]
     },
     "I55": {
@@ -2142,17 +5436,55 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 4,
-      "relations": [
-        "Graeson Parsons's 2× Great-Grandfather"
-      ],
       "note": "Built one of the oldest surviving brick homes in Grayson Co., VA (DHR File #038-0006); will dated 3 Apr 1846.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "1820s Brick House"
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I55",
+            "I53",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
       ],
+      "relationSummary": "2nd great-grandfather to Graeson",
+      "portrait": "",
       "artifactIds": [
         "art-parsons-house"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "30 Mar 1764",
+          "place": "Albemarle Parish, Sussex, Virginia",
+          "detail": "Born 30 Mar 1764 in Albemarle Parish, Sussex, Virginia"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1795",
+          "place": "Rowan, North Carolina, USA",
+          "detail": "Married Anna Welborn in Rowan, North Carolina, USA",
+          "targetId": "I56"
+        },
+        {
+          "type": "Death",
+          "date": "6 Mar 1846",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Passed away 6 Mar 1846 in Mouth of Wilson, Grayson, Virginia, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Robert Parsons Family Cemetery, Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Buried at Robert Parsons Family Cemetery, Mouth of Wilson, Grayson, Virginia, USA"
+        }
       ]
     },
     "I56": {
@@ -2180,15 +5512,55 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 4,
-      "relations": [
-        "Graeson Parsons's 2× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I56",
+            "I53",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Graeson",
+      "portrait": "",
       "artifactIds": [
         "art-parsons-house"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1 Nov 1776",
+          "place": "Abbott's Creek, Rowan, North Carolina, USA",
+          "detail": "Born 1 Nov 1776 in Abbott's Creek, Rowan, North Carolina, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1795",
+          "place": "Rowan, North Carolina, USA",
+          "detail": "Married Robert Parsons in Rowan, North Carolina, USA",
+          "targetId": "I55"
+        },
+        {
+          "type": "Death",
+          "date": "Nov 1865",
+          "place": "Wilson Creek, Grayson, Virginia, USA",
+          "detail": "Passed away Nov 1865 in Wilson Creek, Grayson, Virginia, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Robert Parsons Family Cemetery, Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Buried at Robert Parsons Family Cemetery, Mouth of Wilson, Grayson, Virginia, USA"
+        }
       ]
     },
     "I57": {
@@ -2216,14 +5588,49 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 5,
-      "relations": [
-        "Graeson Parsons's 3× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I57",
+            "I55",
+            "I53",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1745",
+          "place": "Sussex, Colony of Virginia",
+          "detail": "Born abt 1745 in Sussex, Colony of Virginia"
+        },
+        {
+          "type": "Marriage",
+          "date": "1763",
+          "place": "Sussex, Colony of Virginia",
+          "detail": "Married Mary Craig in Sussex, Colony of Virginia",
+          "targetId": "I58"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1805",
+          "place": "",
+          "detail": "Passed away abt 1805"
+        }
+      ]
     },
     "I58": {
       "id": "I58",
@@ -2248,14 +5655,43 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 5,
-      "relations": [
-        "Graeson Parsons's 3× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I58",
+            "I55",
+            "I53",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1748",
+          "place": "",
+          "detail": "Born abt 1748"
+        },
+        {
+          "type": "Marriage",
+          "date": "1763",
+          "place": "Sussex, Colony of Virginia",
+          "detail": "Married William Parsons Sr. in Sussex, Colony of Virginia",
+          "targetId": "I57"
+        }
+      ]
     },
     "I59": {
       "id": "I59",
@@ -2280,14 +5716,49 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 5,
-      "relations": [
-        "Graeson Parsons's 3× Great-Grandfather"
-      ],
       "note": "Parentage actively debated on WikiTree between William Welborn (1712-1773) & Ann Crabtree (MD->NC) vs. Samuel Wellborn & Mary Chapley; left unlinked pending primary proof.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I59",
+            "I56",
+            "I53",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1736",
+          "place": "Abbott's Creek, Rowan, North Carolina, USA",
+          "detail": "Born 1736 in Abbott's Creek, Rowan, North Carolina, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1756",
+          "place": "",
+          "detail": "Married Mary Isabella Teague",
+          "targetId": "I60"
+        },
+        {
+          "type": "Death",
+          "date": "1811",
+          "place": "",
+          "detail": "Passed away 1811"
+        }
+      ]
     },
     "I60": {
       "id": "I60",
@@ -2314,14 +5785,49 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 5,
-      "relations": [
-        "Graeson Parsons's 3× Great-Grandmother"
-      ],
       "note": "Explicitly named as daughter Isabella Welborn in the 1799 Will of Moses Teague Sr.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I60",
+            "I56",
+            "I53",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1742",
+          "place": "",
+          "detail": "Born 1742"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1756",
+          "place": "",
+          "detail": "Married James W. Welborn Sr.",
+          "targetId": "I59"
+        },
+        {
+          "type": "Death",
+          "date": "1821",
+          "place": "",
+          "detail": "Passed away 1821"
+        }
+      ]
     },
     "I61": {
       "id": "I61",
@@ -2346,14 +5852,48 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 4,
-      "relations": [
-        "Graeson Parsons's 2× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I61",
+            "I54",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "2 Jul 1825",
+          "place": "Grayson, Virginia, USA",
+          "detail": "Born 2 Jul 1825 in Grayson, Virginia, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "22 Mar 1848",
+          "place": "Ashe, North Carolina, USA",
+          "detail": "Married Mary Weiss in Ashe, North Carolina, USA",
+          "targetId": "I62"
+        },
+        {
+          "type": "Death",
+          "date": "23 Jan 1879",
+          "place": "Ashe, North Carolina, USA",
+          "detail": "Passed away 23 Jan 1879 in Ashe, North Carolina, USA"
+        }
+      ]
     },
     "I62": {
       "id": "I62",
@@ -2378,14 +5918,48 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 4,
-      "relations": [
-        "Graeson Parsons's 2× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I62",
+            "I54",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "2 Nov 1830",
+          "place": "",
+          "detail": "Born 2 Nov 1830"
+        },
+        {
+          "type": "Marriage",
+          "date": "22 Mar 1848",
+          "place": "Ashe, North Carolina, USA",
+          "detail": "Married John Wilson Davis in Ashe, North Carolina, USA",
+          "targetId": "I61"
+        },
+        {
+          "type": "Death",
+          "date": "8 Feb 1888",
+          "place": "",
+          "detail": "Passed away 8 Feb 1888"
+        }
+      ]
     },
     "I63": {
       "id": "I63",
@@ -2410,17 +5984,54 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 3,
-      "relations": [
-        "Graeson Parsons's Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "1900 Book & College"
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 3,
+          "label": "Great-grandfather",
+          "chain": [
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
       ],
+      "relationSummary": "Great-grandfather to Graeson",
+      "portrait": "",
       "artifactIds": [
         "art-damon-book"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "16 Jan 1846",
+          "place": "Rushford, Allegany, New York, USA",
+          "detail": "Born 16 Jan 1846 in Rushford, Allegany, New York, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1869",
+          "place": "",
+          "detail": "Married Frances Ellen Dunning",
+          "targetId": "I64"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Free Methodist minister, evangelist, educator; 1st President of Orleans Seminary (NE)"
+        },
+        {
+          "type": "Death",
+          "date": "21 Aug 1911",
+          "place": "Portland, Multnomah, Oregon, USA",
+          "detail": "Passed away 21 Aug 1911 in Portland, Multnomah, Oregon, USA"
+        }
       ]
     },
     "I64": {
@@ -2446,15 +6057,36 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 3,
-      "relations": [
-        "Graeson Parsons's Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 3,
+          "label": "Great-grandmother",
+          "chain": [
+            "I64",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandmother to Graeson",
+      "portrait": "",
       "artifactIds": [
         "art-damon-book"
+      ],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "abt 1869",
+          "place": "",
+          "detail": "Married Charles Milton Damon",
+          "targetId": "I63"
+        }
       ]
     },
     "I65": {
@@ -2480,17 +6112,36 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 4,
-      "relations": [
-        "Graeson Parsons's 2× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "NYC Mission Leader"
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I65",
+            "I64",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
       ],
+      "relationSummary": "2nd great-grandmother to Graeson",
+      "portrait": "",
       "artifactIds": [
         "art-damon-book"
+      ],
+      "events": [
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Free Methodist preacher & rescue mission superintendent (Providence Mission, NYC)"
+        }
       ]
     },
     "I66": {
@@ -2519,14 +6170,45 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 1,
-      "relations": [
-        "Lorraine Tulk's Father"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": true,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 1,
+          "label": "Father",
+          "chain": [
+            "I66",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "Father to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1902",
+          "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1902 in Newtown, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Clarissa B. Davis",
+          "targetId": "I67"
+        },
+        {
+          "type": "Death",
+          "date": "22 Dec 1994",
+          "place": "Newfoundland, Canada",
+          "detail": "Passed away 22 Dec 1994 in Newfoundland, Canada"
+        }
+      ]
     },
     "I67": {
       "id": "I67",
@@ -2553,14 +6235,45 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 1,
-      "relations": [
-        "Lorraine Tulk's Mother"
-      ],
       "note": "Recorded as Clara B. Davis in census and Greenspond Historical Society records; known in family as Clarissa Tulk.",
       "mayflower": false,
       "nlConvergence": true,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 1,
+          "label": "Mother",
+          "chain": [
+            "I67",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "Mother to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1910",
+          "place": "Pound Cove, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1910 in Pound Cove, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married George N. Tulk",
+          "targetId": "I66"
+        },
+        {
+          "type": "Death",
+          "date": "1992",
+          "place": "Newfoundland, Canada",
+          "detail": "Passed away 1992 in Newfoundland, Canada"
+        }
+      ]
     },
     "I68": {
       "id": "I68",
@@ -2588,14 +6301,40 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 2,
-      "relations": [
-        "Lorraine Tulk's Grandfather"
-      ],
       "note": "Only child of Robert Tulk (1837-1876) and Hannah Hefferton (1853-1898); confirmed in Clifford Andrews, The Tulk Families (1993), p. 35. Father of 7 children with Beatrice Norris.",
       "mayflower": false,
       "nlConvergence": true,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 2,
+          "label": "Grandfather",
+          "chain": [
+            "I68",
+            "I66",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "Grandfather to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1875",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born abt 1875 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Beatrice Norris",
+          "targetId": "I69"
+        }
+      ]
     },
     "I69": {
       "id": "I69",
@@ -2620,14 +6359,40 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 2,
-      "relations": [
-        "Lorraine Tulk's Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 2,
+          "label": "Grandmother",
+          "chain": [
+            "I69",
+            "I66",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "Grandmother to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "Date unknown",
+          "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born  in Newtown, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Martin Tulk",
+          "targetId": "I68"
+        }
+      ]
     },
     "I70": {
       "id": "I70",
@@ -2654,14 +6419,46 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 2,
-      "relations": [
-        "Lorraine Tulk's Grandfather"
-      ],
       "note": "Served on local Outport Road Boards for Pound Cove in the Year Book and Almanac of Newfoundland.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 2,
+          "label": "Grandfather",
+          "chain": [
+            "I70",
+            "I67",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "Grandfather to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1873",
+          "place": "Pool's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1873 in Pool's Island, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1902",
+          "place": "Bonavista Bay, Newfoundland, Canada",
+          "detail": "Married Susanna Norris in Bonavista Bay, Newfoundland, Canada",
+          "targetId": "I71"
+        },
+        {
+          "type": "Death",
+          "date": "25 Oct 1949",
+          "place": "Pound Cove, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 25 Oct 1949 in Pound Cove, Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
     },
     "I71": {
       "id": "I71",
@@ -2688,14 +6485,46 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 2,
-      "relations": [
-        "Lorraine Tulk's Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": true,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 2,
+          "label": "Grandmother",
+          "chain": [
+            "I71",
+            "I67",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "Grandmother to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1881",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1881 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1902",
+          "place": "Bonavista Bay, Newfoundland, Canada",
+          "detail": "Married Gilbert Davis in Bonavista Bay, Newfoundland, Canada",
+          "targetId": "I70"
+        },
+        {
+          "type": "Death",
+          "date": "15 Oct 1971",
+          "place": "Pound Cove, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 15 Oct 1971 in Pound Cove, Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
     },
     "I72": {
       "id": "I72",
@@ -2722,14 +6551,47 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 3,
-      "relations": [
-        "Lorraine Tulk's Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 3,
+          "label": "Great-grandfather",
+          "chain": [
+            "I72",
+            "I70",
+            "I67",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandfather to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "8 Nov 1835",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 8 Nov 1835 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Mary Ann Whitemarsh",
+          "targetId": "I73"
+        },
+        {
+          "type": "Death",
+          "date": "3 Nov 1890",
+          "place": "Pool's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 3 Nov 1890 in Pool's Island, Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
     },
     "I73": {
       "id": "I73",
@@ -2756,14 +6618,41 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 3,
-      "relations": [
-        "Lorraine Tulk's Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 3,
+          "label": "Great-grandmother",
+          "chain": [
+            "I73",
+            "I70",
+            "I67",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandmother to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "11 Jun 1840",
+          "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 11 Jun 1840 in Greenspond, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Isaac George Davis",
+          "targetId": "I72"
+        }
+      ]
     },
     "I74": {
       "id": "I74",
@@ -2788,17 +6677,55 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 4,
-      "relations": [
-        "Lorraine Tulk's 2× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "Dorset → NL 1789"
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I74",
+            "I72",
+            "I70",
+            "I67",
+            "I4"
+          ]
+        }
       ],
+      "relationSummary": "2nd great-grandfather to Lorraine",
+      "portrait": "",
       "artifactIds": [
         "art-newfoundland-window"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1789",
+          "place": "Ringwood, Dorset, England",
+          "detail": "Born abt 1789 in Ringwood, Dorset, England"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Sarah Aley",
+          "targetId": "I75"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Ship's mate (out of Poole, England); early fisherman and settler of Pinchard's Island"
+        },
+        {
+          "type": "Death",
+          "date": "18 Jan 1856",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 18 Jan 1856 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+        }
       ]
     },
     "I75": {
@@ -2822,15 +6749,37 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 4,
-      "relations": [
-        "Lorraine Tulk's 2× Great-Grandmother"
-      ],
       "note": "Second wife of William Henry Frederick Davis; mother of Isaac George Davis.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I75",
+            "I72",
+            "I70",
+            "I67",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Lorraine",
+      "portrait": "",
       "artifactIds": [
         "art-newfoundland-window"
+      ],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married William Henry Frederick Davis",
+          "targetId": "I74"
+        }
       ]
     },
     "I76": {
@@ -2856,14 +6805,48 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 4,
-      "relations": [
-        "Lorraine Tulk's 2× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I76",
+            "I73",
+            "I70",
+            "I67",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1815",
+          "place": "",
+          "detail": "Born abt 1815"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Elizabeth Brown",
+          "targetId": "I77"
+        },
+        {
+          "type": "Death",
+          "date": "1859",
+          "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 1859 in Greenspond, Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
     },
     "I77": {
       "id": "I77",
@@ -2888,14 +6871,48 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 4,
-      "relations": [
-        "Lorraine Tulk's 2× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I77",
+            "I73",
+            "I70",
+            "I67",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1817",
+          "place": "",
+          "detail": "Born abt 1817"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Ambrose Whitemarsh",
+          "targetId": "I76"
+        },
+        {
+          "type": "Death",
+          "date": "1901",
+          "place": "",
+          "detail": "Passed away 1901"
+        }
+      ]
     },
     "I78": {
       "id": "I78",
@@ -2922,14 +6939,47 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 3,
-      "relations": [
-        "Lorraine Tulk's Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": true,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 3,
+          "label": "Great-grandfather",
+          "chain": [
+            "I78",
+            "I71",
+            "I67",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandfather to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1 Sep 1834",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1 Sep 1834 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "18 Jul 1862",
+          "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Married Dinah Tulk in Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "targetId": "I79"
+        },
+        {
+          "type": "Death",
+          "date": "22 Jun 1920",
+          "place": "Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 22 Jun 1920 in Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
     },
     "I79": {
       "id": "I79",
@@ -2956,14 +7006,47 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 3,
-      "relations": [
-        "Lorraine Tulk's Great-Grandmother"
-      ],
       "note": "Recorded as Caroline Jane / Dinah Jane Tulk; married her 1st cousin once removed David Norris on 18 Jul 1862 in Greenspond, NL. Sister of Robert Tulk (1837-1876).",
       "mayflower": false,
       "nlConvergence": true,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 3,
+          "label": "Great-grandmother",
+          "chain": [
+            "I79",
+            "I71",
+            "I67",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandmother to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1843",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born abt 1843 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "18 Jul 1862",
+          "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Married David Norris in Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "targetId": "I78"
+        },
+        {
+          "type": "Death",
+          "date": "1902",
+          "place": "Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 1902 in Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
     },
     "I80": {
       "id": "I80",
@@ -2990,17 +7073,56 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 4,
-      "relations": [
-        "Lorraine Tulk's 2× Great-Grandfather"
-      ],
       "note": "Eldest child of Thomas Tulk and Mary Brown (age 20 at 1830 Greenspond baptism). Double ancestor of Beatrice Lorraine Tulk via children Robert (1837) and Dinah/Caroline Jane (1843).",
       "mayflower": false,
       "nlConvergence": true,
-      "badges": [
-        "Double Ancestor"
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I80",
+            "I89",
+            "I68",
+            "I66",
+            "I4"
+          ]
+        },
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I80",
+            "I79",
+            "I71",
+            "I67",
+            "I4"
+          ]
+        }
       ],
+      "relationSummary": "2nd great-grandfather (2 paths to Lorraine)",
+      "portrait": "",
       "artifactIds": [
         "art-newfoundland-window"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1810",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1810 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "26 Oct 1836",
+          "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Married Sarah Anne Keats in Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "targetId": "I81"
+        }
       ]
     },
     "I81": {
@@ -3028,17 +7150,62 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 4,
-      "relations": [
-        "Lorraine Tulk's 2× Great-Grandmother"
-      ],
       "note": "Daughter of Robert Keats and Mahala Norris; married James Tulk on 26 Oct 1836 in Greenspond (later remarried James Parsons in 1870). Double ancestor of Beatrice Lorraine Tulk.",
       "mayflower": false,
       "nlConvergence": true,
-      "badges": [
-        "Double Ancestor"
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I81",
+            "I89",
+            "I68",
+            "I66",
+            "I4"
+          ]
+        },
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I81",
+            "I79",
+            "I71",
+            "I67",
+            "I4"
+          ]
+        }
       ],
+      "relationSummary": "2nd great-grandmother (2 paths to Lorraine)",
+      "portrait": "",
       "artifactIds": [
         "art-newfoundland-window"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1820",
+          "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born abt 1820 in Greenspond, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "26 Oct 1836",
+          "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Married James Tulk in Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "targetId": "I80"
+        },
+        {
+          "type": "Death",
+          "date": "1907",
+          "place": "Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 1907 in Bonavista Bay, Newfoundland, Canada"
+        }
       ]
     },
     "I82": {
@@ -3064,15 +7231,49 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 4,
-      "relations": [
-        "Jim Hanson's 2× Great-Grandfather"
-      ],
       "note": "Died in Norway; his widow Eli and several of their 9 children emigrated to Illinois and Iowa, where descendants adopted the surname Erickson.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I82",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Jim",
+      "portrait": "",
       "artifactIds": [
         "art-ikdal-book"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "Date unknown",
+          "place": "Tveit, Skjold, Rogaland, Norway",
+          "detail": "Born  in Tveit, Skjold, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Eli Guttormsdatter Musland",
+          "targetId": "I83"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1850",
+          "place": "Rogaland, Norway",
+          "detail": "Passed away abt 1850 in Rogaland, Norway"
+        }
       ]
     },
     "I83": {
@@ -3100,15 +7301,49 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 4,
-      "relations": [
-        "Jim Hanson's 2× Great-Grandmother"
-      ],
       "note": "Born Oct/Dec 1784 on Musland farm (also associated with Erland); daughter of Guttorm Osmundsen Ikdal and Maren Larsdatter Musland.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Jim",
+      "portrait": "",
       "artifactIds": [
         "art-ikdal-book"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1784",
+          "place": "Musland, Skjold, Rogaland, Norway",
+          "detail": "Born 1784 in Musland, Skjold, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Erik Nelson Tveit Aursland",
+          "targetId": "I82"
+        },
+        {
+          "type": "Death",
+          "date": "8 Aug 1865",
+          "place": "",
+          "detail": "Passed away 8 Aug 1865"
+        }
       ]
     },
     "I84": {
@@ -3136,15 +7371,50 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 5,
-      "relations": [
-        "Jim Hanson's 3× Great-Grandfather"
-      ],
       "note": "Originated on Ikdal bruk 1, lived at Musland (wife's farm), and died at Erland bruk 2 in Rogaland.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I84",
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Jim",
+      "portrait": "",
       "artifactIds": [
         "art-ikdal-book"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1760",
+          "place": "Ikdal (Bruk 1), Skjold, Rogaland, Norway",
+          "detail": "Born abt 1760 in Ikdal (Bruk 1), Skjold, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Maren Larsdatter Musland",
+          "targetId": "I85"
+        },
+        {
+          "type": "Death",
+          "date": "1831",
+          "place": "Erland (Bruk 2), Skjold, Rogaland, Norway",
+          "detail": "Passed away 1831 in Erland (Bruk 2), Skjold, Rogaland, Norway"
+        }
       ]
     },
     "I85": {
@@ -3170,14 +7440,49 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 5,
-      "relations": [
-        "Jim Hanson's 3× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I85",
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1760",
+          "place": "Musland (Bruk 2), Skjold, Rogaland, Norway",
+          "detail": "Born abt 1760 in Musland (Bruk 2), Skjold, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Guttorm Osmundsen Ikdal",
+          "targetId": "I84"
+        },
+        {
+          "type": "Death",
+          "date": "1822",
+          "place": "Erland (Bruk 2), Skjold, Rogaland, Norway",
+          "detail": "Passed away 1822 in Erland (Bruk 2), Skjold, Rogaland, Norway"
+        }
+      ]
     },
     "I86": {
       "id": "I86",
@@ -3204,17 +7509,51 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 6,
-      "relations": [
-        "Jim Hanson's 4× Great-Grandfather"
-      ],
       "note": "Patriarch of The Ikdal Family History (1947); took over full freehold farm at Ikdal in 1763, succeeding his father Johannes Osmundsen Ikdal.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "Ikdal Patriarch 1722"
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I86",
+            "I84",
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
       ],
+      "relationSummary": "4th great-grandfather to Jim",
+      "portrait": "",
       "artifactIds": [
         "art-ikdal-book"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1722",
+          "place": "Ikdal (Bruk 1, Dalen), Skjold, Rogaland, Norway",
+          "detail": "Born 1722 in Ikdal (Bruk 1, Dalen), Skjold, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1751",
+          "place": "Skjold, Rogaland, Norway",
+          "detail": "Married Eli Guttormsdatter Sundfor in Skjold, Rogaland, Norway",
+          "targetId": "I87"
+        },
+        {
+          "type": "Death",
+          "date": "1785",
+          "place": "Ikdal (Bruk 1, Dalen), Skjold, Rogaland, Norway",
+          "detail": "Passed away 1785 in Ikdal (Bruk 1, Dalen), Skjold, Rogaland, Norway"
+        }
       ]
     },
     "I87": {
@@ -3242,14 +7581,50 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 6,
-      "relations": [
-        "Jim Hanson's 4× Great-Grandmother"
-      ],
       "note": "Second wife of Osmund Johannessen Ikdal (married abt 1751).",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 6,
+          "label": "4th great-grandmother",
+          "chain": [
+            "I87",
+            "I84",
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1734",
+          "place": "Sundfor (Bruk B), Tysvaer, Rogaland, Norway",
+          "detail": "Born 1734 in Sundfor (Bruk B), Tysvaer, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1751",
+          "place": "Skjold, Rogaland, Norway",
+          "detail": "Married Osmund Johannessen Ikdal in Skjold, Rogaland, Norway",
+          "targetId": "I86"
+        },
+        {
+          "type": "Death",
+          "date": "1783",
+          "place": "Ikdal, Skjold, Rogaland, Norway",
+          "detail": "Passed away 1783 in Ikdal, Skjold, Rogaland, Norway"
+        }
+      ]
     },
     "I88": {
       "id": "I88",
@@ -3274,14 +7649,42 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 4,
-      "relations": [
-        "Jim Hanson's 2× Great-Grandmother"
-      ],
       "note": "Married Berge Jonson Uhr on 27 Feb 1814 in Hjelmeland, Rogaland (anglicized as \"Melinda\" in Illinois records).",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I88",
+            "I16",
+            "I15",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "Date unknown",
+          "place": "Dovik, Ardal, Hjelmeland, Rogaland, Norway",
+          "detail": "Born  in Dovik, Ardal, Hjelmeland, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "27 Feb 1814",
+          "place": "Hjelmeland, Rogaland, Norway",
+          "detail": "Married Berge Jonson Uhr in Hjelmeland, Rogaland, Norway",
+          "targetId": "I52"
+        }
+      ]
     },
     "I89": {
       "id": "I89",
@@ -3308,14 +7711,47 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 3,
-      "relations": [
-        "Lorraine Tulk's Great-Grandfather"
-      ],
       "note": "Son of James Tulk (b. 1810) and Sarah Anne Keats (1820-1907); brother of Dinah/Caroline Jane Tulk. Father of Martin Tulk (The Tulk Families, p. 35).",
       "mayflower": false,
       "nlConvergence": true,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 3,
+          "label": "Great-grandfather",
+          "chain": [
+            "I89",
+            "I68",
+            "I66",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandfather to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1837",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1837 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Hannah Hefferton",
+          "targetId": "I90"
+        },
+        {
+          "type": "Death",
+          "date": "1876",
+          "place": "Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 1876 in Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
     },
     "I90": {
       "id": "I90",
@@ -3342,14 +7778,47 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 3,
-      "relations": [
-        "Lorraine Tulk's Great-Grandmother"
-      ],
       "note": "Daughter of John Hefferton and Phoebe Vincent; 1st married Robert Tulk (son Martin Tulk), 2nd married Harry Robbins of Cat Harbour (Lumsden).",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 3,
+          "label": "Great-grandmother",
+          "chain": [
+            "I90",
+            "I68",
+            "I66",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandmother to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1853",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1853 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Robert Tulk",
+          "targetId": "I89"
+        },
+        {
+          "type": "Death",
+          "date": "18 Jun 1898",
+          "place": "Lumsden North, Newfoundland, Canada",
+          "detail": "Passed away 18 Jun 1898 in Lumsden North, Newfoundland, Canada"
+        }
+      ]
     },
     "I91": {
       "id": "I91",
@@ -3374,14 +7843,48 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 4,
-      "relations": [
-        "Lorraine Tulk's 2× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I91",
+            "I90",
+            "I68",
+            "I66",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1830",
+          "place": "",
+          "detail": "Born 1830"
+        },
+        {
+          "type": "Marriage",
+          "date": "1852",
+          "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Married Phoebe Vincent in Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "targetId": "I92"
+        },
+        {
+          "type": "Death",
+          "date": "1886",
+          "place": "",
+          "detail": "Passed away 1886"
+        }
+      ]
     },
     "I92": {
       "id": "I92",
@@ -3406,14 +7909,42 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 4,
-      "relations": [
-        "Lorraine Tulk's 2× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I92",
+            "I90",
+            "I68",
+            "I66",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1826",
+          "place": "",
+          "detail": "Born abt 1826"
+        },
+        {
+          "type": "Marriage",
+          "date": "1852",
+          "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Married John Hefferton in Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "targetId": "I91"
+        }
+      ]
     },
     "I93": {
       "id": "I93",
@@ -3438,17 +7969,58 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 5,
-      "relations": [
-        "Lorraine Tulk's 3× Great-Grandfather"
-      ],
       "note": "Founding patriarch of the Pinchard's Island Tulk family; arrived around 1809 from South England (likely Sherborne/Dorset via Christchurch fishing firm Sleat & Reid).",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "Dorset → NL 1809"
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I93",
+            "I80",
+            "I89",
+            "I68",
+            "I66",
+            "I4"
+          ]
+        },
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I93",
+            "I80",
+            "I79",
+            "I71",
+            "I67",
+            "I4"
+          ]
+        }
       ],
+      "relationSummary": "3rd great-grandfather (2 paths to Lorraine)",
+      "portrait": "",
       "artifactIds": [
         "art-newfoundland-window"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1780",
+          "place": "Dorset, England",
+          "detail": "Born abt 1780 in Dorset, England"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1809",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Married Mary Brown in Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "targetId": "I94"
+        }
       ]
     },
     "I94": {
@@ -3474,14 +8046,57 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 5,
-      "relations": [
-        "Lorraine Tulk's 3× Great-Grandmother"
-      ],
       "note": "Age 38 in the 1830 Greenspond Anglican baptismal register; likely of the Brown family of Salvage and Middle Bill Cove, Cape Freels.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I94",
+            "I80",
+            "I89",
+            "I68",
+            "I66",
+            "I4"
+          ]
+        },
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I94",
+            "I80",
+            "I79",
+            "I71",
+            "I67",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother (2 paths to Lorraine)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1792",
+          "place": "Salvage / Cape Freels, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1792 in Salvage / Cape Freels, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1809",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Married Thomas Tulk in Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "targetId": "I93"
+        }
+      ]
     },
     "I95": {
       "id": "I95",
@@ -3508,14 +8123,63 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 5,
-      "relations": [
-        "Lorraine Tulk's 3× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": true,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I95",
+            "I81",
+            "I89",
+            "I68",
+            "I66",
+            "I4"
+          ]
+        },
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I95",
+            "I81",
+            "I79",
+            "I71",
+            "I67",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather (2 paths to Lorraine)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1789",
+          "place": "",
+          "detail": "Born abt 1789"
+        },
+        {
+          "type": "Marriage",
+          "date": "15 Jun 1815",
+          "place": "St. Stephen's, Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Married Mahala Norris in St. Stephen's, Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "targetId": "I96"
+        },
+        {
+          "type": "Death",
+          "date": "Nov 1864",
+          "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away Nov 1864 in Greenspond, Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
     },
     "I96": {
       "id": "I96",
@@ -3542,14 +8206,63 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 5,
-      "relations": [
-        "Lorraine Tulk's 3× Great-Grandmother"
-      ],
       "note": "Daughter of John Norris Sr. and Ruth Chapman; sister of John Norris Jr. (b. 1798).",
       "mayflower": false,
       "nlConvergence": true,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I96",
+            "I81",
+            "I89",
+            "I68",
+            "I66",
+            "I4"
+          ]
+        },
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I96",
+            "I81",
+            "I79",
+            "I71",
+            "I67",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother (2 paths to Lorraine)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1799",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born abt 1799 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "15 Jun 1815",
+          "place": "St. Stephen's, Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Married Robert Keats in St. Stephen's, Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "targetId": "I95"
+        },
+        {
+          "type": "Death",
+          "date": "11 Jan 1866",
+          "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 11 Jan 1866 in Greenspond, Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
     },
     "I97": {
       "id": "I97",
@@ -3574,14 +8287,52 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 6,
-      "relations": [
-        "Lorraine Tulk's 4× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I97",
+            "I95",
+            "I81",
+            "I89",
+            "I68",
+            "I66",
+            "I4"
+          ]
+        },
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I97",
+            "I95",
+            "I81",
+            "I79",
+            "I71",
+            "I67",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandfather (2 paths to Lorraine)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1762",
+          "place": "",
+          "detail": "Born abt 1762"
+        }
+      ]
     },
     "I98": {
       "id": "I98",
@@ -3608,14 +8359,42 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 4,
-      "relations": [
-        "Lorraine Tulk's 2× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": true,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I98",
+            "I78",
+            "I71",
+            "I67",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1798",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born abt 1798 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Mary",
+          "targetId": "I99"
+        }
+      ]
     },
     "I99": {
       "id": "I99",
@@ -3640,14 +8419,42 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 4,
-      "relations": [
-        "Lorraine Tulk's 2× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I99",
+            "I78",
+            "I71",
+            "I67",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1812",
+          "place": "",
+          "detail": "Born abt 1812"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married John Norris Jr.",
+          "targetId": "I98"
+        }
+      ]
     },
     "I100": {
       "id": "I100",
@@ -3672,17 +8479,74 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 6,
-      "relations": [
-        "Lorraine Tulk's 3× Great-Grandfather & 4× Great-Grandfather"
-      ],
       "note": "Early settler of Pinchard's Island; triple ancestor of Beatrice Lorraine Tulk via daughter Mahala Norris (twice via Robert & Dinah Tulk) and son John Norris Jr. (via David Norris).",
       "mayflower": false,
       "nlConvergence": true,
-      "badges": [
-        "Triple Ancestor"
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I100",
+            "I96",
+            "I81",
+            "I89",
+            "I68",
+            "I66",
+            "I4"
+          ]
+        },
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I100",
+            "I98",
+            "I78",
+            "I71",
+            "I67",
+            "I4"
+          ]
+        },
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I100",
+            "I96",
+            "I81",
+            "I79",
+            "I71",
+            "I67",
+            "I4"
+          ]
+        }
       ],
+      "relationSummary": "4th great-grandfather (3 paths to Lorraine)",
+      "portrait": "",
       "artifactIds": [
         "art-newfoundland-window"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1770",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born abt 1770 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Ruth Chapman",
+          "targetId": "I101"
+        }
       ]
     },
     "I101": {
@@ -3708,17 +8572,80 @@ window.FAMILY_DATA = {
       ],
       "branch": "tulk",
       "gen": 6,
-      "relations": [
-        "Lorraine Tulk's 3× Great-Grandmother & 4× Great-Grandmother"
-      ],
       "note": "Wife of John Norris Sr.; triple ancestor of Beatrice Lorraine Tulk.",
       "mayflower": false,
       "nlConvergence": true,
-      "badges": [
-        "Triple Ancestor"
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 6,
+          "label": "4th great-grandmother",
+          "chain": [
+            "I101",
+            "I96",
+            "I81",
+            "I89",
+            "I68",
+            "I66",
+            "I4"
+          ]
+        },
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I101",
+            "I98",
+            "I78",
+            "I71",
+            "I67",
+            "I4"
+          ]
+        },
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 6,
+          "label": "4th great-grandmother",
+          "chain": [
+            "I101",
+            "I96",
+            "I81",
+            "I79",
+            "I71",
+            "I67",
+            "I4"
+          ]
+        }
       ],
+      "relationSummary": "4th great-grandmother (3 paths to Lorraine)",
+      "portrait": "",
       "artifactIds": [
         "art-newfoundland-window"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1769",
+          "place": "",
+          "detail": "Born 1769"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married John Norris Sr.",
+          "targetId": "I100"
+        },
+        {
+          "type": "Death",
+          "date": "1846",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 1846 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+        }
       ]
     },
     "I102": {
@@ -3744,14 +8671,50 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 6,
-      "relations": [
-        "Graeson Parsons's 4× Great-Grandfather"
-      ],
       "note": "Served as godparent at grandson Robert Parsons's christening (24 Jun 1764, Albemarle Parish).",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I102",
+            "I57",
+            "I55",
+            "I53",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt Mar 1720",
+          "place": "Sussex, Colony of Virginia",
+          "detail": "Born abt Mar 1720 in Sussex, Colony of Virginia"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Eleanor Hines",
+          "targetId": "I103"
+        },
+        {
+          "type": "Death",
+          "date": "abt Sep 1777",
+          "place": "Sussex, Virginia",
+          "detail": "Passed away abt Sep 1777 in Sussex, Virginia"
+        }
+      ]
     },
     "I103": {
       "id": "I103",
@@ -3778,14 +8741,50 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 6,
-      "relations": [
-        "Graeson Parsons's 4× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 6,
+          "label": "4th great-grandmother",
+          "chain": [
+            "I103",
+            "I57",
+            "I55",
+            "I53",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1725",
+          "place": "Colony of Virginia",
+          "detail": "Born abt 1725 in Colony of Virginia"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Robert Parsons",
+          "targetId": "I102"
+        },
+        {
+          "type": "Death",
+          "date": "9 Nov 1770",
+          "place": "Sussex, Surry, Colony of Virginia",
+          "detail": "Passed away 9 Nov 1770 in Sussex, Surry, Colony of Virginia"
+        }
+      ]
     },
     "I104": {
       "id": "I104",
@@ -3810,14 +8809,45 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 7,
-      "relations": [
-        "Graeson Parsons's 5× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I104",
+            "I103",
+            "I57",
+            "I55",
+            "I53",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "Date unknown",
+          "place": "Sussex, Colony of Virginia",
+          "detail": "Born  in Sussex, Colony of Virginia"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Elizabeth Gross",
+          "targetId": "I105"
+        }
+      ]
     },
     "I105": {
       "id": "I105",
@@ -3840,14 +8870,39 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 7,
-      "relations": [
-        "Graeson Parsons's 5× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I105",
+            "I103",
+            "I57",
+            "I55",
+            "I53",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married William Hines Sr.",
+          "targetId": "I104"
+        }
+      ]
     },
     "I106": {
       "id": "I106",
@@ -3874,16 +8929,50 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 6,
-      "relations": [
-        "Graeson Parsons's 4× Great-Grandfather"
-      ],
       "note": "Held extensive land grants along Abbott's Creek, Rowan Co., NC starting in the 1750s; 1799 Will explicitly names daughter Isabella Welborn.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "1799 Will Proven"
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I106",
+            "I60",
+            "I56",
+            "I53",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
       ],
-      "artifactIds": []
+      "relationSummary": "4th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "3 Mar 1718",
+          "place": "Cecil, Province of Maryland",
+          "detail": "Born 3 Mar 1718 in Cecil, Province of Maryland"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Elizabeth Loftin",
+          "targetId": "I107"
+        },
+        {
+          "type": "Death",
+          "date": "Aug 1799",
+          "place": "Chatham, North Carolina, USA",
+          "detail": "Passed away Aug 1799 in Chatham, North Carolina, USA"
+        }
+      ]
     },
     "I107": {
       "id": "I107",
@@ -3910,14 +8999,44 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 6,
-      "relations": [
-        "Graeson Parsons's 4× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 6,
+          "label": "4th great-grandmother",
+          "chain": [
+            "I107",
+            "I60",
+            "I56",
+            "I53",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1 Jan 1714",
+          "place": "Baltimore, Province of Maryland",
+          "detail": "Born 1 Jan 1714 in Baltimore, Province of Maryland"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Moses Teague Sr.",
+          "targetId": "I106"
+        }
+      ]
     },
     "I108": {
       "id": "I108",
@@ -3942,14 +9061,51 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 7,
-      "relations": [
-        "Graeson Parsons's 5× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I108",
+            "I106",
+            "I60",
+            "I56",
+            "I53",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1695",
+          "place": "Cecil, Province of Maryland",
+          "detail": "Born abt 1695 in Cecil, Province of Maryland"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Isabella Elizabeth Loftin",
+          "targetId": "I109"
+        },
+        {
+          "type": "Death",
+          "date": "26 May 1762",
+          "place": "Rowan, Province of North Carolina",
+          "detail": "Passed away 26 May 1762 in Rowan, Province of North Carolina"
+        }
+      ]
     },
     "I109": {
       "id": "I109",
@@ -3974,14 +9130,51 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 7,
-      "relations": [
-        "Graeson Parsons's 5× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I109",
+            "I106",
+            "I60",
+            "I56",
+            "I53",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "16 Dec 1693",
+          "place": "Baltimore, Province of Maryland",
+          "detail": "Born 16 Dec 1693 in Baltimore, Province of Maryland"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married William Able Teague Sr.",
+          "targetId": "I108"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1775",
+          "place": "Rowan, Province of North Carolina",
+          "detail": "Passed away abt 1775 in Rowan, Province of North Carolina"
+        }
+      ]
     },
     "I110": {
       "id": "I110",
@@ -4006,14 +9199,45 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 7,
-      "relations": [
-        "Graeson Parsons's 5× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I110",
+            "I107",
+            "I60",
+            "I56",
+            "I53",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "Date unknown",
+          "place": "Baltimore, Province of Maryland",
+          "detail": "Born  in Baltimore, Province of Maryland"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Eleanor",
+          "targetId": "I111"
+        }
+      ]
     },
     "I111": {
       "id": "I111",
@@ -4036,14 +9260,39 @@ window.FAMILY_DATA = {
       ],
       "branch": "parsons",
       "gen": 7,
-      "relations": [
-        "Graeson Parsons's 5× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I111",
+            "I107",
+            "I60",
+            "I56",
+            "I53",
+            "I18",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Thomas Loftin",
+          "targetId": "I110"
+        }
+      ]
     },
     "I112": {
       "id": "I112",
@@ -4070,15 +9319,52 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 7,
-      "relations": [
-        "Jim Hanson's 5× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I112",
+            "I86",
+            "I84",
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandfather to Jim",
+      "portrait": "",
       "artifactIds": [
         "art-ikdal-book"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1691",
+          "place": "Stokka, Vats, Rogaland, Norway",
+          "detail": "Born abt 1691 in Stokka, Vats, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Siri Bardsdatter Bjordal",
+          "targetId": "I113"
+        },
+        {
+          "type": "Death",
+          "date": "1759",
+          "place": "Ikdal, Skjold, Rogaland, Norway",
+          "detail": "Passed away 1759 in Ikdal, Skjold, Rogaland, Norway"
+        }
       ]
     },
     "I113": {
@@ -4106,14 +9392,51 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 7,
-      "relations": [
-        "Jim Hanson's 5× Great-Grandmother"
-      ],
       "note": "Buried 8 May 1738. Second wife of Johannes Osmundsen Ikdal.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I113",
+            "I86",
+            "I84",
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1695",
+          "place": "Ytre Bjordal, Rogaland, Norway",
+          "detail": "Born abt 1695 in Ytre Bjordal, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Johannes Osmundsen Ikdal",
+          "targetId": "I112"
+        },
+        {
+          "type": "Death",
+          "date": "1738",
+          "place": "Ikdal, Skjold, Rogaland, Norway",
+          "detail": "Passed away 1738 in Ikdal, Skjold, Rogaland, Norway"
+        }
+      ]
     },
     "I114": {
       "id": "I114",
@@ -4138,17 +9461,59 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 8,
-      "relations": [
-        "Jim Hanson's 6× Great-Grandfather"
-      ],
       "note": "Birth variably estimated 1650-1664 in Rogaland bygdeboker.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "Norwegian Bailiff c.1658"
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I114",
+            "I112",
+            "I86",
+            "I84",
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
       ],
+      "relationSummary": "6th great-grandfather to Jim",
+      "portrait": "",
       "artifactIds": [
         "art-ikdal-book"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1658",
+          "place": "Stokka, Vats, Rogaland, Norway",
+          "detail": "Born abt 1658 in Stokka, Vats, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Anna Borgesdatter",
+          "targetId": "I115"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Lensmann (Bailiff / Magistrate) at Stokka, Vats"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1736",
+          "place": "Stokka, Vats, Rogaland, Norway",
+          "detail": "Passed away abt 1736 in Stokka, Vats, Rogaland, Norway"
+        }
       ]
     },
     "I115": {
@@ -4174,14 +9539,52 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 8,
-      "relations": [
-        "Jim Hanson's 6× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I115",
+            "I112",
+            "I86",
+            "I84",
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1659",
+          "place": "Rogaland, Norway",
+          "detail": "Born abt 1659 in Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Osmund Gudmundsen Stokka",
+          "targetId": "I114"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1706",
+          "place": "Stokka, Vats, Rogaland, Norway",
+          "detail": "Passed away abt 1706 in Stokka, Vats, Rogaland, Norway"
+        }
+      ]
     },
     "I116": {
       "id": "I116",
@@ -4206,14 +9609,52 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 8,
-      "relations": [
-        "Jim Hanson's 6× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I116",
+            "I113",
+            "I86",
+            "I84",
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1663",
+          "place": "Bjordal, Rogaland, Norway",
+          "detail": "Born abt 1663 in Bjordal, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Anna Nilsdatter",
+          "targetId": "I117"
+        },
+        {
+          "type": "Death",
+          "date": "1736",
+          "place": "Bjordal, Rogaland, Norway",
+          "detail": "Passed away 1736 in Bjordal, Rogaland, Norway"
+        }
+      ]
     },
     "I117": {
       "id": "I117",
@@ -4238,14 +9679,46 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 8,
-      "relations": [
-        "Jim Hanson's 6× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I117",
+            "I113",
+            "I86",
+            "I84",
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1670",
+          "place": "Rogaland, Norway",
+          "detail": "Born abt 1670 in Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Bard Sjursen Bjordal",
+          "targetId": "I116"
+        }
+      ]
     },
     "I118": {
       "id": "I118",
@@ -4270,14 +9743,51 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 7,
-      "relations": [
-        "Jim Hanson's 5× Great-Grandfather"
-      ],
       "note": "Died between 1751 and 1755 on Tosvoll, Skjold.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I118",
+            "I87",
+            "I84",
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1685",
+          "place": "Stople, Sandeid, Vindafjord, Rogaland, Norway",
+          "detail": "Born abt 1685 in Stople, Sandeid, Vindafjord, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Marta Gunnarsdatter Sundfor",
+          "targetId": "I119"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1753",
+          "place": "Tosvoll, Skjold, Rogaland, Norway",
+          "detail": "Passed away abt 1753 in Tosvoll, Skjold, Rogaland, Norway"
+        }
+      ]
     },
     "I119": {
       "id": "I119",
@@ -4304,14 +9814,51 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 7,
-      "relations": [
-        "Jim Hanson's 5× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I119",
+            "I87",
+            "I84",
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1712",
+          "place": "Sundfor (Bruk B), Tysvaer, Rogaland, Norway",
+          "detail": "Born 1712 in Sundfor (Bruk B), Tysvaer, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Guttorm Guttormsen Stople",
+          "targetId": "I118"
+        },
+        {
+          "type": "Death",
+          "date": "1768",
+          "place": "Tosvoll, Skjold, Rogaland, Norway",
+          "detail": "Passed away 1768 in Tosvoll, Skjold, Rogaland, Norway"
+        }
+      ]
     },
     "I120": {
       "id": "I120",
@@ -4336,14 +9883,46 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 8,
-      "relations": [
-        "Jim Hanson's 6× Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I120",
+            "I119",
+            "I87",
+            "I84",
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "Date unknown",
+          "place": "Haugen, Skjold, Rogaland, Norway",
+          "detail": "Born  in Haugen, Skjold, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Siri Sjursdatter Brattesto",
+          "targetId": "I121"
+        }
+      ]
     },
     "I121": {
       "id": "I121",
@@ -4368,14 +9947,46 @@ window.FAMILY_DATA = {
       ],
       "branch": "hanson",
       "gen": 8,
-      "relations": [
-        "Jim Hanson's 6× Great-Grandmother"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I121",
+            "I119",
+            "I87",
+            "I84",
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "Date unknown",
+          "place": "Brattesto, Tysvaer, Rogaland, Norway",
+          "detail": "Born  in Brattesto, Tysvaer, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Gunnar Nilsen Haugen",
+          "targetId": "I120"
+        }
+      ]
     },
     "I122": {
       "id": "I122",
@@ -4402,15 +10013,53 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 2,
-      "relations": [
-        "Virginia Albright's Grandfather"
-      ],
       "note": "WikiTree Albright-2724; Find a Grave #88541075. Brother of George S. Albright (murdered 14 Mar 1888 near Polo, IL).",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 2,
+          "label": "Grandfather",
+          "chain": [
+            "I122",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "Grandfather to Virginia",
+      "portrait": "",
       "artifactIds": [
         "art-polo-1888"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "14 Jan 1855",
+          "place": "Iowa, USA",
+          "detail": "Born 14 Jan 1855 in Iowa, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "9 Apr 1878",
+          "place": "Ogle, Illinois, USA",
+          "detail": "Married Margaret Elizabeth Beck in Ogle, Illinois, USA",
+          "targetId": "I123"
+        },
+        {
+          "type": "Death",
+          "date": "16 Mar 1931",
+          "place": "Polo, Ogle, Illinois, USA",
+          "detail": "Passed away 16 Mar 1931 in Polo, Ogle, Illinois, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Fairmount Cemetery, Polo, Ogle, Illinois, USA",
+          "detail": "Buried at Fairmount Cemetery, Polo, Ogle, Illinois, USA"
+        }
       ]
     },
     "I123": {
@@ -4438,15 +10087,53 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 2,
-      "relations": [
-        "Virginia Albright's Grandmother"
-      ],
       "note": "WikiTree Beck-11515; enumerated in 1860 US Census in household of David Beck, Ogle Co., IL.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 2,
+          "label": "Grandmother",
+          "chain": [
+            "I123",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "Grandmother to Virginia",
+      "portrait": "",
       "artifactIds": [
         "art-polo-1888"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "28 Nov 1859",
+          "place": "Ogle, Illinois, USA",
+          "detail": "Born 28 Nov 1859 in Ogle, Illinois, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "9 Apr 1878",
+          "place": "Ogle, Illinois, USA",
+          "detail": "Married John Henry Albright in Ogle, Illinois, USA",
+          "targetId": "I122"
+        },
+        {
+          "type": "Death",
+          "date": "15 Jan 1946",
+          "place": "Polo, Ogle, Illinois, USA",
+          "detail": "Passed away 15 Jan 1946 in Polo, Ogle, Illinois, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Fairmount Cemetery, Polo, Ogle, Illinois, USA",
+          "detail": "Buried at Fairmount Cemetery, Polo, Ogle, Illinois, USA"
+        }
       ]
     },
     "I124": {
@@ -4472,14 +10159,34 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 3,
-      "relations": [
-        "Virginia Albright's Great-Grandfather"
-      ],
       "note": "",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 3,
+          "label": "Great-grandfather",
+          "chain": [
+            "I124",
+            "I123",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "Date unknown",
+          "place": "Ogle, Illinois, USA",
+          "detail": "Born  in Ogle, Illinois, USA"
+        }
+      ]
     },
     "I125": {
       "id": "I125",
@@ -4506,17 +10213,53 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 2,
-      "relations": [
-        "Virginia Albright's Grandmother"
-      ],
       "note": "3 Jul 1946 Dixon Evening Telegraph obituary states born 19 Dec 1869 in Franklin County, PA (IL death index/WikiTree Horton-10197 lists Washington, MD and a 10-year typo 1879). Daughter of Mathias Myers and Nancy Ellen Davis. 1st m. John A. Horton (30 May 1891, Ogle Co., IL; children Eva Mae Albright and Charles Mathias Horton); head of household in 1910 US Census (Polo Ward 3, MK6B-R25); 2nd m. Frank Travis (Jun 1913). Funeral at Brethren Church in Polo.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "Brethren Line"
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 2,
+          "label": "Grandmother",
+          "chain": [
+            "I125",
+            "I11",
+            "I2"
+          ]
+        }
       ],
+      "relationSummary": "Grandmother to Virginia",
+      "portrait": "",
       "artifactIds": [
-        "art-ship-nancy"
+        "art-polo-1888"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "19 Dec 1869",
+          "place": "Franklin, Pennsylvania, USA",
+          "detail": "Born 19 Dec 1869 in Franklin, Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "30 May 1891",
+          "place": "Ogle, Illinois, USA",
+          "detail": "Married John A. Horton in Ogle, Illinois, USA",
+          "targetId": "I140"
+        },
+        {
+          "type": "Death",
+          "date": "2 Jul 1946",
+          "place": "Polo, Ogle, Illinois, USA",
+          "detail": "Passed away 2 Jul 1946 in Polo, Ogle, Illinois, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Fairmount Cemetery, Polo, Ogle, Illinois, USA",
+          "detail": "Buried at Fairmount Cemetery, Polo, Ogle, Illinois, USA"
+        }
       ]
     },
     "I126": {
@@ -4544,14 +10287,47 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 3,
-      "relations": [
-        "Virginia Albright's Great-Grandfather"
-      ],
       "note": "WikiTree Albright-2731; 1870 US Census (Ogle Co., IL) with wife Barbara and son John Henry Albright.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 3,
+          "label": "Great-grandfather",
+          "chain": [
+            "I126",
+            "I122",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1823",
+          "place": "Pennsylvania, USA",
+          "detail": "Born 1823 in Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Barbara Kochendarfer",
+          "targetId": "I127"
+        },
+        {
+          "type": "Death",
+          "date": "7 Jun 1872",
+          "place": "Brookville, Ogle, Illinois, USA",
+          "detail": "Passed away 7 Jun 1872 in Brookville, Ogle, Illinois, USA"
+        }
+      ]
     },
     "I127": {
       "id": "I127",
@@ -4578,17 +10354,48 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 3,
-      "relations": [
-        "Virginia Albright's Great-Grandmother"
-      ],
       "note": "WikiTree Kochendarfer-18; survived the 14 Mar 1888 farmhand attack near Polo, IL in which her son George S. Albright was killed.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "1888 Survivor"
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 3,
+          "label": "Great-grandmother",
+          "chain": [
+            "I127",
+            "I122",
+            "I10",
+            "I2"
+          ]
+        }
       ],
+      "relationSummary": "Great-grandmother to Virginia",
+      "portrait": "",
       "artifactIds": [
         "art-polo-1888"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "20 Jul 1830",
+          "place": "New Enterprise, South Woodbury Township, Bedford, Pennsylvania, USA",
+          "detail": "Born 20 Jul 1830 in New Enterprise, South Woodbury Township, Bedford, Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married George Albright Sr.",
+          "targetId": "I126"
+        },
+        {
+          "type": "Death",
+          "date": "14 Aug 1915",
+          "place": "Polo, Ogle, Illinois, USA",
+          "detail": "Passed away 14 Aug 1915 in Polo, Ogle, Illinois, USA"
+        }
       ]
     },
     "I128": {
@@ -4614,14 +10421,56 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 4,
-      "relations": [
-        "Virginia Albright's 2× Great-Grandfather"
-      ],
       "note": "WikiTree Albright-2571; FamilySearch K85T-R7Y; Find a Grave #27208513.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I128",
+            "I126",
+            "I122",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [
+        "art-ship-nancy"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1792",
+          "place": "Blair, Pennsylvania, USA",
+          "detail": "Born 1792 in Blair, Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1815",
+          "place": "Pennsylvania, USA",
+          "detail": "Married Elizabeth Martin in Pennsylvania, USA",
+          "targetId": "I129"
+        },
+        {
+          "type": "Death",
+          "date": "8 Jul 1875",
+          "place": "North Woodbury Township, Blair, Pennsylvania, USA",
+          "detail": "Passed away 8 Jul 1875 in North Woodbury Township, Blair, Pennsylvania, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Spring Hope Cemetery, Martinsburg, Blair, Pennsylvania, USA",
+          "detail": "Buried at Spring Hope Cemetery, Martinsburg, Blair, Pennsylvania, USA"
+        }
+      ]
     },
     "I129": {
       "id": "I129",
@@ -4648,14 +10497,54 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 4,
-      "relations": [
-        "Virginia Albright's 2× Great-Grandmother"
-      ],
       "note": "WikiTree Martin-73131; FamilySearch KHHV-85M; Find a Grave #27208525.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I129",
+            "I126",
+            "I122",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "24 Jan 1796",
+          "place": "Blair, Pennsylvania, USA",
+          "detail": "Born 24 Jan 1796 in Blair, Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1815",
+          "place": "Pennsylvania, USA",
+          "detail": "Married George Albright in Pennsylvania, USA",
+          "targetId": "I128"
+        },
+        {
+          "type": "Death",
+          "date": "18 Oct 1873",
+          "place": "Woodbury Township, Blair, Pennsylvania, USA",
+          "detail": "Passed away 18 Oct 1873 in Woodbury Township, Blair, Pennsylvania, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Spring Hope Cemetery, Martinsburg, Blair, Pennsylvania, USA",
+          "detail": "Buried at Spring Hope Cemetery, Martinsburg, Blair, Pennsylvania, USA"
+        }
+      ]
     },
     "I130": {
       "id": "I130",
@@ -4680,14 +10569,49 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 5,
-      "relations": [
-        "Virginia Albright's 3× Great-Grandfather"
-      ],
       "note": "WikiTree Martin-73122.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I130",
+            "I129",
+            "I126",
+            "I122",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1767",
+          "place": "Frederick, Maryland, USA",
+          "detail": "Born 1767 in Frederick, Maryland, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Catherine Keller",
+          "targetId": "I131"
+        },
+        {
+          "type": "Death",
+          "date": "1830",
+          "place": "",
+          "detail": "Passed away 1830"
+        }
+      ]
     },
     "I131": {
       "id": "I131",
@@ -4712,14 +10636,49 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 5,
-      "relations": [
-        "Virginia Albright's 3× Great-Grandmother"
-      ],
       "note": "WikiTree Keller-9074.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I131",
+            "I129",
+            "I126",
+            "I122",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1773",
+          "place": "Maryland, USA",
+          "detail": "Born 1773 in Maryland, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Conrad Martin",
+          "targetId": "I130"
+        },
+        {
+          "type": "Death",
+          "date": "5 Nov 1864",
+          "place": "Carroll, Maryland, USA",
+          "detail": "Passed away 5 Nov 1864 in Carroll, Maryland, USA"
+        }
+      ]
     },
     "I132": {
       "id": "I132",
@@ -4744,14 +10703,48 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 4,
-      "relations": [
-        "Virginia Albright's 2× Great-Grandfather"
-      ],
       "note": "WikiTree Kochendarfer-3; 1850 US Census South Woodbury Twp, Bedford Co., PA.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I132",
+            "I127",
+            "I122",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1783",
+          "place": "Bedford, Pennsylvania, USA",
+          "detail": "Born 1783 in Bedford, Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Mary Brumbaugh",
+          "targetId": "I133"
+        },
+        {
+          "type": "Death",
+          "date": "23 Oct 1861",
+          "place": "South Woodbury, Bedford, Pennsylvania, USA",
+          "detail": "Passed away 23 Oct 1861 in South Woodbury, Bedford, Pennsylvania, USA"
+        }
+      ]
     },
     "I133": {
       "id": "I133",
@@ -4778,14 +10771,48 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 4,
-      "relations": [
-        "Virginia Albright's 2× Great-Grandmother"
-      ],
       "note": "WikiTree Brumbaugh-245.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I133",
+            "I127",
+            "I122",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "6 Oct 1794",
+          "place": "New Enterprise, Bedford, Pennsylvania, USA",
+          "detail": "Born 6 Oct 1794 in New Enterprise, Bedford, Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Christian Kochendarfer",
+          "targetId": "I132"
+        },
+        {
+          "type": "Death",
+          "date": "27 Jul 1882",
+          "place": "",
+          "detail": "Passed away 27 Jul 1882"
+        }
+      ]
     },
     "I134": {
       "id": "I134",
@@ -4812,14 +10839,49 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 5,
-      "relations": [
-        "Virginia Albright's 3× Great-Grandfather"
-      ],
       "note": "WikiTree Brumbaugh-234.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I134",
+            "I133",
+            "I127",
+            "I122",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1768",
+          "place": "Washington, Maryland, USA",
+          "detail": "Born 1768 in Washington, Maryland, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Mary Elizabeth Miller",
+          "targetId": "I135"
+        },
+        {
+          "type": "Death",
+          "date": "20 May 1829",
+          "place": "Bedford, Pennsylvania, USA",
+          "detail": "Passed away 20 May 1829 in Bedford, Pennsylvania, USA"
+        }
+      ]
     },
     "I135": {
       "id": "I135",
@@ -4844,14 +10906,49 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 5,
-      "relations": [
-        "Virginia Albright's 3× Great-Grandmother"
-      ],
       "note": "WikiTree Miller-55072.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I135",
+            "I133",
+            "I127",
+            "I122",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1772",
+          "place": "Pennsylvania, USA",
+          "detail": "Born 1772 in Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married John Brumbaugh",
+          "targetId": "I134"
+        },
+        {
+          "type": "Death",
+          "date": "5 May 1834",
+          "place": "Bedford, Pennsylvania, USA",
+          "detail": "Passed away 5 May 1834 in Bedford, Pennsylvania, USA"
+        }
+      ]
     },
     "I136": {
       "id": "I136",
@@ -4876,17 +10973,57 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 6,
-      "relations": [
-        "Virginia Albright's 4× Great-Grandfather"
-      ],
       "note": "WikiTree Brumbaugh-97. Arrived at Philadelphia on the ship Nancy (31 Aug 1750), signing loyalty oath as Johann Jacob Brumbach (Strassburger 1934, v.1, p.443). Settled Conococheague District near Hagerstown, MD, patenting tract \"Ill Will\".",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "Ship Nancy 1750"
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I136",
+            "I134",
+            "I133",
+            "I127",
+            "I122",
+            "I10",
+            "I2"
+          ]
+        }
       ],
+      "relationSummary": "4th great-grandfather to Virginia",
+      "portrait": "",
       "artifactIds": [
         "art-ship-nancy"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1726",
+          "place": "Germany",
+          "detail": "Born abt 1726 in Germany"
+        },
+        {
+          "type": "Immigration",
+          "date": "31 Aug 1750",
+          "place": "Philadelphia, Pennsylvania",
+          "detail": "Arrived 31 Aug 1750 at Philadelphia, Pennsylvania"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Mary Elizabeth Angle",
+          "targetId": "I137"
+        },
+        {
+          "type": "Death",
+          "date": "10 Apr 1799",
+          "place": "Washington, Maryland, USA",
+          "detail": "Passed away 10 Apr 1799 in Washington, Maryland, USA"
+        }
       ]
     },
     "I137": {
@@ -4914,15 +11051,51 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 6,
-      "relations": [
-        "Virginia Albright's 4× Great-Grandmother"
-      ],
       "note": "WikiTree Angle-4; original German family surname Engel.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 6,
+          "label": "4th great-grandmother",
+          "chain": [
+            "I137",
+            "I134",
+            "I133",
+            "I127",
+            "I122",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandmother to Virginia",
+      "portrait": "",
       "artifactIds": [
         "art-ship-nancy"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1738",
+          "place": "Washington, Province of Maryland",
+          "detail": "Born abt 1738 in Washington, Province of Maryland"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Johann Jacob Brumbach",
+          "targetId": "I136"
+        },
+        {
+          "type": "Death",
+          "date": "28 Nov 1806",
+          "place": "Bedford, Pennsylvania, USA",
+          "detail": "Passed away 28 Nov 1806 in Bedford, Pennsylvania, USA"
+        }
       ]
     },
     "I138": {
@@ -4948,15 +11121,46 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 7,
-      "relations": [
-        "Virginia Albright's 5× Great-Grandfather"
-      ],
       "note": "WikiTree Angle-5. Original German surname Engel; possibly arrived Philadelphia 15 Sep 1748 on ship Two Brothers (Strassburger 1934). Traditional c.1684 Bern, Switzerland birth flagged on WikiTree as needing verification.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I138",
+            "I137",
+            "I134",
+            "I133",
+            "I127",
+            "I122",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandfather to Virginia",
+      "portrait": "",
       "artifactIds": [
         "art-ship-nancy"
+      ],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Elizabeth Abigail Breuer",
+          "targetId": "I139"
+        },
+        {
+          "type": "Death",
+          "date": "1766",
+          "place": "Frederick, Province of Maryland",
+          "detail": "Passed away 1766 in Frederick, Province of Maryland"
+        }
       ]
     },
     "I139": {
@@ -4982,14 +11186,51 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 7,
-      "relations": [
-        "Virginia Albright's 5× Great-Grandmother"
-      ],
       "note": "WikiTree Baker-1122.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I139",
+            "I137",
+            "I134",
+            "I133",
+            "I127",
+            "I122",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1700",
+          "place": "",
+          "detail": "Born abt 1700"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Heinrich Georg Engel",
+          "targetId": "I138"
+        },
+        {
+          "type": "Death",
+          "date": "1760",
+          "place": "Frederick, Province of Maryland",
+          "detail": "Passed away 1760 in Frederick, Province of Maryland"
+        }
+      ]
     },
     "I140": {
       "id": "I140",
@@ -5014,14 +11255,40 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 2,
-      "relations": [
-        "Virginia Albright's Grandfather"
-      ],
       "note": "Married Florence Myers on 30 May 1891 in Ogle County, IL (Illinois, County Marriages, FamilySearch KFLF-5D9, FHL 1,420,756). Father of Eva Mae Horton (1891-1937) and Charles Mathias Horton (1895-1962).",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 2,
+          "label": "Grandfather",
+          "chain": [
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "Grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "Date unknown",
+          "place": "Ogle, Illinois, USA",
+          "detail": "Born  in Ogle, Illinois, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "30 May 1891",
+          "place": "Ogle, Illinois, USA",
+          "detail": "Married Florence Myers in Ogle, Illinois, USA",
+          "targetId": "I125"
+        }
+      ]
     },
     "I141": {
       "id": "I141",
@@ -5048,17 +11315,54 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 3,
-      "relations": [
-        "Virginia Albright's Great-Grandfather"
-      ],
       "note": "WikiTree Myers-13339; Find a Grave #132795851; IL Deaths NQ4N-4D9 (names parents Peter Myers and Susan Teach). Civil War veteran (Illinois Soldier Burial Places QVY9-98WC). Enumerated 1870 Washington Co., MD; 1880 Lincoln Twp, Ogle Co., IL; 1900 Palmyra Twp, Lee Co., IL. Buried Emmert (Dunkard / German Baptist) Cemetery.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "Civil War Veteran"
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 3,
+          "label": "Great-grandfather",
+          "chain": [
+            "I141",
+            "I125",
+            "I11",
+            "I2"
+          ]
+        }
       ],
+      "relationSummary": "Great-grandfather to Virginia",
+      "portrait": "",
       "artifactIds": [
-        "art-ship-nancy"
+        "art-polo-1888"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "10 Jan 1841",
+          "place": "Montgomery Township, Franklin, Pennsylvania, USA",
+          "detail": "Born 10 Jan 1841 in Montgomery Township, Franklin, Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Nancy Ellen Davis",
+          "targetId": "I142"
+        },
+        {
+          "type": "Death",
+          "date": "28 Apr 1919",
+          "place": "Polo, Ogle, Illinois, USA",
+          "detail": "Passed away 28 Apr 1919 in Polo, Ogle, Illinois, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Emmert Cemetery, Nachusa, Lee, Illinois, USA",
+          "detail": "Buried at Emmert Cemetery, Nachusa, Lee, Illinois, USA"
+        }
       ]
     },
     "I142": {
@@ -5084,14 +11388,53 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 3,
-      "relations": [
-        "Virginia Albright's Great-Grandmother"
-      ],
       "note": "WikiTree Davis-63801; Find a Grave QVGY-96BJ. Wife of Mathias Myers.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 3,
+          "label": "Great-grandmother",
+          "chain": [
+            "I142",
+            "I125",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "11 Feb 1847",
+          "place": "Greencastle, Franklin, Pennsylvania, USA",
+          "detail": "Born 11 Feb 1847 in Greencastle, Franklin, Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Mathias Myers",
+          "targetId": "I141"
+        },
+        {
+          "type": "Death",
+          "date": "22 Feb 1917",
+          "place": "Dixon, Lee, Illinois, USA",
+          "detail": "Passed away 22 Feb 1917 in Dixon, Lee, Illinois, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Emmert Cemetery, Nachusa, Lee, Illinois, USA",
+          "detail": "Buried at Emmert Cemetery, Nachusa, Lee, Illinois, USA"
+        }
+      ]
     },
     "I143": {
       "id": "I143",
@@ -5116,17 +11459,55 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 4,
-      "relations": [
-        "Virginia Albright's 2× Great-Grandfather"
-      ],
       "note": "WikiTree Myers-13303; Find a Grave #26932069 (Broadfording Bible Brethren Church Cemetery). Enumerated 1850-1880 in Montgomery Township / Welsh Run, Franklin Co., PA; father of 13 children with Susan Teach.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [
-        "Broadfording Brethren"
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I143",
+            "I141",
+            "I125",
+            "I11",
+            "I2"
+          ]
+        }
       ],
+      "relationSummary": "2nd great-grandfather to Virginia",
+      "portrait": "",
       "artifactIds": [
         "art-ship-nancy"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "15 Jan 1812",
+          "place": "Welsh Run, Franklin, Pennsylvania, USA",
+          "detail": "Born 15 Jan 1812 in Welsh Run, Franklin, Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "1839",
+          "place": "Franklin, Pennsylvania, USA",
+          "detail": "Married Susan Teach in Franklin, Pennsylvania, USA",
+          "targetId": "I144"
+        },
+        {
+          "type": "Death",
+          "date": "22 Aug 1888",
+          "place": "",
+          "detail": "Passed away 22 Aug 1888"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Broadfording Cemetery, Hagerstown, Washington, Maryland, USA",
+          "detail": "Buried at Broadfording Cemetery, Hagerstown, Washington, Maryland, USA"
+        }
       ]
     },
     "I144": {
@@ -5154,15 +11535,55 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 4,
-      "relations": [
-        "Virginia Albright's 2× Great-Grandmother"
-      ],
       "note": "WikiTree Teach-35; married Peter Myers in 1839; mother of 13 children in Welsh Run, Montgomery Twp, Franklin Co., PA.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I144",
+            "I141",
+            "I125",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Virginia",
+      "portrait": "",
       "artifactIds": [
         "art-ship-nancy"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "21 Apr 1821",
+          "place": "Pennsylvania, USA",
+          "detail": "Born 21 Apr 1821 in Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "1839",
+          "place": "Franklin, Pennsylvania, USA",
+          "detail": "Married Peter Myers in Franklin, Pennsylvania, USA",
+          "targetId": "I143"
+        },
+        {
+          "type": "Death",
+          "date": "24 Jul 1886",
+          "place": "Pennsylvania, USA",
+          "detail": "Passed away 24 Jul 1886 in Pennsylvania, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Broadfording Cemetery, Hagerstown, Washington, Maryland, USA",
+          "detail": "Buried at Broadfording Cemetery, Hagerstown, Washington, Maryland, USA"
+        }
       ]
     },
     "I145": {
@@ -5188,14 +11609,51 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 5,
-      "relations": [
-        "Virginia Albright's 3× Great-Grandfather"
-      ],
       "note": "WikiTree Teach-37; enumerated 1810, 1820, 1830, and 1840 US Censuses in Montgomery Township, Franklin Co., PA; later migrated to Fulton County, IL.",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I145",
+            "I144",
+            "I141",
+            "I125",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [
+        "art-ship-nancy"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1790",
+          "place": "Pennsylvania, USA",
+          "detail": "Born abt 1790 in Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1810",
+          "place": "Montgomery Township, Franklin, Pennsylvania, USA",
+          "detail": "Married Elizabeth Rush in Montgomery Township, Franklin, Pennsylvania, USA",
+          "targetId": "I146"
+        },
+        {
+          "type": "Death",
+          "date": "29 Jun 1873",
+          "place": "Fulton, Illinois, USA",
+          "detail": "Passed away 29 Jun 1873 in Fulton, Illinois, USA"
+        }
+      ]
     },
     "I146": {
       "id": "I146",
@@ -5220,14 +11678,49 @@ window.FAMILY_DATA = {
       ],
       "branch": "albright",
       "gen": 5,
-      "relations": [
-        "Virginia Albright's 3× Great-Grandmother"
-      ],
       "note": "WikiTree Rush-3078; 1st wife of Peter Teach (m. abt 1810). Research note: some trees list her surname as Hull (sister of Peter Teach's 2nd wife Martha Rush Hull).",
       "mayflower": false,
       "nlConvergence": false,
-      "badges": [],
-      "artifactIds": []
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I146",
+            "I144",
+            "I141",
+            "I125",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1793",
+          "place": "Pennsylvania, USA",
+          "detail": "Born abt 1793 in Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1810",
+          "place": "Montgomery Township, Franklin, Pennsylvania, USA",
+          "detail": "Married Peter Teach in Montgomery Township, Franklin, Pennsylvania, USA",
+          "targetId": "I145"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1830",
+          "place": "Pennsylvania, USA",
+          "detail": "Passed away abt 1830 in Pennsylvania, USA"
+        }
+      ]
     }
   },
   "families": [
@@ -6454,146 +12947,219 @@ window.FAMILY_DATA = {
   "artifacts": [
     {
       "id": "art-brewster-chair",
-      "title": "Elder William Brewster's Great Chair (1630–1670)",
+      "title": "Elder William Brewster's Great Chair",
+      "subtitle": "Plymouth Colony white ash armchair · c. 1630–1670",
       "category": "Museum Artifact",
-      "icon": "🪑",
       "era": "1630–1670",
-      "location": "Pilgrim Hall Museum, Plymouth, Massachusetts",
+      "location": "Pilgrim Hall Museum, Plymouth, MA",
       "branch": "parsons",
+      "image": "media/artifacts/brewster-chair.jpg",
+      "imageCaption": "Archival plate of Elder William Brewster's turned white ash armchair (Wallace Nutting, Furniture of the Pilgrim Century, 1921; original preserved at Pilgrim Hall Museum).",
       "personIds": [
         "I48",
         "I42",
         "I40"
       ],
-      "summary": "An authentic early Plymouth Colony armchair of turned American white ash with finials and decorative spindles, handed down in the Brewster family of Duxbury until donated to Pilgrim Hall Museum in the early 1830s. Elder William Brewster (your double 12× great-grandfather) sailed on the Mayflower in 1620 and signed the Mayflower Compact.",
-      "whySpecial": "Your family descends from Elder William Brewster TWICE — through second cousins William Brewster (1741–1821) and Olive Morgan (1737–1775).",
+      "summary": "Crafted between 1630 and 1670 from American white ash with heavy turned posts, finials, and rows of spindles, this iconic Pilgrim chair remained in the Brewster family of Duxbury for nearly two centuries before being donated to Pilgrim Hall Museum in the early 1830s.",
+      "callouts": [
+        {
+          "title": "Double Mayflower Descent",
+          "detail": "Graeson Parsons descends from Elder William Brewster TWICE — through 2nd cousins William Brewster (1741–1821) and Olive Morgan (1737–1775)."
+        },
+        {
+          "title": "Child Passenger Love Brewster",
+          "detail": "Both lines pass through Love Brewster (b. c. 1611, Leiden), who crossed the Atlantic on the Mayflower at age 9."
+        },
+        {
+          "title": "Mayflower Compact Signer",
+          "detail": "Brewster drafted and signed the Mayflower Compact in November 1620 and served as Plymouth Colony's spiritual elder until his death in 1644."
+        }
+      ],
       "links": [
         {
-          "label": "View Chair Photo & History at Pilgrim Hall Museum",
+          "label": "Pilgrim Hall Museum — Elder Brewster Chair",
           "url": "https://www.pilgrimhall.org/william-brewster-chair/"
         }
       ]
     },
     {
       "id": "art-sherman-coverlets",
-      "title": "Signed Handwoven Coverlets by Rev. Josiah Sherman (1838–1846)",
+      "title": "Signed Woven Coverlets by Rev. Josiah Sherman",
+      "subtitle": "Indigo wool & cotton Jacquard textiles · 1836–1848",
       "category": "Museum Artifact",
-      "icon": "🧵",
       "era": "1836–1848",
-      "location": "Western New York → Museums Nationwide",
+      "location": "Western New York → Museum Collections",
       "branch": "parsons",
+      "image": "media/artifacts/coverlet.jpg",
+      "imageCaption": "Period New York indigo-and-white Jacquard coverlet (Metropolitan Museum of Art, ADA3349) illustrating the exact double-rose & eagle style woven by Josiah Sherman. See direct link below for Sherman's signed 1838 piece (CDP 25.5.71).",
       "personIds": [
         "I30",
         "I31"
       ],
-      "summary": "Before becoming a pioneer Methodist preacher in Michigan, your 5× great-grandfather Josiah Sherman was a master 'figured and fancy' coverlet weaver in western New York (Mt. Morris, Portage, and Kendall Mills). Surviving indigo-blue wool and white cotton coverlets carry woven corner signatures like 'WOVE BY J. SHERMAN OF MT. MORRIS' and 'BY J. SHERMAN FOR R. S. B. AD 1846.'",
-      "whySpecial": "You can view high-resolution photographs of an actual 1838 textile woven by your ancestor's own hands in a museum catalog today!",
+      "summary": "Before homesteading in Wheatfield Township, Michigan in 1848, your 5th great-grandfather Josiah Sherman worked as a professional 'figured and fancy' coverlet weaver in Mt. Morris, Portage, and Kendall Mills, New York — weaving his own signature directly into the cornerblocks.",
+      "callouts": [
+        {
+          "title": "Woven Cornerblock Signatures",
+          "detail": "Surviving textiles read 'WOVE BY J. SHERMAN OF MT. MORRIS' and 'WEAVING OF ALL KINDS AT PORTAGE, NY, BY J. SHERMAN FOR R. S. B. AD 1846.'"
+        },
+        {
+          "title": "1838 Signed Museum Example",
+          "detail": "Catalog record CDP 25.5.71 preserves an 1838 tied-beiderwand coverlet woven by Josiah Sherman for E. A. Swain."
+        },
+        {
+          "title": "Vice Presidential Cousin",
+          "detail": "Josiah's older brother James Sherman Jr. (1796–1865) was the direct ancestor of U.S. Vice President James S. Sherman (1909–1912)."
+        }
+      ],
       "links": [
         {
-          "label": "See 1838 Coverlet Photo & Museum Record (CDP 25.5.71)",
+          "label": "1838 Josiah Sherman Coverlet Photo & Record (CDP 25.5.71)",
           "url": "https://hub.catalogit.app/mccarl-gallery/folder/the-collection-of-riene-wells-and-dean-herriges-(cdp)/entry/new-york-coverlet-by-josiah-sherman-for-e.a.-swain-tied-beiderwand-1838"
         },
         {
-          "label": "Read Josiah Sherman's Weaver Biography",
+          "label": "The Coverlet Index — Josiah Sherman Biography",
           "url": "https://coverletindex.miraheze.org/wiki/Sherman,_Josiah"
         },
         {
-          "label": "National Museum of the American Coverlet Newsletter (1846 Coverlet PDF)",
+          "label": "National Museum of the American Coverlet (1846 PDF)",
           "url": "http://www.coverletmuseum.org/yarns/NMAC_Newsletter_0322_v14.1.pdf"
-        },
-        {
-          "label": "Cobblestone Museum Coverlet Catalog (PDF)",
-          "url": "https://www.cobblestonemuseum.org/wp-content/uploads/coverlet-catalog-standard-size.pdf"
         }
       ]
     },
     {
       "id": "art-risvolloftet",
-      "title": "Risvolloftet — Medieval Norwegian Timber Storehouse (Dated 1471)",
+      "title": "Risvolloftet — Medieval Norwegian Timber Loft",
+      "subtitle": "Automatically protected heritage structure · Dated 1471",
       "category": "Historic Building",
-      "icon": "🪵",
       "era": "Built 1471",
       "location": "Hjartdal, Telemark, Norway",
       "branch": "hanson",
+      "image": "media/artifacts/risvolloftet.jpg",
+      "imageCaption": "Historic Telemark two-story timber loft architecture (National Library of Norway archive). Anne Olsdatter Risvoll grew up beside Risvolloftet (dated 1471, Riksantikvaren ID 86724) in Hjartdal before emigrating in 1871.",
       "personIds": [
         "I9",
         "I8"
       ],
-      "summary": "Officially dated to 1471 — twenty-one years before Columbus reached America — Risvolloftet is a protected medieval Norwegian timber loft registered by Norway's Directorate for Cultural Heritage (Riksantikvaren ID 86724). It stood on the Sud-Risvoll farm during your 3× great-grandmother Anne Olsdatter Risvoll's childhood before being moved near Hjartdal Church around 1860.",
-      "whySpecial": "Still standing in Telemark, Norway after more than 550 years — Anne grew up beside this exact building before sailing to America in 1871!",
+      "summary": "Dated to 1471 — twenty-one years before Columbus sailed — Risvolloftet (Riksantikvaren ID 86724) is an automatically protected medieval timber storehouse that stood on the Sud-Risvoll farm in Hjartdal, Telemark during your 3rd great-grandmother Anne Olsdatter Risvoll's childhood.",
+      "callouts": [
+        {
+          "title": "Standing for 550+ Years",
+          "detail": "Built in 1471 of massive notched pine logs with an overhanging upper gallery, moved near Hjartdal Church around 1860."
+        },
+        {
+          "title": "The 1871 Emigration Record",
+          "detail": "Hjartdal historielag's 1871 list confirms Halvor Sigurdsen Fonnli (b. ~1843) and Anne Olsdatter Risvoll (b. 23 Dec 1845) departed together for Illinois and Iowa."
+        },
+        {
+          "title": "Solving the 'Jertdal' Mystery",
+          "detail": "Iowa obituaries recorded Anne as 'Anna Jertdal' — actually her home parish Hjartdal, while her true farm surname was Risvoll."
+        }
+      ],
       "links": [
         {
-          "label": "View Photos on Hjartdal Heritage List (Search 'Risvolloftet')",
+          "label": "Hjartdal Protected Cultural Heritage List (Search Risvolloftet)",
           "url": "https://no.wikipedia.org/wiki/Liste_over_kulturminner_i_Hjartdal"
         },
         {
-          "label": "Open Official Norwegian Heritage Map (ID 86724)",
+          "label": "Norwegian Cultural Heritage Map (Riksantikvaren ID 86724)",
           "url": "https://www.kulturminnesok.no/kart/?q=86724"
         }
       ]
     },
     {
       "id": "art-parsons-house",
-      "title": "The Robert Parsons Brick House (1820s, Virginia DHR #038-0006)",
+      "title": "The Robert Parsons Brick House (1820s)",
+      "subtitle": "Virginia DHR Landmark #038-0006 · Mouth of Wilson, VA",
       "category": "Historic Building",
-      "icon": "🏛️",
       "era": "1820s",
-      "location": "Mouth of Wilson, Grayson County, Virginia",
+      "location": "Mouth of Wilson, Grayson County, VA",
       "branch": "parsons",
+      "image": "media/artifacts/parsons-virginia.jpg",
+      "imageCaption": "Rolling Blue Ridge farmland of Grayson County, Virginia, where Robert Parsons built one of the county's earliest surviving brick dwellings in the 1820s.",
       "personIds": [
         "I55",
         "I56",
         "I53",
         "I54"
       ],
-      "summary": "Documented by the Virginia Department of Historic Resources as one of the oldest surviving brick dwellings in Grayson County, this two-story hall-chamber brick house was built in the 1820s by your 4× great-grandfather Robert Parsons (1764–1846). Nearby sits the Robert Parsons Family Cemetery, resting place of Robert, Anna Welborn, and their son — Virginia House of Delegates member John Welborn Parsons.",
-      "whySpecial": "Grandpa Graeson Parsons's first name echoes Grayson County, Virginia, where this brick home and family cemetery have stood for two centuries.",
+      "summary": "Surveyed by the Virginia Department of Historic Resources as one of the oldest surviving brick homes in Grayson County, this two-story hall-chamber house was built in the 1820s by Robert Parsons (1764–1846) along Wilson Creek.",
+      "callouts": [
+        {
+          "title": "Virginia House of Delegates",
+          "detail": "Robert's youngest son, John Welborn Parsons (1818–1900), farmed, milled, and represented Grayson County in the Virginia House of Delegates."
+        },
+        {
+          "title": "Why Grandpa Was Named Graeson",
+          "detail": "Charles Thomas Parsons (b. 1872, Mouth of Wilson) migrated west to Washington's 'Virginia Colony' — and grandson Graeson Herbert Parsons carried the county's echo in his name."
+        },
+        {
+          "title": "The 1799 Teague Will",
+          "detail": "Robert's wife Anna Welborn descends from Moses Teague Sr. (1718–1799), whose 1799 Rowan/Chatham NC will explicitly names daughter Isabella Welborn."
+        }
+      ],
       "links": [
         {
-          "label": "Read Virginia DHR Architectural Survey (PDF, File #038-0006)",
+          "label": "Virginia DHR Grayson County Architectural Survey (PDF)",
           "url": "https://www.dhr.virginia.gov/pdf_files/SpecialCollections/GY-029_AH_Survey_Grayson_County_2002_WORSHAM_report_TEXT.pdf"
         },
         {
-          "label": "Explore Mouth of Wilson Local History",
+          "label": "Mouth of Wilson & New River History",
           "url": "https://appalachianhistorian.org/mouth-of-wilson-grayson-county-woolen-mills-the-1916-flood-and-the-fight-to-save-the-new-river/"
         }
       ]
     },
     {
       "id": "art-damon-book",
-      "title": "Sketches and Incidents (1900 Autobiography) & a College Still Open Today",
-      "category": "Published Book & College",
-      "icon": "📖",
+      "title": "Sketches and Incidents (1900) & Orleans Seminary",
+      "subtitle": "Published autobiography, portrait & college still open today",
+      "category": "Published Book",
       "era": "1884–1906",
       "location": "Orleans, Nebraska → McPherson, Kansas",
       "branch": "parsons",
+      "image": "media/artifacts/damon-college.jpg",
+      "imageCaption": "Central Christian College of Kansas — the living successor to Orleans Seminary, founded in 1884 by your 3rd great-grandfather Rev. Charles Milton Damon.",
       "personIds": [
         "I63",
         "I64",
         "I65",
         "I20"
       ],
-      "summary": "In 1900, your 3× great-grandfather Rev. Charles Milton Damon published his 366-page memoir Sketches and Incidents (complete with his frontispiece portrait and signature). In 1884 he and his wife Frances Ellen (Dunning) founded Orleans Seminary in Nebraska — which moved to Kansas in 1914 and still operates today as Central Christian College of Kansas! He also wrote an introduction for Eliza Suggs's 1906 autobiography Shadow and Sunshine.",
-      "whySpecial": "You can read his own words online today — including his heartfelt introduction supporting Eliza Suggs, daughter of formerly enslaved parents who became a noted writer on an Orleans Seminary scholarship.",
+      "summary": "In 1900, Free Methodist minister and reformer Rev. Charles Milton Damon published his 366-page memoir Sketches and Incidents (complete with frontispiece portrait). In 1884 he and wife Frances Ellen (Dunning) founded Orleans Seminary in Nebraska — still operating today as Central Christian College of Kansas.",
+      "callouts": [
+        {
+          "title": "Supporting Eliza Suggs (1906)",
+          "detail": "Damon wrote an introduction to Shadow and Sunshine (1906) by Eliza Suggs, daughter of formerly enslaved parents who studied at Orleans Seminary on scholarship."
+        },
+        {
+          "title": "New York City Mission Grandmother",
+          "detail": "Frances Ellen's mother, Jane Dunning, was a celebrated 19th-century preacher and superintendent of the Providence Mission in New York City."
+        },
+        {
+          "title": "India Mission Voyage (1909)",
+          "detail": "Son Rev. Herbert Milton Damon sailed from New York in November 1909 to serve as a missionary in Berar, India with wife Edna Marietta Sherman."
+        }
+      ],
       "links": [
         {
-          "label": "View Sketches and Incidents (1900) on Google Books",
+          "label": "Sketches and Incidents (1900) — Google Books",
           "url": "https://books.google.com/books/about/Sketches_and_Incidents_Or_Reminiscences.html?id=Bm7UAAAAMAAJ"
         },
         {
-          "label": "Read Eliza Suggs's Shadow and Sunshine (1906, with Damon's Intro)",
+          "label": "Shadow and Sunshine (1906, with Damon's Intro — UNC DocSouth)",
           "url": "https://docsouth.unc.edu/neh/suggs/suggs.html"
         }
       ]
     },
     {
       "id": "art-newfoundland-window",
-      "title": "The 1853 Stained Glass Window Controversy & The Tulk Families Book",
-      "category": "Archive & Story",
-      "icon": "⛪",
+      "title": "The 1853 Stained Glass Controversy & The Tulk Families",
+      "subtitle": "Pinchard's Island church drama & 146-page outport chronicle",
+      "category": "Archival Chronicle",
       "era": "1853 & 1993",
-      "location": "Pinchard's Island & Newtown, Bonavista Bay, Newfoundland",
+      "location": "Pinchard's Island & Greenspond, Newfoundland",
       "branch": "tulk",
+      "image": "media/artifacts/newfoundland-church.jpg",
+      "imageCaption": "Historic Greenspond, Bonavista Bay, Newfoundland — Anglican parish hub where Thomas Tulk, James Tulk, Robert Keats, and David Norris recorded their marriages and baptisms.",
       "personIds": [
         "I74",
         "I75",
@@ -6603,49 +13169,79 @@ window.FAMILY_DATA = {
         "I100",
         "I101"
       ],
-      "summary": "When Anglican Bishop Edward Feild visited Pinchard's Island in September 1853, he was startled to find a colorful stained glass window donated in memory of Sarah Davis completely boarded up — put up 'in opposition to the wishes of the people'! Meanwhile, Clifford Andrews's 146-page book The Tulk Families (1993) preserves the complete outport history proving Grandma Lorraine's parents were 2nd cousins and tracing triple descent to Pinchard's Island founders John Norris Sr. and Ruth Chapman.",
-      "whySpecial": "Memorial University of Newfoundland has digitized both the full 146-page Tulk family book AND the 2006 Greenspond Letter article for free reading!",
+      "summary": "Visiting Pinchard's Island in September 1853, Anglican Bishop Edward Feild found a colored stained glass window honoring Sarah Davis completely boarded up 'in opposition to the wishes of the people.' Memorial University has digitized both this story and Clifford Andrews's 146-page The Tulk Families (1993).",
+      "callouts": [
+        {
+          "title": "Second Cousins in Newtown",
+          "detail": "The Tulk Families (pp. 35, 41) proves George N. Tulk and Clara B. Davis were 2nd cousins via siblings Robert Tulk (1837) and Dinah Tulk (1843)."
+        },
+        {
+          "title": "Triple Descent from Pinchard's Island Founders",
+          "detail": "Beatrice Lorraine Tulk descends at least THREE separate times from John Norris Sr. (c. 1770) and Ruth Chapman (1769–1846)."
+        },
+        {
+          "title": "Dorset Maritime Roots",
+          "detail": "Both Thomas Tulk (c. 1780) and ship's mate William Henry Frederick Davis (c. 1789, Ringwood) arrived out of Dorset/Poole fishing fleets."
+        }
+      ],
       "links": [
         {
-          "label": "Read The Tulk Families (1993 Full PDF — MUN Archives)",
+          "label": "The Tulk Families (1993 Full PDF — MUN Archives)",
           "url": "https://dai.mun.ca/PDFs/cns/TheTulkFamiliesPinchardsIslandNewtownLadleCoveAspenCoveCarmanvilleMusgraveHarbourWesleyville.pdf"
         },
         {
-          "label": "Read The Greenspond Letter (Sarah Davis Window Story PDF)",
+          "label": "The Greenspond Letter — Sarah Davis Window Story (PDF)",
           "url": "https://dai.mun.ca/pdfs/greenspond/TheGreenspondLettervol13no01Winter2006.pdf"
         }
       ]
     },
     {
       "id": "art-guilford-ride",
-      "title": "The August 1831 16-Mile Horseback Ride That Sparked a Movement",
-      "category": "Historic Story & Site",
-      "icon": "🐎",
+      "title": "The August 1831 16-Mile Horseback Ride",
+      "subtitle": "Irving Crosby Guilford & Uncle William Miller · Low Hampton, NY",
+      "category": "Historic Story",
       "era": "August 1831",
-      "location": "Low Hampton, Washington County, New York",
+      "location": "Low Hampton, Washington County, NY",
       "branch": "parsons",
+      "image": "media/artifacts/william-miller.jpg",
+      "imageCaption": "Portrait of preacher William Miller (1782–1849), brother of your 5th great-grandmother Sylvia Miller and uncle to Irving Crosby Guilford.",
       "personIds": [
         "I25",
         "I29",
         "I23"
       ],
-      "summary": "In August 1831, teenage Irving Crosby Guilford (your 4× great-grandfather) rode 16 miles on horseback from Dresden to Low Hampton, New York to ask his uncle William Miller to fill in at church. Unknown to Irving, Miller had privately promised God just thirty minutes earlier that he would preach if someone invited him unprompted — launching the Millerite/Adventist movement! Miller's historic farmhouse and chapel still welcome visitors today.",
-      "whySpecial": "Irving was the son of Sylvia Miller (William Miller's sister) and grandfather of Edna Marietta Sherman.",
+      "summary": "In August 1831, teenage Irving Crosby Guilford rode 16 miles on horseback from Dresden to Low Hampton, New York to invite his uncle William Miller to preach — arriving just 30 minutes after Miller had privately vowed to God he would preach if invited unprompted.",
+      "callouts": [
+        {
+          "title": "Sparking a Religious Movement",
+          "detail": "Miller's sermon the very next day launched the Millerite / Adventist movement across 19th-century America."
+        },
+        {
+          "title": "Surviving Historic Site",
+          "detail": "William Miller's farmhouse and 1848 chapel in Low Hampton, New York still welcome visitors today."
+        },
+        {
+          "title": "Connecting to the Shermans",
+          "detail": "Irving's daughter Mary Marguerite Guilford (1858–1918), a music teacher in Eaton County, Michigan, married Warren Sherman in 1879."
+        }
+      ],
       "links": [
         {
-          "label": "Visit the William Miller Historic Farmhouse & Chapel Site",
+          "label": "William Miller Historic Farmhouse & Chapel",
           "url": "https://adventistheritage.org/ahm-sites/william-miller-farm/history-place/"
         }
       ]
     },
     {
       "id": "art-ikdal-book",
-      "title": "The Ikdal Family History (1947) — From 1658 Norway to Iowa",
+      "title": "The Ikdal Family History (1947)",
+      "subtitle": "From a 1658 Norwegian Lensmann to an Illinois Log Cabin",
       "category": "Published Book",
-      "icon": "📚",
       "era": "1658–1947",
       "location": "Skjold & Vats, Rogaland, Norway → LaSalle Co., IL → Linn Grove, IA",
       "branch": "hanson",
+      "image": "media/places/rogaland.jpg",
+      "imageCaption": "Årdal by the Årdalsfjord in Hjelmeland, Rogaland — homeland of the Bergeson/Uhr line, just south of the Skjold and Vats farms chronicled in The Ikdal Family History.",
       "personIds": [
         "I14",
         "I15",
@@ -6658,92 +13254,143 @@ window.FAMILY_DATA = {
         "I112",
         "I114"
       ],
-      "summary": "Compiled in 1947 by Jesse Hart Rosdail, The Ikdal Family History chronicles the descendants of Osmund Johannessen Ikdal (1722–1785) of Skjold, Rogaland, Norway — including how your great-great-grandfather Hans Ole Hanson was born April 1, 1859 inside the Storesund log cabin near Baker, Illinois! Combined with Rogaland farm books (bygdebøker), this branch reaches all the way back to Lensmann (bailiff) Osmund Gudmundsen Stokka (c. 1658–1736).",
-      "whySpecial": "Digitized on the Internet Archive — preserving names, farmsteads, and Norwegian-American pioneer memories across nearly 300 years.",
+      "summary": "Jesse Hart Rosdail's 1947 volume chronicles the descendants of Osmund Johannessen Ikdal (1722–1785) of Skjold, Norway — documenting how Hans Ole Hanson was born April 1, 1859 inside the Storesund log cabin near Baker, Illinois. Local bygdebøker push the line back to Lensmann (bailiff) Osmund Gudmundsen Stokka (c. 1658–1736).",
+      "callouts": [
+        {
+          "title": "Lensmann Osmund Stokka (c. 1658)",
+          "detail": "Your earliest verified Norwegian ancestor served as Lensmann — royal bailiff and local magistrate — at Stokka in Vats, Rogaland."
+        },
+        {
+          "title": "Born in the Storesund Log Cabin",
+          "detail": "Eli Serena Eriksdatter Aursland emigrated from Skjold, married John Hanson Osteinstad in Dec 1858, and bore Hans Ole Hanson in Baker, IL."
+        },
+        {
+          "title": "Ur Farm on the Årdalsfjord",
+          "detail": "Hans married Rachel Bergeson, granddaughter of Berge Jonson Uhr (1789–1869) & Malene Olsdatter Døvik of Årdal, Hjelmeland."
+        }
+      ],
       "links": [
         {
-          "label": "Browse The Ikdal Family History (1947) on Internet Archive",
+          "label": "The Ikdal Family History (1947) — Internet Archive",
           "url": "https://archive.org/details/ikdalfamilyhisto00rosd"
         }
       ]
     },
     {
       "id": "art-polo-1888",
-      "title": "The March 14, 1888 Polo Tragedy & the Naming of George D. Albright",
-      "category": "Family Story",
-      "icon": "📰",
+      "title": "The March 14, 1888 Polo Tragedy & Naming of George D. Albright",
+      "subtitle": "Nine days between a murder in Ogle County and a birth",
+      "category": "Archival Story",
       "era": "March 1888",
-      "location": "Polo, Ogle County, Illinois",
+      "location": "Polo & Oregon, Ogle County, Illinois",
       "branch": "albright",
+      "image": "media/artifacts/civil-war-il.jpg",
+      "imageCaption": "Ogle County Courthouse in Oregon, Illinois — seat of the county where the 1888 Albright case, the 1891 Horton–Myers marriage, and Jim & Virginia's 1952 wedding all unfolded.",
       "personIds": [
         "I10",
         "I122",
         "I123",
-        "I127"
+        "I127",
+        "I141",
+        "I125"
       ],
-      "summary": "On March 14, 1888, a farmhand attacked widowed Barbara (Kochendarfer) Albright's farm four miles northwest of Polo, Illinois — tragically murdering her son George S. Albright. Nine days later, on March 23, 1888, his brother John Henry Albright and wife Maggie (Beck) welcomed a newborn son and named him George D. Albright — Grandma Virginia's father — almost certainly in honor of his murdered uncle.",
-      "whySpecial": "Newspaper archives and WikiTree records unlocked this dramatic forgotten chapter just nine days before your great-grandfather was born.",
+      "summary": "On March 14, 1888, a farmhand attacked widowed Barbara (Kochendarfer) Albright's farm four miles northwest of Polo, Illinois, fatally striking her son George S. Albright. Nine days later, on March 23, 1888, his brother John Henry Albright named his newborn son George D. Albright — Grandma Virginia's father.",
+      "callouts": [
+        {
+          "title": "Solving Florence Horton (1869–1946)",
+          "detail": "Ogle County marriage records (30 May 1891) & the 3 Jul 1946 Dixon Evening Telegraph obituary prove Eva Mae Horton's mother was Florence Myers, daughter of Civil War veteran Mathias Myers."
+        },
+        {
+          "title": "Two Grandmothers in Polo Until 1946",
+          "detail": "After Eva Mae died in 1937, 9-year-old Virginia lived with her grandmother in Polo — where both Maggie (Beck) Albright (d. Jan 1946) and Florence (Myers) Horton Travis (d. Jul 1946) resided."
+        },
+        {
+          "title": "Mathias Myers — Civil War Veteran",
+          "detail": "Eva's maternal grandfather Mathias Myers (1841–1919) served in the Civil War and rests at Emmert (Dunkard / German Baptist) Cemetery near Nachusa, IL."
+        }
+      ],
       "links": []
     },
     {
       "id": "art-ship-nancy",
-      "title": "The Ship Nancy (1750), 'Ill Will' Homestead & Two Brethren Lines",
+      "title": "The Ship Nancy (1750) & Two Converging Brethren Lines",
+      "subtitle": "Germany → Philadelphia → Hagerstown, MD & Franklin/Bedford Co., PA",
       "category": "Colonial Migration",
-      "icon": "⛵",
       "era": "1750–1888",
-      "location": "Germany → Philadelphia → Washington Co., MD & Franklin/Bedford Co., PA → Polo, IL",
+      "location": "Philadelphia → Hagerstown, MD & Morrison's Cove, PA",
       "branch": "albright",
+      "image": "media/artifacts/ship-emigrant.jpg",
+      "imageCaption": "18th-century Philadelphia waterfront, where Johann Jacob Brumbach stepped ashore from the ship Nancy on August 31, 1750 to sign the Pennsylvania loyalty oath.",
       "personIds": [
         "I136",
         "I137",
         "I138",
         "I143",
         "I144",
-        "I141",
-        "I125"
+        "I145",
+        "I128"
       ],
-      "summary": "On August 31, 1750, your 6× great-grandfather Johann Jacob Brumbach landed in Philadelphia aboard the ship Nancy and settled near Hagerstown, Maryland — patenting a tract memorably named 'Ill Will'! Remarkably, BOTH sides of Grandma Virginia's family — the Albrights/Brumbaughs AND Florence (Myers) Horton's Myers/Teach ancestors buried at Broadfording Bible Brethren Cemetery — came out of this exact same Pennsylvania-Maryland Church of the Brethren valley before meeting in Polo, Illinois!",
-      "whySpecial": "Two completely separate branches of Grandma Virginia's ancestry started within a few miles of Hagerstown, Maryland and traveled the same Brethren migration path to Polo, Illinois.",
+      "summary": "On August 31, 1750, Johann Jacob Brumbach landed at Philadelphia aboard the ship Nancy and settled near Hagerstown, Maryland — patenting a tract memorably named 'Ill Will.' Remarkably, BOTH sides of Grandma Virginia's ancestry (Albright/Brumbaugh AND Myers/Teach) emerged from this exact same Maryland-Pennsylvania Church of the Brethren valley.",
+      "callouts": [
+        {
+          "title": "The 'Ill Will' Land Patent",
+          "detail": "Brumbach signed the 1750 oath (Strassburger v.1, p.443) and patented 'Ill Will' in the Conococheague District near Hagerstown, MD."
+        },
+        {
+          "title": "Broadfording Bible Brethren Cemetery",
+          "detail": "Just miles away, Peter Myers (1812–1888) and Susan Teach (1821–1886) raised 13 children in Welsh Run, PA and are buried at Broadfording Brethren Cemetery."
+        },
+        {
+          "title": "Meeting Again in Polo, Illinois",
+          "detail": "Generations later, descendants of both Brethren families moved west to Ogle County, IL — where George D. Albright married Eva Mae Horton."
+        }
+      ],
       "links": []
     }
   ],
   "journeys": [
     {
       "id": "mayflower",
-      "name": "Mayflower & New England (Brewster → Sherman → Damon)",
-      "shortName": "Mayflower & New England",
+      "name": "Mayflower & New England",
+      "subtitle": "Brewster → Sherman → Guilford → Damon",
       "branch": "parsons",
-      "color": "#B45309",
+      "color": "#5B7C99",
       "years": "1620 – 1936",
-      "summary": "From Scrooby, England and Leiden, Netherlands aboard the Mayflower (1620), across New England, New York, Michigan, Nebraska, even a missionary voyage to India, and finally to Cloverland, Washington.",
+      "summary": "From Scrooby Manor and Leiden aboard the Mayflower (1620), across Plymouth, Connecticut, New York, Michigan, Illinois, Nebraska, a 1909 India mission, and finally Cloverland, Washington.",
       "stops": [
         {
-          "name": "Scrooby, Nottinghamshire, England",
+          "name": "Scrooby, England",
+          "region": "Nottinghamshire",
           "lat": 53.4046,
           "lng": -1.0159,
           "year": "c. 1566–1608",
+          "image": "media/places/scrooby.jpg",
           "people": [
             "I48",
             "I49"
           ],
-          "desc": "Home of Elder William Brewster, postmaster at Scrooby Manor where the Pilgrim Separatist congregation met in secret before fleeing for religious freedom."
+          "desc": "Home of Elder William Brewster, postmaster at Scrooby Manor where the Pilgrim Separatist congregation met in secret before fleeing to Holland."
         },
         {
           "name": "Leiden, Netherlands",
+          "region": "South Holland",
           "lat": 52.1601,
           "lng": 4.497,
           "year": "1609–1620",
+          "image": "media/places/leiden.jpg",
           "people": [
             "I48",
             "I42"
           ],
-          "desc": "Eleven years of exile in Holland, where Elder William Brewster ran a printing press and son Love Brewster was born around 1611."
+          "desc": "Eleven years of exile in Leiden, where Elder William Brewster operated an underground printing press and son Love Brewster was born around 1611."
         },
         {
-          "name": "Plymouth & Duxbury, Massachusetts",
+          "name": "Plymouth & Duxbury, MA",
+          "region": "Plymouth Colony",
           "lat": 41.9584,
           "lng": -70.6673,
           "year": "1620–1735",
+          "image": "media/places/plymouth.jpg",
           "people": [
             "I48",
             "I42",
@@ -6751,136 +13398,156 @@ window.FAMILY_DATA = {
             "I38",
             "I46"
           ],
-          "desc": "The Mayflower landed in November 1620. Four generations of Brewsters farmed and led church life in Plymouth and Duxbury — where both Path A and Path B of your double descent begin."
+          "desc": "Landing site of the Mayflower (1620). Four generations of Brewsters farmed and led church life here — splitting into Path A and Path B of your double descent."
         },
         {
-          "name": "Preston & Lebanon, Connecticut",
+          "name": "Preston & Lebanon, CT",
+          "region": "New London County",
           "lat": 41.6359,
           "lng": -72.2129,
           "year": "1735–1785",
+          "image": "media/artifacts/mayflower.jpg",
           "people": [
             "I36",
             "I34",
             "I35",
             "I33"
           ],
-          "desc": "Second cousins William Brewster (VI) and Olive Morgan married in Preston in 1761, reuniting the two Brewster paths. Their daughter Ruth married Revolutionary War soldier James Sherman."
+          "desc": "Second cousins William Brewster (VI) and Olive Morgan married in Preston in 1761, reuniting both Mayflower paths. Daughter Ruth married Rev. War soldier James Sherman."
         },
         {
-          "name": "Rome, Moravia & Low Hampton, New York",
+          "name": "Rome & Low Hampton, NY",
+          "region": "Upstate New York",
           "lat": 43.2128,
           "lng": -75.4557,
           "year": "1795–1848",
+          "image": "media/artifacts/coverlet.jpg",
           "people": [
             "I32",
             "I30",
             "I25",
             "I63"
           ],
-          "desc": "Rev. Josiah Sherman wove his signed museum coverlets in western NY; nephew Irving Guilford made his famous 1831 horseback ride in Low Hampton; and Rev. Charles Milton Damon was born near Rushford."
+          "desc": "Rev. Josiah Sherman wove signed museum coverlets in western NY; nephew Irving Guilford made his 1831 horseback ride in Low Hampton; Charles Milton Damon was born near Rushford."
         },
         {
-          "name": "Ingham & Grand Ledge, Michigan",
+          "name": "Grand Ledge & Ingham, MI",
+          "region": "Central Michigan",
           "lat": 42.7536,
           "lng": -84.7469,
           "year": "1848–1895",
+          "image": "media/artifacts/william-miller.jpg",
           "people": [
             "I30",
             "I24",
             "I22",
             "I21"
           ],
-          "desc": "Three generations of Shermans cleared farms in Ingham and Eaton Counties, Michigan, where Edna Marietta Sherman was born in 1882."
+          "desc": "Three generations of Shermans cleared farms in Ingham and Eaton Counties, where Edna Marietta Sherman was born in 1882."
         },
         {
-          "name": "Greenville, Illinois & Orleans, Nebraska",
+          "name": "Greenville, IL & Orleans, NE",
+          "region": "Midwest Seminaries",
           "lat": 38.8923,
           "lng": -89.4131,
           "year": "1884–1905",
+          "image": "media/artifacts/damon-college.jpg",
           "people": [
             "I63",
             "I20",
             "I21"
           ],
-          "desc": "Rev. Charles Milton Damon founded Orleans Seminary in Nebraska (1884), and his son Rev. Herbert Milton Damon married Edna Sherman at Greenville, Illinois in 1905."
+          "desc": "Rev. Charles Milton Damon founded Orleans Seminary (1884), and son Rev. Herbert Milton Damon married Edna Sherman in Greenville, IL in 1905."
         },
         {
-          "name": "Berar, Maharashtra, India (Mission)",
+          "name": "Berar, India",
+          "region": "Maharashtra Mission",
           "lat": 20.932,
           "lng": 77.7523,
           "year": "1909–1911",
+          "image": "media/artifacts/damon-college.jpg",
           "people": [
             "I20",
             "I21"
           ],
-          "desc": "Rev. Herbert Milton Damon sailed from New York in November 1909 to serve as a Free Methodist missionary in Berar, India."
+          "desc": "Rev. Herbert Milton Damon sailed from New York in November 1909 for Free Methodist missionary service in Berar, India."
         },
         {
-          "name": "Cloverland, Asotin County, Washington",
+          "name": "Cloverland, Washington",
+          "region": "Asotin County",
           "lat": 46.2385,
           "lng": -117.2463,
           "year": "1920s–2017",
+          "image": "media/places/asotin-wa.jpg",
           "people": [
             "I13",
             "I3"
           ],
-          "desc": "Clara Myrtle Damon married wheat farmer John McCoy Parsons in Cloverland, where Grandpa Graeson Herbert Parsons was born in 1936."
+          "desc": "Clara Myrtle Damon married wheat farmer John McCoy Parsons in Cloverland, where Graeson Herbert Parsons was born in 1936."
         }
       ]
     },
     {
       "id": "virginia",
-      "name": "Colonial Virginia & Carolinas (Parsons → Welborn → Teague)",
-      "shortName": "Virginia & North Carolina",
+      "name": "Colonial Virginia & Carolinas",
+      "subtitle": "Parsons → Hines → Welborn → Teague",
       "branch": "parsons",
-      "color": "#2F6F4E",
+      "color": "#4F7A65",
       "years": "1693 – 1957",
-      "summary": "Colonial Maryland and Tidewater Virginia pioneers pushed into North Carolina's Abbott's Creek and Virginia's Blue Ridge Mountains before crossing the continent to Washington's 'Virginia Colony.'",
+      "summary": "From 1693 Maryland and Tidewater Virginia into North Carolina's Abbott's Creek and the Blue Ridge valleys of Grayson County, before crossing the continent to Washington.",
       "stops": [
         {
-          "name": "Baltimore & Cecil Counties, Maryland",
+          "name": "Cecil & Baltimore, MD",
+          "region": "Colonial Maryland",
           "lat": 39.5501,
           "lng": -75.95,
           "year": "1693–1750",
+          "image": "media/places/hagerstown-pa.jpg",
           "people": [
             "I108",
             "I109",
             "I106",
             "I107"
           ],
-          "desc": "William Able Teague Sr. (c. 1695) and Isabella Elizabeth Loftin (1693) raised their family in colonial Maryland before migrating south to North Carolina."
+          "desc": "William Able Teague Sr. (c. 1695) and Isabella Elizabeth Loftin (1693) raised Moses Teague Sr. in colonial Maryland before moving south."
         },
         {
-          "name": "Albemarle Parish, Sussex County, Virginia",
+          "name": "Sussex County, Virginia",
+          "region": "Albemarle Parish",
           "lat": 36.9154,
           "lng": -77.2694,
           "year": "1720–1777",
+          "image": "media/artifacts/parsons-virginia.jpg",
           "people": [
             "I102",
             "I103",
             "I57",
             "I55"
           ],
-          "desc": "Robert Parsons (1720–1777) and Eleanor Hines lived in Tidewater Virginia, where grandson Robert Parsons was christened in June 1764."
+          "desc": "Robert Parsons (1720–1777) and Eleanor Hines lived in Albemarle Parish, where grandson Robert Parsons was christened in June 1764."
         },
         {
-          "name": "Abbott's Creek, Rowan County, North Carolina",
+          "name": "Rowan County, NC",
+          "region": "Abbott's Creek",
           "lat": 35.85,
           "lng": -80.18,
           "year": "1750s–1799",
+          "image": "media/artifacts/parsons-virginia.jpg",
           "people": [
             "I106",
             "I59",
             "I60",
             "I56"
           ],
-          "desc": "Moses Teague Sr. held extensive land grants along Abbott's Creek; his 1799 will proves daughter Mary Isabella married James W. Welborn Sr."
+          "desc": "Moses Teague Sr. held extensive Abbott's Creek land grants; his 1799 will proves daughter Mary Isabella married James W. Welborn Sr."
         },
         {
-          "name": "Mouth of Wilson, Grayson County, Virginia",
+          "name": "Mouth of Wilson, Virginia",
+          "region": "Grayson County",
           "lat": 36.589,
           "lng": -81.3376,
           "year": "1795–1900",
+          "image": "media/places/grayson-va.jpg",
           "people": [
             "I55",
             "I56",
@@ -6888,36 +13555,40 @@ window.FAMILY_DATA = {
             "I54",
             "I18"
           ],
-          "desc": "Robert Parsons built his surviving 1820s brick house here; his son John Welborn Parsons served in the Virginia House of Delegates; and Charles Thomas Parsons was born here in 1872."
+          "desc": "Robert Parsons built his surviving 1820s brick house here; son John Welborn Parsons served in the Virginia House of Delegates; Charles Thomas Parsons was born here in 1872."
         },
         {
-          "name": "Cloverland, Asotin County, Washington",
+          "name": "Cloverland, Washington",
+          "region": "Asotin County ('Virginia Colony')",
           "lat": 46.2385,
           "lng": -117.2463,
           "year": "1890s–2017",
+          "image": "media/places/asotin-wa.jpg",
           "people": [
             "I18",
             "I12",
             "I3"
           ],
-          "desc": "Charles Thomas Parsons joined Grayson County families migrating west to Cloverland ('The Virginia Colony'), raising wheat farmer John McCoy Parsons and Grandpa Graeson."
+          "desc": "Charles Thomas Parsons joined Grayson County neighbors migrating west to Cloverland's 'Virginia Colony,' raising John McCoy Parsons and Graeson."
         }
       ]
     },
     {
       "id": "norway",
-      "name": "Norway to the Prairie (Rogaland & Telemark → IL → Iowa)",
-      "shortName": "Norway to Iowa",
+      "name": "Fjords of Norway to Iowa",
+      "subtitle": "Stokka → Ikdal → Uhr → Fonnli → Hanson",
       "branch": "hanson",
-      "color": "#1D4ED8",
+      "color": "#9E7B4F",
       "years": "1658 – 2008",
-      "summary": "From fjordside farms in Rogaland and medieval mountain valleys in Telemark, Norway, across the Atlantic in the 1850s–1870s to Norwegian settlements in northern Illinois and Buena Vista County, Iowa.",
+      "summary": "From 17th-century Rogaland fjords and Telemark's 1471 timber valley across the North Atlantic to LaSalle County log cabins and Buena Vista County prairies.",
       "stops": [
         {
-          "name": "Stokka, Ikdal & Skjold, Rogaland, Norway",
+          "name": "Skjold & Vats, Norway",
+          "region": "Rogaland",
           "lat": 59.5126,
           "lng": 5.5964,
           "year": "1658–1854",
+          "image": "media/places/rogaland.jpg",
           "people": [
             "I114",
             "I112",
@@ -6926,36 +13597,42 @@ window.FAMILY_DATA = {
             "I82",
             "I51"
           ],
-          "desc": "Ancestral homeland of Lensmann Osmund Gudmundsen Stokka (c. 1658) and Ikdal farm patriarch Osmund Johannessen Ikdal (1722–1785). Eli Serena Aursland and John Hanson Osteinstad emigrated in the 1850s."
+          "desc": "Home of Lensmann Osmund Gudmundsen Stokka (c. 1658) and Ikdal patriarch Osmund Johannessen Ikdal (1722–1785). Eli Serena Aursland emigrated in the 1850s."
         },
         {
-          "name": "Ur Farm, Årdal, Hjelmeland, Rogaland, Norway",
+          "name": "Årdal, Hjelmeland, Norway",
+          "region": "Årdalsfjord, Rogaland",
           "lat": 59.152,
           "lng": 6.191,
           "year": "1789–1858",
+          "image": "media/places/rogaland.jpg",
           "people": [
             "I52",
             "I88",
             "I16"
           ],
-          "desc": "By the Årdalsfjord, Berge Jonson Uhr (1789–1869) and Malene Olsdatter Døvik farmed at Ur. Their son Ole Bergeson emigrated to Illinois around 1858."
+          "desc": "At the Ur farm overlooking Årdalsfjord, Berge Jonson Uhr (1789–1869) and Malene Olsdatter Døvik raised Ole Bergeson, who emigrated around 1858."
         },
         {
-          "name": "Fonnli & Risvoll, Hjartdal, Telemark, Norway",
+          "name": "Hjartdal, Norway",
+          "region": "Telemark",
           "lat": 59.605,
           "lng": 8.659,
-          "year": "1843–1871",
+          "year": "1471–1871",
+          "image": "media/places/hjartdal.jpg",
           "people": [
             "I8",
             "I9"
           ],
-          "desc": "Home of the 1471 medieval timber loft Risvolloftet! Halvor Sigurdsen Fonnli and Anne Olsdatter Risvoll married and emigrated together from Hjartdal in 1871."
+          "desc": "Home of the 1471 Risvolloftet timber loft! Halvor Sigurdsen Fonnli and Anne Olsdatter Risvoll departed Hjartdal together in 1871."
         },
         {
-          "name": "Baker & Rock Run, Northern Illinois",
+          "name": "Baker & Rock Run, IL",
+          "region": "LaSalle & Stephenson Co.",
           "lat": 41.584,
           "lng": -88.814,
           "year": "1854–1889",
+          "image": "media/places/ogle-il.jpg",
           "people": [
             "I50",
             "I51",
@@ -6963,13 +13640,15 @@ window.FAMILY_DATA = {
             "I16",
             "I15"
           ],
-          "desc": "Hans Ole Hanson was born in the Storesund log cabin near Baker, LaSalle County in 1859 and married Rachel Bergeson. Meanwhile Halvor & Anne Fonley farmed briefly at Rock Run, IL."
+          "desc": "Hans Ole Hanson was born April 1, 1859 in the Storesund log cabin near Baker and married Rachel Bergeson. Halvor & Anne Fonley farmed first at Rock Run."
         },
         {
-          "name": "Linn Grove & Northwood, Iowa",
+          "name": "Linn Grove & Northwood, IA",
+          "region": "Buena Vista & Worth Co.",
           "lat": 42.8936,
           "lng": -95.2422,
           "year": "1879–2008",
+          "image": "media/places/iowa-prairie.jpg",
           "people": [
             "I8",
             "I9",
@@ -6978,45 +13657,51 @@ window.FAMILY_DATA = {
             "I6",
             "I1"
           ],
-          "desc": "Both the Hanson and Fonley lines put down deep roots in Linn Grove, Buena Vista County — where Hiram Hanson married Agnes Fonley and Grandpa Jim Hanson was born in 1930 (later settling in Northwood, IA)."
+          "desc": "Both Hanson and Fonley lines converged in Linn Grove, where Hiram Hanson married Agnes Fonley and Jim Hanson was born in 1930 before settling in Northwood."
         }
       ]
     },
     {
       "id": "brethren",
-      "name": "Germany & Brethren Valley (Albright, Brumbaugh, Myers & Teach)",
-      "shortName": "Germany & PA/MD to Illinois",
+      "name": "Germany & Brethren Valley",
+      "subtitle": "Brumbach → Albright → Teach → Myers → Horton",
       "branch": "albright",
-      "color": "#9F1239",
+      "color": "#5D7F6B",
       "years": "1726 – 2003",
-      "summary": "German-speaking Church of the Brethren pioneers sailed to Philadelphia in 1750, settled along the Maryland-Pennsylvania border, and converged generations later in Polo, Ogle County, Illinois.",
+      "summary": "German Brethren immigrants arrived on the 1750 ship Nancy, farmed the Maryland–Pennsylvania border valley, and converged generations later in Polo, Illinois.",
       "stops": [
         {
-          "name": "Palatinate / Rhineland, Germany",
+          "name": "Rhineland-Palatinate, Germany",
+          "region": "German States",
           "lat": 49.45,
           "lng": 8.15,
           "year": "c. 1726–1750",
+          "image": "media/artifacts/ship-emigrant.jpg",
           "people": [
             "I136",
             "I138"
           ],
-          "desc": "Birthplace of Johann Jacob Brumbach (c. 1726) and Heinrich Georg Engel (Angle), who left German lands seeking freedom and farmland in Pennsylvania."
+          "desc": "Origins of Johann Jacob Brumbach (c. 1726) and Heinrich Georg Engel (Angle), who left German lands for colonial Pennsylvania."
         },
         {
-          "name": "Philadelphia, Pennsylvania (Ship Nancy)",
+          "name": "Philadelphia, PA",
+          "region": "Ship Nancy (31 Aug 1750)",
           "lat": 39.9526,
           "lng": -75.1652,
-          "year": "31 Aug 1750",
+          "year": "1750",
+          "image": "media/artifacts/ship-emigrant.jpg",
           "people": [
             "I136"
           ],
-          "desc": "Johann Jacob Brumbach arrived in Philadelphia on the ship Nancy on August 31, 1750, signing the Pennsylvania loyalty oath."
+          "desc": "Johann Jacob Brumbach arrived on the ship Nancy on August 31, 1750, signing the Pennsylvania loyalty oath."
         },
         {
-          "name": "Hagerstown, MD & Welsh Run, Franklin Co., PA",
+          "name": "Hagerstown, MD & Welsh Run, PA",
+          "region": "Conococheague Brethren Valley",
           "lat": 39.69,
           "lng": -77.82,
           "year": "1755–1888",
+          "image": "media/places/hagerstown-pa.jpg",
           "people": [
             "I136",
             "I137",
@@ -7026,13 +13711,15 @@ window.FAMILY_DATA = {
             "I141",
             "I125"
           ],
-          "desc": "BOTH sides of Grandma Virginia's ancestry lived right here! Brumbach patented 'Ill Will' near Hagerstown, while Peter Myers & Susan Teach farmed in Welsh Run and rest at Broadfording Bible Brethren Cemetery."
+          "desc": "BOTH sides of Virginia's ancestry lived here: Brumbach patented 'Ill Will' near Hagerstown, while Peter Myers & Susan Teach rest at Broadfording Bible Brethren Cemetery."
         },
         {
-          "name": "Morrison's Cove, Blair & Bedford Counties, PA",
+          "name": "Morrison's Cove, PA",
+          "region": "Blair & Bedford Counties",
           "lat": 40.25,
           "lng": -78.34,
           "year": "1783–1850",
+          "image": "media/places/hagerstown-pa.jpg",
           "people": [
             "I128",
             "I129",
@@ -7041,13 +13728,15 @@ window.FAMILY_DATA = {
             "I126",
             "I127"
           ],
-          "desc": "George Albright (1792–1875) & Elizabeth Martin and Christian Kochendarfer & Mary Brumbaugh farmed in the famous Brethren valley of Morrison's Cove, PA."
+          "desc": "George Albright (1792–1875) & Elizabeth Martin and Christian Kochendarfer & Mary Brumbaugh farmed the historic Brethren valley of Morrison's Cove."
         },
         {
-          "name": "Polo & Nachusa, Ogle/Lee Counties, Illinois",
+          "name": "Polo & Nachusa, Illinois",
+          "region": "Ogle & Lee Counties",
           "lat": 41.9861,
           "lng": -89.5796,
           "year": "1860s–1970",
+          "image": "media/places/ogle-il.jpg",
           "people": [
             "I122",
             "I123",
@@ -7057,46 +13746,52 @@ window.FAMILY_DATA = {
             "I11",
             "I2"
           ],
-          "desc": "George Albright Sr., Barbara Kochendarfer, and Civil War veteran Mathias Myers all settled around Polo, IL — where George D. Albright married Eva Mae Horton and Grandma Virginia was born in 1928!"
+          "desc": "George Albright Sr., Barbara Kochendarfer, and Civil War veteran Mathias Myers settled around Polo — where George D. Albright married Eva Mae Horton and Virginia was born in 1928."
         },
         {
-          "name": "Northwood, Worth County, Iowa",
+          "name": "Northwood, Iowa",
+          "region": "Worth County",
           "lat": 43.4438,
           "lng": -93.2219,
           "year": "1952–2003",
+          "image": "media/places/iowa-prairie.jpg",
           "people": [
             "I2",
             "I1"
           ],
-          "desc": "Virginia Albright married Jim Hanson in Oregon, IL in 1952 and made their lifelong home in Northwood, Iowa."
+          "desc": "Nurse Virginia Albright married Jim Hanson in Oregon, IL in 1952 and made Northwood their home for over half a century."
         }
       ]
     },
     {
       "id": "newfoundland",
-      "name": "Dorset, England to Newfoundland Outports (Tulk, Davis & Norris)",
-      "shortName": "England to Newfoundland",
+      "name": "Dorset to Newfoundland Outports",
+      "subtitle": "Tulk → Davis → Norris → Keats",
       "branch": "tulk",
-      "color": "#0F766E",
+      "color": "#A6685C",
       "years": "1762 – 1955",
-      "summary": "West Country English fishermen from Dorset sailed across the North Atlantic to settle rugged Bonavista Bay islands — where centuries later an American Airman met a Newfoundland girl in St. John's.",
+      "summary": "Dorset ship's mates and fishermen settled Bonavista Bay's rugged islands — weaving tight outport kinship lines before an Air Force romance linked St. John's to Washington.",
       "stops": [
         {
-          "name": "Ringwood & Poole, Dorset, England",
+          "name": "Poole & Ringwood, England",
+          "region": "Dorset / Hampshire",
           "lat": 50.8468,
           "lng": -1.7879,
           "year": "1780–1809",
+          "image": "media/places/dorset.jpg",
           "people": [
             "I93",
             "I74"
           ],
-          "desc": "Thomas Tulk (b. c. 1780) sailed to Newfoundland via Dorset fishing merchants Sleat & Reid, and William Henry Frederick Davis (b. c. 1789, Ringwood) worked as a ship's mate out of Poole."
+          "desc": "Thomas Tulk (c. 1780) sailed via Dorset fishing merchants Sleat & Reid, and William Henry Frederick Davis (c. 1789, Ringwood) worked as a ship's mate out of Poole."
         },
         {
-          "name": "Pinchard's Island & Greenspond, Bonavista Bay, NL",
+          "name": "Pinchard's Island & Greenspond",
+          "region": "Bonavista Bay, NL",
           "lat": 49.095,
           "lng": -53.562,
           "year": "1770–1920",
+          "image": "media/artifacts/newfoundland-church.jpg",
           "people": [
             "I100",
             "I101",
@@ -7106,13 +13801,15 @@ window.FAMILY_DATA = {
             "I74",
             "I78"
           ],
-          "desc": "Heart of your Newfoundland roots! John Norris Sr. & Ruth Chapman, Thomas Tulk, Robert Keats, and William Davis built a close-knit fishing community across Pinchard's Island, Greenspond, and Pool's Island."
+          "desc": "Heart of your Newfoundland roots: John Norris Sr. & Ruth Chapman, Thomas Tulk, Robert Keats, and William Davis built a close-knit coastal fishing community."
         },
         {
-          "name": "Newtown & Pound Cove, Bonavista Bay, NL",
+          "name": "Newtown & Pound Cove",
+          "region": "Bonavista Bay, NL",
           "lat": 49.2055,
           "lng": -53.5045,
           "year": "1890–1955",
+          "image": "media/places/bonavista.jpg",
           "people": [
             "I68",
             "I70",
@@ -7121,46 +13818,52 @@ window.FAMILY_DATA = {
             "I67",
             "I4"
           ],
-          "desc": "Second cousins George N. Tulk and Clarissa/Clara B. Davis raised seven children in Newtown — including Grandma Beatrice Lorraine Tulk, born in 1935."
+          "desc": "Second cousins George N. Tulk and Clara B. Davis raised seven children in Newtown — including Beatrice Lorraine Tulk, born in 1935."
         },
         {
           "name": "St. John's, Newfoundland",
+          "region": "Avalon Peninsula",
           "lat": 47.5615,
           "lng": -52.7126,
           "year": "c. 1955",
+          "image": "media/places/bonavista.jpg",
           "people": [
             "I4",
             "I3"
           ],
-          "desc": "Where U.S. Air Force airman Graeson Parsons was stationed and met Lorraine Tulk — uniting Newfoundland outport roots with Virginia and Mayflower ancestry!"
+          "desc": "Where U.S. Air Force airman Graeson Parsons was stationed and met Lorraine Tulk — joining Bonavista Bay with Virginia and Plymouth."
         },
         {
           "name": "Cloverland, Washington",
+          "region": "Asotin County",
           "lat": 46.2385,
           "lng": -117.2463,
           "year": "1956–2017",
+          "image": "media/places/asotin-wa.jpg",
           "people": [
             "I3",
             "I4"
           ],
-          "desc": "Graeson and Lorraine built their family home in Washington state, bridging 3,500 miles from Bonavista Bay to the Pacific Northwest."
+          "desc": "Graeson and Lorraine built their home in Washington state, bridging 3,500 miles from Newfoundland to the Pacific Northwest."
         }
       ]
     }
   ],
   "timeline": [
     {
-      "year": 1471,
-      "title": "Medieval Timber Loft 'Risvolloftet' Built in Telemark",
+      "year": "1471",
+      "title": "Medieval Timber Loft 'Risvolloftet' Raised in Telemark",
       "branch": "hanson",
       "people": [
         "I9"
       ],
       "artifactId": "art-risvolloftet",
-      "text": "Over 550 years ago, carpenters in Hjartdal, Norway built Risvolloftet — the protected medieval timber storehouse that still stood on Anne Olsdatter Risvoll's childhood farm four centuries later."
+      "image": "media/artifacts/risvolloftet.jpg",
+      "context": "21 years before Columbus reached the Americas",
+      "text": "Carpenters in Hjartdal, Norway built the notched-pine storehouse Risvolloftet (Riksantikvaren ID 86724) — still standing beside Anne Olsdatter Risvoll's childhood farm four centuries later."
     },
     {
-      "year": 1620,
+      "year": "1620",
       "title": "Elder William, Mary & Love Brewster Sail on the Mayflower",
       "branch": "parsons",
       "people": [
@@ -7169,20 +13872,24 @@ window.FAMILY_DATA = {
         "I42"
       ],
       "artifactId": "art-brewster-chair",
-      "text": "Your double 12× great-grandfather Elder William Brewster signed the Mayflower Compact and served as Plymouth Colony's spiritual elder alongside his wife Mary and young son Love."
+      "image": "media/artifacts/mayflower.jpg",
+      "context": "Founding of Plymouth Colony",
+      "text": "Your double 12th great-grandfather Elder William Brewster signed the Mayflower Compact and led Plymouth Colony's congregation alongside wife Mary and nine-year-old son Love."
     },
     {
-      "year": 1658,
-      "title": "Lensmann Osmund Gudmundsen Stokka Born in Rogaland, Norway",
+      "year": "1658",
+      "title": "Lensmann Osmund Gudmundsen Stokka Born in Rogaland",
       "branch": "hanson",
       "people": [
         "I114"
       ],
       "artifactId": "art-ikdal-book",
-      "text": "Your earliest traced Norwegian ancestor served as Lensmann (local bailiff and magistrate) at Stokka in Vats, Rogaland — anchoring the family's Ikdal/Hanson line."
+      "image": "media/places/rogaland.jpg",
+      "context": "Dano-Norwegian crown era",
+      "text": "Your earliest traced Norwegian ancestor served as Lensmann (local bailiff and magistrate) at Stokka in Vats, Rogaland — anchoring the Ikdal/Hanson line."
     },
     {
-      "year": 1720,
+      "year": "1720",
       "title": "Colonial Roots in Sussex, Virginia & Maryland",
       "branch": "parsons",
       "people": [
@@ -7190,41 +13897,50 @@ window.FAMILY_DATA = {
         "I106",
         "I108"
       ],
-      "text": "Robert Parsons (I) was born in Sussex County, Virginia, while William Able Teague Sr. and Moses Teague Sr. lived in colonial Maryland before settling Abbott's Creek, North Carolina."
+      "image": "media/artifacts/parsons-virginia.jpg",
+      "context": "Early Piedmont settlement",
+      "text": "Robert Parsons (I) was born in Sussex County, Virginia, while William Able Teague Sr. and Moses Teague Sr. farmed colonial Maryland before pioneering Abbott's Creek, North Carolina."
     },
     {
-      "year": 1750,
-      "title": "Johann Jacob Brumbach Arrives in Philadelphia on the Ship Nancy",
+      "year": "1750",
+      "title": "Johann Jacob Brumbach Arrives on the Ship Nancy",
       "branch": "albright",
       "people": [
         "I136"
       ],
       "artifactId": "art-ship-nancy",
-      "text": "Landing August 31, 1750, Brumbach settled near Hagerstown, Maryland and patented a tract called 'Ill Will' — starting your Brethren Pennsylvania-Maryland heritage."
+      "image": "media/artifacts/ship-emigrant.jpg",
+      "context": "Peak Palatine German migration",
+      "text": "Stepping ashore in Philadelphia on August 31, 1750, Brumbach settled near Hagerstown, Maryland and patented a tract memorably named 'Ill Will.'"
     },
     {
-      "year": 1761,
+      "year": "1761",
       "title": "Second Cousins Reunite the Double Mayflower Line",
       "branch": "parsons",
       "people": [
         "I34",
         "I35"
       ],
-      "text": "William Brewster (VI) married his second cousin Olive Morgan in Preston, Connecticut — giving your family two separate, fully verified lines back to Elder William Brewster."
+      "artifactId": "art-brewster-chair",
+      "image": "media/artifacts/brewster-chair.jpg",
+      "context": "Colonial Connecticut",
+      "text": "William Brewster (VI) married his second cousin Olive Morgan in Preston, Connecticut — giving Graeson Parsons two independent, fully audited lines back to the Mayflower."
     },
     {
-      "year": 1776,
-      "title": "James Sherman Serves in the American Revolutionary War",
+      "year": "1776",
+      "title": "James Sherman Serves in the Revolutionary War",
       "branch": "parsons",
       "people": [
         "I32",
         "I33"
       ],
-      "text": "James Sherman (1762–1839) of Rhode Island served as a Revolutionary War soldier before marrying Ruth E. Brewster and settling in Cayuga County, New York."
+      "image": "media/places/plymouth.jpg",
+      "context": "American Independence",
+      "text": "Rhode Island-born James Sherman (1762–1839) served as a Revolutionary War soldier before marrying Ruth E. Brewster and settling in Cayuga County, New York."
     },
     {
-      "year": 1809,
-      "title": "Thomas Tulk & William Davis Cross from Dorset to Newfoundland",
+      "year": "1809",
+      "title": "Dorset Fishermen Settle Pinchard's Island",
       "branch": "tulk",
       "people": [
         "I93",
@@ -7232,53 +13948,63 @@ window.FAMILY_DATA = {
         "I100"
       ],
       "artifactId": "art-newfoundland-window",
-      "text": "Young West Country Englishmen Thomas Tulk and ship's mate William Henry Frederick Davis settled Pinchard's Island in Bonavista Bay alongside John Norris Sr. and Ruth Chapman."
+      "image": "media/places/dorset.jpg",
+      "context": "Napoleonic-era Atlantic cod trade",
+      "text": "Thomas Tulk and ship's mate William Henry Frederick Davis crossed from Dorset to Bonavista Bay, joining Pinchard's Island pioneers John Norris Sr. and Ruth Chapman."
     },
     {
-      "year": 1825,
-      "title": "Robert Parsons Builds His Historic Brick House in Grayson County, VA",
+      "year": "1820s",
+      "title": "Robert Parsons Builds His Grayson County Brick House",
       "branch": "parsons",
       "people": [
         "I55",
         "I53"
       ],
       "artifactId": "art-parsons-house",
-      "text": "One of the earliest surviving brick homes in Grayson County, Virginia (DHR #038-0006), where his son John Welborn Parsons later served in the Virginia House of Delegates."
+      "image": "media/places/grayson-va.jpg",
+      "context": "Appalachian frontier architecture",
+      "text": "Surveyed as Virginia DHR #038-0006, one of Grayson County's earliest surviving brick dwellings — childhood home of Virginia Delegate John Welborn Parsons."
     },
     {
-      "year": 1831,
-      "title": "Irving Guilford's 16-Mile Horseback Ride in New York",
+      "year": "1831",
+      "title": "Irving Guilford's 16-Mile Horseback Ride",
       "branch": "parsons",
       "people": [
         "I25",
         "I29"
       ],
       "artifactId": "art-guilford-ride",
-      "text": "Teenage Irving Crosby Guilford rode 16 miles to invite his uncle William Miller to preach — arriving 30 minutes after Miller's private vow to God, sparking the Adventist movement."
+      "image": "media/artifacts/william-miller.jpg",
+      "context": "Second Great Awakening",
+      "text": "Teenage Irving Crosby Guilford rode 16 miles to invite his uncle William Miller to preach — arriving 30 minutes after Miller's private vow to God."
     },
     {
-      "year": 1838,
-      "title": "Rev. Josiah Sherman Weaves His Signed Museum Coverlets",
+      "year": "1838",
+      "title": "Rev. Josiah Sherman Weaves His Signed Coverlets",
       "branch": "parsons",
       "people": [
         "I30"
       ],
       "artifactId": "art-sherman-coverlets",
-      "text": "In western New York, Josiah Sherman wove intricate blue-and-white coverlets signed with his own name — examples of which survive in American museum collections today."
+      "image": "media/artifacts/coverlet.jpg",
+      "context": "Western New York Jacquard looms",
+      "text": "Josiah Sherman wove intricate indigo-and-white coverlets carrying his woven signature — preserved in museum collections today."
     },
     {
-      "year": 1853,
-      "title": "The Pinchard's Island Stained Glass Window Controversy",
+      "year": "1853",
+      "title": "The Pinchard's Island Stained Glass Controversy",
       "branch": "tulk",
       "people": [
         "I74",
         "I75"
       ],
       "artifactId": "art-newfoundland-window",
-      "text": "Bishop Edward Feild arrived at Pinchard's Island church to find a colored stained glass window honoring Sarah Davis boarded up by local parishioners!"
+      "image": "media/artifacts/newfoundland-church.jpg",
+      "context": "Bishop Edward Feild's visitation",
+      "text": "Bishop Feild arrived on Pinchard's Island to discover a stained glass window honoring Sarah Davis completely boarded up by local parishioners."
     },
     {
-      "year": 1859,
+      "year": "1859",
       "title": "Hans Ole Hanson Born in an Illinois Log Cabin",
       "branch": "hanson",
       "people": [
@@ -7287,30 +14013,38 @@ window.FAMILY_DATA = {
         "I51"
       ],
       "artifactId": "art-ikdal-book",
-      "text": "After emigrating from Skjold, Rogaland, Norway, John Hanson Osteinstad and Eli Serena Aursland welcomed son Hans Ole Hanson in the Storesund log cabin near Baker, Illinois."
+      "image": "media/places/iowa-prairie.jpg",
+      "context": "Norwegian Midwest settlement",
+      "text": "Newly married Norwegian emigrants John Hanson Osteinstad and Eli Serena Aursland welcomed son Hans Ole Hanson in the Storesund log cabin near Baker, Illinois."
     },
     {
-      "year": 1861,
-      "title": "Mathias Myers Serves in the American Civil War",
+      "year": "1861",
+      "title": "Mathias Myers Serves in the Civil War",
       "branch": "albright",
       "people": [
         "I141",
         "I142"
       ],
-      "text": "Born in Franklin County, Pennsylvania to Peter Myers and Susan Teach, Mathias Myers served in the Civil War before moving with his wife Ellen to Ogle and Lee Counties, Illinois."
+      "artifactId": "art-polo-1888",
+      "image": "media/places/hagerstown-pa.jpg",
+      "context": "American Civil War",
+      "text": "Born in Franklin County, Pennsylvania to Peter Myers and Susan Teach, Mathias Myers served as a soldier before settling in Ogle and Lee Counties, Illinois."
     },
     {
-      "year": 1871,
-      "title": "Halvor Fonnli & Anne Risvoll Emigrate from Telemark to America",
+      "year": "1871",
+      "title": "Halvor Fonnli & Anne Risvoll Emigrate from Hjartdal",
       "branch": "hanson",
       "people": [
         "I8",
         "I9"
       ],
-      "text": "Recorded on the Hjartdal emigration list, Halvor and Anne left Norway for Illinois before homesteading in Brooke Township, Buena Vista County, Iowa in 1879."
+      "artifactId": "art-risvolloftet",
+      "image": "media/places/hjartdal.jpg",
+      "context": "Peak Norwegian emigration",
+      "text": "Recorded on the Hjartdal historielag emigration list, Halvor and Anne sailed to America, farming in Illinois before homesteading in Buena Vista County, Iowa."
     },
     {
-      "year": 1884,
+      "year": "1884",
       "title": "Rev. Charles Milton Damon Founds Orleans Seminary",
       "branch": "parsons",
       "people": [
@@ -7318,10 +14052,12 @@ window.FAMILY_DATA = {
         "I64"
       ],
       "artifactId": "art-damon-book",
-      "text": "Serving as first president in Orleans, Nebraska, Damon founded the school that survives today as Central Christian College of Kansas — and published his autobiography in 1900."
+      "image": "media/artifacts/damon-college.jpg",
+      "context": "Plains frontier higher education",
+      "text": "Damon became first president of Orleans Seminary in Nebraska — the college that lives on today as Central Christian College of Kansas — and published his 1900 memoir."
     },
     {
-      "year": 1888,
+      "year": "1888",
       "title": "The March 14 Polo Tragedy & Birth of George D. Albright",
       "branch": "albright",
       "people": [
@@ -7330,21 +14066,25 @@ window.FAMILY_DATA = {
         "I127"
       ],
       "artifactId": "art-polo-1888",
-      "text": "Nine days after George S. Albright was killed in a farmhand attack on widowed Barbara Albright's farm near Polo, Illinois, brother John Henry named his newborn son George D. Albright."
+      "image": "media/places/ogle-il.jpg",
+      "context": "Ogle County, Illinois",
+      "text": "Nine days after George S. Albright was killed in an attack on widowed Barbara Albright's farm near Polo, brother John Henry named his newborn son George D. Albright."
     },
     {
-      "year": 1909,
-      "title": "Rev. Herbert Milton Damon Sails for Missionary Service in India",
+      "year": "1909",
+      "title": "Rev. Herbert Milton Damon Sails for Berar, India",
       "branch": "parsons",
       "people": [
         "I20",
         "I21"
       ],
-      "text": "Husband of Edna Marietta Sherman and father of Clara Myrtle Damon, Rev. Herbert Milton Damon sailed from New York in November 1909 for Berar, India."
+      "image": "media/artifacts/damon-college.jpg",
+      "context": "Free Methodist overseas mission",
+      "text": "Herbert Milton Damon and Edna Marietta Sherman — parents of Clara Myrtle Damon — departed New York in November 1909 for missionary service in India."
     },
     {
-      "year": 1928,
-      "title": "The Four Grandparents' Generation Arrives (1928–1936)",
+      "year": "1928–36",
+      "title": "The Four Grandparents' Generation Arrives",
       "branch": "all",
       "people": [
         "I2",
@@ -7352,11 +14092,13 @@ window.FAMILY_DATA = {
         "I4",
         "I3"
       ],
+      "image": "media/places/asotin-wa.jpg",
+      "context": "Across four corners of North America",
       "text": "Virginia Albright (1928, Polo IL), Jim Hanson (1930, Linn Grove IA), Lorraine Tulk (1935, Newtown NL), and Graeson Parsons (1936, Cloverland WA) were born across a continent."
     },
     {
-      "year": 1952,
-      "title": "Two Marriages Unite Four Historic Journeys (1952 & ~1955)",
+      "year": "1952–55",
+      "title": "Two Marriages Unite Four Centuries of Journeys",
       "branch": "all",
       "people": [
         "I1",
@@ -7364,51 +14106,218 @@ window.FAMILY_DATA = {
         "I3",
         "I4"
       ],
-      "text": "Jim Hanson married nurse Virginia Albright in Oregon, Illinois (June 7, 1952), while Air Force airman Graeson Parsons met Lorraine Tulk in St. John's, Newfoundland — bringing all four lineages together."
+      "image": "media/places/bonavista.jpg",
+      "context": "Postwar America & Newfoundland",
+      "text": "Navy veteran Jim Hanson married nurse Virginia Albright in Oregon, Illinois (June 1952), while Air Force airman Graeson Parsons met Lorraine Tulk in St. John's, Newfoundland."
     }
   ],
-  "didYouKnow": [
+  "chronicle": [
     {
-      "icon": "★",
-      "title": "Double Mayflower Descent (1620)",
+      "id": "ch-parsons",
+      "number": "Chapter I",
+      "span": "1620 – 1955",
       "branch": "parsons",
-      "personId": "I48",
-      "text": "Grandpa Graeson descends from Mayflower passenger Elder William Brewster TWICE — through second cousins William Brewster (1741–1821) and Olive Morgan (1737–1775)."
+      "title": "Two Paths from the Mayflower, and a Brick House in the Blue Ridge",
+      "subtitle": "The Parsons, Damon, Sherman & Brewster Lines",
+      "heroImage": "media/artifacts/mayflower.jpg",
+      "heroCaption": "William Halsall, The Mayflower in Plymouth Harbor (1882). Both Elder William Brewster and his young son Love crossed aboard her in 1620.",
+      "mapType": "parsons",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When Graeson Herbert Parsons was born in the wheat hills of Cloverland, Washington on November 19, 1936, his very name was a map of two distinct American migrations. His first name echoed Grayson County, Virginia — the Blue Ridge valley his father's people had carved out a century earlier — while his middle name honored his mother's father, the Free Methodist missionary Rev. Herbert Milton Damon."
+        },
+        {
+          "type": "p",
+          "text": "Trace Graeson's maternal line backward through Michigan farms and western New York looms, and it splits in 1761 into an extraordinary rarity: a fully verified DOUBLE descent from Mayflower passenger Elder William Brewster (c. 1566–1644). In Preston, Connecticut, second cousins William Brewster (VI) and Olive Morgan married — reuniting two sibling branches that had diverged three generations earlier in Duxbury, Massachusetts."
+        },
+        {
+          "type": "quote",
+          "text": "WEAVING OF ALL KINDS AT PORTAGE, NY, BY J. SHERMAN FOR R. S. B. AD 1846",
+          "cite": "Cornerblock woven by 5th great-grandfather Rev. Josiah Sherman (1800–1881)"
+        },
+        {
+          "type": "figure",
+          "image": "media/artifacts/coverlet.jpg",
+          "caption": "New York indigo-and-white Jacquard weaving of the 1830s–40s. Rev. Josiah Sherman signed his coverlets in Mt. Morris and Portage before preaching on the Michigan frontier."
+        },
+        {
+          "type": "p",
+          "text": "Their daughter Ruth Brewster married Revolutionary War soldier James Sherman, whose son Rev. Josiah Sherman wove museum-preserved Jacquard coverlets before clearing timber in Michigan. Through Josiah's grandson Warren Sherman and music teacher Mary Marguerite Guilford — whose father Irving Guilford famously rode 16 miles on horseback in August 1831 to summon his uncle William Miller to preach — the line joined Free Methodist educator Rev. Charles Milton Damon, founder of Orleans Seminary (today's Central Christian College of Kansas)."
+        },
+        {
+          "type": "figure",
+          "image": "media/places/grayson-va.jpg",
+          "caption": "Grayson County, Virginia — where Robert Parsons built his surviving 1820s brick dwelling (DHR #038-0006) and son John Welborn Parsons served in the Virginia House of Delegates."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, Graeson's paternal line reached back to 1693 Maryland (William Able Teague & Isabella Loftin) and 1720 Sussex County, Virginia (Robert Parsons & Eleanor Hines). In Mouth of Wilson, Grayson County, Robert Parsons (1764–1846) raised a two-story brick house that still stands today. His grandson Charles Thomas Parsons later joined Grayson neighbors crossing the continent to settle Washington's 'Virginia Colony' in Asotin County."
+        }
+      ],
+      "featuredPeople": [
+        "I3",
+        "I13",
+        "I20",
+        "I63",
+        "I25",
+        "I30",
+        "I32",
+        "I48",
+        "I53",
+        "I55"
+      ]
     },
     {
-      "icon": "🇺🇸",
-      "title": "A U.S. Vice President in the Family Tree",
-      "branch": "parsons",
-      "personId": "I30",
-      "text": "U.S. Vice President James S. Sherman (who served under President William Howard Taft, 1909–1912) descends from James Sherman Jr. — the older brother of your coverlet-weaving 5× great-grandfather Rev. Josiah Sherman!"
-    },
-    {
-      "icon": "🌊",
-      "title": "Triple Descent on Pinchard's Island",
-      "branch": "tulk",
-      "personId": "I100",
-      "text": "Grandma Lorraine's parents George N. Tulk and Clara B. Davis were second cousins — and Lorraine descends at least THREE separate times from Pinchard's Island pioneers John Norris Sr. (c. 1770) and Ruth Chapman (1769–1846)!"
-    },
-    {
-      "icon": "⛪",
-      "title": "Two Separate Branches from the Same Valley",
-      "branch": "albright",
-      "personId": "I125",
-      "text": "Both Grandma Virginia's Albright/Brumbaugh line AND Florence (Myers) Horton's Myers/Teach line came out of the exact same Hagerstown, MD / Franklin & Bedford Co., PA Church of the Brethren corridor before meeting in Polo, Illinois!"
-    },
-    {
-      "icon": "🪵",
-      "title": "A Building Older Than 1492",
+      "id": "ch-hanson",
+      "number": "Chapter II",
+      "span": "1471 – 2008",
       "branch": "hanson",
-      "personId": "I9",
-      "text": "Risvolloftet — the timber loft from your 3× great-grandmother Anne Olsdatter Risvoll's farm in Hjartdal, Norway — is officially dated to 1471 and still stands today!"
+      "title": "From a 1471 Telemark Loft and Rogaland Fjords to Iowa",
+      "subtitle": "The Hanson, Osteinstad, Ikdal, Bergeson & Fonley Lines",
+      "heroImage": "media/places/rogaland.jpg",
+      "heroCaption": "Årdal by the Årdalsfjord in Hjelmeland, Rogaland — homeland of Berge Jonson Uhr (1789–1869) and Ole Bergeson (1822–1902).",
+      "mapType": "norway",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Jim Hanson's roots run deeper into Norwegian soil than almost any family realizes at first glance — stretching across two breathtaking regions of southern and western Norway: the fjord farms of Skjold, Vats, and Hjelmeland in Rogaland, and the mountainous parish of Hjartdal in Telemark."
+        },
+        {
+          "type": "p",
+          "text": "In Vats, Rogaland, your earliest verified Norwegian ancestor — Osmund Gudmundsen Stokka (c. 1658–1736) — served as Lensmann, the royal bailiff and local magistrate. His grandson Osmund Johannessen Ikdal (1722–1785) took full freehold of Ikdal bruk 1 ('Dalen') in 1763, becoming the namesake patriarch of Jesse Hart Rosdail's 1947 chronicle The Ikdal Family History."
+        },
+        {
+          "type": "figure",
+          "image": "media/places/hjartdal.jpg",
+          "caption": "Hjartdal Church in Telemark, Norway — where the medieval 1471 timber loft Risvolloftet from Anne Olsdatter Risvoll's childhood farm was relocated around 1860."
+        },
+        {
+          "type": "p",
+          "text": "In the 1850s, Eli Serena Eriksdatter Aursland crossed the Atlantic from Skjold to northern Illinois, married fellow Norwegian emigrant John Hanson Osteinstad near Baker in December 1858, and gave birth to Hans Ole Hanson inside the Storesund log cabin on April 1, 1859. Hans later married Rachel Bergeson — whose father Ole Bergeson had emigrated from the Ur farm overlooking Årdalsfjord."
+        },
+        {
+          "type": "quote",
+          "text": "Risvolloftet — officially dated 1471, registered under Norwegian Cultural Heritage ID 86724 — stood on Anne Olsdatter Risvoll's home farm before she sailed west in 1871.",
+          "cite": "Hjartdal Historielag & Riksantikvaren"
+        },
+        {
+          "type": "p",
+          "text": "A decade later, in 1871, Halvor Sigurdsen Fonnli and Anne Olsdatter Risvoll left Hjartdal, Telemark together, farming first in Stephenson County, Illinois before breaking prairie in Buena Vista County, Iowa in 1879. In Linn Grove, Iowa, their granddaughter Agnes Laurine Fonley married Hiram Royal Hanson in 1927 — uniting both Norwegian pioneering streams for the birth of Jim Hanson in 1930."
+        }
+      ],
+      "featuredPeople": [
+        "I1",
+        "I5",
+        "I6",
+        "I14",
+        "I16",
+        "I8",
+        "I9",
+        "I86",
+        "I114"
+      ]
     },
     {
-      "icon": "🏛️",
-      "title": "A College Still Teaching Students Today",
-      "branch": "parsons",
-      "personId": "I63",
-      "text": "Orleans Seminary — founded in 1884 by your 3× great-grandfather Rev. Charles Milton Damon — relocated to Kansas in 1914 and is still operating today as Central Christian College of Kansas."
+      "id": "ch-albright",
+      "number": "Chapter III",
+      "span": "1726 – 2003",
+      "branch": "albright",
+      "title": "The Ship Nancy, the Brethren Valley & Nine Days in Polo",
+      "subtitle": "The Albright, Brumbaugh, Kochendarfer, Myers & Horton Lines",
+      "heroImage": "media/places/hagerstown-pa.jpg",
+      "heroCaption": "Hagerstown, Washington County, Maryland — heart of the Maryland–Pennsylvania Brethren valley where BOTH sides of Virginia Albright's ancestry began.",
+      "mapType": "brethren",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "One of the sharpest surprises in the entire archive sits behind Grandma Virginia (Albright) Hanson: BOTH her father's Albright–Brumbaugh side and her mother's Horton–Myers side came out of the exact same Church of the Brethren (German Baptist) corridor straddling Hagerstown, Maryland and southern Pennsylvania — before meeting generations later in Polo, Illinois."
+        },
+        {
+          "type": "p",
+          "text": "On August 31, 1750, Johann Jacob Brumbach (c. 1726–1799) stepped off the ship Nancy in Philadelphia, signed the colonial loyalty oath, and settled in Washington County, Maryland, patenting a tract he memorably called 'Ill Will.' His descendants intermarried with the Angle (Engel), Kochendarfer, Martin, and Albright families in Morrison's Cove, Pennsylvania before George Albright Sr. and Barbara Kochendarfer moved west to Ogle County, Illinois."
+        },
+        {
+          "type": "figure",
+          "image": "media/places/ogle-il.jpg",
+          "caption": "Polo, Ogle County, Illinois — lifelong town of John Henry Albright, Maggie Beck, Florence (Myers) Horton Travis, George D. Albright, and Eva Mae Horton."
+        },
+        {
+          "type": "p",
+          "text": "On March 14, 1888, tragedy struck widowed Barbara Albright's farm four miles northwest of Polo when a farmhand attacked the household and killed her son George S. Albright. Nine days later, on March 23, 1888, his brother John Henry Albright and wife Maggie (Beck) welcomed a baby boy and named him George D. Albright — almost certainly in honor of his fallen uncle."
+        },
+        {
+          "type": "quote",
+          "text": "Services for Florence (Myers) Travis — mother of Eva (Horton) Albright and daughter of Mathias and Ellen Myers — were held at the Brethren Church in Polo, July 1946.",
+          "cite": "Dixon Evening Telegraph, July 3, 1946"
+        },
+        {
+          "type": "p",
+          "text": "George D. Albright married Eva Mae Horton (1891–1937), whose mother Florence Myers had married John A. Horton in Ogle County in May 1891. Tracing Florence backward revealed Civil War veteran Mathias Myers (1841–1919) and his parents Peter Myers (1812–1888) and Susan Teach (1821–1886) of Welsh Run, Pennsylvania — resting at Broadfording Bible Brethren Cemetery just miles from Brumbach's 1750 homestead."
+        }
+      ],
+      "featuredPeople": [
+        "I2",
+        "I10",
+        "I11",
+        "I122",
+        "I125",
+        "I127",
+        "I141",
+        "I143",
+        "I136"
+      ]
+    },
+    {
+      "id": "ch-tulk",
+      "number": "Chapter IV",
+      "span": "1762 – 1956",
+      "branch": "tulk",
+      "title": "Dorset Sails, Pinchard's Island & the Bonavista Outports",
+      "subtitle": "The Tulk, Davis, Norris, Keats & Hefferton Lines",
+      "heroImage": "media/places/bonavista.jpg",
+      "heroCaption": "Bonavista Bay, Newfoundland — granite headlands and wooden fishing stages that sustained six generations of Tulks, Davises, Norrises, and Keatses.",
+      "mapType": "newfoundland",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Out on the windswept granite islands of Bonavista Bay, Newfoundland, family trees do not spread outward endlessly — they weave together like fishermen's nets. Every road leads by boat between Pinchard's Island, Greenspond, Pool's Island, Pound Cove, and Newtown."
+        },
+        {
+          "type": "p",
+          "text": "Around 1809, young Thomas Tulk (b. c. 1780, Dorset, England) crossed the North Atlantic through Dorset fishing merchants Sleat & Reid of Christchurch and settled on Pinchard's Island with Mary Brown. Alongside him came ship's mate William Henry Frederick Davis (b. c. 1789, Ringwood, Dorset), who sailed out of Poole before putting down roots on the same island."
+        },
+        {
+          "type": "figure",
+          "image": "media/artifacts/newfoundland-church.jpg",
+          "caption": "Greenspond, Bonavista Bay — where Anglican parish registers recorded the 1815 Keats–Norris, 1836 Tulk–Keats, and 1862 Norris–Tulk weddings."
+        },
+        {
+          "type": "quote",
+          "text": "Bishop Edward Feild arrived on Pinchard's Island in September 1853 to find the stained glass window honoring Sarah Davis completely boarded up 'in opposition to the wishes of the people.'",
+          "cite": "The Greenspond Letter, Winter 2006"
+        },
+        {
+          "type": "p",
+          "text": "Clifford Andrews's 1993 volume The Tulk Families proves a remarkable interwoven geometry: Grandma Lorraine's parents, George N. Tulk (1902–1994) and Clara B. Davis (1910–1992), were second cousins — both descending from James Tulk (b. 1810) and Sarah Anne Keats (c. 1820–1907). Even further back, Lorraine descends at least THREE separate times from Pinchard's Island founders John Norris Sr. (c. 1770) and Ruth Chapman (1769–1846)."
+        },
+        {
+          "type": "p",
+          "text": "Born in Newtown in 1935, Beatrice Lorraine Tulk traveled to St. John's — where she met a young U.S. Air Force airman from Cloverland, Washington named Graeson Parsons, carrying Bonavista Bay's maritime resilience 3,500 miles west to the Pacific Northwest."
+        }
+      ],
+      "featuredPeople": [
+        "I4",
+        "I66",
+        "I67",
+        "I68",
+        "I70",
+        "I78",
+        "I80",
+        "I93",
+        "I74",
+        "I100"
+      ]
     }
   ]
 };
