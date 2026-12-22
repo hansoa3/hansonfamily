@@ -13492,7 +13492,7 @@ window.FAMILY_DATA = {
       "name": "Colonial Virginia & Carolinas",
       "subtitle": "Parsons → Hines → Welborn → Teague",
       "branch": "parsons",
-      "color": "#4F7A65",
+      "color": "#735887",
       "years": "1693 – 1957",
       "summary": "From 1693 Maryland and Tidewater Virginia into North Carolina's Abbott's Creek and the Blue Ridge valleys of Grayson County, before crossing the continent to Washington.",
       "stops": [
