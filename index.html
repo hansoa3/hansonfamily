@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" data-font-size="normal">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Family Heritage — Hanson, Albright, Parsons &amp; Tulk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Sticky Heirloom Header & Easy Navigation -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="#home" class="brand" data-nav="home" aria-label="Our Family Heritage Home">
+        <span class="brand-crest" aria-hidden="true">🌿</span>
+        <span class="brand-text">
+          <span class="brand-title">Our Family Heritage</span>
+          <span class="brand-subtitle">Hanson · Albright · Parsons · Tulk</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main sections">
+        <a href="#home" class="nav-btn active" data-nav="home"><span class="nav-ico" aria-hidden="true">🏠</span><span>Home</span></a>
+        <a href="#tree" class="nav-btn" data-nav="tree"><span class="nav-ico" aria-hidden="true">🌳</span><span>Family Tree</span></a>
+        <a href="#map" class="nav-btn" data-nav="map"><span class="nav-ico" aria-hidden="true">🗺️</span><span>Migration Map</span></a>
+        <a href="#artifacts" class="nav-btn" data-nav="artifacts"><span class="nav-ico" aria-hidden="true">🏺</span><span>Artifacts</span></a>
+        <a href="#timeline" class="nav-btn" data-nav="timeline"><span class="nav-ico" aria-hidden="true">📜</span><span>Timeline</span></a>
+      </nav>
+
+      <div class="a11y-controls" role="group" aria-label="Text size">
+        <span class="a11y-label">Text:</span>
+        <button class="text-size-btn active" data-size="normal" title="Standard text size" aria-label="Standard text size">A</button>
+        <button class="text-size-btn" data-size="large" title="Large text size" aria-label="Large text size">A+</button>
+        <button class="text-size-btn" data-size="xlarge" title="Extra large text size" aria-label="Extra large text size">A++</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main id="appMain" role="main">
+
+    <!-- ==================== PAGE 1: HOME ==================== -->
+    <section id="page-home" class="page active" aria-labelledby="homeHeroTitle">
+      <div class="hero">
+        <div class="hero-inner">
+          <p class="hero-eyebrow">Verified Family History · 1471 – 2017</p>
+          <h1 id="homeHeroTitle" class="hero-title">Four Families. Four Centuries. One Story.</h1>
+          <p class="hero-lead">
+            Welcome to our interactive family archive. Explore <strong>146 verified ancestors</strong> across
+            <strong>13 generations</strong> — from the 1620 <em>Mayflower</em> and a 1471 Norwegian timber loft to
+            Appalachian brick houses, Newfoundland fishing islands, and Illinois prairies.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-lg" data-go="tree">🌳 Explore the Family Tree</button>
+            <button class="btn btn-secondary btn-lg" data-go="map">🗺️ Follow the Migration Map</button>
+            <button class="btn btn-outline btn-lg" data-go="artifacts">🏺 See Surviving Artifacts</button>
+          </div>
+          <p class="hero-tip">
+            <strong>Tip for easy reading:</strong> Use the <strong>A / A+ / A++</strong> buttons in the top-right corner anytime to make all text larger.
+          </p>
+        </div>
+      </div>
+
+      <!-- Summary Stat Strip -->
+      <div class="container">
+        <div class="stats-grid" id="homeStats"></div>
+
+        <!-- The Four Grandparents -->
+        <div class="section-block">
+          <div class="section-head">
+            <h2>Start With the Four Grandparents</h2>
+            <p>Choose any grandparent below to explore their family tree branch or trace how their ancestors traveled across the world.</p>
+          </div>
+          <div class="grandparents-grid" id="grandparentsGrid"></div>
+        </div>
+
+        <!-- Did You Know Highlights -->
+        <div class="section-block">
+          <div class="section-head">
+            <h2>Remarkable Family Discoveries</h2>
+            <p>Verified stories and surprising connections uncovered across historical records, censuses, and archives.</p>
+          </div>
+          <div class="facts-grid" id="didYouKnowGrid"></div>
+        </div>
+
+        <!-- Featured Artifacts Preview -->
+        <div class="section-block">
+          <div class="section-head section-head-row">
+            <div>
+              <h2>Artifacts &amp; Landmarks You Can Still See Today</h2>
+              <p>Real museum pieces, surviving buildings, and digitized books linked directly to your ancestors.</p>
+            </div>
+            <button class="btn btn-outline" data-go="artifacts">See All 10 Artifacts →</button>
+          </div>
+          <div class="artifacts-preview-grid" id="homeArtifactsPreview"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 2: FAMILY TREE ==================== -->
+    <section id="page-tree" class="page" aria-labelledby="treePageTitle">
+      <div class="tree-toolbar">
+        <div class="tree-toolbar-top">
+          <div>
+            <h1 id="treePageTitle" class="page-compact-title">Interactive Family Tree</h1>
+            <p class="page-compact-sub">Click any person to read their story, see their surviving artifacts, and walk generation by generation.</p>
+          </div>
+          <div class="tree-mode-switch" role="group" aria-label="Tree view mode">
+            <button id="modeGraphBtn" class="seg-btn active">🌳 Visual Tree</button>
+            <button id="modeListBtn" class="seg-btn">📋 Easy Reading List</button>
+          </div>
+        </div>
+
+        <div class="tree-controls-row">
+          <div class="search-box">
+            <span class="search-ico" aria-hidden="true">🔍</span>
+            <input id="treeSearch" type="search" placeholder="Search name, town, or story (e.g. Brewster, Norway, Coverlet, Polo)..." aria-label="Search ancestors" />
+            <button id="clearTreeSearch" class="clear-btn hidden" aria-label="Clear search">✕</button>
+          </div>
+
+          <div class="highlight-toggles">
+            <button id="btnMayflower" class="chip-toggle" title="Highlight both verified paths to Elder William Brewster">★ Double Mayflower</button>
+            <button id="btnNewfoundland" class="chip-toggle" title="Highlight interwoven Newfoundland Tulk &amp; Norris ancestors">🌊 NL Interwoven Ties</button>
+            <button id="btnWithArtifacts" class="chip-toggle" title="Highlight ancestors with linked museum artifacts or stories">🏺 Has Artifacts</button>
+          </div>
+        </div>
+
+        <div class="tree-filter-row">
+          <div id="treeBranchFilters" class="branch-pills" role="group" aria-label="Filter by family branch"></div>
+          <div id="graphZoomBar" class="zoom-bar" role="group" aria-label="Zoom and pan controls">
+            <button id="zoomOutBtn" class="zoom-btn" title="Zoom out">− Zoom Out</button>
+            <span id="zoomLabel" class="zoom-label">75%</span>
+            <button id="zoomInBtn" class="zoom-btn" title="Zoom in">+ Zoom In</button>
+            <button id="fitTreeBtn" class="zoom-btn">Fit All</button>
+            <button id="centerGrandparentsBtn" class="zoom-btn zoom-btn-accent">Grandparents</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Tree Workspace -->
+      <div class="tree-workspace">
+        <!-- Graph Canvas -->
+        <div id="treeGraphWrap" class="tree-graph-wrap">
+          <svg id="treeSvg" class="tree-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive family tree diagram">
+            <defs>
+              <pattern id="parchmentDots" width="28" height="28" patternUnits="userSpaceOnUse">
+                <circle cx="2" cy="2" r="1.2" fill="#D8CEBE" opacity="0.7" />
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#parchmentDots)" />
+            <g id="treeViewport">
+              <g id="treeBands"></g>
+              <g id="treeEdges"></g>
+              <g id="treeNodes"></g>
+            </g>
+          </svg>
+          <div class="canvas-help-pill">
+            <strong>How to move around:</strong> Drag anywhere to slide the tree · Use the <strong>Zoom</strong> buttons above · Click any card for their story &amp; artifacts
+          </div>
+        </div>
+
+        <!-- Easy Reading List View -->
+        <div id="treeListWrap" class="tree-list-wrap hidden">
+          <div id="treeListContent" class="tree-list-inner"></div>
+        </div>
+
+        <!-- Ancestor Story & Inspector Drawer -->
+        <aside id="personDrawer" class="person-drawer" aria-label="Selected ancestor details">
+          <div class="drawer-header">
+            <span class="drawer-title">Ancestor Profile</span>
+            <div class="drawer-header-actions">
+              <button id="printPersonBtn" class="btn-icon-text" title="Print this ancestor's summary">🖨️ Print</button>
+              <button id="closeDrawerBtn" class="btn-icon-text mobile-only" aria-label="Close profile">← Back to Tree</button>
+            </div>
+          </div>
+          <div id="personDrawerBody" class="drawer-body"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 3: MIGRATION MAP ==================== -->
+    <section id="page-map" class="page" aria-labelledby="mapPageTitle">
+      <div class="container">
+        <div class="page-banner">
+          <div>
+            <h1 id="mapPageTitle">Ancestral Migration Map</h1>
+            <p>Follow how your ancestors crossed the Atlantic from England, Norway, and Germany — and moved across North America over 400 years.</p>
+          </div>
+        </div>
+
+        <!-- Journey Selector Pills -->
+        <div class="map-journey-bar" id="mapJourneyPills" role="group" aria-label="Choose migration journey"></div>
+
+        <!-- Guided Tour Narrator Bar -->
+        <div class="tour-bar" id="tourBar">
+          <div class="tour-info">
+            <span class="tour-badge" id="tourBadge">Guided Tour</span>
+            <h2 class="tour-stop-title" id="tourStopTitle">Select a journey or press Next Stop to begin</h2>
+            <p class="tour-stop-desc" id="tourStopDesc">View all five family journeys together on the map, or choose one family above to take a step-by-step guided tour from Europe to America.</p>
+            <div class="tour-stop-people" id="tourStopPeople"></div>
+          </div>
+          <div class="tour-controls">
+            <button id="tourPrevBtn" class="btn btn-outline">◀ Previous</button>
+            <button id="tourNextBtn" class="btn btn-primary">Next Stop ▶</button>
+            <button id="tourPlayBtn" class="btn btn-secondary">▶ Auto-Play</button>
+            <button id="tourFitBtn" class="btn btn-outline">Show Whole Route</button>
+          </div>
+        </div>
+
+        <!-- Map + Numbered Itinerary Split -->
+        <div class="map-layout">
+          <div class="map-canvas-card">
+            <div id="migrationMap" class="leaflet-host" aria-label="Interactive migration map"></div>
+          </div>
+          <div class="map-itinerary-card">
+            <h3 id="itineraryHeading">Journey Stops</h3>
+            <p class="itinerary-hint">Click any stop below to smoothly zoom the map there and read its story.</p>
+            <ol id="itineraryList" class="itinerary-list"></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 4: ARTIFACTS & STORIES ==================== -->
+    <section id="page-artifacts" class="page" aria-labelledby="artifactsPageTitle">
+      <div class="container">
+        <div class="page-banner">
+          <div>
+            <h1 id="artifactsPageTitle">Surviving Artifacts, Landmarks &amp; Stories</h1>
+            <p>Real objects in museums, centuries-old buildings still standing, digitized books, and documented family stories — each linked right back to your family tree.</p>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div id="artifactCategoryFilters" class="branch-pills" role="group" aria-label="Filter artifacts by type"></div>
+          <div id="artifactBranchFilters" class="branch-pills" role="group" aria-label="Filter artifacts by family"></div>
+        </div>
+
+        <div id="artifactsGrid" class="artifacts-full-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 5: TIMELINE ==================== -->
+    <section id="page-timeline" class="page" aria-labelledby="timelinePageTitle">
+      <div class="container">
+        <div class="page-banner">
+          <div>
+            <h1 id="timelinePageTitle">400-Year Family Timeline (1471–1955)</h1>
+            <p>See how all four family branches unfolded side-by-side through medieval Norway, the Mayflower, the Revolutionary &amp; Civil Wars, and pioneer America.</p>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div id="timelineBranchFilters" class="branch-pills" role="group" aria-label="Filter timeline by family"></div>
+        </div>
+
+        <div id="timelineList" class="timeline-track"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p><strong>Our Family Heritage Archive</strong> · Built from verified GEDCOM records (146 ancestors, 75 families, 41 historical sources).</p>
+      <p class="footer-note">Every external museum, book, and archive link opens safely in a new tab.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
