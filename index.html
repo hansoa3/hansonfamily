@@ -45,7 +45,8 @@
 
   <!-- ==================== VIEW 1: HOME (LIVING MIGRATION ATLAS) ==================== -->
   <section id="view-home" class="view active" aria-label="Living Migration Atlas">
-    <canvas id="homeAtlasCanvas" class="full-canvas"></canvas>
+    <div id="homeMap" class="full-map"></div>
+    <canvas id="homeAtlasCanvas" class="home-arc-overlay"></canvas>
 
     <!-- Subtle Animated Era Counter (Top Center on Home) -->
     <div class="home-era-pill glass-pill">
@@ -53,6 +54,8 @@
       <span id="homeEraYear">1471</span>
       <span class="era-sep">·</span>
       <span id="homeEraCaption">Tracing five ancestral journeys across four centuries</span>
+      <button id="homePauseBtn" class="era-mini-btn" title="Pause or resume animation" aria-label="Pause or resume animation">❚❚</button>
+      <button id="homeReplayBtn" class="era-mini-btn" title="Replay animation" aria-label="Replay animation">↻</button>
     </div>
 
     <!-- Floating Glass Hero Overlay -->

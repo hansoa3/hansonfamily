@@ -33,7 +33,9 @@
     // Home animation
     homeHoverBranch: null,
     homeAnimFrame: null,
-    homeProgress: 0,
+    homePaused: false,
+    homeElapsed: 0,
+    homeStyle: "minimal", // "minimal" | "atlas"
     // Tree state
     treeMode: "fan", // "fan" | "pedigree" | "list"
     treeMaxGen: 13,
@@ -68,6 +70,10 @@
   let tileRefLayer = null;
   let mapOverlayGroup = null;
   let mapInitialized = false;
+  let homeLeafletMap = null;
+  let homeBaseLayer = null;
+  let homeRefLayer = null;
+  let homeMapInitialized = false;
   let pedLayout = null;
   let fanGeometry = null;
 
@@ -217,7 +223,24 @@
     tc.innerHTML = "";
     br.innerHTML = "";
 
-    if (state.view === "tree") {
+    if (state.view === "home") {
+      br.classList.remove("hidden");
+      br.innerHTML = `
+        <div class="glass-pill ctrl-pill">
+          <button class="ctrl-btn ${state.homeStyle === "minimal" ? "active" : ""}" data-home-style="minimal">Minimal</button>
+          <button class="ctrl-btn ${state.homeStyle === "atlas" ? "active" : ""}" data-home-style="atlas">Atlas</button>
+          <span class="ctrl-sep"></span>
+          <button class="ctrl-btn" id="homeResetViewBtn" title="Reset map view">⊡</button>
+        </div>`;
+      br.querySelectorAll("[data-home-style]").forEach((b) =>
+        b.addEventListener("click", () => {
+          state.homeStyle = b.dataset.homeStyle;
+          applyHomeMapStyle();
+          renderContextualChrome();
+        })
+      );
+      document.getElementById("homeResetViewBtn")?.addEventListener("click", fitHomeMapView);
+    } else if (state.view === "tree") {
       // Top-center floating filter pills
       tc.classList.remove("hidden");
       tc.innerHTML = `
@@ -409,25 +432,72 @@
   }
 
   // =========================================================================
-  // VIEW 1: LIVING MIGRATION ATLAS (HIGH-DPI VECTOR CANVAS)
+  // VIEW 1: LIVING MIGRATION ATLAS (REAL LEAFLET MAP + PIXEL-LOCKED GLOWING ARCS)
   // =========================================================================
-  // Simplified Natural-Earth-inspired continental silhouettes (lng, lat) for crisp zero-dependency editorial atlas
-  const LAND_POLYGONS = [
-    // North America
-    [[-168,65],[-162,70],[-140,70],[-125,70],[-110,68],[-95,68],[-82,63],[-78,52],[-64,60],[-55,52],[-52,47],[-60,46],[-67,45],[-70,42],[-75,39],[-76,35],[-81,31],[-80,25],[-82,25],[-84,30],[-90,29],[-97,26],[-98,21],[-87,21],[-83,10],[-78,8],[-85,11],[-92,15],[-105,20],[-110,24],[-117,32],[-124,40],[-124,48],[-135,57],[-152,60],[-165,61]],
-    // Greenland
-    [[-52,60],[-42,60],[-34,68],[-20,76],[-22,82],[-42,83],[-60,81],[-72,76],[-58,68]],
-    // Iceland
-    [[-24,64],[-20,66],[-14,66],[-14,64],[-20,63]],
-    // Great Britain
-    [[-5.5,50],[1.8,51.2],[1.5,53],[-1.5,55.5],[-2,58.6],[-5.5,58.5],[-5,55],[-4,52]],
-    // Ireland
-    [[-10,51.5],[-6,52],[-6,55],[-8.5,55.3],[-10,53.5]],
-    // Continental Europe & Scandinavia
-    [[-9,37],[-9,43],[-2,43.5],[-4.5,48.5],[2,51],[5,53],[8.5,54],[10,57.5],[12,56],[15,54.5],[20,55],[24,57],[28,60],[22,60.5],[20,64],[25,65.5],[30,70],[20,70.5],[14,68],[10,64],[5,62],[5,59],[10,59],[11,57.5],[13,55.5],[19,59],[25,60],[40,66],[52,68],[60,60],[55,48],[42,43],[38,45],[30,46],[28,41],[24,38],[20,39],[18,40],[14,41],[12,44],[8,44],[5,43],[0,40],[-5,36]],
-    // North Africa & Arabia
-    [[-17,15],[-13,28],[-6,35.8],[10,37],[11,33],[25,32],[32,31],[36,28],[43,13],[52,15],[60,22],[56,26],[48,30],[36,36],[30,36],[26,38],[35,41],[45,40],[55,37],[65,25],[72,22],[77,8],[82,16],[88,22],[92,20],[98,10],[102,15],[100,25],[90,30],[80,35],[70,40],[60,45],[48,47],[40,42],[33,31],[20,10],[10,4],[-8,5],[-16,12]]
-  ];
+  function ensureHomeMapInitialized() {
+    if (homeMapInitialized || typeof L === "undefined") return;
+    homeLeafletMap = L.map("homeMap", {
+      center: [48, -48],
+      zoom: 3,
+      minZoom: 2,
+      maxZoom: 10,
+      zoomControl: false,
+      attributionControl: true,
+    });
+    applyHomeMapStyle();
+    fitHomeMapView();
+    homeMapInitialized = true;
+
+    document.getElementById("homePauseBtn")?.addEventListener("click", () => {
+      state.homePaused = !state.homePaused;
+      const btn = document.getElementById("homePauseBtn");
+      if (btn) btn.textContent = state.homePaused ? "▶" : "❚❚";
+    });
+    document.getElementById("homeReplayBtn")?.addEventListener("click", () => {
+      state.homeElapsed = 0;
+      state.homePaused = false;
+      const btn = document.getElementById("homePauseBtn");
+      if (btn) btn.textContent = "❚❚";
+    });
+  }
+
+  function applyHomeMapStyle() {
+    if (!homeLeafletMap) return;
+    if (homeBaseLayer) homeLeafletMap.removeLayer(homeBaseLayer);
+    if (homeRefLayer) homeLeafletMap.removeLayer(homeRefLayer);
+
+    const tilePane = homeLeafletMap.getPane("tilePane");
+    if (state.homeStyle === "minimal") {
+      tilePane?.classList.add("minimal-tone");
+      homeBaseLayer = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+        attribution: "&copy; Esri · World Light Gray",
+        maxZoom: 12,
+      }).addTo(homeLeafletMap);
+      homeRefLayer = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}", {
+        maxZoom: 12,
+        opacity: 0.72,
+      }).addTo(homeLeafletMap);
+    } else {
+      tilePane?.classList.remove("minimal-tone");
+      homeBaseLayer = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/NatGeo_World_Map/MapServer/tile/{z}/{y}/{x}", {
+        attribution: "&copy; Esri · National Geographic",
+        maxZoom: 12,
+      }).addTo(homeLeafletMap);
+      homeRefLayer = null;
+    }
+  }
+
+  function fitHomeMapView() {
+    if (!homeLeafletMap) return;
+    // Frame North America, Newfoundland, UK, Netherlands, Germany & Norway crisply (with room for hero card bottom-left)
+    homeLeafletMap.fitBounds(
+      [
+        [24, -124],
+        [63, 18],
+      ],
+      { paddingTopLeft: [30, 50], paddingBottomRight: [30, 60] }
+    );
+  }
 
   function renderHomeBranchPills() {
     const host = document.getElementById("homeBranchPills");
@@ -446,6 +516,14 @@
   }
 
   function startHomeAtlas() {
+    ensureHomeMapInitialized();
+    setTimeout(() => {
+      if (homeLeafletMap) {
+        homeLeafletMap.invalidateSize();
+        fitHomeMapView();
+      }
+    }, 60);
+
     const canvas = document.getElementById("homeAtlasCanvas");
     const ctx = canvas.getContext("2d");
     const eraYearEl = document.getElementById("homeEraYear");
@@ -453,21 +531,30 @@
 
     const milestones = [
       { t: 0.0, yr: "1471", cap: "Risvolloftet raised in Hjartdal, Telemark, Norway" },
-      { t: 0.2, yr: "1620", cap: "Elder William & Love Brewster sail on the Mayflower" },
-      { t: 0.42, yr: "1750", cap: "Johann Jacob Brumbach lands in Philadelphia on Ship Nancy" },
-      { t: 0.62, yr: "1809", cap: "Thomas Tulk & William Davis cross from Dorset to Bonavista Bay" },
-      { t: 0.8, yr: "1871", cap: "Norwegian & Brethren pioneers settle Illinois & Iowa prairies" },
-      { t: 0.94, yr: "1955", cap: "Four centuries converge in Iowa, Illinois, Newfoundland & Washington" },
+      { t: 0.18, yr: "1620", cap: "Elder William & Love Brewster cross on the Mayflower" },
+      { t: 0.38, yr: "1750", cap: "Johann Jacob Brumbach lands in Philadelphia on Ship Nancy" },
+      { t: 0.56, yr: "1809", cap: "Thomas Tulk & William Davis sail from Dorset to Bonavista Bay" },
+      { t: 0.74, yr: "1871", cap: "Norwegian & Brethren pioneers settle Illinois & Iowa prairies" },
+      { t: 0.9, yr: "1955", cap: "Four centuries converge across Iowa, Illinois, Newfoundland & Washington" },
     ];
 
-    function project(lng, lat, W, H) {
-      // Mercator-like framed around North Atlantic + North America + Europe + India
-      const minLng = -132, maxLng = 86;
-      const minLat = 12, maxLat = 71;
-      const x = ((lng - minLng) / (maxLng - minLng)) * W;
-      const y = (1 - (lat - minLat) / (maxLat - minLat)) * H;
-      return [x, y];
-    }
+    const branchCaptions = {
+      hanson: { yr: "1658–2008", cap: "Rogaland fjords & Hjartdal, Telemark → Baker, IL → Linn Grove, IA" },
+      albright: { yr: "1750–2003", cap: "Germany → Ship Nancy → Hagerstown & Morrison's Cove → Polo, IL" },
+      parsons: { yr: "1620–2017", cap: "Mayflower (1620) & Grayson County, VA → Cloverland, WA" },
+      tulk: { yr: "1762–1955", cap: "Dorset, England → Pinchard's Island & Newtown, NL → St. John's" },
+    };
+
+    // Precompute smooth geodesic-like curved arcs for all journeys
+    const precomputed = journeys.map((j) => {
+      // On Home North-Atlantic framing, keep India mission arc subtly included when hovering Parsons
+      const stops = j.stops.filter((s) => s.lng < 30 || j.id !== "mayflower");
+      const segs = [];
+      for (let i = 0; i < stops.length - 1; i++) {
+        segs.push(makeCurvedArc([stops[i].lat, stops[i].lng], [stops[i + 1].lat, stops[i + 1].lng], 40));
+      }
+      return { journey: j, stops, segs };
+    });
 
     function resize() {
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -477,121 +564,140 @@
     }
     resize();
 
-    let startTs = performance.now();
+    function project(lat, lng) {
+      if (homeLeafletMap) {
+        const pt = homeLeafletMap.latLngToContainerPoint([lat, lng]);
+        return [pt.x, pt.y];
+      }
+      return [0, 0];
+    }
+
+    function drawPillLabel(text, x, y, color, alpha) {
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      ctx.font = "500 11px Inter, -apple-system, sans-serif";
+      const tw = ctx.measureText(text).width;
+      const padX = 7, h = 20;
+      const rx = x + 9, ry = y - h / 2;
+      ctx.fillStyle = "rgba(255, 255, 255, 0.88)";
+      ctx.strokeStyle = "rgba(28, 26, 23, 0.12)";
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.roundRect(rx, ry, tw + padX * 2, h, 10);
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillStyle = "#1C1A17";
+      ctx.fillText(text, rx + padX, y + 3.8);
+      ctx.restore();
+    }
+
+    let lastTs = performance.now();
 
     function draw(ts) {
+      const dt = Math.min(0.1, (ts - lastTs) / 1000);
+      lastTs = ts;
+      if (!state.homePaused) state.homeElapsed += dt;
+
       const W = window.innerWidth;
       const H = window.innerHeight;
-      const elapsed = (ts - startTs) / 1000;
-      const cycle = (elapsed % 16) / 16; // 16-second gentle cinematic loop
-      const prog = Math.min(1, cycle * 1.18);
+      ctx.clearRect(0, 0, W, H);
 
-      // Update era readout
-      let curM = milestones[0];
-      for (const m of milestones) if (prog >= m.t) curM = m;
-      if (eraYearEl.textContent !== curM.yr) {
-        eraYearEl.textContent = curM.yr;
-        eraCapEl.textContent = curM.cap;
+      const cycle = (state.homeElapsed % 17) / 17;
+      const prog = Math.min(1, cycle * 1.22);
+
+      // Update top-center Era Pill
+      if (state.homeHoverBranch && branchCaptions[state.homeHoverBranch]) {
+        const bc = branchCaptions[state.homeHoverBranch];
+        eraYearEl.textContent = bc.yr;
+        eraCapEl.textContent = bc.cap;
+      } else {
+        let curM = milestones[0];
+        for (const m of milestones) if (prog >= m.t) curM = m;
+        if (eraYearEl.textContent !== curM.yr) {
+          eraYearEl.textContent = curM.yr;
+          eraCapEl.textContent = curM.cap;
+        }
       }
 
-      // Soft warm gallery background
-      ctx.fillStyle = "#FBFBF8";
-      ctx.fillRect(0, 0, W, H);
-
-      // Subtle architectural graticule grid
-      ctx.strokeStyle = "rgba(28, 26, 23, 0.035)";
-      ctx.lineWidth = 1;
-      for (let lng = -120; lng <= 80; lng += 20) {
-        const [x] = project(lng, 40, W, H);
-        ctx.beginPath();
-        ctx.moveTo(x, 0);
-        ctx.lineTo(x, H);
-        ctx.stroke();
-      }
-      for (let lat = 20; lat <= 65; lat += 15) {
-        const [, y] = project(0, lat, W, H);
-        ctx.beginPath();
-        ctx.moveTo(0, y);
-        ctx.lineTo(W, y);
-        ctx.stroke();
-      }
-
-      // Landmasses
-      ctx.fillStyle = "#F0EDE5";
-      ctx.strokeStyle = "#E2DDD1";
-      ctx.lineWidth = 1;
-      LAND_POLYGONS.forEach((poly) => {
-        ctx.beginPath();
-        poly.forEach(([lng, lat], i) => {
-          const [x, y] = project(lng, lat, W, H);
-          if (i === 0) ctx.moveTo(x, y);
-          else ctx.lineTo(x, y);
-        });
-        ctx.closePath();
-        ctx.fill();
-        ctx.stroke();
-      });
-
-      // Draw animated silk migration arcs
-      journeys.forEach((j, jIdx) => {
+      // Draw luminous glowing migration trajectories directly over real Leaflet coastlines
+      precomputed.forEach(({ journey: j, stops, segs }, jIdx) => {
         const dimmed = state.homeHoverBranch && j.branch !== state.homeHoverBranch;
         const focused = state.homeHoverBranch && j.branch === state.homeHoverBranch;
-        const totalSegs = j.stops.length - 1;
-        const jProg = Math.max(0, Math.min(1, (prog - jIdx * 0.04) / 0.82));
+        const totalSegs = segs.length;
+        const jProg = focused ? 1 : Math.max(0, Math.min(1, (prog - jIdx * 0.035) / 0.84));
         const activeSegFloat = jProg * totalSegs;
 
         for (let i = 0; i < totalSegs; i++) {
           const segFrac = Math.max(0, Math.min(1, activeSegFloat - i));
           if (segFrac <= 0) continue;
-          const arcPts = makeCurvedArc([j.stops[i].lat, j.stops[i].lng], [j.stops[i + 1].lat, j.stops[i + 1].lng], 32);
+          const arcPts = segs[i];
           const count = Math.max(2, Math.floor(arcPts.length * segFrac));
 
+          // Soft outer luminous halo
           ctx.beginPath();
           for (let k = 0; k < count; k++) {
-            const [x, y] = project(arcPts[k][1], arcPts[k][0], W, H);
+            const [x, y] = project(arcPts[k][0], arcPts[k][1]);
             if (k === 0) ctx.moveTo(x, y);
             else ctx.lineTo(x, y);
           }
           ctx.strokeStyle = j.color;
-          ctx.globalAlpha = dimmed ? 0.14 : focused ? 0.95 : 0.65;
-          ctx.lineWidth = focused ? 2.8 : 1.9;
+          ctx.globalAlpha = dimmed ? 0.05 : focused ? 0.28 : 0.18;
+          ctx.lineWidth = focused ? 8 : 6;
+          ctx.lineCap = "round";
           ctx.stroke();
 
-          // Luminous traveling particle head
+          // Crisp silk core trajectory
+          ctx.beginPath();
+          for (let k = 0; k < count; k++) {
+            const [x, y] = project(arcPts[k][0], arcPts[k][1]);
+            if (k === 0) ctx.moveTo(x, y);
+            else ctx.lineTo(x, y);
+          }
+          ctx.strokeStyle = j.color;
+          ctx.globalAlpha = dimmed ? 0.14 : focused ? 1 : 0.82;
+          ctx.lineWidth = focused ? 3 : 2.2;
+          ctx.stroke();
+
+          // Glowing traveling pulse head
           if (segFrac < 1 && !dimmed) {
             const head = arcPts[count - 1];
-            const [hx, hy] = project(head[1], head[0], W, H);
-            ctx.globalAlpha = 0.25;
-            ctx.fillStyle = j.color;
+            const [hx, hy] = project(head[0], head[1]);
+            const grad = ctx.createRadialGradient(hx, hy, 1, hx, hy, 14);
+            grad.addColorStop(0, j.color);
+            grad.addColorStop(1, "rgba(255,255,255,0)");
+            ctx.globalAlpha = 0.75;
+            ctx.fillStyle = grad;
             ctx.beginPath();
-            ctx.arc(hx, hy, 8, 0, Math.PI * 2);
+            ctx.arc(hx, hy, 14, 0, Math.PI * 2);
             ctx.fill();
+
             ctx.globalAlpha = 1;
+            ctx.fillStyle = "#FFFFFF";
             ctx.beginPath();
-            ctx.arc(hx, hy, 3.2, 0, Math.PI * 2);
+            ctx.arc(hx, hy, 3.6, 0, Math.PI * 2);
             ctx.fill();
+            ctx.strokeStyle = j.color;
+            ctx.lineWidth = 2;
+            ctx.stroke();
           }
         }
 
-        // Stop dots & subtle city labels for key origins/destinations
-        j.stops.forEach((st, sIdx) => {
-          const show = activeSegFloat >= sIdx - 0.1;
-          if (!show) return;
-          const [sx, sy] = project(st.lng, st.lat, W, H);
-          ctx.globalAlpha = dimmed ? 0.15 : 0.9;
+        // Crisp node markers & selective pill labels
+        stops.forEach((st, sIdx) => {
+          if (activeSegFloat < sIdx - 0.08) return;
+          const [sx, sy] = project(st.lat, st.lng);
+          const isEnd = sIdx === 0 || sIdx === stops.length - 1;
+          ctx.globalAlpha = dimmed ? 0.15 : 0.96;
           ctx.fillStyle = "#FFFFFF";
           ctx.beginPath();
-          ctx.arc(sx, sy, focused ? 4.5 : 3.4, 0, Math.PI * 2);
+          ctx.arc(sx, sy, focused ? 5 : isEnd ? 4.4 : 3.2, 0, Math.PI * 2);
           ctx.fill();
           ctx.strokeStyle = j.color;
-          ctx.lineWidth = 1.8;
+          ctx.lineWidth = 2.1;
           ctx.stroke();
 
-          if ((sIdx === 0 || sIdx === j.stops.length - 1 || focused) && !dimmed) {
-            ctx.globalAlpha = focused ? 0.92 : 0.58;
-            ctx.fillStyle = "#2E2A25";
-            ctx.font = "500 10.5px Inter, sans-serif";
-            ctx.fillText(st.name.split(",")[0], sx + 7, sy + 3);
+          if (!dimmed && (focused || isEnd)) {
+            drawPillLabel(st.name.split(",")[0], sx, sy, j.color, focused ? 0.96 : 0.82);
           }
         });
         ctx.globalAlpha = 1;
