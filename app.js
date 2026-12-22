@@ -742,6 +742,29 @@
     }
   }
 
+  function shortFanName(p, maxChars) {
+    if (!p) return "";
+    // For grandparents (gen 0), use warm crisp name
+    if (p.id === "I1") return "Jim Hanson";
+    if (p.id === "I2") return "Virginia Albright";
+    if (p.id === "I3") return "Graeson Parsons";
+    if (p.id === "I4") return "Lorraine Tulk";
+    let name = p.name || "";
+    if (name.length <= maxChars) return name;
+    // Drop middle names cleanly first (keep First + Last + Jr./Sr.)
+    const parts = name.split(/\s+/).filter(Boolean);
+    if (parts.length >= 3) {
+      const last = parts[parts.length - 1];
+      const suffix = /^(Jr\.|Sr\.|II|III|IV|V|VI)$/i.test(last);
+      const simplified = suffix && parts.length >= 4
+        ? `${parts[0]} ${parts[parts.length - 2]} ${last}`
+        : `${parts[0]} ${last}`;
+      if (simplified.length <= maxChars) return simplified;
+      name = simplified;
+    }
+    return truncate(name, maxChars);
+  }
+
   function renderRadialFanChart() {
     const bg = document.getElementById("treeLayerBg");
     const edges = document.getElementById("treeLayerEdges");
@@ -757,16 +780,19 @@
       return n;
     };
 
-    // Semi-circular fan geometry (-100 deg to +100 deg, 0 = straight up)
-    const cx = 1000;
-    const cy = 1060;
-    const totalSpanDeg = 200;
-    const startDeg = -100;
-    const quadSpan = totalSpanDeg / 4; // 50 deg per grandparent quadrant
+    // Clean <defs> for per-wedge clipPaths so text can NEVER spill outside its boundary
+    const defs = el("defs", {});
+    bg.appendChild(defs);
 
-    // Ring thicknesses — inner rings slightly wider for crisp names, outer rings graceful
-    const ringWidths = [108, 92, 86, 82, 76, 72, 68, 66, 64, 62, 60, 58, 56];
-    const innerR0 = 88;
+    const cx = 1200;
+    const cy = 1480;
+    const totalSpanDeg = 204;
+    const startDeg = -102;
+    const quadSpan = totalSpanDeg / 4; // 51 deg per grandparent
+
+    // Generous radial ring depths so names have clean breathing room
+    const ringWidths = [112, 102, 118, 114, 112, 110, 108, 106, 104, 104, 102, 102, 102];
+    const innerR0 = 96;
     const radii = [innerR0];
     for (let g = 0; g < 13; g++) {
       radii.push(radii[g] + ringWidths[g]);
@@ -790,31 +816,98 @@
       return `M ${x1.toFixed(2)} ${y1.toFixed(2)} L ${x2.toFixed(2)} ${y2.toFixed(2)} A ${r2} ${r2} 0 ${large} 1 ${x3.toFixed(2)} ${y3.toFixed(2)} L ${x4.toFixed(2)} ${y4.toFixed(2)} A ${r1} ${r1} 0 ${large} 0 ${x1.toFixed(2)} ${y1.toFixed(2)} Z`;
     }
 
-    // Center hub medallion
+    function rimArcPath(r, a1, a2) {
+      const [x1, y1] = polar(r, a1);
+      const [x2, y2] = polar(r, a2);
+      const large = a2 - a1 > 180 ? 1 : 0;
+      return `M ${x1.toFixed(2)} ${y1.toFixed(2)} A ${r} ${r} 0 ${large} 1 ${x2.toFixed(2)} ${y2.toFixed(2)}`;
+    }
+
+    // Build Balanced Subtree Sunburst layout so deep branches (Mayflower, 1658 Norway, NL) never crush into hairlines!
+    const visibleSlots = fanSlots.filter((s) => s.gen < maxG);
+    const slotMap = new Map();
+    visibleSlots.forEach((s) => slotMap.set(`${s.quad}:${s.gen}:${s.idx}`, s));
+
+    const weightCache = new Map();
+    function getWeight(q, g, idx) {
+      const key = `${q}:${g}:${idx}`;
+      if (weightCache.has(key)) return weightCache.get(key);
+      if (!slotMap.has(key)) return 0;
+      const wL = getWeight(q, g + 1, idx * 2);
+      const wR = getWeight(q, g + 1, idx * 2 + 1);
+      // Leaf = 1; internal node = sum of populated parent subtrees
+      const w = wL + wR === 0 ? 1 : Math.max(1, wL + wR);
+      weightCache.set(key, w);
+      return w;
+    }
+
+    const layoutItems = [];
+    function assignAngles(q, g, idx, a1, a2) {
+      const key = `${q}:${g}:${idx}`;
+      const slot = slotMap.get(key);
+      if (!slot) return;
+      layoutItems.push({ slot, a1, a2 });
+
+      const kL = `${q}:${g + 1}:${idx * 2}`;
+      const kR = `${q}:${g + 1}:${idx * 2 + 1}`;
+      const hasL = slotMap.has(kL);
+      const hasR = slotMap.has(kR);
+      if (!hasL && !hasR) return;
+
+      if (hasL && hasR) {
+        const wL = getWeight(q, g + 1, idx * 2);
+        const wR = getWeight(q, g + 1, idx * 2 + 1);
+        // Keep Ring 0->1 balanced, and blend 80% proportional subtree weight / 20% equal split outward
+        const propFrac = wL / (wL + wR);
+        const frac = g === 0 ? 0.5 : propFrac * 0.8 + 0.5 * 0.2;
+        const mid = a1 + (a2 - a1) * frac;
+        assignAngles(q, g + 1, idx * 2, a1, mid);
+        assignAngles(q, g + 1, idx * 2 + 1, mid, a2);
+      } else if (hasL) {
+        assignAngles(q, g + 1, idx * 2, a1, a2);
+      } else {
+        assignAngles(q, g + 1, idx * 2 + 1, a1, a2);
+      }
+    }
+
+    for (let q = 0; q < 4; q++) {
+      const qa1 = startDeg + q * quadSpan;
+      const qa2 = qa1 + quadSpan;
+      assignAngles(q, 0, 0, qa1, qa2);
+    }
+
+    // Center hub medallion with subtle 4-branch colored ring
     const hub = el("g", {});
-    hub.appendChild(el("circle", { cx, cy, r: innerR0 - 8, fill: "#FFFFFF", stroke: "rgba(28,26,23,0.12)", "stroke-width": "1.5" }));
-    const hubTitle = el("text", { x: cx, y: cy - 6, "text-anchor": "middle", fill: "#1C1A17", "font-family": "Newsreader, Georgia, serif", "font-size": "15", "font-weight": "500" });
+    hub.appendChild(el("circle", { cx, cy, r: innerR0 - 10, fill: "#FFFFFF", stroke: "rgba(28,26,23,0.1)", "stroke-width": "1.4" }));
+    ["hanson", "albright", "parsons", "tulk"].forEach((br, q) => {
+      const qa1 = startDeg + q * quadSpan + 1.5;
+      const qa2 = startDeg + (q + 1) * quadSpan - 1.5;
+      hub.appendChild(el("path", { d: rimArcPath(innerR0 - 5, qa1, qa2), fill: "none", stroke: branchAccent(br), "stroke-width": "2.4", "stroke-linecap": "round", opacity: "0.7" }));
+    });
+    const hubTitle = el("text", { x: cx, y: cy - 6, "text-anchor": "middle", fill: "#1C1A17", "font-family": "Newsreader, Georgia, serif", "font-size": "16", "font-weight": "500" });
     hubTitle.textContent = "Four Families";
     hub.appendChild(hubTitle);
     const hubSub = el("text", { x: cx, y: cy + 14, "text-anchor": "middle", fill: "#8C857B", "font-family": "Inter, sans-serif", "font-size": "11" });
-    hubSub.textContent = "146 Ancestors";
+    hubSub.textContent = "146 Verified Ancestors";
     hub.appendChild(hubSub);
     bg.appendChild(hub);
 
-    // Draw each verified fan slot
-    const visibleSlots = fanSlots.filter((s) => s.gen < maxG);
-    visibleSlots.forEach((slot) => {
+    // Subtle concentric generation guide arcs behind wedges
+    for (let g = 1; g <= maxG; g++) {
+      bg.appendChild(el("path", { d: rimArcPath(radii[g], startDeg, startDeg + totalSpanDeg), fill: "none", stroke: "rgba(28,26,23,0.04)", "stroke-width": "1" }));
+    }
+
+    // Render every wedge with exact clipPath & crystal-clear typography
+    layoutItems.forEach(({ slot, a1, a2 }, itemIdx) => {
       const p = people[slot.id];
       if (!p) return;
       const r1 = radii[slot.gen];
       const r2 = radii[slot.gen + 1];
-      const qStart = startDeg + slot.quad * quadSpan;
-      const step = quadSpan / slot.total;
-      const a1 = qStart + slot.idx * step;
-      const a2 = a1 + step;
       const midA = (a1 + a2) / 2;
       const midR = (r1 + r2) / 2;
       const [mx, my] = polar(midR, midA);
+      const ringDepth = r2 - r1;
+      const arcSpanPx = (((a2 - a1) * Math.PI) / 180) * midR;
 
       if (!fanGeometry.slotCenters[slot.id]) {
         fanGeometry.slotCenters[slot.id] = { x: mx, y: my, gen: slot.gen };
@@ -824,96 +917,132 @@
       const selected = state.selectedPersonId === slot.id;
       const hasArt = p.artifactIds && p.artifactIds.length > 0;
       const fill = selected ? "#1C1A17" : branchFill(slot.branch, slot.gen);
+      const dPath = wedgePath(r1, r2, a1, a2);
+
+      // ClipPath matching wedge interior (with tiny padding)
+      const clipId = `wc-${itemIdx}`;
+      const cp = el("clipPath", { id: clipId });
+      cp.appendChild(el("path", { d: wedgePath(r1 + 3, r2 - 4, a1 + 0.12, a2 - 0.12) }));
+      defs.appendChild(cp);
 
       const g = el("g", {
         class: "fan-wedge",
         "data-person-id": slot.id,
-        opacity: dimmed ? "0.15" : "1",
+        opacity: dimmed ? "0.14" : "1",
       });
 
       g.appendChild(
         el("path", {
           class: "wedge-arc",
-          d: wedgePath(r1, r2, a1, a2),
+          d: dPath,
           fill,
           stroke: selected ? "#1C1A17" : "#FBFBF8",
-          "stroke-width": slot.gen < 4 ? "1.6" : "0.9",
+          "stroke-width": slot.gen < 3 ? "2" : "1.2",
         })
       );
 
-      // Subtle artifact dot indicator near outer edge of wedge
+      // Sleek outer-rim artifact accent bar (zero text collision!)
       if (hasArt && !dimmed) {
-        const [dx, dy] = polar(r2 - 7, midA);
+        const padDeg = Math.min(0.4, (a2 - a1) * 0.12);
         g.appendChild(
-          el("circle", {
-            cx: dx,
-            cy: dy,
-            r: slot.gen < 4 ? 3.5 : 2.3,
-            fill: selected ? "#F5C26B" : branchAccent(slot.branch),
+          el("path", {
+            d: rimArcPath(r2 - 2.4, a1 + padDeg, a2 - padDeg),
+            fill: "none",
+            stroke: selected ? "#F5C26B" : branchAccent(slot.branch),
+            "stroke-width": "3",
+            "stroke-linecap": "round",
+            opacity: "0.88",
           })
         );
       }
 
-      // Smart readable typography: tangential for inner rings (gen 0–2), radial for outer rings (gen 3–12)
-      const arcSpanPx = ((a2 - a1) * Math.PI) / 180 * midR;
-      const textFill = selected ? "#FFFFFF" : "#1F1D1A";
-      const subFill = selected ? "rgba(255,255,255,0.72)" : "#6B645A";
+      const textFill = selected ? "#FFFFFF" : "#1C1A17";
+      const subFill = selected ? "rgba(255,255,255,0.72)" : "#6F685E";
+      const labelGroup = el("g", {
+        class: "fan-label-group",
+        "clip-path": `url(#${clipId})`,
+        "data-gen": String(slot.gen),
+        "data-arc-px": arcSpanPx.toFixed(1),
+      });
 
-      if (slot.gen <= 2) {
+      if (slot.gen <= 1) {
+        // Rings 0 & 1: Clean tangential 2-line layout (First Last + Years)
         const rot = midA;
+        const nameSize = slot.gen === 0 ? 15.5 : 13;
+        const maxCh = Math.max(10, Math.floor((arcSpanPx * 0.85) / (nameSize * 0.54)));
         const lbl = el("text", {
           x: mx,
-          y: my - (slot.gen === 0 ? 4 : 3),
+          y: my - 4,
           "text-anchor": "middle",
-          transform: `rotate(${rot}, ${mx}, ${my})`,
+          transform: `rotate(${rot.toFixed(2)}, ${mx.toFixed(2)}, ${my.toFixed(2)})`,
           fill: textFill,
           "font-family": "Newsreader, Georgia, serif",
-          "font-size": slot.gen === 0 ? "15.5" : slot.gen === 1 ? "12.5" : "10.5",
+          "font-size": String(nameSize),
           "font-weight": "500",
         });
-        lbl.textContent = truncate(p.name, slot.gen === 0 ? 18 : 16);
-        g.appendChild(lbl);
+        lbl.textContent = shortFanName(p, maxCh);
+        labelGroup.appendChild(lbl);
 
         const yrs = shortYears(p);
         if (yrs) {
           const sub = el("text", {
             x: mx,
-            y: my + (slot.gen === 0 ? 12 : 10),
+            y: my + 12,
             "text-anchor": "middle",
-            transform: `rotate(${rot}, ${mx}, ${my})`,
+            transform: `rotate(${rot.toFixed(2)}, ${mx.toFixed(2)}, ${my.toFixed(2)})`,
             fill: subFill,
             "font-family": "Inter, sans-serif",
-            "font-size": slot.gen === 0 ? "10" : "8.5",
+            "font-size": slot.gen === 0 ? "10.5" : "9.5",
           });
           sub.textContent = yrs;
-          g.appendChild(sub);
+          labelGroup.appendChild(sub);
         }
       } else {
-        // Radial text aligned outward along wedge bisector (like Tyler Beauchamp 00:02–00:03!)
-        const flip = midA < 0;
-        const rot = flip ? midA + 90 : midA - 90;
-        const fontSize = Math.max(4.6, Math.min(9.5, arcSpanPx * 0.44));
+        // Rings 2..12: 100% consistent radial typography (reads left-to-right on BOTH sides, never upside-down!)
+        const rot = midA < 0 ? midA + 90 : midA - 90;
+        const availLen = ringDepth - 22;
+        const fontSize = Math.max(7.2, Math.min(12.2, arcSpanPx * 0.32));
+        const maxCh = Math.max(8, Math.floor(availLen / (fontSize * 0.54)));
+        const yrs = shortYears(p);
+        const showYears = yrs && arcSpanPx >= 28;
+
         const lbl = el("text", {
           x: mx,
-          y: my,
+          y: showYears ? my - fontSize * 0.42 : my,
           "text-anchor": "middle",
           "dominant-baseline": "central",
-          transform: `rotate(${rot}, ${mx}, ${my})`,
+          transform: `rotate(${rot.toFixed(2)}, ${mx.toFixed(2)}, ${my.toFixed(2)})`,
           fill: textFill,
           "font-family": "Newsreader, Georgia, serif",
           "font-size": fontSize.toFixed(1),
           "font-weight": "500",
         });
-        lbl.textContent = truncate(p.name, 16);
-        g.appendChild(lbl);
+        lbl.textContent = shortFanName(p, maxCh);
+        labelGroup.appendChild(lbl);
+
+        if (showYears) {
+          const sub = el("text", {
+            x: mx,
+            y: my + fontSize * 0.68,
+            "text-anchor": "middle",
+            "dominant-baseline": "central",
+            transform: `rotate(${rot.toFixed(2)}, ${mx.toFixed(2)}, ${my.toFixed(2)})`,
+            fill: subFill,
+            "font-family": "Inter, sans-serif",
+            "font-size": Math.max(7, fontSize * 0.72).toFixed(1),
+          });
+          sub.textContent = yrs;
+          labelGroup.appendChild(sub);
+        }
       }
+
+      g.appendChild(labelGroup);
 
       g.addEventListener("mouseenter", (e) => {
         showTooltip(`${p.name}${shortYears(p) ? " · " + shortYears(p) : ""}`, e.clientX, e.clientY);
-        // Highlight all wedges belonging to same ancestor (Double Mayflower / Triple NL!)
         nodes.querySelectorAll(`[data-person-id="${slot.id}"] path.wedge-arc`).forEach((pt) => {
           pt.setAttribute("stroke", "#1C1A17");
-          pt.setAttribute("stroke-width", "2");
+          pt.setAttribute("stroke-width", "2.2");
         });
       });
       g.addEventListener("mousemove", (e) => moveTooltip(e.clientX, e.clientY));
@@ -921,7 +1050,7 @@
         hideTooltip();
         nodes.querySelectorAll(`[data-person-id="${slot.id}"] path.wedge-arc`).forEach((pt) => {
           pt.setAttribute("stroke", state.selectedPersonId === slot.id ? "#1C1A17" : "#FBFBF8");
-          pt.setAttribute("stroke-width", slot.gen < 4 ? "1.6" : "0.9");
+          pt.setAttribute("stroke-width", slot.gen < 3 ? "2" : "1.2");
         });
       });
       g.addEventListener("click", () => {
@@ -1164,6 +1293,19 @@
     if (vp) vp.setAttribute("transform", `translate(${state.tx}, ${state.ty}) scale(${state.zoom})`);
     const val = document.getElementById("treeZoomVal");
     if (val) val.textContent = `${Math.round(state.zoom * 100)}%`;
+
+    // Zoom-aware progressive label reveal (keeps zoomed-out fan sculptural & crisp!)
+    if (state.treeMode === "fan") {
+      document.querySelectorAll("#treeLayerNodes .fan-label-group").forEach((lg) => {
+        const gen = Number(lg.getAttribute("data-gen") || 0);
+        if (gen <= 1) {
+          lg.style.opacity = "1";
+          return;
+        }
+        const screenArc = Number(lg.getAttribute("data-arc-px") || 0) * state.zoom;
+        lg.style.opacity = screenArc < 8.5 ? "0" : screenArc < 13 ? "0.55" : "1";
+      });
+    }
   }
 
   function zoomTreeBy(factor) {

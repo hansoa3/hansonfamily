@@ -480,6 +480,11 @@ button, input, a {
   transition: opacity 0.2s, filter 0.18s;
 }
 
+.fan-label-group {
+  transition: opacity 0.16s ease;
+  pointer-events: none;
+}
+
 .fan-wedge:hover path.wedge-arc {
   filter: brightness(0.95);
 }
