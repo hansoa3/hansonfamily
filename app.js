@@ -1111,7 +1111,7 @@
     let maxW = 0;
 
     for (let g = 0; g <= 12; g++) {
-      const ids = (genOrder[String(g)] || []).filter((id) => isPersonVisible(people[id]));
+      const ids = (genOrder[String(g)] || []).filter((id) => isPersonVisible(people[id]) && !people[id].isCollateral);
       if (!ids.length) continue;
       const used = new Set();
       const units = [];
@@ -1249,7 +1249,7 @@
       if (!ids.length) continue;
       html += `
         <section>
-          <h2 class="index-gen-head">${esc(genLabels[String(g)])}<span>${ids.length} ancestors</span></h2>
+          <h2 class="index-gen-head">${esc(genLabels[String(g)])}<span>${ids.length} people</span></h2>
           <div class="index-grid">
             ${ids
               .map((id) => {
@@ -1260,8 +1260,8 @@
                     <span class="index-card-name">${esc(p.name)}</span>
                     <span class="swatch-dot" style="background:${branchAccent(p.branch)}"></span>
                   </div>
-                  <span class="index-card-meta">${esc(shortYears(p) || "Dates unrecorded")}</span>
-                  <span class="index-card-meta">${esc(truncate(p.birthPlace || p.deathPlace || "", 34))}</span>
+                  <span class="index-card-meta">${esc(shortYears(p) || p.relationSummary)}</span>
+                  <span class="index-card-meta">${esc(truncate(p.isCollateral ? p.relationSummary : (p.birthPlace || p.deathPlace || ""), 38))}</span>
                 </button>`;
               })
               .join("")}
@@ -1504,10 +1504,12 @@
         </button>`;
     };
 
+    const sibList = (p.siblings || []).filter((sid) => people[sid]);
     const familyTabHTML = `
       ${pInfo && pInfo.parents.length ? `<div class="section-micro">Parents</div>${pInfo.parents.map((pid) => relBtn(pid, people[pid]?.sex === "M" ? "Father" : "Mother")).join("")}` : ""}
       ${spList.length ? `<div class="section-micro">Spouse</div>${spList.map((s) => relBtn(s.id, s.fam.marr ? `Married ${s.fam.marr}` : "Spouse")).join("")}` : ""}
-      ${chList.length ? `<div class="section-micro">Children in Tree</div>${chList.map((cid) => relBtn(cid, "Child")).join("")}` : ""}
+      ${sibList.length ? `<div class="section-micro">Siblings (${sibList.length})</div>${sibList.map((sid) => relBtn(sid, people[sid]?.sex === "M" ? "Brother" : people[sid]?.sex === "F" ? "Sister" : "Sibling")).join("")}` : ""}
+      ${chList.length ? `<div class="section-micro">Children in Tree (${chList.length})</div>${chList.map((cid) => relBtn(cid, "Child")).join("")}` : ""}
     `;
 
     // Sources tab

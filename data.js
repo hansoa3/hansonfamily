@@ -1,9 +1,9 @@
 // Auto-generated from tree.ged by scripts/build_site_data.py
 window.FAMILY_DATA = {
   "meta": {
-    "totalPeople": 146,
+    "totalPeople": 191,
     "totalFamilies": 75,
-    "totalSources": 41,
+    "totalSources": 42,
     "totalArtifacts": 10,
     "totalGenerations": 13,
     "totalFanSlots": 163,
@@ -66,7 +66,25 @@ window.FAMILY_DATA = {
       "I1",
       "I2",
       "I3",
-      "I4"
+      "I4",
+      "I147",
+      "I148",
+      "I149",
+      "I150",
+      "I151",
+      "I152",
+      "I153",
+      "I154",
+      "I155",
+      "I156",
+      "I157",
+      "I158",
+      "I159",
+      "I160",
+      "I161",
+      "I162",
+      "I163",
+      "I164"
     ],
     "1": [
       "I5",
@@ -76,7 +94,34 @@ window.FAMILY_DATA = {
       "I12",
       "I13",
       "I66",
-      "I67"
+      "I67",
+      "I165",
+      "I166",
+      "I167",
+      "I168",
+      "I169",
+      "I170",
+      "I171",
+      "I172",
+      "I173",
+      "I174",
+      "I175",
+      "I176",
+      "I177",
+      "I178",
+      "I179",
+      "I180",
+      "I181",
+      "I182",
+      "I183",
+      "I184",
+      "I185",
+      "I186",
+      "I187",
+      "I188",
+      "I189",
+      "I190",
+      "I191"
     ],
     "2": [
       "I14",
@@ -1565,6 +1610,16 @@ window.FAMILY_DATA = {
       "fams": [
         "F1"
       ],
+      "siblings": [
+        "I147",
+        "I148",
+        "I149",
+        "I150",
+        "I151",
+        "I152",
+        "I153"
+      ],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 0,
       "note": "U.S. Navy veteran (Korean Conflict, 1947-1951).",
@@ -1631,6 +1686,10 @@ window.FAMILY_DATA = {
       "fams": [
         "F1"
       ],
+      "siblings": [
+        "I154"
+      ],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 0,
       "note": "",
@@ -1697,6 +1756,13 @@ window.FAMILY_DATA = {
       "fams": [
         "F6"
       ],
+      "siblings": [
+        "I155",
+        "I156",
+        "I157",
+        "I158"
+      ],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 0,
       "note": "U.S. Air Force (joined 1954; stationed in St. John's, Newfoundland). First name echoes Grayson County, VA ancestral roots; middle name honors grandfather Rev. Herbert Milton Damon.",
@@ -1763,6 +1829,15 @@ window.FAMILY_DATA = {
       "fams": [
         "F6"
       ],
+      "siblings": [
+        "I159",
+        "I160",
+        "I161",
+        "I162",
+        "I163",
+        "I164"
+      ],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 0,
       "note": "Recorded age 4 months in the 1935 Newfoundland Census (Newtown, Bonavista Bay); confirmed in 1945 Census and The Tulk Families (MUN Digital Archives) as marrying Graeson Parsons.",
@@ -1811,6 +1886,11 @@ window.FAMILY_DATA = {
       "fams": [
         "F2"
       ],
+      "siblings": [
+        "I165",
+        "I166"
+      ],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 1,
       "note": "",
@@ -1882,6 +1962,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F2"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 1,
       "note": "",
@@ -1953,6 +2035,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F3"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 2,
       "note": "",
@@ -2005,6 +2089,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F4"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 3,
       "note": "Recorded as Halvor Sigurdsen Fonnli in Hjartdal historielag (Jensen Moestue) 1871 emigration list; farmed in Rock Run, IL before moving to Brooke Township, Buena Vista County, IA around 1879.",
@@ -2079,6 +2165,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F4"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 3,
       "note": "Emigrated in 1871 from Hjartdal, Telemark with husband Halvor Sigurdsen Fonnli (\"Jertdal\" in Iowa obituaries was her birthplace Hjartdal, and Risvoll is the historic farm in Nordbygdi, Hjartdal).",
@@ -2154,6 +2242,14 @@ window.FAMILY_DATA = {
       "fams": [
         "F5"
       ],
+      "siblings": [
+        "I167",
+        "I168",
+        "I169",
+        "I170",
+        "I171"
+      ],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 1,
       "note": "WikiTree Albright-2732. Born 9 days after his uncle George S. Albright was murdered near Polo on 14 Mar 1888—likely named in his uncle's memory.",
@@ -2227,6 +2323,10 @@ window.FAMILY_DATA = {
       "fams": [
         "F5"
       ],
+      "siblings": [
+        "I172"
+      ],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 1,
       "note": "WikiTree Horton-10354; Illinois Deaths 1937 (N3G7-ZH6) records full name Eva Mae Albright. Enumerated in 1910 US Census in household of Florence Horton, Polo Ward 3, Ogle Co., IL.",
@@ -2298,6 +2398,10 @@ window.FAMILY_DATA = {
       "fams": [
         "F7"
       ],
+      "siblings": [
+        "I173"
+      ],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 1,
       "note": "",
@@ -2369,6 +2473,14 @@ window.FAMILY_DATA = {
       "fams": [
         "F7"
       ],
+      "siblings": [
+        "I174",
+        "I175",
+        "I176",
+        "I177",
+        "I178"
+      ],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 1,
       "note": "",
@@ -2442,6 +2554,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F8"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 2,
       "note": "Born in the Storesund log cabin near Baker, IL; oldest child of Eli Serena Eriksdatter Aursland's second marriage (to John Hanson Osteinstad).",
@@ -2522,6 +2636,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F8"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 2,
       "note": "",
@@ -2597,6 +2713,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F9"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 3,
       "note": "Born at the Ur farm by the Ardalsfjord in Ardal, Hjelmeland, Rogaland (variably recorded as 19, 24, or 25 Jun 1822). Emigrated ~1858 to Earl Township, LaSalle County, IL.",
@@ -2668,6 +2786,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F9"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 3,
       "note": "Recorded as Augusta Stockland Bergeson (1842-1932); born in Norway; second wife of Ole Bergeson.",
@@ -2736,6 +2856,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F10"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 2,
       "note": "Born in Grayson County, VA; migrated west to Asotin County, WA.",
@@ -2806,6 +2928,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F10"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 2,
       "note": "FamilySearch ID LHFK-VKJ.",
@@ -2879,6 +3003,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F11"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 2,
       "note": "Brother of Rev. Albert Charles Damon; sailed Nov 1909 as Free Methodist missionary to Berar, India.",
@@ -2954,6 +3080,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F11"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 2,
       "note": "FamilySearch ID L4QP-3LQ. Documented in The Brewster Genealogy (1566-1907).",
@@ -3020,6 +3148,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F12"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 3,
       "note": "",
@@ -3093,6 +3223,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F12"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 3,
       "note": "",
@@ -3168,6 +3300,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F13"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 4,
       "note": "Birth day variably recorded as Aug 15 (Whitney Family), Aug 18 (Brewster Genealogy), or Aug 22 (WikiTree).",
@@ -3236,6 +3370,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F14"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 4,
       "note": "Nephew of William Miller (founder of the Millerite/Adventist movement).",
@@ -3304,6 +3440,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F13"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 4,
       "note": "Daughter of Dr. Daniel Johns Cobb and Charlotte Hoyt; documented in The Whitney Family of Connecticut.",
@@ -3364,6 +3502,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F14"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 4,
       "note": "",
@@ -3430,6 +3570,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F24"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 5,
       "note": "",
@@ -3495,6 +3637,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F24"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 5,
       "note": "Sister of William Miller (Adventist movement founder).",
@@ -3554,6 +3698,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F15"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 5,
       "note": "",
@@ -3629,6 +3775,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F15"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 5,
       "note": "",
@@ -3698,6 +3846,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F16"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 6,
       "note": "Revolutionary War soldier (DAR/SAR patriot). Descendant of Philip Sherman of Rhode Island.",
@@ -3768,6 +3918,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F16"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 6,
       "note": "Double descendant of Mayflower passenger Elder William Brewster via both parents (2nd cousins).",
@@ -3838,6 +3990,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F17"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 7,
       "note": "",
@@ -3909,6 +4063,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F17"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 7,
       "note": "",
@@ -3980,6 +4136,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F18"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 8,
       "note": "Old Style double-date: 15 Jan 1710/11.",
@@ -4050,6 +4208,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F18"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 8,
       "note": "",
@@ -4116,6 +4276,10 @@ window.FAMILY_DATA = {
       "fams": [
         "F19"
       ],
+      "siblings": [
+        "I46"
+      ],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 9,
       "note": "",
@@ -4187,6 +4351,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F19"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 9,
       "note": "",
@@ -4260,6 +4426,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F20"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 10,
       "note": "",
@@ -4353,6 +4521,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F20"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 10,
       "note": "",
@@ -4446,6 +4616,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F21"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 11,
       "note": "Mayflower passenger (1620) as a child with his parents Elder William and Mary Brewster.",
@@ -4539,6 +4711,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F21"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 11,
       "note": "",
@@ -4618,6 +4792,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F22"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 8,
       "note": "",
@@ -4678,6 +4854,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F22"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 8,
       "note": "",
@@ -4750,6 +4928,10 @@ window.FAMILY_DATA = {
       "fams": [
         "F23"
       ],
+      "siblings": [
+        "I38"
+      ],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 9,
       "note": "",
@@ -4821,6 +5003,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F23"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 9,
       "note": "",
@@ -4892,6 +5076,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F25"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 12,
       "note": "Mayflower passenger (1620), signer of the Mayflower Compact, and ruling elder of Plymouth Colony.",
@@ -4989,6 +5175,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F25"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 12,
       "note": "Mayflower passenger (1620), wife of Elder William Brewster.",
@@ -5079,6 +5267,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F26"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 3,
       "note": "Also spelled Ostenstad / Oysteinstad; emigrated from western Norway ~1854; married Eli Serena Eriksdatter Aursland on 18 Dec 1858 near Baker, IL.",
@@ -5148,6 +5338,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F26"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 3,
       "note": "First married Ole Nelson Storesund (emigrated from Avaldsnes/Karmoy area); remarried John Hanson Osteinstad on 18 Dec 1858 near Baker, IL.",
@@ -5209,6 +5401,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F27"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 4,
       "note": "Lived at the Ur (Uhr) farm by the Ardalsfjord in Ardal, Hjelmeland, Rogaland.",
@@ -5277,6 +5471,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F28"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 3,
       "note": "",
@@ -5358,6 +5554,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F28"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 3,
       "note": "Died three weeks after giving birth to Charles Thomas Parsons.",
@@ -5434,6 +5632,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F29"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 4,
       "note": "Built one of the oldest surviving brick homes in Grayson Co., VA (DHR File #038-0006); will dated 3 Apr 1846.",
@@ -5510,6 +5710,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F29"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 4,
       "note": "",
@@ -5586,6 +5788,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F30"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 5,
       "note": "",
@@ -5653,6 +5857,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F30"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 5,
       "note": "",
@@ -5714,6 +5920,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F34"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 5,
       "note": "Parentage actively debated on WikiTree between William Welborn (1712-1773) & Ann Crabtree (MD->NC) vs. Samuel Wellborn & Mary Chapley; left unlinked pending primary proof.",
@@ -5783,6 +5991,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F34"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 5,
       "note": "Explicitly named as daughter Isabella Welborn in the 1799 Will of Moses Teague Sr.",
@@ -5850,6 +6060,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F31"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 4,
       "note": "",
@@ -5916,6 +6128,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F31"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 4,
       "note": "",
@@ -5982,6 +6196,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F32"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 3,
       "note": "",
@@ -6055,6 +6271,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F32"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 3,
       "note": "",
@@ -6110,6 +6328,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F33"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 4,
       "note": "",
@@ -6168,6 +6388,15 @@ window.FAMILY_DATA = {
       "fams": [
         "F35"
       ],
+      "siblings": [
+        "I179",
+        "I180",
+        "I181",
+        "I182",
+        "I183",
+        "I184"
+      ],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 1,
       "note": "",
@@ -6233,6 +6462,16 @@ window.FAMILY_DATA = {
       "fams": [
         "F35"
       ],
+      "siblings": [
+        "I185",
+        "I186",
+        "I187",
+        "I188",
+        "I189",
+        "I190",
+        "I191"
+      ],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 1,
       "note": "Recorded as Clara B. Davis in census and Greenspond Historical Society records; known in family as Clarissa Tulk.",
@@ -6299,6 +6538,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F36"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 2,
       "note": "Only child of Robert Tulk (1837-1876) and Hannah Hefferton (1853-1898); confirmed in Clifford Andrews, The Tulk Families (1993), p. 35. Father of 7 children with Beatrice Norris.",
@@ -6357,6 +6598,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F36"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 2,
       "note": "",
@@ -6417,6 +6660,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F37"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 2,
       "note": "Served on local Outport Road Boards for Pound Cove in the Year Book and Almanac of Newfoundland.",
@@ -6483,6 +6728,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F37"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 2,
       "note": "",
@@ -6549,6 +6796,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F38"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 3,
       "note": "",
@@ -6616,6 +6865,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F38"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 3,
       "note": "",
@@ -6675,6 +6926,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F39"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 4,
       "note": "",
@@ -6747,6 +7000,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F39"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 4,
       "note": "Second wife of William Henry Frederick Davis; mother of Isaac George Davis.",
@@ -6803,6 +7058,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F40"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 4,
       "note": "",
@@ -6869,6 +7126,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F40"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 4,
       "note": "",
@@ -6937,6 +7196,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F41"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 3,
       "note": "",
@@ -7004,6 +7265,10 @@ window.FAMILY_DATA = {
       "fams": [
         "F41"
       ],
+      "siblings": [
+        "I89"
+      ],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 3,
       "note": "Recorded as Caroline Jane / Dinah Jane Tulk; married her 1st cousin once removed David Norris on 18 Jul 1862 in Greenspond, NL. Sister of Robert Tulk (1837-1876).",
@@ -7071,6 +7336,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F42"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 4,
       "note": "Eldest child of Thomas Tulk and Mary Brown (age 20 at 1830 Greenspond baptism). Double ancestor of Beatrice Lorraine Tulk via children Robert (1837) and Dinah/Caroline Jane (1843).",
@@ -7148,6 +7415,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F42"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 4,
       "note": "Daughter of Robert Keats and Mahala Norris; married James Tulk on 26 Oct 1836 in Greenspond (later remarried James Parsons in 1870). Double ancestor of Beatrice Lorraine Tulk.",
@@ -7229,6 +7498,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F43"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 4,
       "note": "Died in Norway; his widow Eli and several of their 9 children emigrated to Illinois and Iowa, where descendants adopted the surname Erickson.",
@@ -7299,6 +7570,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F43"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 4,
       "note": "Born Oct/Dec 1784 on Musland farm (also associated with Erland); daughter of Guttorm Osmundsen Ikdal and Maren Larsdatter Musland.",
@@ -7369,6 +7642,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F44"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 5,
       "note": "Originated on Ikdal bruk 1, lived at Musland (wife's farm), and died at Erland bruk 2 in Rogaland.",
@@ -7438,6 +7713,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F44"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 5,
       "note": "",
@@ -7507,6 +7784,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F45"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 6,
       "note": "Patriarch of The Ikdal Family History (1947); took over full freehold farm at Ikdal in 1763, succeeding his father Johannes Osmundsen Ikdal.",
@@ -7579,6 +7858,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F45"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 6,
       "note": "Second wife of Osmund Johannessen Ikdal (married abt 1751).",
@@ -7647,6 +7928,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F27"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 4,
       "note": "Married Berge Jonson Uhr on 27 Feb 1814 in Hjelmeland, Rogaland (anglicized as \"Melinda\" in Illinois records).",
@@ -7709,6 +7992,10 @@ window.FAMILY_DATA = {
       "fams": [
         "F46"
       ],
+      "siblings": [
+        "I79"
+      ],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 3,
       "note": "Son of James Tulk (b. 1810) and Sarah Anne Keats (1820-1907); brother of Dinah/Caroline Jane Tulk. Father of Martin Tulk (The Tulk Families, p. 35).",
@@ -7776,6 +8063,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F46"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 3,
       "note": "Daughter of John Hefferton and Phoebe Vincent; 1st married Robert Tulk (son Martin Tulk), 2nd married Harry Robbins of Cat Harbour (Lumsden).",
@@ -7841,6 +8130,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F52"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 4,
       "note": "",
@@ -7907,6 +8198,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F52"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 4,
       "note": "",
@@ -7967,6 +8260,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F47"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 5,
       "note": "Founding patriarch of the Pinchard's Island Tulk family; arrived around 1809 from South England (likely Sherborne/Dorset via Christchurch fishing firm Sleat & Reid).",
@@ -8044,6 +8339,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F47"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 5,
       "note": "Age 38 in the 1830 Greenspond Anglican baptismal register; likely of the Brown family of Salvage and Middle Bill Cove, Cape Freels.",
@@ -8121,6 +8418,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F48"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 5,
       "note": "",
@@ -8204,6 +8503,10 @@ window.FAMILY_DATA = {
       "fams": [
         "F48"
       ],
+      "siblings": [
+        "I98"
+      ],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 5,
       "note": "Daughter of John Norris Sr. and Ruth Chapman; sister of John Norris Jr. (b. 1798).",
@@ -8285,6 +8588,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F49"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 6,
       "note": "",
@@ -8357,6 +8662,10 @@ window.FAMILY_DATA = {
       "fams": [
         "F50"
       ],
+      "siblings": [
+        "I96"
+      ],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 4,
       "note": "",
@@ -8417,6 +8726,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F50"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 4,
       "note": "",
@@ -8477,6 +8788,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F51"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 6,
       "note": "Early settler of Pinchard's Island; triple ancestor of Beatrice Lorraine Tulk via daughter Mahala Norris (twice via Robert & Dinah Tulk) and son John Norris Jr. (via David Norris).",
@@ -8570,6 +8883,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F51"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "tulk",
       "gen": 6,
       "note": "Wife of John Norris Sr.; triple ancestor of Beatrice Lorraine Tulk.",
@@ -8669,6 +8984,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F53"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 6,
       "note": "Served as godparent at grandson Robert Parsons's christening (24 Jun 1764, Albemarle Parish).",
@@ -8739,6 +9056,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F53"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 6,
       "note": "",
@@ -8807,6 +9126,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F54"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 7,
       "note": "",
@@ -8868,6 +9189,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F54"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 7,
       "note": "",
@@ -8927,6 +9250,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F55"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 6,
       "note": "Held extensive land grants along Abbott's Creek, Rowan Co., NC starting in the 1750s; 1799 Will explicitly names daughter Isabella Welborn.",
@@ -8997,6 +9322,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F55"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 6,
       "note": "",
@@ -9059,6 +9386,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F56"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 7,
       "note": "",
@@ -9128,6 +9457,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F56"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 7,
       "note": "",
@@ -9197,6 +9528,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F57"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 7,
       "note": "",
@@ -9258,6 +9591,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F57"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "parsons",
       "gen": 7,
       "note": "",
@@ -9317,6 +9652,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F58"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 7,
       "note": "",
@@ -9390,6 +9727,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F58"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 7,
       "note": "Buried 8 May 1738. Second wife of Johannes Osmundsen Ikdal.",
@@ -9459,6 +9798,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F59"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 8,
       "note": "Birth variably estimated 1650-1664 in Rogaland bygdeboker.",
@@ -9537,6 +9878,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F59"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 8,
       "note": "",
@@ -9607,6 +9950,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F60"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 8,
       "note": "",
@@ -9677,6 +10022,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F60"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 8,
       "note": "",
@@ -9741,6 +10088,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F61"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 7,
       "note": "Died between 1751 and 1755 on Tosvoll, Skjold.",
@@ -9812,6 +10161,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F61"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 7,
       "note": "",
@@ -9881,6 +10232,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F62"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 8,
       "note": "",
@@ -9945,6 +10298,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F62"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "hanson",
       "gen": 8,
       "note": "",
@@ -10011,6 +10366,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F63"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 2,
       "note": "WikiTree Albright-2724; Find a Grave #88541075. Brother of George S. Albright (murdered 14 Mar 1888 near Polo, IL).",
@@ -10085,6 +10442,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F63"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 2,
       "note": "WikiTree Beck-11515; enumerated in 1860 US Census in household of David Beck, Ogle Co., IL.",
@@ -10157,6 +10516,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F64"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 3,
       "note": "",
@@ -10211,6 +10572,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F65"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 2,
       "note": "3 Jul 1946 Dixon Evening Telegraph obituary states born 19 Dec 1869 in Franklin County, PA (IL death index/WikiTree Horton-10197 lists Washington, MD and a 10-year typo 1879). Daughter of Mathias Myers and Nancy Ellen Davis. 1st m. John A. Horton (30 May 1891, Ogle Co., IL; children Eva Mae Albright and Charles Mathias Horton); head of household in 1910 US Census (Polo Ward 3, MK6B-R25); 2nd m. Frank Travis (Jun 1913). Funeral at Brethren Church in Polo.",
@@ -10285,6 +10648,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F66"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 3,
       "note": "WikiTree Albright-2731; 1870 US Census (Ogle Co., IL) with wife Barbara and son John Henry Albright.",
@@ -10352,6 +10717,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F66"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 3,
       "note": "WikiTree Kochendarfer-18; survived the 14 Mar 1888 farmhand attack near Polo, IL in which her son George S. Albright was killed.",
@@ -10419,6 +10786,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F67"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 4,
       "note": "WikiTree Albright-2571; FamilySearch K85T-R7Y; Find a Grave #27208513.",
@@ -10495,6 +10864,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F67"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 4,
       "note": "WikiTree Martin-73131; FamilySearch KHHV-85M; Find a Grave #27208525.",
@@ -10567,6 +10938,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F68"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 5,
       "note": "WikiTree Martin-73122.",
@@ -10634,6 +11007,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F68"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 5,
       "note": "WikiTree Keller-9074.",
@@ -10701,6 +11076,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F69"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 4,
       "note": "WikiTree Kochendarfer-3; 1850 US Census South Woodbury Twp, Bedford Co., PA.",
@@ -10769,6 +11146,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F69"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 4,
       "note": "WikiTree Brumbaugh-245.",
@@ -10837,6 +11216,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F70"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 5,
       "note": "WikiTree Brumbaugh-234.",
@@ -10904,6 +11285,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F70"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 5,
       "note": "WikiTree Miller-55072.",
@@ -10971,6 +11354,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F71"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 6,
       "note": "WikiTree Brumbaugh-97. Arrived at Philadelphia on the ship Nancy (31 Aug 1750), signing loyalty oath as Johann Jacob Brumbach (Strassburger 1934, v.1, p.443). Settled Conococheague District near Hagerstown, MD, patenting tract \"Ill Will\".",
@@ -11049,6 +11434,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F71"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 6,
       "note": "WikiTree Angle-4; original German family surname Engel.",
@@ -11119,6 +11506,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F72"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 7,
       "note": "WikiTree Angle-5. Original German surname Engel; possibly arrived Philadelphia 15 Sep 1748 on ship Two Brothers (Strassburger 1934). Traditional c.1684 Bern, Switzerland birth flagged on WikiTree as needing verification.",
@@ -11184,6 +11573,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F72"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 7,
       "note": "WikiTree Baker-1122.",
@@ -11253,6 +11644,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F65"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 2,
       "note": "Married Florence Myers on 30 May 1891 in Ogle County, IL (Illinois, County Marriages, FamilySearch KFLF-5D9, FHL 1,420,756). Father of Eva Mae Horton (1891-1937) and Charles Mathias Horton (1895-1962).",
@@ -11313,6 +11706,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F73"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 3,
       "note": "WikiTree Myers-13339; Find a Grave #132795851; IL Deaths NQ4N-4D9 (names parents Peter Myers and Susan Teach). Civil War veteran (Illinois Soldier Burial Places QVY9-98WC). Enumerated 1870 Washington Co., MD; 1880 Lincoln Twp, Ogle Co., IL; 1900 Palmyra Twp, Lee Co., IL. Buried Emmert (Dunkard / German Baptist) Cemetery.",
@@ -11386,6 +11781,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F73"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 3,
       "note": "WikiTree Davis-63801; Find a Grave QVGY-96BJ. Wife of Mathias Myers.",
@@ -11457,6 +11854,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F74"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 4,
       "note": "WikiTree Myers-13303; Find a Grave #26932069 (Broadfording Bible Brethren Church Cemetery). Enumerated 1850-1880 in Montgomery Township / Welsh Run, Franklin Co., PA; father of 13 children with Susan Teach.",
@@ -11533,6 +11932,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F74"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 4,
       "note": "WikiTree Teach-35; married Peter Myers in 1839; mother of 13 children in Welsh Run, Montgomery Twp, Franklin Co., PA.",
@@ -11607,6 +12008,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F75"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 5,
       "note": "WikiTree Teach-37; enumerated 1810, 1820, 1830, and 1840 US Censuses in Montgomery Township, Franklin Co., PA; later migrated to Fulton County, IL.",
@@ -11676,6 +12079,8 @@ window.FAMILY_DATA = {
       "fams": [
         "F75"
       ],
+      "siblings": [],
+      "isCollateral": false,
       "branch": "albright",
       "gen": 5,
       "note": "WikiTree Rush-3078; 1st wife of Peter Teach (m. abt 1810). Research note: some trees list her surname as Hull (sister of Peter Teach's 2nd wife Martha Rush Hull).",
@@ -11721,6 +12126,2106 @@ window.FAMILY_DATA = {
           "detail": "Passed away abt 1830 in Pennsylvania, USA"
         }
       ]
+    },
+    "I147": {
+      "id": "I147",
+      "name": "Robert Fay Hanson",
+      "nick": "Bob",
+      "sex": "M",
+      "birth": "1929",
+      "birthPlace": "Linn Grove, Buena Vista, Iowa, USA",
+      "death": "2008",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S42"
+      ],
+      "famc": [
+        "F2"
+      ],
+      "fams": [],
+      "siblings": [
+        "I1",
+        "I148",
+        "I149",
+        "I150",
+        "I151",
+        "I152",
+        "I153"
+      ],
+      "isCollateral": true,
+      "branch": "hanson",
+      "gen": 0,
+      "note": "Older brother of James Allen Hanson; son of Hiram Royal Hanson and Agnes Laurine Fonley.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of James Allen Hanson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1929",
+          "place": "Linn Grove, Buena Vista, Iowa, USA",
+          "detail": "Born 1929 in Linn Grove, Buena Vista, Iowa, USA"
+        },
+        {
+          "type": "Death",
+          "date": "2008",
+          "place": "",
+          "detail": "Passed away 2008"
+        }
+      ]
+    },
+    "I148": {
+      "id": "I148",
+      "name": "Rachel Ann Hanson",
+      "nick": "",
+      "sex": "F",
+      "birth": "1931",
+      "birthPlace": "Linn Grove, Buena Vista, Iowa, USA",
+      "death": "2014",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S42"
+      ],
+      "famc": [
+        "F2"
+      ],
+      "fams": [],
+      "siblings": [
+        "I147",
+        "I1",
+        "I149",
+        "I150",
+        "I151",
+        "I152",
+        "I153"
+      ],
+      "isCollateral": true,
+      "branch": "hanson",
+      "gen": 0,
+      "note": "Sister of James Allen Hanson; married surname Storm.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of James Allen Hanson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1931",
+          "place": "Linn Grove, Buena Vista, Iowa, USA",
+          "detail": "Born 1931 in Linn Grove, Buena Vista, Iowa, USA"
+        },
+        {
+          "type": "Death",
+          "date": "2014",
+          "place": "",
+          "detail": "Passed away 2014"
+        }
+      ]
+    },
+    "I149": {
+      "id": "I149",
+      "name": "Caroll Jean Hanson",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [],
+      "famc": [
+        "F2"
+      ],
+      "fams": [],
+      "siblings": [
+        "I147",
+        "I1",
+        "I148",
+        "I150",
+        "I151",
+        "I152",
+        "I153"
+      ],
+      "isCollateral": true,
+      "branch": "hanson",
+      "gen": 0,
+      "note": "Sibling of James Allen Hanson; child of Hiram Royal Hanson and Agnes Laurine Fonley.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of James Allen Hanson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": []
+    },
+    "I150": {
+      "id": "I150",
+      "name": "John Hiram Hanson",
+      "nick": "",
+      "sex": "M",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [],
+      "famc": [
+        "F2"
+      ],
+      "fams": [],
+      "siblings": [
+        "I147",
+        "I1",
+        "I148",
+        "I149",
+        "I151",
+        "I152",
+        "I153"
+      ],
+      "isCollateral": true,
+      "branch": "hanson",
+      "gen": 0,
+      "note": "Brother of James Allen Hanson; son of Hiram Royal Hanson and Agnes Laurine Fonley.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of James Allen Hanson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": []
+    },
+    "I151": {
+      "id": "I151",
+      "name": "Harold Orvis Hanson",
+      "nick": "",
+      "sex": "M",
+      "birth": "1936",
+      "birthPlace": "Linn Grove, Buena Vista, Iowa, USA",
+      "death": "2021",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S4"
+      ],
+      "famc": [
+        "F2"
+      ],
+      "fams": [],
+      "siblings": [
+        "I147",
+        "I1",
+        "I148",
+        "I149",
+        "I150",
+        "I152",
+        "I153"
+      ],
+      "isCollateral": true,
+      "branch": "hanson",
+      "gen": 0,
+      "note": "Brother of James Allen Hanson; son of Hiram Royal Hanson and Agnes Laurine Fonley.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of James Allen Hanson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1936",
+          "place": "Linn Grove, Buena Vista, Iowa, USA",
+          "detail": "Born 1936 in Linn Grove, Buena Vista, Iowa, USA"
+        },
+        {
+          "type": "Death",
+          "date": "2021",
+          "place": "",
+          "detail": "Passed away 2021"
+        }
+      ]
+    },
+    "I152": {
+      "id": "I152",
+      "name": "Janet June Hanson",
+      "nick": "",
+      "sex": "F",
+      "birth": "1938",
+      "birthPlace": "Linn Grove, Buena Vista, Iowa, USA",
+      "death": "1961",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S42"
+      ],
+      "famc": [
+        "F2"
+      ],
+      "fams": [],
+      "siblings": [
+        "I147",
+        "I1",
+        "I148",
+        "I149",
+        "I150",
+        "I151",
+        "I153"
+      ],
+      "isCollateral": true,
+      "branch": "hanson",
+      "gen": 0,
+      "note": "Sister of James Allen Hanson; married surname Angert.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of James Allen Hanson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1938",
+          "place": "Linn Grove, Buena Vista, Iowa, USA",
+          "detail": "Born 1938 in Linn Grove, Buena Vista, Iowa, USA"
+        },
+        {
+          "type": "Death",
+          "date": "1961",
+          "place": "",
+          "detail": "Passed away 1961"
+        }
+      ]
+    },
+    "I153": {
+      "id": "I153",
+      "name": "Donna Lee Hanson",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [],
+      "famc": [
+        "F2"
+      ],
+      "fams": [],
+      "siblings": [
+        "I147",
+        "I1",
+        "I148",
+        "I149",
+        "I150",
+        "I151",
+        "I152"
+      ],
+      "isCollateral": true,
+      "branch": "hanson",
+      "gen": 0,
+      "note": "Sister of James Allen Hanson; married surname Benson.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of James Allen Hanson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": []
+    },
+    "I154": {
+      "id": "I154",
+      "name": "Ruth Helen Albright",
+      "nick": "",
+      "sex": "F",
+      "birth": "30 Jan 1917",
+      "birthPlace": "Ogle, Illinois, USA",
+      "death": "27 Nov 2008",
+      "deathPlace": "Oregon, Ogle, Illinois, USA",
+      "burial": "Daysville Cemetery, Oregon, Ogle, Illinois, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S8"
+      ],
+      "famc": [
+        "F5"
+      ],
+      "fams": [],
+      "siblings": [
+        "I2"
+      ],
+      "isCollateral": true,
+      "branch": "albright",
+      "gen": 0,
+      "note": "Older sister of Virginia (Albright) Hanson; married Ernest \"Harlan\" Hughes on 21 Apr 1945.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of Virginia Albright",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "30 Jan 1917",
+          "place": "Ogle, Illinois, USA",
+          "detail": "Born 30 Jan 1917 in Ogle, Illinois, USA"
+        },
+        {
+          "type": "Death",
+          "date": "27 Nov 2008",
+          "place": "Oregon, Ogle, Illinois, USA",
+          "detail": "Passed away 27 Nov 2008 in Oregon, Ogle, Illinois, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Daysville Cemetery, Oregon, Ogle, Illinois, USA",
+          "detail": "Buried at Daysville Cemetery, Oregon, Ogle, Illinois, USA"
+        }
+      ]
+    },
+    "I155": {
+      "id": "I155",
+      "name": "Jeanette M. Parsons",
+      "nick": "",
+      "sex": "F",
+      "birth": "24 May 1938",
+      "birthPlace": "Asotin, Washington, USA",
+      "death": "2 Sep 2006",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S7"
+      ],
+      "famc": [
+        "F7"
+      ],
+      "fams": [],
+      "siblings": [
+        "I3",
+        "I156",
+        "I157",
+        "I158"
+      ],
+      "isCollateral": true,
+      "branch": "parsons",
+      "gen": 0,
+      "note": "Sister of Graeson Herbert Parsons; married surname Hodson.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of Graeson Herbert Parsons",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "24 May 1938",
+          "place": "Asotin, Washington, USA",
+          "detail": "Born 24 May 1938 in Asotin, Washington, USA"
+        },
+        {
+          "type": "Death",
+          "date": "2 Sep 2006",
+          "place": "",
+          "detail": "Passed away 2 Sep 2006"
+        }
+      ]
+    },
+    "I156": {
+      "id": "I156",
+      "name": "Quinten Parsons",
+      "nick": "",
+      "sex": "M",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [],
+      "famc": [
+        "F7"
+      ],
+      "fams": [],
+      "siblings": [
+        "I3",
+        "I155",
+        "I157",
+        "I158"
+      ],
+      "isCollateral": true,
+      "branch": "parsons",
+      "gen": 0,
+      "note": "Brother of Graeson Herbert Parsons; son of John McCoy Parsons and Clara Myrtle Damon.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of Graeson Herbert Parsons",
+      "portrait": "",
+      "artifactIds": [],
+      "events": []
+    },
+    "I157": {
+      "id": "I157",
+      "name": "Steven Parsons",
+      "nick": "",
+      "sex": "M",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [],
+      "famc": [
+        "F7"
+      ],
+      "fams": [],
+      "siblings": [
+        "I3",
+        "I155",
+        "I156",
+        "I158"
+      ],
+      "isCollateral": true,
+      "branch": "parsons",
+      "gen": 0,
+      "note": "Brother of Graeson Herbert Parsons; son of John McCoy Parsons and Clara Myrtle Damon.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of Graeson Herbert Parsons",
+      "portrait": "",
+      "artifactIds": [],
+      "events": []
+    },
+    "I158": {
+      "id": "I158",
+      "name": "Bethene Parsons",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [],
+      "famc": [
+        "F7"
+      ],
+      "fams": [],
+      "siblings": [
+        "I3",
+        "I155",
+        "I156",
+        "I157"
+      ],
+      "isCollateral": true,
+      "branch": "parsons",
+      "gen": 0,
+      "note": "Sister of Graeson Herbert Parsons; married surname Reiman.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of Graeson Herbert Parsons",
+      "portrait": "",
+      "artifactIds": [],
+      "events": []
+    },
+    "I159": {
+      "id": "I159",
+      "name": "Lloyd Tulk",
+      "nick": "",
+      "sex": "M",
+      "birth": "1938",
+      "birthPlace": "Newtown, Bonavista Bay, Newfoundland, Canada",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S23"
+      ],
+      "famc": [
+        "F35"
+      ],
+      "fams": [],
+      "siblings": [
+        "I4",
+        "I160",
+        "I161",
+        "I162",
+        "I163",
+        "I164"
+      ],
+      "isCollateral": true,
+      "branch": "tulk",
+      "gen": 0,
+      "note": "Brother of Beatrice Lorraine Tulk; listed in The Tulk Families (1993) and 1945 NL Census.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of Beatrice Lorraine Tulk",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1938",
+          "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1938 in Newtown, Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
+    },
+    "I160": {
+      "id": "I160",
+      "name": "Stella Tulk",
+      "nick": "",
+      "sex": "F",
+      "birth": "1940",
+      "birthPlace": "Newtown, Bonavista Bay, Newfoundland, Canada",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S23"
+      ],
+      "famc": [
+        "F35"
+      ],
+      "fams": [],
+      "siblings": [
+        "I4",
+        "I159",
+        "I161",
+        "I162",
+        "I163",
+        "I164"
+      ],
+      "isCollateral": true,
+      "branch": "tulk",
+      "gen": 0,
+      "note": "Sister of Beatrice Lorraine Tulk; listed in The Tulk Families (1993) and 1945 NL Census.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of Beatrice Lorraine Tulk",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1940",
+          "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1940 in Newtown, Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
+    },
+    "I161": {
+      "id": "I161",
+      "name": "Leo Tulk",
+      "nick": "",
+      "sex": "M",
+      "birth": "1942",
+      "birthPlace": "Newtown, Bonavista Bay, Newfoundland, Canada",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S23"
+      ],
+      "famc": [
+        "F35"
+      ],
+      "fams": [],
+      "siblings": [
+        "I4",
+        "I159",
+        "I160",
+        "I162",
+        "I163",
+        "I164"
+      ],
+      "isCollateral": true,
+      "branch": "tulk",
+      "gen": 0,
+      "note": "Brother of Beatrice Lorraine Tulk; listed in The Tulk Families (1993) and 1945 NL Census.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of Beatrice Lorraine Tulk",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1942",
+          "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1942 in Newtown, Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
+    },
+    "I162": {
+      "id": "I162",
+      "name": "Gilbert Tulk",
+      "nick": "",
+      "sex": "M",
+      "birth": "1947",
+      "birthPlace": "Newtown, Bonavista Bay, Newfoundland, Canada",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S23"
+      ],
+      "famc": [
+        "F35"
+      ],
+      "fams": [],
+      "siblings": [
+        "I4",
+        "I159",
+        "I160",
+        "I161",
+        "I163",
+        "I164"
+      ],
+      "isCollateral": true,
+      "branch": "tulk",
+      "gen": 0,
+      "note": "Brother of Beatrice Lorraine Tulk; listed in The Tulk Families (1993).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of Beatrice Lorraine Tulk",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1947",
+          "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1947 in Newtown, Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
+    },
+    "I163": {
+      "id": "I163",
+      "name": "Gordon Tulk",
+      "nick": "",
+      "sex": "M",
+      "birth": "1950",
+      "birthPlace": "Newtown, Bonavista Bay, Newfoundland, Canada",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S23"
+      ],
+      "famc": [
+        "F35"
+      ],
+      "fams": [],
+      "siblings": [
+        "I4",
+        "I159",
+        "I160",
+        "I161",
+        "I162",
+        "I164"
+      ],
+      "isCollateral": true,
+      "branch": "tulk",
+      "gen": 0,
+      "note": "Brother of Beatrice Lorraine Tulk; listed in The Tulk Families (1993).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of Beatrice Lorraine Tulk",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1950",
+          "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1950 in Newtown, Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
+    },
+    "I164": {
+      "id": "I164",
+      "name": "Terrence Tulk",
+      "nick": "",
+      "sex": "M",
+      "birth": "1953",
+      "birthPlace": "Newtown, Bonavista Bay, Newfoundland, Canada",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S23"
+      ],
+      "famc": [
+        "F35"
+      ],
+      "fams": [],
+      "siblings": [
+        "I4",
+        "I159",
+        "I160",
+        "I161",
+        "I162",
+        "I163"
+      ],
+      "isCollateral": true,
+      "branch": "tulk",
+      "gen": 0,
+      "note": "Brother of Beatrice Lorraine Tulk; listed in The Tulk Families (1993).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of Beatrice Lorraine Tulk",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1953",
+          "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1953 in Newtown, Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
+    },
+    "I165": {
+      "id": "I165",
+      "name": "Sadie Amy Hanson",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [],
+      "famc": [
+        "F8"
+      ],
+      "fams": [],
+      "siblings": [
+        "I5",
+        "I166"
+      ],
+      "isCollateral": true,
+      "branch": "hanson",
+      "gen": 1,
+      "note": "Sister of Hiram Royal Hanson; daughter of Hans Ole Hanson and Rachel Bergeson; married Tennis Bernhart Mickelson (The Ikdal Family History).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of Hiram Royal Hanson (Jim's aunt)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": []
+    },
+    "I166": {
+      "id": "I166",
+      "name": "Pearl Amelia Hanson",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [],
+      "famc": [
+        "F8"
+      ],
+      "fams": [],
+      "siblings": [
+        "I5",
+        "I165"
+      ],
+      "isCollateral": true,
+      "branch": "hanson",
+      "gen": 1,
+      "note": "Sister of Hiram Royal Hanson; daughter of Hans Ole Hanson and Rachel Bergeson; married Carl Okee Jasper Friedlund (The Ikdal Family History).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of Hiram Royal Hanson (Jim's aunt)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": []
+    },
+    "I167": {
+      "id": "I167",
+      "name": "Roy Lee Albright",
+      "nick": "",
+      "sex": "M",
+      "birth": "Nov 1889",
+      "birthPlace": "Eagle Point, Ogle, Illinois, USA",
+      "death": "15 Oct 1921",
+      "deathPlace": "Polo, Ogle, Illinois, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S42"
+      ],
+      "famc": [
+        "F63"
+      ],
+      "fams": [],
+      "siblings": [
+        "I10",
+        "I168",
+        "I169",
+        "I170",
+        "I171"
+      ],
+      "isCollateral": true,
+      "branch": "albright",
+      "gen": 1,
+      "note": "WikiTree Albright-2726; brother of George D. Albright; son of John Henry Albright and Margaret Elizabeth Beck.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of George D. Albright (Virginia's uncle)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "Nov 1889",
+          "place": "Eagle Point, Ogle, Illinois, USA",
+          "detail": "Born Nov 1889 in Eagle Point, Ogle, Illinois, USA"
+        },
+        {
+          "type": "Death",
+          "date": "15 Oct 1921",
+          "place": "Polo, Ogle, Illinois, USA",
+          "detail": "Passed away 15 Oct 1921 in Polo, Ogle, Illinois, USA"
+        }
+      ]
+    },
+    "I168": {
+      "id": "I168",
+      "name": "Alice Albright",
+      "nick": "",
+      "sex": "F",
+      "birth": "1893",
+      "birthPlace": "Illinois, USA",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S42"
+      ],
+      "famc": [
+        "F63"
+      ],
+      "fams": [],
+      "siblings": [
+        "I10",
+        "I167",
+        "I169",
+        "I170",
+        "I171"
+      ],
+      "isCollateral": true,
+      "branch": "albright",
+      "gen": 1,
+      "note": "WikiTree Albright-2736; sister of George D. Albright; married surname Hoffman.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of George D. Albright (Virginia's aunt)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1893",
+          "place": "Illinois, USA",
+          "detail": "Born 1893 in Illinois, USA"
+        }
+      ]
+    },
+    "I169": {
+      "id": "I169",
+      "name": "Lloyd Elmer Albright",
+      "nick": "",
+      "sex": "M",
+      "birth": "1 Apr 1895",
+      "birthPlace": "Illinois, USA",
+      "death": "2 Aug 1954",
+      "deathPlace": "Chicago, Cook, Illinois, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S42"
+      ],
+      "famc": [
+        "F63"
+      ],
+      "fams": [],
+      "siblings": [
+        "I10",
+        "I167",
+        "I168",
+        "I170",
+        "I171"
+      ],
+      "isCollateral": true,
+      "branch": "albright",
+      "gen": 1,
+      "note": "WikiTree Albright-2725; brother of George D. Albright.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of George D. Albright (Virginia's uncle)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1 Apr 1895",
+          "place": "Illinois, USA",
+          "detail": "Born 1 Apr 1895 in Illinois, USA"
+        },
+        {
+          "type": "Death",
+          "date": "2 Aug 1954",
+          "place": "Chicago, Cook, Illinois, USA",
+          "detail": "Passed away 2 Aug 1954 in Chicago, Cook, Illinois, USA"
+        }
+      ]
+    },
+    "I170": {
+      "id": "I170",
+      "name": "Mabel Albright",
+      "nick": "",
+      "sex": "F",
+      "birth": "Jul 1897",
+      "birthPlace": "Ogle, Illinois, USA",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S42"
+      ],
+      "famc": [
+        "F63"
+      ],
+      "fams": [],
+      "siblings": [
+        "I10",
+        "I167",
+        "I168",
+        "I169",
+        "I171"
+      ],
+      "isCollateral": true,
+      "branch": "albright",
+      "gen": 1,
+      "note": "WikiTree Albright-2802; sister of George D. Albright; married surname Bender.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of George D. Albright (Virginia's aunt)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "Jul 1897",
+          "place": "Ogle, Illinois, USA",
+          "detail": "Born Jul 1897 in Ogle, Illinois, USA"
+        }
+      ]
+    },
+    "I171": {
+      "id": "I171",
+      "name": "Lucy Albright",
+      "nick": "",
+      "sex": "F",
+      "birth": "23 Dec 1899",
+      "birthPlace": "Polo, Ogle, Illinois, USA",
+      "death": "22 Aug 1974",
+      "deathPlace": "Polo, Ogle, Illinois, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S42"
+      ],
+      "famc": [
+        "F63"
+      ],
+      "fams": [],
+      "siblings": [
+        "I10",
+        "I167",
+        "I168",
+        "I169",
+        "I170"
+      ],
+      "isCollateral": true,
+      "branch": "albright",
+      "gen": 1,
+      "note": "WikiTree Albright-2727; sister of George D. Albright; married surname Wynn.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of George D. Albright (Virginia's aunt)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "23 Dec 1899",
+          "place": "Polo, Ogle, Illinois, USA",
+          "detail": "Born 23 Dec 1899 in Polo, Ogle, Illinois, USA"
+        },
+        {
+          "type": "Death",
+          "date": "22 Aug 1974",
+          "place": "Polo, Ogle, Illinois, USA",
+          "detail": "Passed away 22 Aug 1974 in Polo, Ogle, Illinois, USA"
+        }
+      ]
+    },
+    "I172": {
+      "id": "I172",
+      "name": "Charles Mathias Horton",
+      "nick": "",
+      "sex": "M",
+      "birth": "9 Apr 1895",
+      "birthPlace": "Mount Morris, Ogle, Illinois, USA",
+      "death": "Jan 1962",
+      "deathPlace": "Polo, Ogle, Illinois, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S39"
+      ],
+      "famc": [
+        "F65"
+      ],
+      "fams": [],
+      "siblings": [
+        "I11"
+      ],
+      "isCollateral": true,
+      "branch": "albright",
+      "gen": 1,
+      "note": "WikiTree Horton-2582; brother of Eva Mae (Horton) Albright; named after maternal grandfather Mathias Myers. Named as surviving son in Florence (Myers) Horton Travis's 3 Jul 1946 obituary.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of Eva Mae Horton (Virginia's uncle)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "9 Apr 1895",
+          "place": "Mount Morris, Ogle, Illinois, USA",
+          "detail": "Born 9 Apr 1895 in Mount Morris, Ogle, Illinois, USA"
+        },
+        {
+          "type": "Death",
+          "date": "Jan 1962",
+          "place": "Polo, Ogle, Illinois, USA",
+          "detail": "Passed away Jan 1962 in Polo, Ogle, Illinois, USA"
+        }
+      ]
+    },
+    "I173": {
+      "id": "I173",
+      "name": "Albert Galushia Parsons",
+      "nick": "",
+      "sex": "M",
+      "birth": "23 Apr 1896",
+      "birthPlace": "Asotin, Washington, USA",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S42"
+      ],
+      "famc": [
+        "F10"
+      ],
+      "fams": [],
+      "siblings": [
+        "I12"
+      ],
+      "isCollateral": true,
+      "branch": "parsons",
+      "gen": 1,
+      "note": "Older brother of John McCoy Parsons; son of Charles Thomas Parsons and Alice Edna Halsey.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of John McCoy Parsons (Graeson's uncle)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "23 Apr 1896",
+          "place": "Asotin, Washington, USA",
+          "detail": "Born 23 Apr 1896 in Asotin, Washington, USA"
+        }
+      ]
+    },
+    "I174": {
+      "id": "I174",
+      "name": "Gladys Mabelle Damon",
+      "nick": "",
+      "sex": "F",
+      "birth": "1918",
+      "birthPlace": "",
+      "death": "2000",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S42"
+      ],
+      "famc": [
+        "F11"
+      ],
+      "fams": [],
+      "siblings": [
+        "I13",
+        "I175",
+        "I176",
+        "I177",
+        "I178"
+      ],
+      "isCollateral": true,
+      "branch": "parsons",
+      "gen": 1,
+      "note": "Sister of Clara Myrtle Damon; married Philip Harold Reiman.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of Clara Myrtle Damon (Graeson's aunt)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1918",
+          "place": "",
+          "detail": "Born 1918"
+        },
+        {
+          "type": "Death",
+          "date": "2000",
+          "place": "",
+          "detail": "Passed away 2000"
+        }
+      ]
+    },
+    "I175": {
+      "id": "I175",
+      "name": "Charles Warren Damon",
+      "nick": "",
+      "sex": "M",
+      "birth": "1919",
+      "birthPlace": "",
+      "death": "1991",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S42"
+      ],
+      "famc": [
+        "F11"
+      ],
+      "fams": [],
+      "siblings": [
+        "I13",
+        "I174",
+        "I176",
+        "I177",
+        "I178"
+      ],
+      "isCollateral": true,
+      "branch": "parsons",
+      "gen": 1,
+      "note": "Brother of Clara Myrtle Damon; son of Rev. Herbert Milton Damon and Edna Marietta Sherman.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of Clara Myrtle Damon (Graeson's uncle)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1919",
+          "place": "",
+          "detail": "Born 1919"
+        },
+        {
+          "type": "Death",
+          "date": "1991",
+          "place": "",
+          "detail": "Passed away 1991"
+        }
+      ]
+    },
+    "I176": {
+      "id": "I176",
+      "name": "Verne La Due Damon",
+      "nick": "",
+      "sex": "M",
+      "birth": "11 Aug 1921",
+      "birthPlace": "Seattle, King, Washington, USA",
+      "death": "1986",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S42"
+      ],
+      "famc": [
+        "F11"
+      ],
+      "fams": [],
+      "siblings": [
+        "I13",
+        "I174",
+        "I175",
+        "I177",
+        "I178"
+      ],
+      "isCollateral": true,
+      "branch": "parsons",
+      "gen": 1,
+      "note": "Brother of Clara Myrtle Damon; son of Rev. Herbert Milton Damon and Edna Marietta Sherman.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of Clara Myrtle Damon (Graeson's uncle)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "11 Aug 1921",
+          "place": "Seattle, King, Washington, USA",
+          "detail": "Born 11 Aug 1921 in Seattle, King, Washington, USA"
+        },
+        {
+          "type": "Death",
+          "date": "1986",
+          "place": "",
+          "detail": "Passed away 1986"
+        }
+      ]
+    },
+    "I177": {
+      "id": "I177",
+      "name": "Mary Frances Damon",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [],
+      "famc": [
+        "F11"
+      ],
+      "fams": [],
+      "siblings": [
+        "I13",
+        "I174",
+        "I175",
+        "I176",
+        "I178"
+      ],
+      "isCollateral": true,
+      "branch": "parsons",
+      "gen": 1,
+      "note": "Sister of Clara Myrtle Damon; daughter of Rev. Herbert Milton Damon and Edna Marietta Sherman.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of Clara Myrtle Damon (Graeson's aunt)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": []
+    },
+    "I178": {
+      "id": "I178",
+      "name": "Velma Lucille Damon",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [],
+      "famc": [
+        "F11"
+      ],
+      "fams": [],
+      "siblings": [
+        "I13",
+        "I174",
+        "I175",
+        "I176",
+        "I177"
+      ],
+      "isCollateral": true,
+      "branch": "parsons",
+      "gen": 1,
+      "note": "Sister of Clara Myrtle Damon; daughter of Rev. Herbert Milton Damon and Edna Marietta Sherman.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of Clara Myrtle Damon (Graeson's aunt)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": []
+    },
+    "I179": {
+      "id": "I179",
+      "name": "Nathan Tulk",
+      "nick": "",
+      "sex": "M",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [],
+      "famc": [
+        "F36"
+      ],
+      "fams": [],
+      "siblings": [
+        "I66",
+        "I180",
+        "I181",
+        "I182",
+        "I183",
+        "I184"
+      ],
+      "isCollateral": true,
+      "branch": "tulk",
+      "gen": 1,
+      "note": "Brother of George N. Tulk; died in his early twenties (The Tulk Families, p. 35).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of George N. Tulk (Lorraine's uncle)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": []
+    },
+    "I180": {
+      "id": "I180",
+      "name": "James Tulk",
+      "nick": "",
+      "sex": "M",
+      "birth": "1904",
+      "birthPlace": "Newtown, Bonavista Bay, Newfoundland, Canada",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S23"
+      ],
+      "famc": [
+        "F36"
+      ],
+      "fams": [],
+      "siblings": [
+        "I66",
+        "I179",
+        "I181",
+        "I182",
+        "I183",
+        "I184"
+      ],
+      "isCollateral": true,
+      "branch": "tulk",
+      "gen": 1,
+      "note": "Brother of George N. Tulk; resided at Deer Lake, NL (The Tulk Families, p. 35).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of George N. Tulk (Lorraine's uncle)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1904",
+          "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1904 in Newtown, Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
+    },
+    "I181": {
+      "id": "I181",
+      "name": "Eva Tulk",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [],
+      "famc": [
+        "F36"
+      ],
+      "fams": [],
+      "siblings": [
+        "I66",
+        "I179",
+        "I180",
+        "I182",
+        "I183",
+        "I184"
+      ],
+      "isCollateral": true,
+      "branch": "tulk",
+      "gen": 1,
+      "note": "Sister of George N. Tulk; married Harold Keats (1909-1975) of Cormack, NL (The Tulk Families, p. 35).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of George N. Tulk (Lorraine's aunt)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": []
+    },
+    "I182": {
+      "id": "I182",
+      "name": "Robert Tulk",
+      "nick": "",
+      "sex": "M",
+      "birth": "1915",
+      "birthPlace": "Newtown, Bonavista Bay, Newfoundland, Canada",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S23"
+      ],
+      "famc": [
+        "F36"
+      ],
+      "fams": [],
+      "siblings": [
+        "I66",
+        "I179",
+        "I180",
+        "I181",
+        "I183",
+        "I184"
+      ],
+      "isCollateral": true,
+      "branch": "tulk",
+      "gen": 1,
+      "note": "Brother of George N. Tulk (The Tulk Families, p. 35).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of George N. Tulk (Lorraine's uncle)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1915",
+          "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1915 in Newtown, Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
+    },
+    "I183": {
+      "id": "I183",
+      "name": "Sarah Tulk",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [],
+      "famc": [
+        "F36"
+      ],
+      "fams": [],
+      "siblings": [
+        "I66",
+        "I179",
+        "I180",
+        "I181",
+        "I182",
+        "I184"
+      ],
+      "isCollateral": true,
+      "branch": "tulk",
+      "gen": 1,
+      "note": "Sister of George N. Tulk (The Tulk Families, p. 35).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of George N. Tulk (Lorraine's aunt)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": []
+    },
+    "I184": {
+      "id": "I184",
+      "name": "Emma Cassie Tulk",
+      "nick": "",
+      "sex": "F",
+      "birth": "1915",
+      "birthPlace": "Newtown, Bonavista Bay, Newfoundland, Canada",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S23"
+      ],
+      "famc": [
+        "F36"
+      ],
+      "fams": [],
+      "siblings": [
+        "I66",
+        "I179",
+        "I180",
+        "I181",
+        "I182",
+        "I183"
+      ],
+      "isCollateral": true,
+      "branch": "tulk",
+      "gen": 1,
+      "note": "Sister of George N. Tulk (The Tulk Families, p. 35).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of George N. Tulk (Lorraine's aunt)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1915",
+          "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1915 in Newtown, Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
+    },
+    "I185": {
+      "id": "I185",
+      "name": "Evelyn Davis",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [],
+      "famc": [
+        "F37"
+      ],
+      "fams": [],
+      "siblings": [
+        "I186",
+        "I187",
+        "I67",
+        "I188",
+        "I189",
+        "I190",
+        "I191"
+      ],
+      "isCollateral": true,
+      "branch": "tulk",
+      "gen": 1,
+      "note": "Sister of Clarissa/Clara B. Davis; daughter of Gilbert Davis and Susanna Norris (Greenspond Historical Society).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of Clarissa B. Davis (Lorraine's aunt)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": []
+    },
+    "I186": {
+      "id": "I186",
+      "name": "Mabel Davis",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [],
+      "famc": [
+        "F37"
+      ],
+      "fams": [],
+      "siblings": [
+        "I185",
+        "I187",
+        "I67",
+        "I188",
+        "I189",
+        "I190",
+        "I191"
+      ],
+      "isCollateral": true,
+      "branch": "tulk",
+      "gen": 1,
+      "note": "Sister of Clarissa/Clara B. Davis; married Hubert Wells (Greenspond Historical Society).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of Clarissa B. Davis (Lorraine's aunt)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": []
+    },
+    "I187": {
+      "id": "I187",
+      "name": "Clarence G. Davis",
+      "nick": "",
+      "sex": "M",
+      "birth": "1908",
+      "birthPlace": "Pound Cove, Bonavista Bay, Newfoundland, Canada",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S24"
+      ],
+      "famc": [
+        "F37"
+      ],
+      "fams": [],
+      "siblings": [
+        "I185",
+        "I186",
+        "I67",
+        "I188",
+        "I189",
+        "I190",
+        "I191"
+      ],
+      "isCollateral": true,
+      "branch": "tulk",
+      "gen": 1,
+      "note": "Brother of Clarissa/Clara B. Davis; married Beatrice M. Ford (Greenspond Historical Society).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of Clarissa B. Davis (Lorraine's uncle)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1908",
+          "place": "Pound Cove, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1908 in Pound Cove, Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
+    },
+    "I188": {
+      "id": "I188",
+      "name": "Vera Mary L. Davis",
+      "nick": "",
+      "sex": "F",
+      "birth": "1910",
+      "birthPlace": "Pound Cove, Bonavista Bay, Newfoundland, Canada",
+      "death": "1934",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S24"
+      ],
+      "famc": [
+        "F37"
+      ],
+      "fams": [],
+      "siblings": [
+        "I185",
+        "I186",
+        "I187",
+        "I67",
+        "I189",
+        "I190",
+        "I191"
+      ],
+      "isCollateral": true,
+      "branch": "tulk",
+      "gen": 1,
+      "note": "Sister of Clarissa/Clara B. Davis; born 1910 (Greenspond Historical Society).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Sister of Clarissa B. Davis (Lorraine's aunt)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1910",
+          "place": "Pound Cove, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1910 in Pound Cove, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Death",
+          "date": "1934",
+          "place": "",
+          "detail": "Passed away 1934"
+        }
+      ]
+    },
+    "I189": {
+      "id": "I189",
+      "name": "Randolph Isaac Davis",
+      "nick": "",
+      "sex": "M",
+      "birth": "1916",
+      "birthPlace": "Pound Cove, Bonavista Bay, Newfoundland, Canada",
+      "death": "1961",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S24"
+      ],
+      "famc": [
+        "F37"
+      ],
+      "fams": [],
+      "siblings": [
+        "I185",
+        "I186",
+        "I187",
+        "I67",
+        "I188",
+        "I190",
+        "I191"
+      ],
+      "isCollateral": true,
+      "branch": "tulk",
+      "gen": 1,
+      "note": "Brother of Clarissa/Clara B. Davis (Greenspond Historical Society).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of Clarissa B. Davis (Lorraine's uncle)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1916",
+          "place": "Pound Cove, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1916 in Pound Cove, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Death",
+          "date": "1961",
+          "place": "",
+          "detail": "Passed away 1961"
+        }
+      ]
+    },
+    "I190": {
+      "id": "I190",
+      "name": "Alfred George Davis",
+      "nick": "",
+      "sex": "M",
+      "birth": "1917",
+      "birthPlace": "Pound Cove, Bonavista Bay, Newfoundland, Canada",
+      "death": "1918",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S24"
+      ],
+      "famc": [
+        "F37"
+      ],
+      "fams": [],
+      "siblings": [
+        "I185",
+        "I186",
+        "I187",
+        "I67",
+        "I188",
+        "I189",
+        "I191"
+      ],
+      "isCollateral": true,
+      "branch": "tulk",
+      "gen": 1,
+      "note": "Infant brother of Clarissa/Clara B. Davis (Greenspond Historical Society).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of Clarissa B. Davis (Lorraine's uncle)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1917",
+          "place": "Pound Cove, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1917 in Pound Cove, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Death",
+          "date": "1918",
+          "place": "",
+          "detail": "Passed away 1918"
+        }
+      ]
+    },
+    "I191": {
+      "id": "I191",
+      "name": "Heber N. Davis",
+      "nick": "",
+      "sex": "M",
+      "birth": "1922",
+      "birthPlace": "Pound Cove, Bonavista Bay, Newfoundland, Canada",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S24"
+      ],
+      "famc": [
+        "F37"
+      ],
+      "fams": [],
+      "siblings": [
+        "I185",
+        "I186",
+        "I187",
+        "I67",
+        "I188",
+        "I189",
+        "I190"
+      ],
+      "isCollateral": true,
+      "branch": "tulk",
+      "gen": 1,
+      "note": "Brother of Clarissa/Clara B. Davis (Greenspond Historical Society).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [],
+      "relationSummary": "Brother of Clarissa B. Davis (Lorraine's uncle)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1922",
+          "place": "Pound Cove, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1922 in Pound Cove, Bonavista Bay, Newfoundland, Canada"
+        }
+      ]
     }
   },
   "families": [
@@ -11741,7 +14246,14 @@ window.FAMILY_DATA = {
       "husb": "I5",
       "wife": "I6",
       "chil": [
-        "I1"
+        "I147",
+        "I1",
+        "I148",
+        "I149",
+        "I150",
+        "I151",
+        "I152",
+        "I153"
       ],
       "marr": "22 Aug 1927",
       "place": "Slayton, Murray, Minnesota, USA",
@@ -11781,6 +14293,7 @@ window.FAMILY_DATA = {
       "husb": "I10",
       "wife": "I11",
       "chil": [
+        "I154",
         "I2"
       ],
       "marr": "",
@@ -11803,7 +14316,11 @@ window.FAMILY_DATA = {
       "husb": "I12",
       "wife": "I13",
       "chil": [
-        "I3"
+        "I3",
+        "I155",
+        "I156",
+        "I157",
+        "I158"
       ],
       "marr": "",
       "place": "",
@@ -11815,7 +14332,9 @@ window.FAMILY_DATA = {
       "husb": "I14",
       "wife": "I15",
       "chil": [
-        "I5"
+        "I5",
+        "I165",
+        "I166"
       ],
       "marr": "19 Feb 1889",
       "place": "",
@@ -11841,6 +14360,7 @@ window.FAMILY_DATA = {
       "husb": "I18",
       "wife": "I19",
       "chil": [
+        "I173",
         "I12"
       ],
       "marr": "",
@@ -11853,7 +14373,12 @@ window.FAMILY_DATA = {
       "husb": "I20",
       "wife": "I21",
       "chil": [
-        "I13"
+        "I13",
+        "I174",
+        "I175",
+        "I176",
+        "I177",
+        "I178"
       ],
       "marr": "28 Jun 1905",
       "place": "Greenville, Bond, Illinois, USA",
@@ -12182,7 +14707,13 @@ window.FAMILY_DATA = {
       "husb": "I66",
       "wife": "I67",
       "chil": [
-        "I4"
+        "I4",
+        "I159",
+        "I160",
+        "I161",
+        "I162",
+        "I163",
+        "I164"
       ],
       "marr": "",
       "place": "",
@@ -12194,7 +14725,13 @@ window.FAMILY_DATA = {
       "husb": "I68",
       "wife": "I69",
       "chil": [
-        "I66"
+        "I66",
+        "I179",
+        "I180",
+        "I181",
+        "I182",
+        "I183",
+        "I184"
       ],
       "marr": "",
       "place": "",
@@ -12206,7 +14743,14 @@ window.FAMILY_DATA = {
       "husb": "I70",
       "wife": "I71",
       "chil": [
-        "I67"
+        "I185",
+        "I186",
+        "I187",
+        "I67",
+        "I188",
+        "I189",
+        "I190",
+        "I191"
       ],
       "marr": "abt 1902",
       "place": "Bonavista Bay, Newfoundland, Canada",
@@ -12534,7 +15078,12 @@ window.FAMILY_DATA = {
       "husb": "I122",
       "wife": "I123",
       "chil": [
-        "I10"
+        "I10",
+        "I167",
+        "I168",
+        "I169",
+        "I170",
+        "I171"
       ],
       "marr": "9 Apr 1878",
       "place": "Ogle, Illinois, USA",
@@ -12560,7 +15109,8 @@ window.FAMILY_DATA = {
       "husb": "I140",
       "wife": "I125",
       "chil": [
-        "I11"
+        "I11",
+        "I172"
       ],
       "marr": "30 May 1891",
       "place": "Ogle, Illinois, USA",
@@ -12941,6 +15491,12 @@ window.FAMILY_DATA = {
       "id": "S41",
       "title": "WikiTree & 1810-1840 US Censuses (Montgomery Twp, Franklin Co., PA) for Peter Teach (Teach-37) and Elizabeth Rush (Rush-3078)",
       "pub": "WikiTree / FamilySearch (M252, M33, M19)",
+      "note": ""
+    },
+    "S42": {
+      "id": "S42",
+      "title": "FamilySearch, WikiTree & Obituaries for Gen 0 & Gen 1 Siblings (Hanson, Albright-2725/2726/2727/2736/2802, Albert Galushia Parsons, Damon)",
+      "pub": "FamilySearch / WikiTree / Legacy.com / Meyer Bros Chapels / Christy-Smith",
       "note": ""
     }
   },
