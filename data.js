@@ -16890,12 +16890,9 @@ window.FAMILY_DATA = {
       "branch": "parsons",
       "image": "media/artifacts/mayflower.jpg",
       "text": "Grandpa Graeson descends from Mayflower passenger Elder William Brewster TWICE — through 2nd cousins William Brewster (1741–1821) and Olive Morgan (1737–1775). And U.S. Vice President James S. Sherman descends from the older brother of your coverlet-weaving ancestor Rev. Josiah Sherman.",
-      "actionLabel": "See both paths in Connection Finder",
-      "actionType": "connect",
-      "connectPair": [
-        "I3",
-        "I48"
-      ]
+      "actionLabel": "Inspect Mayflower artifact & story →",
+      "actionType": "artifact",
+      "targetId": "art-brewster-chair"
     },
     {
       "id": "disc-risvolloftet",
@@ -16926,12 +16923,9 @@ window.FAMILY_DATA = {
       "branch": "tulk",
       "image": "media/places/bonavista.jpg",
       "text": "Clifford Andrews's 1993 book proves Grandma Lorraine's parents George N. Tulk and Clara B. Davis were 2nd cousins — and Lorraine descends at least THREE separate times from Pinchard's Island pioneers John Norris Sr. (c. 1770) and Ruth Chapman (1769–1846).",
-      "actionLabel": "Trace all 3 paths in Connection Finder",
-      "actionType": "connect",
-      "connectPair": [
-        "I4",
-        "I100"
-      ]
+      "actionLabel": "Inspect Newfoundland story & records →",
+      "actionType": "artifact",
+      "targetId": "art-newfoundland-window"
     },
     {
       "id": "disc-coverlet",

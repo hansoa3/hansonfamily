@@ -2287,7 +2287,7 @@
         <div class="disc-card-body">
           <span class="disc-card-kicker">${esc(d.kicker)}</span>
           <h3 class="disc-card-title">${esc(d.title)}</h3>
-          <p class="disc-card-text">${esc(d.summary)}</p>
+          <p class="disc-card-text">${esc(d.text || d.summary || "")}</p>
           <span class="disc-card-cta">${esc(d.actionLabel)}</span>
         </div>
       </button>`
@@ -2641,10 +2641,11 @@
         const d = (discoveries || []).find((x) => x.id === discBtn.dataset.discId);
         closeDiscoveriesModal();
         if (d) {
+          const artId = d.targetId || d.artifactId;
           if (d.actionType === "connect" && d.connectPair) {
             openConnectModal(d.connectPair);
-          } else if (d.artifactId) {
-            openLightbox(d.artifactId);
+          } else if (artId) {
+            openLightbox(artId);
           }
         }
         return;
