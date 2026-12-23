@@ -2053,7 +2053,15 @@ button, input, a {
   }
   .chrome-tc {
     top: 62px;
-    max-width: calc(100vw - 24px);
+    max-width: calc(100vw - 20px);
+  }
+  .chrome-tc .ctrl-pill {
+    max-width: calc(100vw - 20px);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .chrome-tc .ctrl-pill::-webkit-scrollbar {
+    display: none;
   }
   .tl-row {
     grid-template-columns: 1fr;
@@ -2074,5 +2082,96 @@ button, input, a {
   .map-tour-capsule {
     opacity: 0.96;
     transform: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .chrome-tl {
+    top: 10px;
+    left: 10px;
+    padding: 7px 12px;
+  }
+  .chrome-tr {
+    top: 10px;
+    right: 10px;
+    padding: 7px 12px;
+  }
+  .chrome-tc {
+    top: 56px;
+  }
+  .home-era-pill {
+    top: 56px;
+    max-width: calc(100vw - 20px);
+    padding: 6px 11px;
+    font-size: 11.5px;
+    white-space: nowrap;
+    overflow-x: auto;
+  }
+  .chrome-bl {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    justify-content: space-between;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .chrome-bl::-webkit-scrollbar {
+    display: none;
+  }
+  .dock-item {
+    padding: 7px 10px;
+    font-size: 12px;
+  }
+  .chrome-br {
+    right: 10px;
+    bottom: 60px;
+    max-width: calc(100vw - 20px);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .chrome-br::-webkit-scrollbar {
+    display: none;
+  }
+  .home-hero-card {
+    left: 10px;
+    right: 10px;
+    bottom: 108px;
+    width: auto;
+    padding: 18px 18px;
+  }
+  .hero-heading {
+    font-size: 24px;
+    margin-bottom: 8px;
+  }
+  .hero-desc {
+    font-size: 13px;
+    margin-bottom: 12px;
+  }
+  .floating-sheet {
+    top: 58px;
+    left: 10px;
+    right: 10px;
+    bottom: 62px;
+    width: auto;
+  }
+  .map-tour-zone {
+    bottom: 104px;
+    padding: 6px 10px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  .tour-readout {
+    min-width: 130px;
+    max-width: 180px;
+  }
+  .scroll-page {
+    padding: 108px 16px 88px;
+  }
+  .art-idx-row {
+    grid-template-columns: 72px 1fr;
+  }
+  .art-idx-row > :last-child {
+    display: none;
   }
 }
