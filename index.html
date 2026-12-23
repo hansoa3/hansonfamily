@@ -23,12 +23,18 @@
   <!-- Top-Center Contextual Pill (populated per view) -->
   <div id="chromeTopCenter" class="chrome-tc hidden"></div>
 
-  <!-- Top-Right Search Pill -->
-  <button id="openSearchBtn" class="glass-pill chrome-tr" aria-label="Search archive (Command+K)">
-    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    <span>Search</span>
-    <kbd>⌘K</kbd>
-  </button>
+  <!-- Top-Right Action Pills (Connect + Search) -->
+  <div class="chrome-tr-group">
+    <button id="openConnectBtn" class="glass-pill chrome-tr-btn" aria-label="How are we related? Connection Finder">
+      <span aria-hidden="true">☍</span>
+      <span class="chrome-tr-label">Connect</span>
+    </button>
+    <button id="openSearchBtn" class="glass-pill chrome-tr-btn" aria-label="Search archive (Command+K)">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <span>Search</span>
+      <kbd>⌘K</kbd>
+    </button>
+  </div>
 
   <!-- Bottom-Left Floating Navigation Dock -->
   <nav class="glass-dock chrome-bl" aria-label="Primary navigation">
@@ -66,8 +72,9 @@
       <div id="homeBranchPills" class="home-branches"></div>
       <div class="hero-cta-row">
         <button class="btn-dark" data-go="tree">Explore Family Tree →</button>
-        <button class="btn-glass" data-go="map">Open Places Map</button>
-        <button class="btn-glass" data-go="chronicle">Read Chronicle</button>
+        <button class="btn-glass" id="openDiscoveriesBtn">✦ 6 Discoveries</button>
+        <button class="btn-glass" data-go="map">Places Map</button>
+        <button class="btn-glass" data-go="chronicle">Chronicle</button>
       </div>
     </div>
   </section>
@@ -207,6 +214,48 @@
         <button id="cmdClose" class="cmd-esc">ESC</button>
       </div>
       <div id="cmdResults" class="cmd-results"></div>
+    </div>
+  </div>
+
+  <!-- ==================== START HERE: 6 REMARKABLE DISCOVERIES MODAL ==================== -->
+  <div id="discoveriesOverlay" class="cmd-overlay modal-center hidden" role="dialog" aria-modal="true" aria-label="Six Remarkable Discoveries">
+    <div class="discoveries-modal glass-card">
+      <div class="modal-head">
+        <div>
+          <span class="sheet-eyebrow">Start Here · Highlights of the Archive</span>
+          <h2 class="modal-title">Six Remarkable Discoveries</h2>
+        </div>
+        <button id="discoveriesClose" class="sheet-close" aria-label="Close discoveries">✕</button>
+      </div>
+      <div id="discoveriesGrid" class="disc-grid"></div>
+    </div>
+  </div>
+
+  <!-- ==================== HOW ARE WE RELATED? CONNECTION FINDER ==================== -->
+  <div id="connectOverlay" class="cmd-overlay modal-center hidden" role="dialog" aria-modal="true" aria-label="How Are We Related Connection Finder">
+    <div class="connect-modal glass-card">
+      <div class="modal-head">
+        <div>
+          <span class="sheet-eyebrow">Interactive Relationship Solver</span>
+          <h2 class="modal-title">How Are We Related?</h2>
+        </div>
+        <button id="connectClose" class="sheet-close" aria-label="Close connection finder">✕</button>
+      </div>
+      <div class="conn-body">
+        <div id="connPresets" class="conn-presets"></div>
+        <div class="conn-selectors">
+          <div class="conn-field">
+            <label for="connPersonA">First Person</label>
+            <select id="connPersonA" class="conn-select"></select>
+          </div>
+          <button id="connSwapBtn" class="conn-swap-btn" title="Swap people" aria-label="Swap people">⇄</button>
+          <div class="conn-field">
+            <label for="connPersonB">Second Person</label>
+            <select id="connPersonB" class="conn-select"></select>
+          </div>
+        </div>
+        <div id="connResults" class="conn-results"></div>
+      </div>
     </div>
   </div>
 

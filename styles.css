@@ -137,11 +137,17 @@ button, input, a {
   max-width: calc(100vw - 340px);
 }
 
-.chrome-tr {
+.chrome-tr-group {
   position: fixed;
   top: 16px;
   right: 16px;
   z-index: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.chrome-tr-btn {
   display: inline-flex;
   align-items: center;
   gap: 7px;
@@ -153,12 +159,12 @@ button, input, a {
   transition: color 0.15s, border-color 0.15s;
 }
 
-.chrome-tr:hover {
+.chrome-tr-btn:hover {
   color: var(--ink);
   border-color: var(--hairline-strong);
 }
 
-.chrome-tr kbd {
+.chrome-tr-btn kbd {
   font-size: 11px;
   font-family: var(--sans);
   color: var(--ink-3);
@@ -2046,10 +2052,386 @@ button, input, a {
   flex-shrink: 0;
 }
 
+/* ==================== CHRISTMAS DEDICATION, DISCOVERIES, CONNECTION FINDER & MEMORY BOX ==================== */
+.dedication-card {
+  margin: 0 0 64px;
+  padding: 36px 40px;
+  background: linear-gradient(180deg, #FFFFFF 0%, #F7F4EC 100%);
+  border: 1px solid var(--hairline-strong);
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(26, 24, 21, 0.05);
+}
+
+.dedication-kicker {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-bottom: 10px;
+}
+
+.dedication-title {
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 400;
+  color: var(--ink);
+  margin: 0 0 18px;
+}
+
+.dedication-body {
+  font-family: var(--serif);
+  font-size: 17.5px;
+  line-height: 1.72;
+  color: #2A2621;
+  margin: 0 0 14px;
+}
+
+.dedication-sign {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 17px;
+  color: var(--ink);
+  margin-top: 22px;
+  padding-top: 14px;
+  border-top: 1px solid var(--hairline);
+}
+
+/* Shared Center Modal Wrapper */
+.modal-center {
+  align-items: center;
+  padding: 20px;
+}
+
+.modal-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 20px 24px 16px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.modal-title {
+  font-family: var(--serif);
+  font-size: 26px;
+  font-weight: 400;
+  margin: 4px 0 0;
+  color: var(--ink);
+}
+
+/* 6 Remarkable Discoveries Modal */
+.discoveries-modal {
+  width: min(920px, calc(100vw - 32px));
+  max-height: min(86vh, 780px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.disc-grid {
+  padding: 20px 24px 24px;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.disc-card {
+  border: 1px solid var(--hairline);
+  background: var(--surface);
+  border-radius: 14px;
+  overflow: hidden;
+  text-align: left;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.16s, border-color 0.16s, box-shadow 0.16s;
+}
+
+.disc-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--hairline-strong);
+  box-shadow: var(--shadow-pill);
+}
+
+.disc-card-img {
+  width: 100%;
+  height: 126px;
+  object-fit: cover;
+  display: block;
+  background: var(--surface-tint);
+}
+
+.disc-card-body {
+  padding: 13px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.disc-card-kicker {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-bottom: 5px;
+}
+
+.disc-card-title {
+  font-family: var(--serif);
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--ink);
+  margin: 0 0 6px;
+  line-height: 1.25;
+}
+
+.disc-card-text {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  margin: 0 0 12px;
+  flex: 1;
+}
+
+.disc-card-cta {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* Connection Finder Modal */
+.connect-modal {
+  width: min(680px, calc(100vw - 32px));
+  max-height: min(86vh, 760px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.conn-body {
+  padding: 18px 24px 24px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.conn-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.conn-preset-btn {
+  border: 1px solid var(--hairline-strong);
+  background: var(--surface-tint);
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.14s, color 0.14s;
+}
+
+.conn-preset-btn:hover {
+  background: var(--ink);
+  color: #FFFFFF;
+  border-color: var(--ink);
+}
+
+.conn-selectors {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: end;
+  gap: 10px;
+}
+
+.conn-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.conn-field label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.conn-select {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 10px;
+  border: 1px solid var(--hairline-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 13.5px;
+  outline: none;
+}
+
+.conn-swap-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: 1px solid var(--hairline-strong);
+  background: var(--surface);
+  color: var(--ink-2);
+  cursor: pointer;
+  font-size: 15px;
+  display: grid;
+  place-items: center;
+}
+
+.conn-swap-btn:hover {
+  background: var(--surface-tint);
+  color: var(--ink);
+}
+
+.conn-summary-banner {
+  background: var(--surface-tint);
+  border: 1px solid var(--hairline);
+  border-radius: 14px;
+  padding: 14px 16px;
+}
+
+.conn-summary-title {
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.conn-summary-sub {
+  font-size: 13px;
+  color: var(--ink-2);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.conn-path-card {
+  margin-top: 10px;
+  border: 1px solid var(--hairline);
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.conn-path-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-bottom: 8px;
+}
+
+.conn-chain {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  color: var(--ink-3);
+}
+
+.conn-node-pill {
+  border: 1px solid var(--hairline-strong);
+  background: var(--canvas);
+  color: var(--ink);
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.conn-node-pill:hover {
+  background: var(--ink);
+  color: #FFFFFF;
+  border-color: var(--ink);
+}
+
+.conn-node-pill.lca {
+  background: #1C1A17;
+  color: #FFFFFF;
+  border-color: #1C1A17;
+}
+
+/* Inline Share a Memory Box inside Profile Sheet */
+.memory-box {
+  margin-top: 20px;
+  border: 1px dashed var(--hairline-strong);
+  background: var(--surface-tint);
+  border-radius: 12px;
+  padding: 11px 13px;
+}
+
+.memory-box summary {
+  cursor: pointer;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--ink);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.memory-box summary::-webkit-details-marker {
+  display: none;
+}
+
+.memory-form {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.memory-textarea {
+  width: 100%;
+  min-height: 76px;
+  resize: vertical;
+  border: 1px solid var(--hairline-strong);
+  border-radius: 10px;
+  padding: 9px 11px;
+  font-family: var(--sans);
+  font-size: 13px;
+  color: var(--ink);
+  background: #FFFFFF;
+  outline: none;
+}
+
+.memory-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.memory-actions .btn-dark,
+.memory-actions .btn-glass {
+  padding: 7px 12px;
+  font-size: 12px;
+}
+
 /* ==================== RESPONSIVE ==================== */
 @media (max-width: 900px) {
-  .chrome-brand-meta, .chrome-tr kbd, .chronicle-rail {
+  .chrome-brand-meta, .chrome-tr-btn kbd, .chronicle-rail {
     display: none;
+  }
+  .disc-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
   .chrome-tc {
     top: 62px;
@@ -2091,10 +2473,28 @@ button, input, a {
     left: 10px;
     padding: 7px 12px;
   }
-  .chrome-tr {
+  .chrome-tr-group {
     top: 10px;
     right: 10px;
-    padding: 7px 12px;
+    gap: 6px;
+  }
+  .chrome-tr-btn {
+    padding: 7px 11px;
+  }
+  .chrome-tr-label {
+    display: none;
+  }
+  .disc-grid {
+    grid-template-columns: 1fr;
+  }
+  .conn-selectors {
+    grid-template-columns: 1fr;
+  }
+  .conn-swap-btn {
+    width: 100%;
+  }
+  .dedication-card {
+    padding: 24px 22px;
   }
   .chrome-tc {
     top: 56px;
@@ -2173,5 +2573,75 @@ button, input, a {
   }
   .art-idx-row > :last-child {
     display: none;
+  }
+}
+
+/* ==================== PRINT-READY KEEPSAKE MODE ==================== */
+@media print {
+  @page {
+    margin: 0.6in;
+  }
+  html, body {
+    height: auto !important;
+    overflow: visible !important;
+    background: #FFFFFF !important;
+    color: #1A1815 !important;
+  }
+  .chrome-tl,
+  .chrome-tc,
+  .chrome-tr-group,
+  .chrome-bl,
+  .chrome-br,
+  .chronicle-rail,
+  .floating-sheet,
+  .floating-tooltip,
+  .cmd-overlay,
+  .lightbox,
+  .home-era-pill,
+  .home-hero-card,
+  .map-tour-zone,
+  .memory-box {
+    display: none !important;
+  }
+  .view {
+    display: none !important;
+  }
+  .view.active {
+    display: block !important;
+    position: static !important;
+    inset: auto !important;
+    height: auto !important;
+    overflow: visible !important;
+    background: #FFFFFF !important;
+  }
+  .scroll-page {
+    height: auto !important;
+    overflow: visible !important;
+    padding: 0 !important;
+  }
+  .chronicle-book {
+    max-width: 100% !important;
+  }
+  .dedication-card {
+    box-shadow: none !important;
+    break-after: page;
+  }
+  .book-chapter {
+    break-before: page;
+    padding-top: 8px !important;
+  }
+  .book-figure, .book-quote, .chapter-minimap {
+    break-inside: avoid;
+  }
+  .chapter-people-bar {
+    display: none !important;
+  }
+  #view-tree.active .full-canvas-wrap {
+    height: 92vh !important;
+    background: #FFFFFF !important;
+  }
+  #view-tree.active .full-svg {
+    width: 100% !important;
+    height: 100% !important;
   }
 }

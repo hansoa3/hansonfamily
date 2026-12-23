@@ -16875,5 +16875,85 @@ window.FAMILY_DATA = {
         "I100"
       ]
     }
+  ],
+  "dedication": {
+    "eyebrow": "Christmas 2026 · A Family Keepsake",
+    "title": "Merry Christmas, Mom & Dad",
+    "body": "I put this archive together so we could explore the stories, journeys, and lives that brought all four sides of our family together — from a 1471 timber loft in Norway and the 1620 Mayflower to Virginia brick houses, Newfoundland fishing islands, and the prairies of Illinois and Iowa. As you browse through your parents, aunts, uncles, and distant ancestors, tap 'Share a memory' on anyone's page anytime you remember a story we should add.",
+    "signature": "With love, Christmas 2026"
+  },
+  "discoveries": [
+    {
+      "id": "disc-mayflower",
+      "kicker": "1620 · Double Descent",
+      "title": "Twice Back to the Mayflower (Plus a U.S. Vice President Cousin)",
+      "branch": "parsons",
+      "image": "media/artifacts/mayflower.jpg",
+      "text": "Grandpa Graeson descends from Mayflower passenger Elder William Brewster TWICE — through 2nd cousins William Brewster (1741–1821) and Olive Morgan (1737–1775). And U.S. Vice President James S. Sherman descends from the older brother of your coverlet-weaving ancestor Rev. Josiah Sherman.",
+      "actionLabel": "See both paths in Connection Finder",
+      "actionType": "connect",
+      "connectPair": [
+        "I3",
+        "I48"
+      ]
+    },
+    {
+      "id": "disc-risvolloftet",
+      "kicker": "1471 · Telemark, Norway",
+      "title": "A 550-Year-Old Building Still Standing From Anne Risvoll's Farm",
+      "branch": "hanson",
+      "image": "media/artifacts/risvolloftet.jpg",
+      "text": "Risvolloftet — officially dated to 1471, twenty-one years before Columbus sailed — stood on your 3rd great-grandmother Anne Olsdatter Risvoll's childhood farm in Hjartdal before she sailed to America in 1871. It is protected today under Norwegian Heritage ID 86724.",
+      "actionLabel": "Inspect artifact & heritage map",
+      "actionType": "artifact",
+      "targetId": "art-risvolloftet"
+    },
+    {
+      "id": "disc-polo",
+      "kicker": "March 1888 · Polo, Illinois",
+      "title": "Two Brethren Lines Converging — & Nine Days in Polo",
+      "branch": "albright",
+      "image": "media/places/ogle-il.jpg",
+      "text": "Both Grandma Virginia's Albright/Brumbaugh side (1750 Ship Nancy) AND Florence (Myers) Horton's Myers/Teach side came from the exact same Hagerstown, MD / PA Brethren valley before meeting in Polo, IL — where George D. Albright was born 9 days after his uncle's 1888 tragedy.",
+      "actionLabel": "Read the Polo & Brethren story",
+      "actionType": "artifact",
+      "targetId": "art-polo-1888"
+    },
+    {
+      "id": "disc-newfoundland",
+      "kicker": "1770–1955 · Bonavista Bay",
+      "title": "Second Cousins & Triple Descent on Pinchard's Island",
+      "branch": "tulk",
+      "image": "media/places/bonavista.jpg",
+      "text": "Clifford Andrews's 1993 book proves Grandma Lorraine's parents George N. Tulk and Clara B. Davis were 2nd cousins — and Lorraine descends at least THREE separate times from Pinchard's Island pioneers John Norris Sr. (c. 1770) and Ruth Chapman (1769–1846).",
+      "actionLabel": "Trace all 3 paths in Connection Finder",
+      "actionType": "connect",
+      "connectPair": [
+        "I4",
+        "I100"
+      ]
+    },
+    {
+      "id": "disc-coverlet",
+      "kicker": "1838 · Western New York",
+      "title": "Handwoven Signed Coverlets Preserved in Museums Today",
+      "branch": "parsons",
+      "image": "media/artifacts/coverlet.jpg",
+      "text": "Before preaching on the Michigan frontier, 5th great-grandfather Rev. Josiah Sherman wove intricate indigo-and-white Jacquard coverlets signing his name right into the cloth — real pieces survive in museum collections today.",
+      "actionLabel": "Open coverlet in dark lightbox",
+      "actionType": "artifact",
+      "targetId": "art-sherman-coverlets"
+    },
+    {
+      "id": "disc-college",
+      "kicker": "1884 · Nebraska → Kansas",
+      "title": "A College Still Teaching Students & a 1900 Autobiography",
+      "branch": "parsons",
+      "image": "media/artifacts/damon-college.jpg",
+      "text": "Rev. Charles Milton Damon founded Orleans Seminary in 1884 — still operating today as Central Christian College of Kansas — published his 366-page memoir in 1900, and wrote an intro for Eliza Suggs's 1906 autobiography Shadow and Sunshine.",
+      "actionLabel": "Inspect book & college record",
+      "actionType": "artifact",
+      "targetId": "art-damon-book"
+    }
   ]
 };

@@ -7,7 +7,7 @@
   const DATA = window.FAMILY_DATA;
   if (!DATA) return;
 
-  const { meta, branches, genLabels, genOrder, fanSlots, people, families, sources, artifacts, journeys, timeline, chronicle } = DATA;
+  const { meta, branches, genLabels, genOrder, fanSlots, people, families, sources, artifacts, journeys, timeline, chronicle, dedication, discoveries } = DATA;
 
   // Quick relationship indexes
   const parentsOf = {};
@@ -281,6 +281,8 @@
                 <span class="ctrl-val" id="treeZoomVal">${Math.round(state.zoom * 100)}%</span>
                 <button class="ctrl-btn" id="treeZoomIn" title="Zoom in">+</button>
                 <button class="ctrl-btn" id="treeFitBtn" title="Fit to screen">⊡</button>
+                <span class="ctrl-sep"></span>
+                <button class="ctrl-btn" id="treePrintBtn" title="Print keepsake poster">⎙</button>
               </div>`
             : ""
         }`;
@@ -322,6 +324,10 @@
       document.getElementById("treeZoomIn")?.addEventListener("click", () => zoomTreeBy(1.22));
       document.getElementById("treeZoomOut")?.addEventListener("click", () => zoomTreeBy(1 / 1.22));
       document.getElementById("treeFitBtn")?.addEventListener("click", fitTreeCanvas);
+      document.getElementById("treePrintBtn")?.addEventListener("click", () => {
+        fitTreeCanvas();
+        setTimeout(() => window.print(), 120);
+      });
     } else if (state.view === "map") {
       tc.classList.remove("hidden");
       tc.innerHTML = `
@@ -428,6 +434,12 @@
           document.getElementById(b.dataset.jumpCh)?.scrollIntoView({ behavior: "smooth" });
         })
       );
+      br.classList.remove("hidden");
+      br.innerHTML = `
+        <div class="glass-pill ctrl-pill">
+          <button class="ctrl-btn" id="chroniclePrintBtn" title="Print keepsake booklet">⎙ Print Booklet</button>
+        </div>`;
+      document.getElementById("chroniclePrintBtn")?.addEventListener("click", () => window.print());
     }
   }
 
@@ -990,10 +1002,89 @@
         "data-arc-px": arcSpanPx.toFixed(1),
       });
 
-      if (slot.gen <= 1) {
-        // Rings 0 & 1: Clean tangential 2-line layout (First Last + Years)
+      if (slot.gen === 0) {
+        // Ring 0 (Grandparents): Circular Portrait Medallion (auto-renders p.portrait when added, monogram fallback) + Name + Years
         const rot = midA;
-        const nameSize = slot.gen === 0 ? 15.5 : 13;
+        const avatarR = 17.5;
+        const [ax, ay] = polar(r1 + 29, midA);
+        const avClipId = `av-clip-${itemIdx}`;
+        const avCp = el("clipPath", { id: avClipId });
+        avCp.appendChild(el("circle", { cx: ax.toFixed(2), cy: ay.toFixed(2), r: String(avatarR) }));
+        defs.appendChild(avCp);
+
+        const avGroup = el("g", {});
+        avGroup.appendChild(
+          el("circle", {
+            cx: ax.toFixed(2),
+            cy: ay.toFixed(2),
+            r: String(avatarR + 1.4),
+            fill: selected ? "rgba(255,255,255,0.14)" : "#FFFFFF",
+            stroke: selected ? "rgba(255,255,255,0.55)" : branchAccent(slot.branch),
+            "stroke-width": "1.6",
+          })
+        );
+        if (p.portrait) {
+          const imgEl = el("image", {
+            href: p.portrait,
+            x: (ax - avatarR).toFixed(2),
+            y: (ay - avatarR).toFixed(2),
+            width: String(avatarR * 2),
+            height: String(avatarR * 2),
+            preserveAspectRatio: "xMidYMid slice",
+            "clip-path": `url(#${avClipId})`,
+          });
+          avGroup.appendChild(imgEl);
+        } else {
+          const mono = el("text", {
+            x: ax.toFixed(2),
+            y: (ay + 4.5).toFixed(2),
+            "text-anchor": "middle",
+            transform: `rotate(${rot.toFixed(2)}, ${ax.toFixed(2)}, ${ay.toFixed(2)})`,
+            fill: selected ? "#FFFFFF" : branchAccent(slot.branch),
+            "font-family": "Newsreader, Georgia, serif",
+            "font-size": "12.5",
+            "font-weight": "600",
+          });
+          mono.textContent = initials(p.name);
+          avGroup.appendChild(mono);
+        }
+        labelGroup.appendChild(avGroup);
+
+        const [tx, ty] = polar(r1 + 69, midA);
+        const nameSize = 14.5;
+        const maxCh = Math.max(12, Math.floor((arcSpanPx * 0.88) / (nameSize * 0.54)));
+        const lbl = el("text", {
+          x: tx.toFixed(2),
+          y: ty.toFixed(2),
+          "text-anchor": "middle",
+          transform: `rotate(${rot.toFixed(2)}, ${tx.toFixed(2)}, ${ty.toFixed(2)})`,
+          fill: textFill,
+          "font-family": "Newsreader, Georgia, serif",
+          "font-size": String(nameSize),
+          "font-weight": "500",
+        });
+        lbl.textContent = shortFanName(p, maxCh);
+        labelGroup.appendChild(lbl);
+
+        const yrs = shortYears(p);
+        if (yrs) {
+          const [yx, yy] = polar(r1 + 86, midA);
+          const sub = el("text", {
+            x: yx.toFixed(2),
+            y: yy.toFixed(2),
+            "text-anchor": "middle",
+            transform: `rotate(${rot.toFixed(2)}, ${yx.toFixed(2)}, ${yy.toFixed(2)})`,
+            fill: subFill,
+            "font-family": "Inter, sans-serif",
+            "font-size": "10",
+          });
+          sub.textContent = yrs;
+          labelGroup.appendChild(sub);
+        }
+      } else if (slot.gen === 1) {
+        // Ring 1: Clean tangential 2-line layout (First Last + Years)
+        const rot = midA;
+        const nameSize = 13;
         const maxCh = Math.max(10, Math.floor((arcSpanPx * 0.85) / (nameSize * 0.54)));
         const lbl = el("text", {
           x: mx,
@@ -1017,7 +1108,7 @@
             transform: `rotate(${rot.toFixed(2)}, ${mx.toFixed(2)}, ${my.toFixed(2)})`,
             fill: subFill,
             "font-family": "Inter, sans-serif",
-            "font-size": slot.gen === 0 ? "10.5" : "9.5",
+            "font-size": "9.5",
           });
           sub.textContent = yrs;
           labelGroup.appendChild(sub);
@@ -1523,11 +1614,29 @@
             .join("")
         : `<p style="color:var(--ink-3);font-size:13px">No additional source citations recorded.</p>`;
 
+    const firstName = (p.name || "").split(/\s+/)[0] || p.name;
+    const memoryBoxHTML = `
+      <details class="memory-box">
+        <summary>
+          <span>✉ Share a memory or correction about ${esc(firstName)}</span>
+          <span style="color:var(--ink-3)">+</span>
+        </summary>
+        <div class="memory-form">
+          <textarea id="memoryTextarea" class="memory-textarea" placeholder="Add a family story, photo note, nickname, or date correction..."></textarea>
+          <div class="memory-actions">
+            <button id="memoryEmailBtn" class="btn-dark" type="button">Send via Email</button>
+            <button id="memoryCopyBtn" class="btn-glass" type="button">Copy Note</button>
+          </div>
+        </div>
+      </details>
+    `;
+
     const storyTabHTML = `
       ${pathsHTML}
       ${p.note ? `<p class="prof-bio">${esc(p.note)}</p>` : ""}
       ${artStripHTML}
       ${eventsHTML}
+      ${memoryBoxHTML}
     `;
 
     document.getElementById("profileSheetBody").innerHTML = `
@@ -1554,6 +1663,27 @@
         renderProfileSheetBody(p);
       })
     );
+
+    const memEmailBtn = document.getElementById("memoryEmailBtn");
+    const memCopyBtn = document.getElementById("memoryCopyBtn");
+    const memArea = document.getElementById("memoryTextarea");
+    memEmailBtn?.addEventListener("click", () => {
+      const text = (memArea?.value || "").trim() || `Here is a memory or note about ${p.name}:`;
+      const subj = encodeURIComponent(`Family Archive Note: ${p.name} (${p.id})`);
+      const body = encodeURIComponent(`${p.name} (${shortYears(p) || p.relationSummary})\n\n${text}`);
+      window.location.href = `mailto:?subject=${subj}&body=${body}`;
+    });
+    memCopyBtn?.addEventListener("click", async () => {
+      const text = (memArea?.value || "").trim();
+      const formatted = `Family Archive Note — ${p.name} (${p.id}):\n${text || "(write memory here)"}`;
+      try {
+        await navigator.clipboard.writeText(formatted);
+        memCopyBtn.textContent = "Copied ✓";
+        setTimeout(() => (memCopyBtn.textContent = "Copy Note"), 1800);
+      } catch {
+        memArea?.select();
+      }
+    });
   }
 
   // =========================================================================
@@ -1974,6 +2104,16 @@
       b.addEventListener("click", () => document.getElementById(b.dataset.jumpCh)?.scrollIntoView({ behavior: "smooth" }))
     );
 
+    const dedicationHTML = dedication
+      ? `
+      <section class="dedication-card">
+        <div class="dedication-kicker">${esc(dedication.eyebrow)}</div>
+        <h2 class="dedication-title">${esc(dedication.title)}</h2>
+        ${(dedication.paragraphs || []).map((t) => `<p class="dedication-body">${esc(t)}</p>`).join("")}
+        <div class="dedication-sign">${esc(dedication.signature)}</div>
+      </section>`
+      : "";
+
     const book = document.getElementById("chronicleBook");
     book.innerHTML = `
       <header class="book-cover-head">
@@ -1981,6 +2121,7 @@
         <h1>Hanson, Albright, Parsons &amp; Tulk</h1>
         <p style="font-family:var(--serif);font-style:italic;font-size:17px;color:var(--ink-3);margin:0">Four centuries of verified lives across Norway, England, Germany, Newfoundland &amp; America</p>
       </header>
+      ${dedicationHTML}
       ${chronicle
         .map(
           (ch) => `
@@ -2132,6 +2273,317 @@
   }
 
   // =========================================================================
+  // START HERE: 6 REMARKABLE DISCOVERIES MODAL
+  // =========================================================================
+  function openDiscoveriesModal() {
+    const ov = document.getElementById("discoveriesOverlay");
+    const grid = document.getElementById("discoveriesGrid");
+    if (!ov || !grid) return;
+    grid.innerHTML = (discoveries || [])
+      .map(
+        (d) => `
+      <button class="disc-card" data-disc-id="${esc(d.id)}">
+        <img class="disc-card-img" src="${esc(d.image)}" alt="${esc(d.title)}" loading="lazy" />
+        <div class="disc-card-body">
+          <span class="disc-card-kicker">${esc(d.kicker)}</span>
+          <h3 class="disc-card-title">${esc(d.title)}</h3>
+          <p class="disc-card-text">${esc(d.summary)}</p>
+          <span class="disc-card-cta">${esc(d.actionLabel)}</span>
+        </div>
+      </button>`
+      )
+      .join("");
+    ov.classList.remove("hidden");
+  }
+
+  function closeDiscoveriesModal() {
+    document.getElementById("discoveriesOverlay")?.classList.add("hidden");
+  }
+
+  // =========================================================================
+  // INTERACTIVE "HOW ARE WE RELATED?" CONNECTION FINDER
+  // =========================================================================
+  const CONN_PRESETS = [
+    { label: "★ Double Mayflower (Graeson ↔ Elder Brewster)", a: "I3", b: "I48" },
+    { label: "⚓ Triple Pinchard's Island (Lorraine ↔ John Norris Sr.)", a: "I4", b: "I100" },
+    { label: "💍 2nd Cousins (George Tulk ↔ Clara Davis)", a: "I66", b: "I67" },
+    { label: "⛰ 1658 Norway Bailiff (Jim ↔ Halvor Eivindsson)", a: "I1", b: "I114" },
+  ];
+
+  let connectInitialized = false;
+
+  function initConnectModal() {
+    if (connectInitialized) return;
+    connectInitialized = true;
+    const selA = document.getElementById("connPersonA");
+    const selB = document.getElementById("connPersonB");
+    const presetsEl = document.getElementById("connPresets");
+    if (!selA || !selB || !presetsEl) return;
+
+    const sorted = Object.values(people).sort((x, y) => {
+      if ((x.minGen ?? 99) !== (y.minGen ?? 99)) return (x.minGen ?? 99) - (y.minGen ?? 99);
+      return (x.name || "").localeCompare(y.name || "");
+    });
+    const optsHTML = sorted
+      .map((p) => `<option value="${p.id}">${esc(p.name)}${shortYears(p) ? " (" + shortYears(p) + ")" : ""}</option>`)
+      .join("");
+    selA.innerHTML = optsHTML;
+    selB.innerHTML = optsHTML;
+    selA.value = "I3";
+    selB.value = "I48";
+
+    presetsEl.innerHTML = CONN_PRESETS.map(
+      (pr, i) => `<button class="conn-preset-btn" data-conn-preset="${i}">${esc(pr.label)}</button>`
+    ).join("");
+
+    selA.addEventListener("change", renderConnectionResults);
+    selB.addEventListener("change", renderConnectionResults);
+    document.getElementById("connSwapBtn")?.addEventListener("click", () => {
+      const tmp = selA.value;
+      selA.value = selB.value;
+      selB.value = tmp;
+      renderConnectionResults();
+    });
+    presetsEl.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-conn-preset]");
+      if (!btn) return;
+      const pr = CONN_PRESETS[Number(btn.dataset.connPreset)];
+      if (!pr) return;
+      selA.value = pr.a;
+      selB.value = pr.b;
+      renderConnectionResults();
+    });
+  }
+
+  function openConnectModal(pair) {
+    initConnectModal();
+    if (pair && pair.length === 2) {
+      document.getElementById("connPersonA").value = pair[0];
+      document.getElementById("connPersonB").value = pair[1];
+    }
+    document.getElementById("connectOverlay")?.classList.remove("hidden");
+    renderConnectionResults();
+  }
+
+  function closeConnectModal() {
+    document.getElementById("connectOverlay")?.classList.add("hidden");
+  }
+
+  function ordinal(n) {
+    const s = ["th", "st", "nd", "rd"];
+    const v = n % 100;
+    return n + (s[(v - 20) % 10] || s[v] || s[0]);
+  }
+
+  function directAncestorLabel(steps, sex) {
+    if (steps === 1) return sex === "M" ? "Father" : sex === "F" ? "Mother" : "Parent";
+    if (steps === 2) return sex === "M" ? "Grandfather" : sex === "F" ? "Grandmother" : "Grandparent";
+    if (steps === 3) return sex === "M" ? "Great-Grandfather" : sex === "F" ? "Great-Grandmother" : "Great-Grandparent";
+    return `${ordinal(steps - 2)} Great-${sex === "M" ? "Grandfather" : sex === "F" ? "Grandmother" : "Grandparent"}`;
+  }
+
+  function cousinLabel(dA, dB) {
+    if (dA === 1 && dB === 1) return "Siblings";
+    const minD = Math.min(dA, dB);
+    const diff = Math.abs(dA - dB);
+    if (minD === 1) {
+      if (diff === 1) return "Aunt / Uncle & Niece / Nephew";
+      if (diff === 2) return "Great-Aunt / Great-Uncle";
+      return `${ordinal(diff - 1)} Great-Aunt / Uncle`;
+    }
+    const deg = minD - 1;
+    if (diff === 0) return `${ordinal(deg)} Cousins`;
+    const rem = diff === 1 ? "once removed" : diff === 2 ? "twice removed" : `${diff}× removed`;
+    return `${ordinal(deg)} Cousins ${rem}`;
+  }
+
+  function findDirectedAncestorPaths(descId, ancId, maxPaths = 6) {
+    const results = [];
+    function dfs(cur, path) {
+      if (results.length >= maxPaths || path.length > 16) return;
+      if (cur === ancId) {
+        results.push([...path]);
+        return;
+      }
+      const pList = parentsOf[cur]?.parents || [];
+      for (const par of pList) {
+        if (!path.includes(par)) {
+          path.push(par);
+          dfs(par, path);
+          path.pop();
+        }
+      }
+    }
+    dfs(descId, [descId]);
+    return results;
+  }
+
+  function getAncestorDistanceMap(startId) {
+    const dist = { [startId]: 0 };
+    const parentTrace = {};
+    const q = [startId];
+    while (q.length) {
+      const cur = q.shift();
+      const d = dist[cur];
+      for (const par of parentsOf[cur]?.parents || []) {
+        if (dist[par] === undefined) {
+          dist[par] = d + 1;
+          parentTrace[par] = cur;
+          q.push(par);
+        }
+      }
+    }
+    return { dist, parentTrace };
+  }
+
+  function traceToAncestor(startId, ancId, parentTrace) {
+    const chain = [];
+    let cur = ancId;
+    while (cur && cur !== startId) {
+      chain.push(cur);
+      cur = parentTrace[cur];
+    }
+    chain.push(startId);
+    return chain.reverse();
+  }
+
+  function findShortestUndirectedPath(idA, idB) {
+    const visited = new Set([idA]);
+    const prev = {};
+    const q = [idA];
+    while (q.length) {
+      const cur = q.shift();
+      if (cur === idB) {
+        const path = [];
+        let x = idB;
+        while (x) {
+          path.push(x);
+          x = prev[x];
+        }
+        return path.reverse();
+      }
+      const neighbors = [
+        ...(parentsOf[cur]?.parents || []),
+        ...(childrenOf[cur] || []),
+        ...(spousesOf[cur] || []).map((s) => s.id),
+      ];
+      for (const nb of neighbors) {
+        if (!visited.has(nb)) {
+          visited.add(nb);
+          prev[nb] = cur;
+          q.push(nb);
+        }
+      }
+    }
+    return null;
+  }
+
+  function renderConnPill(pid, isLca = false) {
+    const p = people[pid];
+    if (!p) return "";
+    return `<button class="conn-node-pill ${isLca ? "lca" : ""}" data-conn-jump="${pid}"><span class="swatch-dot" style="background:${branchAccent(p.branch)}"></span>${esc(p.name)}</button>`;
+  }
+
+  function renderConnectionResults() {
+    const idA = document.getElementById("connPersonA")?.value;
+    const idB = document.getElementById("connPersonB")?.value;
+    const host = document.getElementById("connResults");
+    if (!host || !people[idA] || !people[idB]) return;
+
+    const pA = people[idA];
+    const pB = people[idB];
+
+    if (idA === idB) {
+      host.innerHTML = `<div class="conn-summary-banner"><h3 class="conn-summary-title">Same Person</h3><p class="conn-summary-sub">Choose two different people to trace their ancestral paths or shared relatives.</p></div>`;
+      return;
+    }
+
+    // 1. Direct ancestor/descendant (supports multiple converging lines!)
+    const aToB = findDirectedAncestorPaths(idA, idB);
+    const bToA = aToB.length ? [] : findDirectedAncestorPaths(idB, idA);
+    const directPaths = aToB.length ? aToB : bToA;
+    if (directPaths.length) {
+      const desc = aToB.length ? pA : pB;
+      const anc = aToB.length ? pB : pA;
+      const minSteps = Math.min(...directPaths.map((x) => x.length - 1));
+      const rel = directAncestorLabel(minSteps, anc.sex);
+      host.innerHTML = `
+        <div class="conn-summary-banner">
+          <h3 class="conn-summary-title">${esc(anc.name)} is ${esc(desc.name)}’s ${esc(rel)}</h3>
+          <p class="conn-summary-sub">
+            ${directPaths.length > 1 ? `<strong>${directPaths.length} distinct verified bloodlines</strong> connect them across ${minSteps} generations.` : `Connected by a direct verified line spanning ${minSteps} ${minSteps === 1 ? "generation" : "generations"}.`}
+          </p>
+        </div>
+        ${directPaths
+          .map(
+            (path, i) => `
+          <div class="conn-path-card">
+            <div class="conn-path-label">${directPaths.length > 1 ? `Lineage Path ${i + 1}` : "Direct Ancestral Line"} · ${path.length - 1} ${path.length - 1 === 1 ? "step" : "steps"}</div>
+            <div class="conn-chain">${path.map((pid) => renderConnPill(pid, pid === anc.id)).join(" → ")}</div>
+          </div>`
+          )
+          .join("")}`;
+      return;
+    }
+
+    // 2. Common blood ancestors (Siblings, Cousins, Aunts/Uncles)
+    const mapA = getAncestorDistanceMap(idA);
+    const mapB = getAncestorDistanceMap(idB);
+    const shared = Object.keys(mapA.dist).filter((k) => mapB.dist[k] !== undefined);
+    if (shared.length) {
+      shared.sort((x, y) => mapA.dist[x] + mapB.dist[x] - (mapA.dist[y] + mapB.dist[y]));
+      const bestSum = mapA.dist[shared[0]] + mapB.dist[shared[0]];
+      const topLCAs = shared.filter((k) => mapA.dist[k] + mapB.dist[k] === bestSum).slice(0, 2);
+      const primary = topLCAs[0];
+      const dA = mapA.dist[primary];
+      const dB = mapB.dist[primary];
+      const rel = cousinLabel(dA, dB);
+      const lcaNames = topLCAs.map((k) => people[k]?.name).filter(Boolean).join(" & ");
+
+      const chainA = traceToAncestor(idA, primary, mapA.parentTrace);
+      const chainB = traceToAncestor(idB, primary, mapB.parentTrace);
+
+      host.innerHTML = `
+        <div class="conn-summary-banner">
+          <h3 class="conn-summary-title">${esc(rel)}</h3>
+          <p class="conn-summary-sub">${esc(pA.name)} and ${esc(pB.name)} share common ancestor${topLCAs.length > 1 ? "s" : ""} <strong>${esc(lcaNames)}</strong>.</p>
+        </div>
+        <div class="conn-path-card">
+          <div class="conn-path-label">From ${esc(pA.name)} to ${esc(people[primary].name)} (${dA} ${dA === 1 ? "gen" : "gens"})</div>
+          <div class="conn-chain">${chainA.map((pid) => renderConnPill(pid, pid === primary)).join(" → ")}</div>
+        </div>
+        <div class="conn-path-card">
+          <div class="conn-path-label">From ${esc(pB.name)} to ${esc(people[primary].name)} (${dB} ${dB === 1 ? "gen" : "gens"})</div>
+          <div class="conn-chain">${chainB.map((pid) => renderConnPill(pid, pid === primary)).join(" → ")}</div>
+        </div>`;
+      return;
+    }
+
+    // 3. Undirected family-graph connection (via marriage / in-laws)
+    const uPath = findShortestUndirectedPath(idA, idB);
+    if (uPath) {
+      const isSpouse = uPath.length === 2 && (spousesOf[idA] || []).some((s) => s.id === idB);
+      host.innerHTML = `
+        <div class="conn-summary-banner">
+          <h3 class="conn-summary-title">${isSpouse ? "Married Couple" : `Connected by Marriage (${uPath.length - 1} steps)`}</h3>
+          <p class="conn-summary-sub">${esc(pA.name)} and ${esc(pB.name)} connect through the family graph shown below.</p>
+        </div>
+        <div class="conn-path-card">
+          <div class="conn-path-label">Family Connection Chain</div>
+          <div class="conn-chain">${uPath.map((pid) => renderConnPill(pid, false)).join(" ↔ ")}</div>
+        </div>`;
+      return;
+    }
+
+    // 4. Separate grandparent branches (e.g., paternal vs maternal before marriage)
+    host.innerHTML = `
+      <div class="conn-summary-banner">
+        <h3 class="conn-summary-title">Separate Ancestral Branches</h3>
+        <p class="conn-summary-sub">${esc(pA.name)} (${esc((branches[pA.branch] || branches.all).short)}) and ${esc(pB.name)} (${esc((branches[pB.branch] || branches.all).short)}) come from two independent family lines that converged in the modern generation.</p>
+      </div>`;
+  }
+
+  // =========================================================================
   // GLOBAL EVENTS & BOOT
   // =========================================================================
   function initGlobalEvents() {
@@ -2184,6 +2636,39 @@
         executeCmdMatch(state.cmdMatches[Number(cmdRow.dataset.cmdIdx)]);
         return;
       }
+      const discBtn = e.target.closest("[data-disc-id]");
+      if (discBtn) {
+        const d = (discoveries || []).find((x) => x.id === discBtn.dataset.discId);
+        closeDiscoveriesModal();
+        if (d) {
+          if (d.actionType === "connect" && d.connectPair) {
+            openConnectModal(d.connectPair);
+          } else if (d.artifactId) {
+            openLightbox(d.artifactId);
+          }
+        }
+        return;
+      }
+      const connJump = e.target.closest("[data-conn-jump]");
+      if (connJump) {
+        closeConnectModal();
+        state.treeBranch = "all";
+        state.treeHighlight = null;
+        navigate("tree", { personId: connJump.dataset.connJump });
+        return;
+      }
+    });
+
+    // Discoveries & Connection Finder controls
+    document.getElementById("openDiscoveriesBtn")?.addEventListener("click", openDiscoveriesModal);
+    document.getElementById("discoveriesClose")?.addEventListener("click", closeDiscoveriesModal);
+    document.getElementById("discoveriesOverlay")?.addEventListener("click", (e) => {
+      if (e.target.id === "discoveriesOverlay") closeDiscoveriesModal();
+    });
+    document.getElementById("openConnectBtn")?.addEventListener("click", () => openConnectModal());
+    document.getElementById("connectClose")?.addEventListener("click", closeConnectModal);
+    document.getElementById("connectOverlay")?.addEventListener("click", (e) => {
+      if (e.target.id === "connectOverlay") closeConnectModal();
     });
 
     // Profile sheet controls
@@ -2241,6 +2726,8 @@
         return;
       }
       if (e.key === "Escape") {
+        closeDiscoveriesModal();
+        closeConnectModal();
         closeProfileSheet();
         document.getElementById("placeSheet").classList.add("hidden");
       }
