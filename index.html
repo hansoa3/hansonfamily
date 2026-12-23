@@ -43,95 +43,33 @@
   <!-- Bottom-Right Contextual Floating Controls -->
   <div id="chromeBottomRight" class="chrome-br hidden"></div>
 
-  <!-- ==================== VIEW 1: HOME (4 SWITCHABLE HERO MODES) ==================== -->
-  <section id="view-home" class="view active" aria-label="Home">
+  <!-- ==================== VIEW 1: HOME (LIVING MIGRATION ATLAS) ==================== -->
+  <section id="view-home" class="view active" aria-label="Living Migration Atlas">
+    <div id="homeMap" class="full-map"></div>
+    <canvas id="homeAtlasCanvas" class="home-arc-overlay"></canvas>
 
-    <!-- MODE A: LIVING MIGRATION ATLAS (Default) -->
-    <div id="homeMode-atlas" class="home-mode active">
-      <div id="homeMap" class="full-map"></div>
-      <canvas id="homeAtlasCanvas" class="home-arc-overlay"></canvas>
-
-      <div class="home-era-pill glass-pill">
-        <span class="era-pulse"></span>
-        <span id="homeEraYear">1471</span>
-        <span class="era-sep">·</span>
-        <span id="homeEraCaption">Tracing five ancestral journeys across four centuries</span>
-        <button id="homePauseBtn" class="era-mini-btn" title="Pause or resume animation" aria-label="Pause or resume animation">❚❚</button>
-        <button id="homeReplayBtn" class="era-mini-btn" title="Replay animation" aria-label="Replay animation">↻</button>
-      </div>
-
-      <div class="home-hero-card glass-card">
-        <div class="hero-kicker">Hanson · Albright · Parsons · Tulk</div>
-        <h1 class="hero-heading">Four Families Across Four Centuries</h1>
-        <p class="hero-desc">
-          <strong>146 verified ancestors</strong> across <strong>13 generations</strong> — from the 1620 <em>Mayflower</em> and a 1471 Norwegian timber loft to Virginia brick houses, Newfoundland outports, and Illinois prairies.
-        </p>
-        <div id="homeBranchPills" class="home-branches"></div>
-        <div class="hero-cta-row">
-          <button class="btn-dark" data-go="tree">Explore Family Tree →</button>
-          <button class="btn-glass" data-go="map">Open Places Map</button>
-          <button class="btn-glass" data-go="chronicle">Read Chronicle</button>
-        </div>
-      </div>
+    <div class="home-era-pill glass-pill">
+      <span class="era-pulse"></span>
+      <span id="homeEraYear">1471</span>
+      <span class="era-sep">·</span>
+      <span id="homeEraCaption">Tracing five ancestral journeys across four centuries</span>
+      <button id="homePauseBtn" class="era-mini-btn" title="Pause or resume animation" aria-label="Pause or resume animation">❚❚</button>
+      <button id="homeReplayBtn" class="era-mini-btn" title="Replay animation" aria-label="Replay animation">↻</button>
     </div>
 
-    <!-- MODE B: EXPANDING 4-GRANDPARENT EXHIBITION PANELS -->
-    <div id="homeMode-panels" class="home-mode">
-      <div class="home-era-pill glass-pill">
-        <span class="era-pulse" style="background:var(--c-hanson)"></span>
-        <span>Four Grandparents</span>
-        <span class="era-sep">·</span>
-        <span>Hover a family to expand · Click to explore</span>
-      </div>
-      <div id="homePanelsGrid" class="gp-panels-stage"></div>
-    </div>
-
-    <!-- MODE C: BLOOMING 13-GENERATION RADIAL FAN -->
-    <div id="homeMode-fan" class="home-mode">
-      <div class="home-fan-stage">
-        <svg id="homeFanSvg" class="home-fan-svg" viewBox="0 0 1400 840" xmlns="http://www.w3.org/2000/svg"></svg>
-      </div>
-      <div class="home-era-pill glass-pill">
-        <span class="era-pulse" style="background:var(--c-albright)"></span>
-        <span>13 Generations · 146 Verified Ancestors</span>
-        <button id="homeFanReplayBtn" class="era-mini-btn" title="Replay bloom animation" aria-label="Replay bloom animation">↻</button>
-      </div>
-      <div class="home-fan-overlay glass-card">
-        <div class="hero-kicker">Hanson · Albright · Parsons · Tulk</div>
-        <h1 class="hero-heading" style="font-size:28px;margin-bottom:8px">Our Living Family Tree</h1>
-        <p class="hero-desc" style="margin-bottom:14px">Click any ancestor ring to inspect their life, or step into the full zoomable fan chart.</p>
-        <div class="hero-cta-row">
-          <button class="btn-dark" data-go="tree">Enter Interactive Tree →</button>
-          <button class="btn-glass" data-go="artifacts">View Artifacts</button>
-        </div>
+    <div class="home-hero-card glass-card">
+      <div class="hero-kicker">Hanson · Albright · Parsons · Tulk</div>
+      <h1 class="hero-heading">Four Families Across Four Centuries</h1>
+      <p class="hero-desc">
+        <strong>146 verified ancestors</strong> across <strong>13 generations</strong> — from the 1620 <em>Mayflower</em> and a 1471 Norwegian timber loft to Virginia brick houses, Newfoundland outports, and Illinois prairies.
+      </p>
+      <div id="homeBranchPills" class="home-branches"></div>
+      <div class="hero-cta-row">
+        <button class="btn-dark" data-go="tree">Explore Family Tree →</button>
+        <button class="btn-glass" data-go="map">Open Places Map</button>
+        <button class="btn-glass" data-go="chronicle">Read Chronicle</button>
       </div>
     </div>
-
-    <!-- MODE D: FULL-SCREEN CINEMATIC HOMELAND MONTAGE -->
-    <div id="homeMode-montage" class="home-mode">
-      <div id="montageSlides" class="montage-stage"></div>
-      <div class="montage-scrim"></div>
-      <div class="home-era-pill glass-pill montage-caption-pill">
-        <span id="montageYear" style="font-family:var(--serif);font-weight:600;color:var(--ink)">1658–1858</span>
-        <span class="era-sep">·</span>
-        <span id="montageCaption">Årdalsfjord, Rogaland, Norway</span>
-        <span class="era-sep">·</span>
-        <div id="montageDots" class="montage-dots"></div>
-      </div>
-      <div class="home-hero-card glass-card">
-        <div class="hero-kicker">Hanson · Albright · Parsons · Tulk</div>
-        <h1 class="hero-heading">Four Families Across Four Centuries</h1>
-        <p class="hero-desc">
-          From medieval Telemark and the 1620 <em>Mayflower</em> to Virginia's Blue Ridge, Bonavista Bay outports, and the Midwest prairie.
-        </p>
-        <div class="hero-cta-row">
-          <button class="btn-dark" data-go="tree">Explore Family Tree →</button>
-          <button class="btn-glass" data-go="map">Open Places Map</button>
-          <button class="btn-glass" data-go="chronicle">Read Chronicle</button>
-        </div>
-      </div>
-    </div>
-
   </section>
 
   <!-- ==================== VIEW 2: FULL-SCREEN FAMILY TREE ==================== -->

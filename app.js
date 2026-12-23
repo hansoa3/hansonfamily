@@ -30,15 +30,12 @@
   // Application State
   const state = {
     view: "home",
-    // Home modes ("atlas" | "panels" | "fan" | "montage")
-    homeMode: localStorage.getItem("family_home_mode") || "atlas",
+    // Home atlas animation
     homeHoverBranch: null,
     homeAnimFrame: null,
     homePaused: false,
     homeElapsed: 0,
     homeStyle: "minimal", // "minimal" | "atlas"
-    montageIndex: 0,
-    montageTimer: null,
     // Tree state
     treeMode: "fan", // "fan" | "pedigree" | "list"
     treeMaxGen: 13,
@@ -165,16 +162,17 @@
       document.getElementById("placeSheet").classList.add("hidden");
     }
 
-    // Stop home animation & montage timer when leaving home
-    if (view !== "home") {
-      stopHomeBackgroundTasks();
+    // Stop home animation when leaving home
+    if (view !== "home" && state.homeAnimFrame) {
+      cancelAnimationFrame(state.homeAnimFrame);
+      state.homeAnimFrame = null;
     }
 
     renderContextualChrome();
 
     if (view === "home") {
       closeProfileSheet();
-      activateHomeMode(state.homeMode);
+      startHomeAtlas();
     } else if (view === "tree") {
       if (opts.branch) {
         state.treeBranch = opts.branch;
@@ -228,27 +226,12 @@
     if (state.view === "home") {
       br.classList.remove("hidden");
       br.innerHTML = `
-        <div class="glass-pill ctrl-pill" title="Try all 4 Home page designs">
-          <button class="ctrl-btn ${state.homeMode === "atlas" ? "active" : ""}" data-home-mode="atlas">Atlas</button>
-          <button class="ctrl-btn ${state.homeMode === "panels" ? "active" : ""}" data-home-mode="panels">Panels</button>
-          <button class="ctrl-btn ${state.homeMode === "fan" ? "active" : ""}" data-home-mode="fan">Blooming Fan</button>
-          <button class="ctrl-btn ${state.homeMode === "montage" ? "active" : ""}" data-home-mode="montage">Montage</button>
-        </div>
-        ${
-          state.homeMode === "atlas"
-            ? `<div class="glass-pill ctrl-pill">
-                <button class="ctrl-btn ${state.homeStyle === "minimal" ? "active" : ""}" data-home-style="minimal">Minimal</button>
-                <button class="ctrl-btn ${state.homeStyle === "atlas" ? "active" : ""}" data-home-style="atlas">Map</button>
-                <span class="ctrl-sep"></span>
-                <button class="ctrl-btn" id="homeResetViewBtn" title="Reset map view">⊡</button>
-              </div>`
-            : ""
-        }`;
-      br.querySelectorAll("[data-home-mode]").forEach((b) =>
-        b.addEventListener("click", () => {
-          activateHomeMode(b.dataset.homeMode);
-        })
-      );
+        <div class="glass-pill ctrl-pill">
+          <button class="ctrl-btn ${state.homeStyle === "minimal" ? "active" : ""}" data-home-style="minimal">Minimal</button>
+          <button class="ctrl-btn ${state.homeStyle === "atlas" ? "active" : ""}" data-home-style="atlas">Atlas</button>
+          <span class="ctrl-sep"></span>
+          <button class="ctrl-btn" id="homeResetViewBtn" title="Reset map view">⊡</button>
+        </div>`;
       br.querySelectorAll("[data-home-style]").forEach((b) =>
         b.addEventListener("click", () => {
           state.homeStyle = b.dataset.homeStyle;
@@ -449,319 +432,8 @@
   }
 
   // =========================================================================
-  // VIEW 1: HOME MODE CONTROLLER (ATLAS · PANELS · BLOOMING FAN · MONTAGE)
+  // VIEW 1: LIVING MIGRATION ATLAS (REAL LEAFLET MAP + SUB-PIXEL SMOOTH ARCS)
   // =========================================================================
-  function stopHomeBackgroundTasks() {
-    if (state.homeAnimFrame) {
-      cancelAnimationFrame(state.homeAnimFrame);
-      state.homeAnimFrame = null;
-    }
-    if (state.montageTimer) {
-      clearInterval(state.montageTimer);
-      state.montageTimer = null;
-    }
-  }
-
-  function activateHomeMode(mode) {
-    const valid = ["atlas", "panels", "fan", "montage"];
-    if (!valid.includes(mode)) mode = "atlas";
-    state.homeMode = mode;
-    localStorage.setItem("family_home_mode", mode);
-    stopHomeBackgroundTasks();
-
-    document.querySelectorAll(".home-mode").forEach((el) => {
-      el.classList.toggle("active", el.id === `homeMode-${mode}`);
-    });
-    renderContextualChrome();
-
-    if (mode === "atlas") {
-      startHomeAtlas();
-    } else if (mode === "panels") {
-      renderHomePanels();
-    } else if (mode === "fan") {
-      renderHomeBloomingFan();
-    } else if (mode === "montage") {
-      startHomeMontage();
-    }
-  }
-
-  // MODE B: Expanding 4-Grandparent Exhibition Panels
-  function renderHomePanels() {
-    const host = document.getElementById("homePanelsGrid");
-    if (!host) return;
-    const panels = [
-      {
-        id: "I1",
-        role: "Paternal Grandfather",
-        branch: "hanson",
-        journey: "norway",
-        chapter: "ch-hanson",
-        image: "media/places/rogaland.jpg",
-        origin: "Rogaland & Telemark, Norway → Iowa",
-        blurb: "U.S. Navy veteran and Worth County Treasurer. Traces back to Lensmann Osmund Gudmundsen Stokka (c. 1658) and the 1471 medieval timber loft Risvolloftet in Telemark.",
-      },
-      {
-        id: "I2",
-        role: "Paternal Grandmother",
-        branch: "albright",
-        journey: "brethren",
-        chapter: "ch-albright",
-        image: "media/places/hagerstown-pa.jpg",
-        origin: "Germany & PA/MD Brethren Valley → Polo, IL",
-        blurb: "Registered Nurse born in Polo, Illinois. Both her Albright/Brumbaugh (Ship Nancy, 1750) and Horton/Myers lines trace to the exact same Hagerstown–Pennsylvania Brethren valley.",
-      },
-      {
-        id: "I3",
-        role: "Maternal Grandfather",
-        branch: "parsons",
-        journey: "mayflower",
-        chapter: "ch-parsons",
-        image: "media/artifacts/mayflower.jpg",
-        origin: "Mayflower (1620) & Grayson County, VA → WA",
-        blurb: "U.S. Air Force airman born in Cloverland, Washington. Carries a verified DOUBLE descent from Elder William Brewster, museum-woven Sherman coverlets, and an 1820s Virginia brick house.",
-      },
-      {
-        id: "I4",
-        role: "Maternal Grandmother",
-        branch: "tulk",
-        journey: "newfoundland",
-        chapter: "ch-tulk",
-        image: "media/places/bonavista.jpg",
-        origin: "Dorset, England → Bonavista Bay, NL",
-        blurb: "Born in Newtown, Bonavista Bay to second cousins George Tulk and Clara Davis. Traces through interwoven outport families to Dorset ship's mates and triple descent on Pinchard's Island.",
-      },
-    ];
-
-    host.innerHTML = panels
-      .map((item) => {
-        const p = people[item.id];
-        const avatar = p.portrait ? `<img src="${esc(p.portrait)}" alt="${esc(p.name)}" />` : `<span>${initials(p.name)}</span>`;
-        return `
-        <article class="gp-panel" data-panel-branch="${item.branch}" data-panel-person="${item.id}">
-          <div class="gp-panel-bg" style="background-image:url('${esc(item.image)}')"></div>
-          <div class="gp-panel-scrim"></div>
-          <div class="gp-panel-content">
-            <div class="gp-panel-avatar">${avatar}</div>
-            <div class="gp-panel-role">${esc(item.role)}</div>
-            <h2 class="gp-panel-name">${esc(shortFanName(p, 24))}</h2>
-            <div class="gp-panel-years">${esc(shortYears(p))}</div>
-            <div class="gp-panel-origin">
-              <span class="swatch-dot" style="background:${branchAccent(item.branch)}"></span>
-              <span>${esc(item.origin)}</span>
-            </div>
-            <div class="gp-panel-details">
-              <p class="gp-panel-blurb">${esc(item.blurb)}</p>
-              <div class="gp-panel-actions">
-                <button class="btn-white-pill" data-panel-tree="${item.branch}" data-panel-pid="${item.id}">Explore Tree →</button>
-                <button class="btn-translucent-pill" data-go-map-journey="${item.journey}">Trace Route</button>
-                <button class="btn-translucent-pill" data-panel-chapter="${item.chapter}">Read Chapter</button>
-              </div>
-            </div>
-          </div>
-        </article>`;
-      })
-      .join("");
-
-    host.querySelectorAll("[data-panel-tree]").forEach((btn) =>
-      btn.addEventListener("click", (e) => {
-        e.stopPropagation();
-        navigate("tree", { branch: btn.dataset.panelTree, personId: btn.dataset.panelPid });
-      })
-    );
-    host.querySelectorAll("[data-panel-chapter]").forEach((btn) =>
-      btn.addEventListener("click", (e) => {
-        e.stopPropagation();
-        navigate("chronicle", { chapterId: btn.dataset.panelChapter });
-      })
-    );
-    host.querySelectorAll(".gp-panel").forEach((card) =>
-      card.addEventListener("click", (e) => {
-        if (e.target.closest("button")) return;
-        navigate("tree", { branch: card.dataset.panelBranch, personId: card.dataset.panelPerson });
-      })
-    );
-  }
-
-  // MODE C: Blooming 13-Generation Radial Fan Chart
-  function renderHomeBloomingFan() {
-    const svg = document.getElementById("homeFanSvg");
-    if (!svg) return;
-    svg.innerHTML = "";
-
-    const NS = "http://www.w3.org/2000/svg";
-    const el = (tag, attrs = {}) => {
-      const n = document.createElementNS(NS, tag);
-      for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
-      return n;
-    };
-
-    const cx = 700, cy = 760;
-    const totalSpanDeg = 196, startDeg = -98, quadSpan = totalSpanDeg / 4;
-    const ringWidths = [68, 56, 52, 50, 48, 46, 44, 42, 40, 40, 38, 38, 38];
-    const radii = [56];
-    for (let g = 0; g < 13; g++) radii.push(radii[g] + ringWidths[g]);
-
-    function polar(r, deg) {
-      const rad = ((deg - 90) * Math.PI) / 180;
-      return [cx + r * Math.cos(rad), cy + r * Math.sin(rad)];
-    }
-    function wedgePath(r1, r2, a1, a2) {
-      const [x1, y1] = polar(r1, a1), [x2, y2] = polar(r2, a1);
-      const [x3, y3] = polar(r2, a2), [x4, y4] = polar(r1, a2);
-      const large = a2 - a1 > 180 ? 1 : 0;
-      return `M ${x1.toFixed(1)} ${y1.toFixed(1)} L ${x2.toFixed(1)} ${y2.toFixed(1)} A ${r2} ${r2} 0 ${large} 1 ${x3.toFixed(1)} ${y3.toFixed(1)} L ${x4.toFixed(1)} ${y4.toFixed(1)} A ${r1} ${r1} 0 ${large} 0 ${x1.toFixed(1)} ${y1.toFixed(1)} Z`;
-    }
-
-    // Balanced subtree weights (same algorithm as Tree Fan Chart!)
-    const slotMap = new Map();
-    fanSlots.forEach((s) => slotMap.set(`${s.quad}:${s.gen}:${s.idx}`, s));
-    const wCache = new Map();
-    function getW(q, g, i) {
-      const k = `${q}:${g}:${i}`;
-      if (wCache.has(k)) return wCache.get(k);
-      if (!slotMap.has(k)) return 0;
-      const sum = getW(q, g + 1, i * 2) + getW(q, g + 1, i * 2 + 1);
-      const w = sum === 0 ? 1 : sum;
-      wCache.set(k, w);
-      return w;
-    }
-
-    const byGen = Array.from({ length: 13 }, () => []);
-    function walkAngles(q, g, i, a1, a2) {
-      const s = slotMap.get(`${q}:${g}:${i}`);
-      if (!s) return;
-      byGen[g].push({ s, a1, a2 });
-      const hasL = slotMap.has(`${q}:${g + 1}:${i * 2}`);
-      const hasR = slotMap.has(`${q}:${g + 1}:${i * 2 + 1}`);
-      if (hasL && hasR) {
-        const wL = getW(q, g + 1, i * 2), wR = getW(q, g + 1, i * 2 + 1);
-        const frac = g === 0 ? 0.5 : (wL / (wL + wR)) * 0.8 + 0.1;
-        const mid = a1 + (a2 - a1) * frac;
-        walkAngles(q, g + 1, i * 2, a1, mid);
-        walkAngles(q, g + 1, i * 2 + 1, mid, a2);
-      } else if (hasL) walkAngles(q, g + 1, i * 2, a1, a2);
-      else if (hasR) walkAngles(q, g + 1, i * 2 + 1, a1, a2);
-    }
-    for (let q = 0; q < 4; q++) walkAngles(q, 0, 0, startDeg + q * quadSpan, startDeg + (q + 1) * quadSpan);
-
-    // Center hub
-    svg.appendChild(el("circle", { cx, cy, r: 48, fill: "#FFFFFF", stroke: "rgba(28,26,23,0.12)", "stroke-width": "1.2" }));
-    const ht = el("text", { x: cx, y: cy - 2, "text-anchor": "middle", fill: "#1C1A17", "font-family": "Newsreader, Georgia, serif", "font-size": "13" });
-    ht.textContent = "Four Families";
-    svg.appendChild(ht);
-    const hs = el("text", { x: cx, y: cy + 13, "text-anchor": "middle", fill: "#8C857B", "font-size": "9.5" });
-    hs.textContent = "1620 – 2017";
-    svg.appendChild(hs);
-
-    // Render staggered blooming rings (65ms delay per generation!)
-    byGen.forEach((items, g) => {
-      if (!items.length) return;
-      const ringG = el("g", { class: "bloom-ring", style: `animation-delay: ${g * 65}ms` });
-      const r1 = radii[g], r2 = radii[g + 1], midR = (r1 + r2) / 2;
-      items.forEach(({ s, a1, a2 }) => {
-        const p = people[s.id];
-        if (!p) return;
-        const midA = (a1 + a2) / 2;
-        const [mx, my] = polar(midR, midA);
-        const wg = el("g", { class: "fan-wedge" });
-        wg.appendChild(
-          el("path", {
-            class: "wedge-arc",
-            d: wedgePath(r1, r2, a1, a2),
-            fill: branchFill(s.branch, g),
-            stroke: "#FBFBF8",
-            "stroke-width": g < 3 ? "1.6" : "0.9",
-          })
-        );
-        if (g <= 1) {
-          const lbl = el("text", {
-            x: mx,
-            y: my + 3,
-            "text-anchor": "middle",
-            transform: `rotate(${midA.toFixed(1)}, ${mx.toFixed(1)}, ${my.toFixed(1)})`,
-            fill: "#1C1A17",
-            "font-family": "Newsreader, Georgia, serif",
-            "font-size": g === 0 ? "12" : "9.5",
-            "font-weight": "500",
-          });
-          lbl.textContent = shortFanName(p, g === 0 ? 18 : 14);
-          wg.appendChild(lbl);
-        }
-        wg.addEventListener("mouseenter", (e) => showTooltip(`${p.name}${shortYears(p) ? " · " + shortYears(p) : ""}`, e.clientX, e.clientY));
-        wg.addEventListener("mousemove", (e) => moveTooltip(e.clientX, e.clientY));
-        wg.addEventListener("mouseleave", hideTooltip);
-        wg.addEventListener("click", () => {
-          hideTooltip();
-          navigate("tree", { personId: s.id });
-        });
-        ringG.appendChild(wg);
-      });
-      svg.appendChild(ringG);
-    });
-
-    const replayBtn = document.getElementById("homeFanReplayBtn");
-    if (replayBtn) {
-      replayBtn.onclick = () => renderHomeBloomingFan();
-    }
-  }
-
-  // MODE D: Full-Screen Cinematic Homeland Montage
-  const MONTAGE_SLIDES = [
-    { image: "media/places/rogaland.jpg", year: "1658 – 1858", caption: "Årdalsfjord, Rogaland, Norway — Berge Jonson Uhr & Ikdal line" },
-    { image: "media/artifacts/mayflower.jpg", year: "1620", caption: "Plymouth Harbor — Elder William & Love Brewster aboard the Mayflower" },
-    { image: "media/places/bonavista.jpg", year: "1762 – 1955", caption: "Bonavista Bay, Newfoundland — Tulk, Davis & Norris outports" },
-    { image: "media/places/hjartdal.jpg", year: "1471 – 1871", caption: "Hjartdal, Telemark, Norway — Home of 1471 Risvolloftet & Anne Risvoll" },
-    { image: "media/places/grayson-va.jpg", year: "1795 – 1900", caption: "Grayson County, Virginia — Robert Parsons Brick House & VA Delegate" },
-    { image: "media/places/ogle-il.jpg", year: "1860 – 1970", caption: "Polo, Ogle County, Illinois — Albright, Horton & Myers convergence" },
-  ];
-
-  function startHomeMontage() {
-    const stage = document.getElementById("montageSlides");
-    const dots = document.getElementById("montageDots");
-    if (!stage || !dots) return;
-
-    stage.innerHTML = MONTAGE_SLIDES.map(
-      (s, i) => `<div class="montage-slide ${i === state.montageIndex ? "active" : ""}" style="background-image:url('${esc(s.image)}')"></div>`
-    ).join("");
-    dots.innerHTML = MONTAGE_SLIDES.map(
-      (_, i) => `<button class="montage-dot ${i === state.montageIndex ? "active" : ""}" data-m-idx="${i}" aria-label="Slide ${i + 1}"></button>`
-    ).join("");
-
-    dots.querySelectorAll("[data-m-idx]").forEach((btn) =>
-      btn.addEventListener("click", () => {
-        showMontageSlide(Number(btn.dataset.mIdx));
-        resetMontageTimer();
-      })
-    );
-
-    showMontageSlide(state.montageIndex);
-    resetMontageTimer();
-  }
-
-  function showMontageSlide(idx) {
-    state.montageIndex = idx % MONTAGE_SLIDES.length;
-    const cur = MONTAGE_SLIDES[state.montageIndex];
-    document.getElementById("montageYear").textContent = cur.year;
-    document.getElementById("montageCaption").textContent = cur.caption;
-    document.querySelectorAll("#montageSlides .montage-slide").forEach((el, i) => {
-      if (i === state.montageIndex) {
-        // Restart Ken Burns cleanly
-        el.classList.remove("active");
-        void el.offsetWidth;
-        el.classList.add("active");
-      } else {
-        el.classList.remove("active");
-      }
-    });
-    document.querySelectorAll("#montageDots .montage-dot").forEach((d, i) => d.classList.toggle("active", i === state.montageIndex));
-  }
-
-  function resetMontageTimer() {
-    if (state.montageTimer) clearInterval(state.montageTimer);
-    state.montageTimer = setInterval(() => showMontageSlide(state.montageIndex + 1), 6500);
-  }
-
-  // MODE A: LIVING MIGRATION ATLAS (REAL LEAFLET MAP + PIXEL-LOCKED GLOWING ARCS)
   function ensureHomeMapInitialized() {
     if (homeMapInitialized || typeof L === "undefined") return;
     homeLeafletMap = L.map("homeMap", {
@@ -873,15 +545,28 @@
       tulk: { yr: "1762–1955", cap: "Dorset, England → Pinchard's Island & Newtown, NL → St. John's" },
     };
 
-    // Precompute smooth geodesic-like curved arcs for all journeys
+    // Precompute high-density arc-length-parameterized paths for silky constant-velocity 60fps glide
     const precomputed = journeys.map((j) => {
-      // On Home North-Atlantic framing, keep India mission arc subtly included when hovering Parsons
       const stops = j.stops.filter((s) => s.lng < 30 || j.id !== "mayflower");
-      const segs = [];
+      const pts = [];
+      const stopT = [0];
+      const cumLen = [0];
       for (let i = 0; i < stops.length - 1; i++) {
-        segs.push(makeCurvedArc([stops[i].lat, stops[i].lng], [stops[i + 1].lat, stops[i + 1].lng], 40));
+        const seg = makeCurvedArc([stops[i].lat, stops[i].lng], [stops[i + 1].lat, stops[i + 1].lng], 96);
+        for (let k = i === 0 ? 0 : 1; k < seg.length; k++) {
+          const prev = pts.length ? pts[pts.length - 1] : seg[0];
+          const cur = seg[k];
+          if (pts.length) {
+            cumLen.push(cumLen[cumLen.length - 1] + Math.hypot(cur[0] - prev[0], cur[1] - prev[1]));
+          }
+          pts.push(cur);
+        }
+        stopT.push(cumLen[cumLen.length - 1]);
       }
-      return { journey: j, stops, segs };
+      const totalLen = Math.max(0.0001, cumLen[cumLen.length - 1]);
+      const normLen = cumLen.map((v) => v / totalLen);
+      const normStopT = stopT.map((v) => v / totalLen);
+      return { journey: j, stops, pts, normLen, normStopT };
     });
 
     function resize() {
@@ -922,7 +607,7 @@
     let lastTs = performance.now();
 
     function draw(ts) {
-      const dt = Math.min(0.1, (ts - lastTs) / 1000);
+      const dt = Math.min(0.05, (ts - lastTs) / 1000);
       lastTs = ts;
       if (!state.homePaused) state.homeElapsed += dt;
 
@@ -930,8 +615,12 @@
       const H = window.innerHeight;
       ctx.clearRect(0, 0, W, H);
 
-      const cycle = (state.homeElapsed % 17) / 17;
-      const prog = Math.min(1, cycle * 1.22);
+      // 20-second loop: 0..0.80 smooth trace, 0.80..0.93 hold completed routes, 0.93..1.0 gentle fade before replay
+      const cycle = (state.homeElapsed % 20) / 20;
+      const rawProg = Math.min(1, cycle / 0.80);
+      // Smooth sine ease-in-out for organic gliding motion
+      const prog = rawProg < 1 ? 0.5 - 0.5 * Math.cos(Math.PI * rawProg) : 1;
+      const cycleFade = cycle > 0.93 ? Math.max(0, 1 - (cycle - 0.93) / 0.07) : cycle < 0.03 ? cycle / 0.03 : 1;
 
       // Update top-center Era Pill
       if (state.homeHoverBranch && branchCaptions[state.homeHoverBranch]) {
@@ -947,85 +636,93 @@
         }
       }
 
-      // Draw luminous glowing migration trajectories directly over real Leaflet coastlines
-      precomputed.forEach(({ journey: j, stops, segs }, jIdx) => {
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+
+      // Draw sub-pixel interpolated glowing migration trajectories over real Leaflet coastlines
+      precomputed.forEach(({ journey: j, stops, pts, normLen, normStopT }, jIdx) => {
         const dimmed = state.homeHoverBranch && j.branch !== state.homeHoverBranch;
         const focused = state.homeHoverBranch && j.branch === state.homeHoverBranch;
-        const totalSegs = segs.length;
-        const jProg = focused ? 1 : Math.max(0, Math.min(1, (prog - jIdx * 0.035) / 0.84));
-        const activeSegFloat = jProg * totalSegs;
+        const fadeMul = focused ? 1 : cycleFade;
+        const jProg = focused ? 1 : Math.max(0, Math.min(1, (prog - jIdx * 0.03) / 0.86));
+        if (jProg <= 0.001) return;
 
-        for (let i = 0; i < totalSegs; i++) {
-          const segFrac = Math.max(0, Math.min(1, activeSegFloat - i));
-          if (segFrac <= 0) continue;
-          const arcPts = segs[i];
-          const count = Math.max(2, Math.floor(arcPts.length * segFrac));
+        // Find exact sub-pixel head position along arc-length parameterized points
+        let hi = 1;
+        while (hi < normLen.length - 1 && normLen[hi] < jProg) hi++;
+        const lo = hi - 1;
+        const span = Math.max(1e-6, normLen[hi] - normLen[lo]);
+        const frac = Math.max(0, Math.min(1, (jProg - normLen[lo]) / span));
 
-          // Soft outer luminous halo
+        const [xLo, yLo] = project(pts[lo][0], pts[lo][1]);
+        const [xHi, yHi] = project(pts[hi][0], pts[hi][1]);
+        const hx = xLo + (xHi - xLo) * frac;
+        const hy = yLo + (yHi - yLo) * frac;
+
+        // Build smooth projected path once per journey
+        const buildPath = () => {
           ctx.beginPath();
-          for (let k = 0; k < count; k++) {
-            const [x, y] = project(arcPts[k][0], arcPts[k][1]);
+          for (let k = 0; k <= lo; k++) {
+            const [x, y] = project(pts[k][0], pts[k][1]);
             if (k === 0) ctx.moveTo(x, y);
             else ctx.lineTo(x, y);
           }
-          ctx.strokeStyle = j.color;
-          ctx.globalAlpha = dimmed ? 0.05 : focused ? 0.28 : 0.18;
-          ctx.lineWidth = focused ? 8 : 6;
-          ctx.lineCap = "round";
-          ctx.stroke();
+          ctx.lineTo(hx, hy);
+        };
 
-          // Crisp silk core trajectory
+        // Soft outer luminous halo
+        buildPath();
+        ctx.strokeStyle = j.color;
+        ctx.globalAlpha = (dimmed ? 0.05 : focused ? 0.28 : 0.17) * fadeMul;
+        ctx.lineWidth = focused ? 8 : 5.5;
+        ctx.stroke();
+
+        // Crisp silk core trajectory
+        buildPath();
+        ctx.strokeStyle = j.color;
+        ctx.globalAlpha = (dimmed ? 0.14 : focused ? 1 : 0.84) * fadeMul;
+        ctx.lineWidth = focused ? 3 : 2.2;
+        ctx.stroke();
+
+        // Silky sub-pixel glowing traveling pulse head
+        if (jProg < 0.998 && !dimmed) {
+          const grad = ctx.createRadialGradient(hx, hy, 1, hx, hy, 14);
+          grad.addColorStop(0, j.color);
+          grad.addColorStop(1, "rgba(255,255,255,0)");
+          ctx.globalAlpha = 0.72 * fadeMul;
+          ctx.fillStyle = grad;
           ctx.beginPath();
-          for (let k = 0; k < count; k++) {
-            const [x, y] = project(arcPts[k][0], arcPts[k][1]);
-            if (k === 0) ctx.moveTo(x, y);
-            else ctx.lineTo(x, y);
-          }
+          ctx.arc(hx, hy, 14, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.globalAlpha = fadeMul;
+          ctx.fillStyle = "#FFFFFF";
+          ctx.beginPath();
+          ctx.arc(hx, hy, 3.5, 0, Math.PI * 2);
+          ctx.fill();
           ctx.strokeStyle = j.color;
-          ctx.globalAlpha = dimmed ? 0.14 : focused ? 1 : 0.82;
-          ctx.lineWidth = focused ? 3 : 2.2;
+          ctx.lineWidth = 2;
           ctx.stroke();
-
-          // Glowing traveling pulse head
-          if (segFrac < 1 && !dimmed) {
-            const head = arcPts[count - 1];
-            const [hx, hy] = project(head[0], head[1]);
-            const grad = ctx.createRadialGradient(hx, hy, 1, hx, hy, 14);
-            grad.addColorStop(0, j.color);
-            grad.addColorStop(1, "rgba(255,255,255,0)");
-            ctx.globalAlpha = 0.75;
-            ctx.fillStyle = grad;
-            ctx.beginPath();
-            ctx.arc(hx, hy, 14, 0, Math.PI * 2);
-            ctx.fill();
-
-            ctx.globalAlpha = 1;
-            ctx.fillStyle = "#FFFFFF";
-            ctx.beginPath();
-            ctx.arc(hx, hy, 3.6, 0, Math.PI * 2);
-            ctx.fill();
-            ctx.strokeStyle = j.color;
-            ctx.lineWidth = 2;
-            ctx.stroke();
-          }
         }
 
         // Crisp node markers & selective pill labels
         stops.forEach((st, sIdx) => {
-          if (activeSegFloat < sIdx - 0.08) return;
+          const arrival = normStopT[sIdx];
+          if (jProg < arrival - 0.01) return;
+          const nodePop = Math.min(1, (jProg - (arrival - 0.01)) / 0.05);
           const [sx, sy] = project(st.lat, st.lng);
           const isEnd = sIdx === 0 || sIdx === stops.length - 1;
-          ctx.globalAlpha = dimmed ? 0.15 : 0.96;
+          ctx.globalAlpha = (dimmed ? 0.15 : 0.96) * nodePop * fadeMul;
           ctx.fillStyle = "#FFFFFF";
           ctx.beginPath();
-          ctx.arc(sx, sy, focused ? 5 : isEnd ? 4.4 : 3.2, 0, Math.PI * 2);
+          ctx.arc(sx, sy, (focused ? 5 : isEnd ? 4.4 : 3.2) * (0.7 + 0.3 * nodePop), 0, Math.PI * 2);
           ctx.fill();
           ctx.strokeStyle = j.color;
           ctx.lineWidth = 2.1;
           ctx.stroke();
 
           if (!dimmed && (focused || isEnd)) {
-            drawPillLabel(st.name.split(",")[0], sx, sy, j.color, focused ? 0.96 : 0.82);
+            drawPillLabel(st.name.split(",")[0], sx, sy, j.color, (focused ? 0.96 : 0.84) * nodePop * fadeMul);
           }
         });
         ctx.globalAlpha = 1;
@@ -2553,7 +2250,7 @@
     });
 
     window.addEventListener("resize", () => {
-      if (state.view === "home" && state.homeMode === "atlas") startHomeAtlas();
+      if (state.view === "home") startHomeAtlas();
     });
   }
 
