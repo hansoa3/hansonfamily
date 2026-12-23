@@ -2120,87 +2120,48 @@ button, input, a {
   color: var(--ink);
 }
 
-/* 6 Remarkable Discoveries Modal */
-.discoveries-modal {
-  width: min(920px, calc(100vw - 32px));
-  max-height: min(86vh, 780px);
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-}
-
-.disc-grid {
-  padding: 20px 24px 24px;
-  overflow-y: auto;
+/* Editorial Discoveries Page Callouts & Actions */
+.disc-highlights {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+  margin: 22px 0;
 }
 
-.disc-card {
-  border: 1px solid var(--hairline);
+.disc-highlight-item {
+  padding: 14px 16px;
   background: var(--surface);
-  border-radius: 14px;
-  overflow: hidden;
-  text-align: left;
-  padding: 0;
-  cursor: pointer;
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.16s, border-color 0.16s, box-shadow 0.16s;
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
 }
 
-.disc-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--hairline-strong);
-  box-shadow: var(--shadow-pill);
-}
-
-.disc-card-img {
-  width: 100%;
-  height: 126px;
-  object-fit: cover;
+.disc-highlight-item strong {
   display: block;
-  background: var(--surface-tint);
-}
-
-.disc-card-body {
-  padding: 13px 14px 14px;
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-}
-
-.disc-card-kicker {
-  font-size: 10.5px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--ink-3);
-  margin-bottom: 5px;
-}
-
-.disc-card-title {
   font-family: var(--serif);
-  font-size: 17px;
+  font-size: 15.5px;
   font-weight: 500;
   color: var(--ink);
-  margin: 0 0 6px;
-  line-height: 1.25;
+  margin-bottom: 4px;
 }
 
-.disc-card-text {
-  font-size: 12.5px;
-  line-height: 1.5;
+.disc-highlight-item p {
+  font-size: 13px;
+  line-height: 1.52;
   color: var(--ink-2);
-  margin: 0 0 12px;
-  flex: 1;
+  margin: 0;
 }
 
-.disc-card-cta {
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--ink);
+.disc-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0 4px;
+}
+
+.disc-actions-row .btn-dark,
+.disc-actions-row .btn-glass {
+  padding: 8px 14px;
+  font-size: 12.5px;
 }
 
 /* Connection Finder Modal */
@@ -2430,9 +2391,6 @@ button, input, a {
   .chrome-brand-meta, .chrome-tr-btn kbd, .chronicle-rail {
     display: none;
   }
-  .disc-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
   .chrome-tc {
     top: 62px;
     max-width: calc(100vw - 20px);
@@ -2483,9 +2441,6 @@ button, input, a {
   }
   .chrome-tr-label {
     display: none;
-  }
-  .disc-grid {
-    grid-template-columns: 1fr;
   }
   .conn-selectors {
     grid-template-columns: 1fr;

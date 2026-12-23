@@ -39,6 +39,7 @@
   <!-- Bottom-Left Floating Navigation Dock -->
   <nav class="glass-dock chrome-bl" aria-label="Primary navigation">
     <a href="#home" class="dock-item active" data-nav="home">Home</a>
+    <a href="#discoveries" class="dock-item" data-nav="discoveries">Discoveries</a>
     <a href="#tree" class="dock-item" data-nav="tree">Tree</a>
     <a href="#map" class="dock-item" data-nav="map">Places</a>
     <a href="#artifacts" class="dock-item" data-nav="artifacts">Artifacts</a>
@@ -72,7 +73,7 @@
       <div id="homeBranchPills" class="home-branches"></div>
       <div class="hero-cta-row">
         <button class="btn-dark" data-go="tree">Explore Family Tree →</button>
-        <button class="btn-glass" id="openDiscoveriesBtn">✦ 6 Discoveries</button>
+        <button class="btn-glass" data-go="discoveries">✦ 6 Discoveries</button>
         <button class="btn-glass" data-go="map">Places Map</button>
         <button class="btn-glass" data-go="chronicle">Chronicle</button>
       </div>
@@ -161,6 +162,12 @@
     <article id="chronicleBook" class="chronicle-book"></article>
   </section>
 
+  <!-- ==================== VIEW 7: SIX REMARKABLE DISCOVERIES ==================== -->
+  <section id="view-discoveries" class="view scroll-page" aria-label="Six Remarkable Discoveries">
+    <div id="discoveriesRail" class="chronicle-rail" aria-hidden="true"></div>
+    <article id="discoveriesBook" class="chronicle-book"></article>
+  </section>
+
   <!-- ==================== FLOATING FROSTED-GLASS PROFILE SHEET (GLOBAL) ==================== -->
   <aside id="profileSheet" class="floating-sheet glass-card hidden" aria-label="Ancestor Profile">
     <div class="sheet-top">
@@ -214,20 +221,6 @@
         <button id="cmdClose" class="cmd-esc">ESC</button>
       </div>
       <div id="cmdResults" class="cmd-results"></div>
-    </div>
-  </div>
-
-  <!-- ==================== START HERE: 6 REMARKABLE DISCOVERIES MODAL ==================== -->
-  <div id="discoveriesOverlay" class="cmd-overlay modal-center hidden" role="dialog" aria-modal="true" aria-label="Six Remarkable Discoveries">
-    <div class="discoveries-modal glass-card">
-      <div class="modal-head">
-        <div>
-          <span class="sheet-eyebrow">Start Here · Highlights of the Archive</span>
-          <h2 class="modal-title">Six Remarkable Discoveries</h2>
-        </div>
-        <button id="discoveriesClose" class="sheet-close" aria-label="Close discoveries">✕</button>
-      </div>
-      <div id="discoveriesGrid" class="disc-grid"></div>
     </div>
   </div>
 

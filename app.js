@@ -144,7 +144,7 @@
   // ROUTING & CONTEXTUAL CHROME
   // =========================================================================
   function navigate(view, opts = {}) {
-    const valid = ["home", "tree", "map", "artifacts", "timeline", "chronicle"];
+    const valid = ["home", "discoveries", "tree", "map", "artifacts", "timeline", "chronicle"];
     if (!valid.includes(view)) view = "home";
     state.view = view;
     stopTourPlayback();
@@ -211,6 +211,12 @@
       renderChronicleView();
       if (opts.chapterId) {
         setTimeout(() => document.getElementById(opts.chapterId)?.scrollIntoView({ behavior: "smooth" }), 50);
+      }
+    } else if (view === "discoveries") {
+      closeProfileSheet();
+      renderDiscoveriesView();
+      if (opts.discoveryId) {
+        setTimeout(() => document.getElementById(opts.discoveryId)?.scrollIntoView({ behavior: "smooth" }), 50);
       }
     }
   }
@@ -440,6 +446,28 @@
           <button class="ctrl-btn" id="chroniclePrintBtn" title="Print keepsake booklet">⎙ Print Booklet</button>
         </div>`;
       document.getElementById("chroniclePrintBtn")?.addEventListener("click", () => window.print());
+    } else if (state.view === "discoveries") {
+      const shortLabels = ["Mayflower", "Risvolloftet", "Polo 1888", "Newfoundland", "Coverlets", "College"];
+      tc.classList.remove("hidden");
+      tc.innerHTML = `
+        <div class="glass-pill ctrl-pill">
+          ${(discoveries || [])
+            .map(
+              (d, i) => `<button class="ctrl-btn" data-jump-disc="${d.id}">${i + 1}. ${esc(shortLabels[i] || d.title.split(" ")[0])}</button>`
+            )
+            .join("")}
+        </div>`;
+      tc.querySelectorAll("[data-jump-disc]").forEach((b) =>
+        b.addEventListener("click", () => {
+          document.getElementById(b.dataset.jumpDisc)?.scrollIntoView({ behavior: "smooth" });
+        })
+      );
+      br.classList.remove("hidden");
+      br.innerHTML = `
+        <div class="glass-pill ctrl-pill">
+          <button class="ctrl-btn" id="discPrintBtn" title="Print discoveries booklet">⎙ Print Highlights</button>
+        </div>`;
+      document.getElementById("discPrintBtn")?.addEventListener("click", () => window.print());
     }
   }
 
@@ -2273,31 +2301,96 @@
   }
 
   // =========================================================================
-  // START HERE: 6 REMARKABLE DISCOVERIES MODAL
+  // VIEW 7: SIX REMARKABLE DISCOVERIES (CHRONICLE-STYLE EDITORIAL PAGE)
   // =========================================================================
-  function openDiscoveriesModal() {
-    const ov = document.getElementById("discoveriesOverlay");
-    const grid = document.getElementById("discoveriesGrid");
-    if (!ov || !grid) return;
-    grid.innerHTML = (discoveries || [])
-      .map(
-        (d) => `
-      <button class="disc-card" data-disc-id="${esc(d.id)}">
-        <img class="disc-card-img" src="${esc(d.image)}" alt="${esc(d.title)}" loading="lazy" />
-        <div class="disc-card-body">
-          <span class="disc-card-kicker">${esc(d.kicker)}</span>
-          <h3 class="disc-card-title">${esc(d.title)}</h3>
-          <p class="disc-card-text">${esc(d.text || d.summary || "")}</p>
-          <span class="disc-card-cta">${esc(d.actionLabel)}</span>
-        </div>
-      </button>`
-      )
-      .join("");
-    ov.classList.remove("hidden");
-  }
+  function renderDiscoveriesView() {
+    const rail = document.getElementById("discoveriesRail");
+    const book = document.getElementById("discoveriesBook");
+    if (!rail || !book) return;
 
-  function closeDiscoveriesModal() {
-    document.getElementById("discoveriesOverlay")?.classList.add("hidden");
+    const list = discoveries || [];
+    rail.innerHTML = list
+      .map((d, i) => `<button class="rail-tick ${i === 0 ? "active" : ""}" data-jump-disc="${d.id}" title="${esc(d.title)}"></button>`)
+      .join("");
+    rail.querySelectorAll("[data-jump-disc]").forEach((b) =>
+      b.addEventListener("click", () => document.getElementById(b.dataset.jumpDisc)?.scrollIntoView({ behavior: "smooth" }))
+    );
+
+    const connectHints = {
+      "disc-mayflower": { pair: "I3,I48", label: "☍ Trace Both Mayflower Paths" },
+      "disc-newfoundland": { pair: "I4,I100", label: "☍ Trace All 3 Pinchard's Island Paths" },
+    };
+
+    book.innerHTML = `
+      <header class="book-cover-head">
+        <div class="hero-kicker">Start Here · Highlights of the Archive</div>
+        <h1>Six Remarkable Discoveries</h1>
+        <p style="font-family:var(--serif);font-style:italic;font-size:17px;color:var(--ink-3);margin:0">
+          Six standout stories uncovered across four centuries of primary records, standing buildings, and museum collections
+        </p>
+      </header>
+      ${list
+        .map((d, i) => {
+          const art = artifactsById[d.targetId] || null;
+          const conn = connectHints[d.id] || null;
+          const callouts = art?.callouts || [];
+          const links = art?.links || [];
+          const pids = (art?.personIds || []).filter((pid) => people[pid]);
+          const num = String(i + 1).padStart(2, "0");
+          return `
+        <section class="book-chapter" id="${d.id}">
+          <div class="chapter-kicker">Discovery ${num} · ${esc(d.kicker)}</div>
+          <h2 class="chapter-title">${esc(d.title)}</h2>
+          ${art?.subtitle ? `<p class="chapter-sub">${esc(art.subtitle)}</p>` : ""}
+          <figure class="book-figure">
+            <img src="${esc(d.image)}" alt="${esc(d.title)}" loading="lazy" />
+            <figcaption>${esc(art?.imageCaption || art?.location || d.kicker)}</figcaption>
+          </figure>
+          <p class="book-p">${esc(d.text || "")}</p>
+          ${art?.summary ? `<p class="book-p">${esc(art.summary)}</p>` : ""}
+          ${
+            callouts.length
+              ? `<div class="disc-highlights">
+                  ${callouts
+                    .map(
+                      (c) => `
+                    <div class="disc-highlight-item">
+                      <strong>${esc(c.title)}</strong>
+                      <p>${esc(c.detail)}</p>
+                    </div>`
+                    )
+                    .join("")}
+                </div>`
+              : ""
+          }
+          <div class="disc-actions-row">
+            ${art ? `<button class="btn-dark" data-open-lightbox="${art.id}">Inspect Full Plate in Lightbox ↗</button>` : ""}
+            ${conn ? `<button class="btn-glass" data-open-connect="${conn.pair}">${esc(conn.label)}</button>` : ""}
+            ${links
+              .slice(0, 1)
+              .map(
+                (l) => `<a class="btn-glass" style="text-decoration:none" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)} ↗</a>`
+              )
+              .join("")}
+          </div>
+          ${
+            pids.length
+              ? `<div class="chapter-people-bar">
+                  <div class="section-micro" style="margin-top:0">Connected Ancestors</div>
+                  <div>
+                    ${pids
+                      .map(
+                        (pid) => `<button class="person-chip-light" data-jump-tree-person="${pid}"><span class="swatch-dot" style="background:${branchAccent(people[pid].branch)}"></span>${esc(people[pid].name)}</button>`
+                      )
+                      .join("")}
+                  </div>
+                </div>`
+              : ""
+          }
+        </section>`;
+        })
+        .join("")}
+    `;
   }
 
   // =========================================================================
@@ -2636,18 +2729,10 @@
         executeCmdMatch(state.cmdMatches[Number(cmdRow.dataset.cmdIdx)]);
         return;
       }
-      const discBtn = e.target.closest("[data-disc-id]");
-      if (discBtn) {
-        const d = (discoveries || []).find((x) => x.id === discBtn.dataset.discId);
-        closeDiscoveriesModal();
-        if (d) {
-          const artId = d.targetId || d.artifactId;
-          if (d.actionType === "connect" && d.connectPair) {
-            openConnectModal(d.connectPair);
-          } else if (artId) {
-            openLightbox(artId);
-          }
-        }
+      const openConn = e.target.closest("[data-open-connect]");
+      if (openConn) {
+        const pair = openConn.dataset.openConnect.split(",").filter(Boolean);
+        openConnectModal(pair.length === 2 ? pair : null);
         return;
       }
       const connJump = e.target.closest("[data-conn-jump]");
@@ -2660,12 +2745,7 @@
       }
     });
 
-    // Discoveries & Connection Finder controls
-    document.getElementById("openDiscoveriesBtn")?.addEventListener("click", openDiscoveriesModal);
-    document.getElementById("discoveriesClose")?.addEventListener("click", closeDiscoveriesModal);
-    document.getElementById("discoveriesOverlay")?.addEventListener("click", (e) => {
-      if (e.target.id === "discoveriesOverlay") closeDiscoveriesModal();
-    });
+    // Connection Finder controls
     document.getElementById("openConnectBtn")?.addEventListener("click", () => openConnectModal());
     document.getElementById("connectClose")?.addEventListener("click", closeConnectModal);
     document.getElementById("connectOverlay")?.addEventListener("click", (e) => {
@@ -2727,7 +2807,6 @@
         return;
       }
       if (e.key === "Escape") {
-        closeDiscoveriesModal();
         closeConnectModal();
         closeProfileSheet();
         document.getElementById("placeSheet").classList.add("hidden");
