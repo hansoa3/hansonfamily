@@ -271,7 +271,305 @@ button, input, a {
   padding: 84px 24px 96px;
 }
 
-/* ==================== VIEW 1: HOME (LIVING MIGRATION ATLAS) ==================== */
+/* ==================== VIEW 1: HOME (4 SWITCHABLE HERO MODES) ==================== */
+.home-mode {
+  display: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.home-mode.active {
+  display: block;
+}
+
+/* Mode B: Expanding 4-Grandparent Exhibition Panels */
+.gp-panels-stage {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  background: #141210;
+}
+
+.gp-panel {
+  position: relative;
+  flex: 1 1 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 28px 26px 86px;
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  cursor: pointer;
+  transition: flex 0.58s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.gp-panel:last-child {
+  border-right: none;
+}
+
+.gp-panel:hover {
+  flex: 2.15 1 0;
+}
+
+.gp-panel-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  filter: grayscale(48%) brightness(0.68) contrast(1.04);
+  transform: scale(1.02);
+  transition: filter 0.55s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.gp-panel:hover .gp-panel-bg {
+  filter: grayscale(0%) brightness(0.82) contrast(1.05);
+  transform: scale(1.07);
+}
+
+.gp-panel-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(16, 14, 12, 0.28) 0%, rgba(16, 14, 12, 0.12) 40%, rgba(16, 14, 12, 0.84) 100%);
+  pointer-events: none;
+}
+
+.gp-panel-content {
+  position: relative;
+  z-index: 2;
+  color: #FFFFFF;
+  max-width: 420px;
+}
+
+.gp-panel-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.55);
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(8px);
+  display: grid;
+  place-items: center;
+  font-family: var(--serif);
+  font-size: 18px;
+  color: #FFFFFF;
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+
+.gp-panel-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gp-panel-role {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 6px;
+}
+
+.gp-panel-name {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(24px, 2.3vw, 34px);
+  line-height: 1.12;
+  margin: 0 0 6px;
+  color: #FFFFFF;
+}
+
+.gp-panel-years {
+  font-size: 12.5px;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 10px;
+}
+
+.gp-panel-origin {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #FFFFFF;
+}
+
+.gp-panel-details {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transform: translateY(10px);
+  transition: max-height 0.45s ease, opacity 0.4s ease, transform 0.4s ease;
+}
+
+.gp-panel:hover .gp-panel-details {
+  max-height: 220px;
+  opacity: 1;
+  transform: translateY(0);
+  margin-top: 14px;
+}
+
+.gp-panel-blurb {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.88);
+  margin: 0 0 14px;
+}
+
+.gp-panel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.btn-white-pill {
+  border: none;
+  background: #FFFFFF;
+  color: #1C1A17;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.btn-white-pill:hover {
+  background: #F4F2EC;
+}
+
+.btn-translucent-pill {
+  border: 1px solid rgba(255, 255, 255, 0.36);
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(10px);
+  color: #FFFFFF;
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 7px 13px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.btn-translucent-pill:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Mode C: Blooming 13-Generation Radial Fan */
+.home-fan-stage {
+  width: 100%;
+  height: 100%;
+  background: var(--canvas);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px 72px;
+}
+
+.home-fan-svg {
+  width: min(1240px, 96vw);
+  height: min(760px, 84vh);
+  overflow: visible;
+}
+
+.bloom-ring {
+  opacity: 0;
+  transform-origin: 700px 760px;
+  transform: scale(0.84);
+  animation: fanBloom 0.72s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes fanBloom {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.home-fan-overlay {
+  position: fixed;
+  left: 28px;
+  bottom: 78px;
+  z-index: 700;
+  width: min(370px, calc(100vw - 56px));
+  padding: 20px 22px;
+}
+
+/* Mode D: Full-Screen Cinematic Homeland Montage */
+.montage-stage {
+  position: absolute;
+  inset: 0;
+  background: #141210;
+  overflow: hidden;
+}
+
+.montage-slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transform: scale(1.0);
+  transition: opacity 1.5s ease-in-out;
+}
+
+.montage-slide.active {
+  opacity: 1;
+  animation: kenBurns 8.5s ease-out forwards;
+}
+
+@keyframes kenBurns {
+  from { transform: scale(1.0) translate(0%, 0%); }
+  to { transform: scale(1.09) translate(-1.4%, -1%); }
+}
+
+.montage-scrim {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 68% 42%, rgba(20, 18, 15, 0.08) 0%, rgba(20, 18, 15, 0.56) 100%),
+              linear-gradient(180deg, rgba(20, 18, 15, 0.25) 0%, rgba(20, 18, 15, 0.08) 45%, rgba(20, 18, 15, 0.62) 100%);
+  pointer-events: none;
+}
+
+.montage-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.montage-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: none;
+  padding: 0;
+  background: rgba(28, 26, 23, 0.24);
+  cursor: pointer;
+  transition: width 0.22s, background 0.22s;
+}
+
+.montage-dot.active {
+  width: 18px;
+  border-radius: 999px;
+  background: var(--ink);
+}
+
+@media (max-width: 900px) {
+  .gp-panels-stage {
+    flex-direction: column;
+  }
+  .gp-panel {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    padding: 18px 20px;
+  }
+}
+
 .full-canvas {
   display: block;
   width: 100%;
