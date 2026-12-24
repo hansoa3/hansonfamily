@@ -2828,9 +2828,32 @@ button, input, a {
     bottom: 62px;
     width: auto;
   }
+  #placeSheet.floating-sheet {
+    top: auto;
+    bottom: 152px;
+    max-height: 34vh;
+    border-radius: 16px;
+  }
+  #placeSheet .sheet-top {
+    padding: 9px 14px 7px;
+  }
+  #placeSheet .sheet-scroll {
+    padding: 10px 14px 14px;
+  }
+  #placeSheet .place-hero-img {
+    height: 100px;
+    margin-bottom: 10px;
+  }
+  #placeSheet .prof-name {
+    font-size: 19px;
+  }
+  #placeSheet .prof-bio {
+    font-size: 13px;
+    margin-bottom: 12px;
+  }
   .map-tour-zone {
     bottom: 104px;
-    padding: 6px 10px;
+    padding: 4px 10px;
     width: 100%;
     display: flex;
     justify-content: center;

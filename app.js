@@ -2144,7 +2144,9 @@
     `;
 
     if (leafletMap) {
-      leafletMap.flyTo([st.lat, st.lng], 6, { duration: 1.15 });
+      // On mobile, offset target slightly south so the pin centers cleanly in the visible top half above the compact Place card
+      const mobileOffsetLat = window.innerWidth <= 768 ? -1.4 : 0;
+      leafletMap.flyTo([st.lat + mobileOffsetLat, st.lng], 6, { duration: 1.15 });
     }
   }
 
