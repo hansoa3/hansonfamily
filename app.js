@@ -914,14 +914,14 @@
     const defs = el("defs", {});
     bg.appendChild(defs);
 
-    const cx = 1200;
-    const cy = 1480;
-    const totalSpanDeg = 204;
-    const startDeg = -102;
-    const quadSpan = totalSpanDeg / 4; // 51 deg per grandparent
+    const cx = 1600;
+    const cy = 1600;
+    const totalSpanDeg = 360;
+    const startDeg = -180;
+    const quadSpan = totalSpanDeg / 4; // 90 deg full-circle quadrant per grandparent
 
-    // Generous radial ring depths so names have clean breathing room
-    const ringWidths = [112, 102, 118, 114, 112, 110, 108, 106, 104, 104, 102, 102, 102];
+    // Generous radial ring depths so names & portrait medallions have clean breathing room
+    const ringWidths = [124, 104, 118, 114, 112, 110, 108, 106, 104, 104, 102, 102, 102];
     const innerR0 = 96;
     const radii = [innerR0];
     for (let g = 0; g < 13; g++) {
@@ -1022,9 +1022,9 @@
     hub.appendChild(hubSub);
     bg.appendChild(hub);
 
-    // Subtle concentric generation guide arcs behind wedges
+    // Subtle full-circle concentric generation guide rings behind wedges
     for (let g = 1; g <= maxG; g++) {
-      bg.appendChild(el("path", { d: rimArcPath(radii[g], startDeg, startDeg + totalSpanDeg), fill: "none", stroke: "rgba(28,26,23,0.04)", "stroke-width": "1" }));
+      bg.appendChild(el("circle", { cx, cy, r: radii[g], fill: "none", stroke: "rgba(28,26,23,0.04)", "stroke-width": "1" }));
     }
 
     // Render every wedge with exact clipPath & crystal-clear typography
@@ -1096,10 +1096,11 @@
       });
 
       if (slot.gen === 0) {
-        // Ring 0 (Grandparents): Circular Portrait Medallion (auto-renders p.portrait when added, monogram fallback) + Name + Years
-        const rot = midA;
-        const avatarR = 17.5;
-        const [ax, ay] = polar(r1 + 29, midA);
+        // Ring 0 (Grandparents): Full-circle upright Portrait Medallion + Name + Years
+        const isBottom = Math.abs(midA) > 90;
+        const rot = isBottom ? midA + 180 : midA;
+        const avatarR = 23;
+        const [ax, ay] = polar(r1 + 34, midA);
         const avClipId = `av-clip-${itemIdx}`;
         const avCp = el("clipPath", { id: avClipId });
         avCp.appendChild(el("circle", { cx: ax.toFixed(2), cy: ay.toFixed(2), r: String(avatarR) }));
@@ -1110,10 +1111,10 @@
           el("circle", {
             cx: ax.toFixed(2),
             cy: ay.toFixed(2),
-            r: String(avatarR + 1.4),
+            r: String(avatarR + 1.8),
             fill: selected ? "rgba(255,255,255,0.14)" : "#FFFFFF",
-            stroke: selected ? "rgba(255,255,255,0.55)" : branchAccent(slot.branch),
-            "stroke-width": "1.6",
+            stroke: selected ? "rgba(255,255,255,0.65)" : branchAccent(slot.branch),
+            "stroke-width": "2",
           })
         );
         if (p.portrait) {
@@ -1130,12 +1131,11 @@
         } else {
           const mono = el("text", {
             x: ax.toFixed(2),
-            y: (ay + 4.5).toFixed(2),
+            y: (ay + 5).toFixed(2),
             "text-anchor": "middle",
-            transform: `rotate(${rot.toFixed(2)}, ${ax.toFixed(2)}, ${ay.toFixed(2)})`,
             fill: selected ? "#FFFFFF" : branchAccent(slot.branch),
             "font-family": "Newsreader, Georgia, serif",
-            "font-size": "12.5",
+            "font-size": "14.5",
             "font-weight": "600",
           });
           mono.textContent = initials(p.name);
@@ -1143,13 +1143,17 @@
         }
         labelGroup.appendChild(avGroup);
 
-        const [tx, ty] = polar(r1 + 69, midA);
-        const nameSize = 14.5;
-        const maxCh = Math.max(12, Math.floor((arcSpanPx * 0.88) / (nameSize * 0.54)));
+        // Keep Name cleanly ABOVE Years on both top and bottom halves of the 360° circle
+        const nameR = isBottom ? r1 + 78 : r1 + 94;
+        const yrsR = isBottom ? r1 + 96 : r1 + 76;
+        const [tx, ty] = polar(nameR, midA);
+        const nameSize = 16;
+        const maxCh = Math.max(14, Math.floor((arcSpanPx * 0.88) / (nameSize * 0.52)));
         const lbl = el("text", {
           x: tx.toFixed(2),
           y: ty.toFixed(2),
           "text-anchor": "middle",
+          "dominant-baseline": "central",
           transform: `rotate(${rot.toFixed(2)}, ${tx.toFixed(2)}, ${ty.toFixed(2)})`,
           fill: textFill,
           "font-family": "Newsreader, Georgia, serif",
@@ -1161,29 +1165,33 @@
 
         const yrs = shortYears(p);
         if (yrs) {
-          const [yx, yy] = polar(r1 + 86, midA);
+          const [yx, yy] = polar(yrsR, midA);
           const sub = el("text", {
             x: yx.toFixed(2),
             y: yy.toFixed(2),
             "text-anchor": "middle",
+            "dominant-baseline": "central",
             transform: `rotate(${rot.toFixed(2)}, ${yx.toFixed(2)}, ${yy.toFixed(2)})`,
             fill: subFill,
             "font-family": "Inter, sans-serif",
-            "font-size": "10",
+            "font-size": "10.5",
           });
           sub.textContent = yrs;
           labelGroup.appendChild(sub);
         }
       } else if (slot.gen === 1) {
-        // Ring 1: Clean tangential 2-line layout (First Last + Years)
-        const rot = midA;
-        const nameSize = 13;
-        const maxCh = Math.max(10, Math.floor((arcSpanPx * 0.85) / (nameSize * 0.54)));
+        // Ring 1: Upright tangential 2-line layout around full 360° circle (Name always above Years)
+        const isBottom = Math.abs(midA) > 90;
+        const rot = isBottom ? midA + 180 : midA;
+        const nameSize = 13.5;
+        const maxCh = Math.max(12, Math.floor((arcSpanPx * 0.85) / (nameSize * 0.54)));
+        const [nx, ny] = polar(midR + (isBottom ? -8 : 8), midA);
         const lbl = el("text", {
-          x: mx,
-          y: my - 4,
+          x: nx.toFixed(2),
+          y: ny.toFixed(2),
           "text-anchor": "middle",
-          transform: `rotate(${rot.toFixed(2)}, ${mx.toFixed(2)}, ${my.toFixed(2)})`,
+          "dominant-baseline": "central",
+          transform: `rotate(${rot.toFixed(2)}, ${nx.toFixed(2)}, ${ny.toFixed(2)})`,
           fill: textFill,
           "font-family": "Newsreader, Georgia, serif",
           "font-size": String(nameSize),
@@ -1194,14 +1202,16 @@
 
         const yrs = shortYears(p);
         if (yrs) {
+          const [yx, yy] = polar(midR + (isBottom ? 10 : -10), midA);
           const sub = el("text", {
-            x: mx,
-            y: my + 12,
+            x: yx.toFixed(2),
+            y: yy.toFixed(2),
             "text-anchor": "middle",
-            transform: `rotate(${rot.toFixed(2)}, ${mx.toFixed(2)}, ${my.toFixed(2)})`,
+            "dominant-baseline": "central",
+            transform: `rotate(${rot.toFixed(2)}, ${yx.toFixed(2)}, ${yy.toFixed(2)})`,
             fill: subFill,
             "font-family": "Inter, sans-serif",
-            "font-size": "9.5",
+            "font-size": "10",
           });
           sub.textContent = yrs;
           labelGroup.appendChild(sub);
@@ -1708,12 +1718,11 @@
     if (!rect.width || !rect.height) return;
 
     if (state.treeMode === "fan" && fanGeometry) {
-      const fanW = fanGeometry.maxR * 2.15;
-      const fanH = fanGeometry.maxR * 1.24;
-      const z = Math.min((rect.width - 80) / fanW, (rect.height - 130) / fanH);
-      state.zoom = Math.max(0.28, Math.min(1.15, z));
+      const fanD = fanGeometry.maxR * 2.08;
+      const z = Math.min((rect.width - 70) / fanD, (rect.height - 125) / fanD);
+      state.zoom = Math.max(0.22, Math.min(1.05, z));
       state.tx = rect.width / 2 - fanGeometry.cx * state.zoom;
-      state.ty = rect.height - 96 - fanGeometry.cy * state.zoom + (fanGeometry.maxR * 0.08 * state.zoom);
+      state.ty = rect.height / 2 - fanGeometry.cy * state.zoom + 6;
     } else if (pedLayout) {
       const z = Math.min((rect.width - 100) / pedLayout.width, (rect.height - 150) / pedLayout.height);
       state.zoom = Math.max(0.42, Math.min(1.05, z));

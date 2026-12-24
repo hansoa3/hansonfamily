@@ -1627,7 +1627,7 @@ window.FAMILY_DATA = {
       "nlConvergence": false,
       "paths": [],
       "relationSummary": "Grandparent",
-      "portrait": "",
+      "portrait": "media/family/jim-hanson.jpg",
       "artifactIds": [
         "rec-ikdal-p48"
       ],
@@ -1784,7 +1784,7 @@ window.FAMILY_DATA = {
       "nlConvergence": false,
       "paths": [],
       "relationSummary": "Grandparent",
-      "portrait": "",
+      "portrait": "media/family/graeson-parsons.jpg",
       "artifactIds": [
         "art-vp-sherman",
         "rec-grayson-survey"
