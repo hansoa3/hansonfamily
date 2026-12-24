@@ -4,7 +4,7 @@ window.FAMILY_DATA = {
     "totalPeople": 191,
     "totalFamilies": 75,
     "totalSources": 42,
-    "totalArtifacts": 10,
+    "totalArtifacts": 21,
     "totalGenerations": 13,
     "totalFanSlots": 163,
     "yearSpan": "1471 – 2017"
@@ -1628,7 +1628,9 @@ window.FAMILY_DATA = {
       "paths": [],
       "relationSummary": "Grandparent",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-ikdal-p48"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -1698,7 +1700,9 @@ window.FAMILY_DATA = {
       "paths": [],
       "relationSummary": "Grandparent",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-brumbach-sig"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -1771,7 +1775,9 @@ window.FAMILY_DATA = {
       "paths": [],
       "relationSummary": "Grandparent",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-grayson-survey"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -1846,7 +1852,9 @@ window.FAMILY_DATA = {
       "paths": [],
       "relationSummary": "Grandparent",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-tulk-lineage"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -1910,7 +1918,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Father to Jim",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-ikdal-p48"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -1983,7 +1993,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Mother to Jim",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-ikdal-p48"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -2270,7 +2282,8 @@ window.FAMILY_DATA = {
       "relationSummary": "Father to Virginia",
       "portrait": "",
       "artifactIds": [
-        "art-polo-1888"
+        "art-polo-1888",
+        "rec-brumbach-sig"
       ],
       "events": [
         {
@@ -2421,7 +2434,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Father to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-grayson-survey"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -2500,7 +2515,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Mother to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-damon-suggs"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -2577,7 +2594,9 @@ window.FAMILY_DATA = {
       "relationSummary": "Grandfather to Jim",
       "portrait": "",
       "artifactIds": [
-        "art-ikdal-book"
+        "art-ikdal-book",
+        "rec-ikdal-p48",
+        "rec-ikdal-p195"
       ],
       "events": [
         {
@@ -2659,7 +2678,9 @@ window.FAMILY_DATA = {
       "relationSummary": "Grandmother to Jim",
       "portrait": "",
       "artifactIds": [
-        "art-ikdal-book"
+        "art-ikdal-book",
+        "rec-ikdal-p48",
+        "rec-ikdal-p195"
       ],
       "events": [
         {
@@ -2736,7 +2757,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Great-grandfather to Jim",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-ikdal-p195"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -2809,7 +2832,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Great-grandmother to Jim",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-ikdal-p195"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -2878,7 +2903,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Grandfather to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-grayson-survey"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -3026,7 +3053,8 @@ window.FAMILY_DATA = {
       "relationSummary": "Grandfather to Graeson",
       "portrait": "",
       "artifactIds": [
-        "art-damon-book"
+        "art-damon-book",
+        "rec-damon-suggs"
       ],
       "events": [
         {
@@ -3724,7 +3752,8 @@ window.FAMILY_DATA = {
       "relationSummary": "3rd great-grandfather to Graeson",
       "portrait": "",
       "artifactIds": [
-        "art-sherman-coverlets"
+        "art-sherman-coverlets",
+        "rec-brewster-sherman"
       ],
       "events": [
         {
@@ -3872,7 +3901,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "4th great-grandfather to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-brewster-sherman"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -3944,7 +3975,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "4th great-grandmother to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-brewster-sherman"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -4017,7 +4050,10 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "5th great-grandfather to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-brewster-home",
+        "rec-brewster-sherman"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -4090,7 +4126,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "5th great-grandmother to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-brewster-sherman"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -4164,7 +4202,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "6th great-grandfather to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-brewster-home"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -4236,7 +4276,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "6th great-grandmother to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-brewster-home"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -4307,7 +4349,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "7th great-grandfather to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-brewster-home"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -5130,7 +5174,9 @@ window.FAMILY_DATA = {
       "relationSummary": "10th great-grandfather (2 paths to Graeson)",
       "portrait": "",
       "artifactIds": [
-        "art-brewster-chair"
+        "art-brewster-chair",
+        "rec-brewster-home",
+        "rec-brewster-sherman"
       ],
       "events": [
         {
@@ -5291,7 +5337,9 @@ window.FAMILY_DATA = {
       "relationSummary": "Great-grandfather to Jim",
       "portrait": "",
       "artifactIds": [
-        "art-ikdal-book"
+        "art-ikdal-book",
+        "rec-ikdal-p48",
+        "rec-ikdal-p195"
       ],
       "events": [
         {
@@ -5362,7 +5410,9 @@ window.FAMILY_DATA = {
       "relationSummary": "Great-grandmother to Jim",
       "portrait": "",
       "artifactIds": [
-        "art-ikdal-book"
+        "art-ikdal-book",
+        "rec-ikdal-p48",
+        "rec-ikdal-p195"
       ],
       "events": [
         {
@@ -5425,7 +5475,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "2nd great-grandfather to Jim",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-ikdal-p195"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -5495,7 +5547,8 @@ window.FAMILY_DATA = {
       "relationSummary": "Great-grandfather to Graeson",
       "portrait": "",
       "artifactIds": [
-        "art-parsons-house"
+        "art-parsons-house",
+        "rec-grayson-survey"
       ],
       "events": [
         {
@@ -5657,7 +5710,8 @@ window.FAMILY_DATA = {
       "relationSummary": "2nd great-grandfather to Graeson",
       "portrait": "",
       "artifactIds": [
-        "art-parsons-house"
+        "art-parsons-house",
+        "rec-grayson-survey"
       ],
       "events": [
         {
@@ -5735,7 +5789,8 @@ window.FAMILY_DATA = {
       "relationSummary": "2nd great-grandmother to Graeson",
       "portrait": "",
       "artifactIds": [
-        "art-parsons-house"
+        "art-parsons-house",
+        "rec-grayson-survey"
       ],
       "events": [
         {
@@ -6220,7 +6275,8 @@ window.FAMILY_DATA = {
       "relationSummary": "Great-grandfather to Graeson",
       "portrait": "",
       "artifactIds": [
-        "art-damon-book"
+        "art-damon-book",
+        "rec-damon-suggs"
       ],
       "events": [
         {
@@ -6295,7 +6351,8 @@ window.FAMILY_DATA = {
       "relationSummary": "Great-grandmother to Graeson",
       "portrait": "",
       "artifactIds": [
-        "art-damon-book"
+        "art-damon-book",
+        "rec-damon-suggs"
       ],
       "events": [
         {
@@ -6416,7 +6473,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Father to Lorraine",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-tulk-lineage"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -6491,7 +6550,10 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Mother to Lorraine",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-tulk-lineage",
+        "rec-greenspond-1853"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -6560,7 +6622,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Grandfather to Lorraine",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-tulk-lineage"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -6620,7 +6684,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Grandmother to Lorraine",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-tulk-lineage"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -6682,7 +6748,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Grandfather to Lorraine",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-greenspond-1853"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -6819,7 +6887,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Great-grandfather to Lorraine",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-greenspond-1853"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -6951,7 +7021,8 @@ window.FAMILY_DATA = {
       "relationSummary": "2nd great-grandfather to Lorraine",
       "portrait": "",
       "artifactIds": [
-        "art-newfoundland-window"
+        "art-newfoundland-window",
+        "rec-greenspond-1853"
       ],
       "events": [
         {
@@ -7025,7 +7096,8 @@ window.FAMILY_DATA = {
       "relationSummary": "2nd great-grandmother to Lorraine",
       "portrait": "",
       "artifactIds": [
-        "art-newfoundland-window"
+        "art-newfoundland-window",
+        "rec-greenspond-1853"
       ],
       "events": [
         {
@@ -7374,7 +7446,9 @@ window.FAMILY_DATA = {
       "relationSummary": "2nd great-grandfather (2 paths to Lorraine)",
       "portrait": "",
       "artifactIds": [
-        "art-newfoundland-window"
+        "art-newfoundland-window",
+        "rec-tulk-lineage",
+        "rec-tulk-original"
       ],
       "events": [
         {
@@ -7453,7 +7527,9 @@ window.FAMILY_DATA = {
       "relationSummary": "2nd great-grandmother (2 paths to Lorraine)",
       "portrait": "",
       "artifactIds": [
-        "art-newfoundland-window"
+        "art-newfoundland-window",
+        "rec-tulk-lineage",
+        "rec-tulk-original"
       ],
       "events": [
         {
@@ -7523,7 +7599,8 @@ window.FAMILY_DATA = {
       "relationSummary": "2nd great-grandfather to Jim",
       "portrait": "",
       "artifactIds": [
-        "art-ikdal-book"
+        "art-ikdal-book",
+        "rec-ikdal-p48"
       ],
       "events": [
         {
@@ -7595,7 +7672,8 @@ window.FAMILY_DATA = {
       "relationSummary": "2nd great-grandmother to Jim",
       "portrait": "",
       "artifactIds": [
-        "art-ikdal-book"
+        "art-ikdal-book",
+        "rec-ikdal-p48"
       ],
       "events": [
         {
@@ -8017,7 +8095,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Great-grandfather to Lorraine",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-tulk-lineage"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -8086,7 +8166,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Great-grandmother to Lorraine",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-tulk-lineage"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -8300,7 +8382,8 @@ window.FAMILY_DATA = {
       "relationSummary": "3rd great-grandfather (2 paths to Lorraine)",
       "portrait": "",
       "artifactIds": [
-        "art-newfoundland-window"
+        "art-newfoundland-window",
+        "rec-tulk-original"
       ],
       "events": [
         {
@@ -8378,7 +8461,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "3rd great-grandmother (2 paths to Lorraine)",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-tulk-original"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -8457,7 +8542,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "3rd great-grandfather (2 paths to Lorraine)",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-tulk-original"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -8544,7 +8631,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "3rd great-grandmother (2 paths to Lorraine)",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-tulk-original"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -10389,7 +10478,8 @@ window.FAMILY_DATA = {
       "relationSummary": "Grandfather to Virginia",
       "portrait": "",
       "artifactIds": [
-        "art-polo-1888"
+        "art-polo-1888",
+        "rec-brumbach-sig"
       ],
       "events": [
         {
@@ -10741,7 +10831,8 @@ window.FAMILY_DATA = {
       "relationSummary": "Great-grandmother to Virginia",
       "portrait": "",
       "artifactIds": [
-        "art-polo-1888"
+        "art-polo-1888",
+        "rec-brumbach-sig"
       ],
       "events": [
         {
@@ -11170,7 +11261,10 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "2nd great-grandmother to Virginia",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-brumbach-sig",
+        "rec-brumbach-deed"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -11241,7 +11335,10 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "3rd great-grandfather to Virginia",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "rec-brumbach-sig",
+        "rec-brumbach-deed"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -11381,7 +11478,9 @@ window.FAMILY_DATA = {
       "relationSummary": "4th great-grandfather to Virginia",
       "portrait": "",
       "artifactIds": [
-        "art-ship-nancy"
+        "art-ship-nancy",
+        "rec-brumbach-sig",
+        "rec-brumbach-deed"
       ],
       "events": [
         {
@@ -15251,258 +15350,383 @@ window.FAMILY_DATA = {
       "id": "S1",
       "title": "Obituary of Virginia (Albright) Hanson (2003)",
       "pub": "IAGenWeb Worth County Obituaries (read=911895)",
-      "note": "https://iagenweb.org/boards/worth/obituaries/index.cgi?read=911895"
+      "note": "https://iagenweb.org/boards/worth/obituaries/index.cgi?read=911895",
+      "recordIds": []
     },
     "S2": {
       "id": "S2",
       "title": "Obituary of James \"Jim\" Allen Hanson (2008)",
       "pub": "Colonial Chapels / Legacy.com",
-      "note": ""
+      "note": "",
+      "recordIds": []
     },
     "S3": {
       "id": "S3",
       "title": "Marriage Announcement: Hiram Hanson and Agnes Fonley (Aug 22, 1927)",
       "pub": "Spencer News Herald (Clay County, Iowa) via IAGenWeb",
-      "note": ""
+      "note": "",
+      "recordIds": []
     },
     "S4": {
       "id": "S4",
       "title": "FamilySearch / Barnes Township Cemetery Records (Hiram Royal Hanson & Agnes Laurine Fonley)",
       "pub": "FamilySearch / Genealogy Trails / Legacy.com (Harold Orvis Hanson obituary)",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "rec-ikdal-p48"
+      ]
     },
     "S5": {
       "id": "S5",
       "title": "Pioneer Records for Halvor Sigurdson Fonley (1840-1899) & Anna Jertdal (1845-1927)",
       "pub": "IAGenWeb (Buena Vista County, Iowa)",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-risvolloftet"
+      ]
     },
     "S6": {
       "id": "S6",
       "title": "Obituary of Graeson Herbert Parsons (2017)",
       "pub": "Merchant Memorial Group",
-      "note": ""
+      "note": "",
+      "recordIds": []
     },
     "S7": {
       "id": "S7",
       "title": "Obituary of Jeanette M. (Parsons) Hodson (2006)",
       "pub": "Legacy.com / Stockham Family Funeral Home",
-      "note": ""
+      "note": "",
+      "recordIds": []
     },
     "S8": {
       "id": "S8",
       "title": "WikiTree & Obituary Records for George Albright (b. 1888) and Eva (Horton) Albright (1891-1937)",
       "pub": "WikiTree / Legacy.com (Ruth Helen Albright Hughes obituary, 2008)",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-polo-1888"
+      ]
     },
     "S9": {
       "id": "S9",
       "title": "Newspaper Archives & Barnes Township Cemetery Records for Hans Hanson (d. 1915) and Rachel Bergeson (1867-1954)",
       "pub": "NewspaperArchive / FamilySearch / Genealogy Trails",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "rec-ikdal-p48",
+        "rec-ikdal-p195"
+      ]
     },
     "S10": {
       "id": "S10",
       "title": "FamilySearch & Lake Cemetery Records for John McCoy Parsons (1900-1976), Charles Thomas Parsons (1872-1957), and Alice Edna Halsey (1875-1902)",
       "pub": "FamilySearch",
-      "note": ""
+      "note": "",
+      "recordIds": []
     },
     "S11": {
       "id": "S11",
       "title": "FamilySearch & Free Methodist History Records for Clara Myrtle Damon (1911-1999), Rev. Herbert Milton Damon, and Edna Marietta Sherman (L4QP-3LQ)",
       "pub": "FamilySearch / History of the Free Methodist Church of North America",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-damon-book",
+        "rec-damon-suggs"
+      ]
     },
     "S12": {
       "id": "S12",
       "title": "The Brewster Genealogy, 1566-1907 (Emma C. Brewster Jones, 1908)",
       "pub": "Archive.org / Wikimedia Commons",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "rec-brewster-home",
+        "rec-brewster-sherman"
+      ]
     },
     "S13": {
       "id": "S13",
       "title": "The Whitney Family of Connecticut (S. Whitney Phoenix, 1878) & Sherman Family Genealogy for Josiah Sherman (1800-1881) and William Sherman (1822-1900)",
       "pub": "Archive.org / WikiTree / FamilySearch",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-sherman-coverlets",
+        "rec-brewster-sherman"
+      ]
     },
     "S14": {
       "id": "S14",
       "title": "Sherman Genealogy / Revolutionary War Records for James Sherman (1762-1839) & Ruth E. Brewster (1764-1845)",
       "pub": "CT State Library / WikiTree / The Brewster Genealogy",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "rec-brewster-sherman"
+      ]
     },
     "S15": {
       "id": "S15",
       "title": "Vital & Genealogical Records for Ichabod Brewster (1711-1797), William Brewster (1741-1821), and Olive Morgan (1737-1775)",
       "pub": "WikiTree Mayflower Project / FamilySearch / The Brewster Genealogy",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "rec-brewster-home"
+      ]
     },
     "S16": {
       "id": "S16",
       "title": "Mayflower Families Through Five Generations, Vol. 24 (Elder William Brewster) & WikiTree Mayflower Project",
       "pub": "General Society of Mayflower Descendants (GSMD) / WikiTree",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-brewster-chair",
+        "rec-brewster-home"
+      ]
     },
     "S17": {
       "id": "S17",
       "title": "Biographical & FamilySearch Records for Irving Crosby Guilford (1813-1897), Marritta Reynolds (1823-1891), Silas Franklin Guilford, and Sylvia Miller",
       "pub": "FamilySearch / Center for Adventist Research",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-guilford-ride"
+      ]
     },
     "S18": {
       "id": "S18",
       "title": "The Ikdal Family History (J. Hart Rosdail) & WikiTree Records for Hans Ole Hanson (1859-1915), Ole Bergeson (1822-1902), and Berge Jonson (b. 1789)",
       "pub": "Archive.org / WikiTree / FamilySearch",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-ikdal-book",
+        "rec-ikdal-p48",
+        "rec-ikdal-p195"
+      ]
     },
     "S19": {
       "id": "S19",
       "title": "Grayson County, VA & Family Records for John Welborn Parsons (1818-1900) and Narcissus Canzada Davis (1854-1873)",
       "pub": "WikiTree / New River Notes / Grayson County VA archives",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-parsons-house",
+        "rec-grayson-survey"
+      ]
     },
     "S20": {
       "id": "S20",
       "title": "WikiTree, New River Notes & Will (1846) of Robert Parsons (1764-1846) and Anna Welborn (1776-1865)",
       "pub": "WikiTree / New River Notes / Virginia Historical Records",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-parsons-house",
+        "rec-grayson-survey"
+      ]
     },
     "S21": {
       "id": "S21",
       "title": "FamilySearch & WikiTree Records for John Wilson Davis (1825-1879) and Mary Weiss (1830-1888)",
       "pub": "FamilySearch / WikiTree",
-      "note": ""
+      "note": "",
+      "recordIds": []
     },
     "S22": {
       "id": "S22",
       "title": "Free Methodist Church Biography & FamilySearch Records for Rev. Charles Milton Damon (1846-1911), Frances Ellen Dunning, and Jane Dunning",
       "pub": "Free Methodist Church History / NNU Archives / FamilySearch",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-damon-book",
+        "rec-damon-suggs"
+      ]
     },
     "S23": {
       "id": "S23",
       "title": "1935 and 1945 Newfoundland Provincial Censuses (Newtown, Bonavista Bay) & The Tulk Families (Clifford Andrews)",
       "pub": "Newfoundland's Grand Banks (ngb.chebucto.org) / Memorial University of Newfoundland Digital Archives (dai.mun.ca)",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-newfoundland-window",
+        "rec-tulk-lineage",
+        "rec-tulk-original"
+      ]
     },
     "S24": {
       "id": "S24",
       "title": "Descendants and Ancestors of William Henry Frederick Davis (Pinchard's Island / Pool's Island / Pound Cove, NL)",
       "pub": "Greenspond Historical Society (greenspondhistoricalsociety.net) / WikiTree",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-newfoundland-window",
+        "rec-greenspond-1853"
+      ]
     },
     "S25": {
       "id": "S25",
       "title": "Greenspond Anglican Parish Marriage (18 Jul 1862) & FamilySearch Records for David Norris (b. 1834) and Caroline/Dinah Tulk (b. 1843)",
       "pub": "FamilySearch / Greenspond Historical Society / WikiTree",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-newfoundland-window",
+        "rec-greenspond-1853"
+      ]
     },
     "S26": {
       "id": "S26",
       "title": "The Ikdal Family History (1947) & The Erickson Family History (J. Hart Rosdail); Rogaland Farm Books (Skjold / Tysvaer / Ikdal / Erland / Musland)",
       "pub": "Archive.org / FamilySearch / Klingsheim.com / Hellesland.com",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-ikdal-book",
+        "rec-ikdal-p48",
+        "rec-ikdal-p195"
+      ]
     },
     "S27": {
       "id": "S27",
       "title": "Hjelmeland / Ardal Parish & Bygdebok Records for Berge Jonson Uhr (1789-1869), Malene Olsdatter Dovik, Ole Bergeson (1822-1902), and Augusta Stockland (1842-1932)",
       "pub": "WikiTree / FamilySearch / Helgeland.nu",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-ikdal-book"
+      ]
     },
     "S28": {
       "id": "S28",
       "title": "Hjartdal Historielag (Jensen Moestue Emigration List, 1871) for Halvor Sigurdsen Fonnli (b. 1843) and Anne Olsdatter Risvoll (b. 1845)",
       "pub": "Hjartdal Historielag (hjartdalhistorielag.no) / IAGenWeb",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-risvolloftet"
+      ]
     },
     "S29": {
       "id": "S29",
       "title": "Greenspond Anglican Parish Registers & WikiTree Records for James Tulk, Sarah Anne Keats (1820-1907), Robert Keats, Job Keats, Hannah Hefferton (1853-1898), John Hefferton & Phoebe Vincent",
       "pub": "Newfoundland Vital Statistics (1753-1893) / WikiTree / FamilySearch",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "rec-tulk-lineage",
+        "rec-tulk-original"
+      ]
     },
     "S30": {
       "id": "S30",
       "title": "Pinchard's Island & Greenspond Parish Records for John Norris Sr. (b. 1770), Ruth Chapman (1769-1846), John Norris Jr. (b. 1798), Mahala Norris (1799-1866), and David Norris (1834-1920)",
       "pub": "WikiTree / FamilySearch / Newfoundland's Grand Banks",
-      "note": ""
+      "note": "",
+      "recordIds": []
     },
     "S31": {
       "id": "S31",
       "title": "Albemarle Parish Register (Sussex Co., VA) & WikiTree Records for Robert Parsons (1720-1777), Eleanor Hines (1725-1770), William Parsons Sr. (1745-1805), and Mary Craig",
       "pub": "WikiTree / FamilySearch / Albemarle Parish Register",
-      "note": ""
+      "note": "",
+      "recordIds": []
     },
     "S32": {
       "id": "S32",
       "title": "Rowan & Chatham County, NC Land/Probate Records (1799 Will of Moses Teague Sr.) & WikiTree for Moses Teague Sr. (1718-1799), William Able Teague Sr. (1695-1762), Elizabeth Loftin, and James Welborn Sr.",
       "pub": "WikiTree / NC Probate Records / FamilySearch",
-      "note": ""
+      "note": "",
+      "recordIds": []
     },
     "S33": {
       "id": "S33",
       "title": "Skjold, Tysvaer & Vats Bygdeboker (Farm Books) for Johannes Osmundsen Ikdal (1691-1759), Lensmann Osmund Gudmundsen Stokka (c.1658-1736), Bard Sjursen Bjordal, Guttorm Guttormsen Stople, and Marta Gunnarsdatter Sundfor",
       "pub": "Klingsheim.com / Vagshaug.no / Hellesland.com / Geneanet",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-ikdal-book"
+      ]
     },
     "S34": {
       "id": "S34",
       "title": "WikiTree & Illinois Vital/Census Records for George D. Albright (Albright-2732), Eva Mae Horton (Horton-10354), John Henry Albright (Albright-2724, FG #88541075), Margaret Elizabeth Beck (Beck-11515), David Beck, and Florence Horton",
       "pub": "WikiTree / FamilySearch (1860, 1870, 1900, 1910 US Censuses; IL Marriages & Deaths)",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-polo-1888"
+      ]
     },
     "S35": {
       "id": "S35",
       "title": "WikiTree, FamilySearch & Spring Hope Cemetery Records for George Albright Sr. (Albright-2731), George Albright (Albright-2571, K85T-R7Y), Elizabeth Martin (Martin-73131, KHHV-85M), Conrad Martin & Catherine Keller",
       "pub": "WikiTree / FamilySearch / Find a Grave (#27208513, #27208525)",
-      "note": ""
+      "note": "",
+      "recordIds": []
     },
     "S36": {
       "id": "S36",
       "title": "WikiTree & 1850/1870 US Censuses for Barbara Kochendarfer (Kochendarfer-18), Christian Kochendarfer (Kochendarfer-3), and Mary Brumbaugh (Brumbaugh-245)",
       "pub": "WikiTree / FamilySearch (1850 Bedford Co. PA & 1870 Ogle Co. IL Censuses)",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-ship-nancy",
+        "rec-brumbach-sig"
+      ]
     },
     "S37": {
       "id": "S37",
       "title": "Genealogy of the Brumbach Families (G. M. Brumbaugh, 1913) & Pennsylvania German Pioneers (Strassburger 1934, v.1, p.443) for Johann Jacob Brumbach (Brumbaugh-97, ship Nancy 1750) and John Brumbaugh (Brumbaugh-234)",
       "pub": "WikiTree / Brumbaugh (1913) / Strassburger (1934)",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-ship-nancy",
+        "rec-brumbach-sig",
+        "rec-brumbach-deed"
+      ]
     },
     "S38": {
       "id": "S38",
       "title": "WikiTree & Maryland Colonial Records for Heinrich Georg Engel/Angle (Angle-5), Elizabeth Abigail Breuer/Baker (Baker-1122), and Mary Elizabeth Angle (Angle-4)",
       "pub": "WikiTree / Strassburger (1934)",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-ship-nancy"
+      ]
     },
     "S39": {
       "id": "S39",
       "title": "Dixon Evening Telegraph Obituary of Florence (Myers) Horton Travis (3 Jul 1946), Ogle County Marriage Record (KFLF-5D9, 30 May 1891: John A. Horton & Florence Myers), and IL Deaths (NQZM-Q8Y)",
       "pub": "NewspaperArchive / FamilySearch (FHL 1,420,756 & 1,991,312) / WikiTree (Horton-10197)",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-polo-1888"
+      ]
     },
     "S40": {
       "id": "S40",
       "title": "WikiTree, US Censuses (1850-1900), IL Deaths (NQ4N-4D9), Illinois Soldier Burial Places (QVY9-98WC) & Cemetery Records for Mathias Myers (Myers-13339), Nancy Ellen Davis (Davis-63801), Peter Myers (Myers-13303), and Susan Teach (Teach-35)",
       "pub": "WikiTree / FamilySearch / Find a Grave (#132795851 Emmert Cemetery, #26932069 Broadfording Cemetery)",
-      "note": ""
+      "note": "",
+      "recordIds": [
+        "art-polo-1888"
+      ]
     },
     "S41": {
       "id": "S41",
       "title": "WikiTree & 1810-1840 US Censuses (Montgomery Twp, Franklin Co., PA) for Peter Teach (Teach-37) and Elizabeth Rush (Rush-3078)",
       "pub": "WikiTree / FamilySearch (M252, M33, M19)",
-      "note": ""
+      "note": "",
+      "recordIds": []
     },
     "S42": {
       "id": "S42",
       "title": "FamilySearch, WikiTree & Obituaries for Gen 0 & Gen 1 Siblings (Hanson, Albright-2725/2726/2727/2736/2802, Albert Galushia Parsons, Damon)",
       "pub": "FamilySearch / WikiTree / Legacy.com / Meyer Bros Chapels / Christy-Smith",
-      "note": ""
+      "note": "",
+      "recordIds": []
     }
   },
   "artifacts": [
     {
       "id": "art-brewster-chair",
+      "kind": "artifact",
+      "refCode": "PILGRIM HALL MUSEUM · C. 1630",
+      "sourceIds": [
+        "S16"
+      ],
       "title": "Elder William Brewster's Great Chair",
       "subtitle": "Plymouth Colony white ash armchair · c. 1630–1670",
       "category": "Museum Artifact",
@@ -15540,6 +15764,11 @@ window.FAMILY_DATA = {
     },
     {
       "id": "art-sherman-coverlets",
+      "kind": "artifact",
+      "refCode": "MCCARL GALLERY · CDP 25.5.71",
+      "sourceIds": [
+        "S13"
+      ],
       "title": "Signed Woven Coverlets by Rev. Josiah Sherman",
       "subtitle": "Indigo wool & cotton Jacquard textiles · 1836–1848",
       "category": "Museum Artifact",
@@ -15584,6 +15813,12 @@ window.FAMILY_DATA = {
     },
     {
       "id": "art-risvolloftet",
+      "kind": "artifact",
+      "refCode": "RIKSANTIKVAREN · ID 86724",
+      "sourceIds": [
+        "S5",
+        "S28"
+      ],
       "title": "Risvolloftet — Medieval Norwegian Timber Loft",
       "subtitle": "Automatically protected heritage structure · Dated 1471",
       "category": "Historic Building",
@@ -15624,6 +15859,12 @@ window.FAMILY_DATA = {
     },
     {
       "id": "art-parsons-house",
+      "kind": "artifact",
+      "refCode": "VA DHR LANDMARK · 038-0006",
+      "sourceIds": [
+        "S19",
+        "S20"
+      ],
       "title": "The Robert Parsons Brick House (1820s)",
       "subtitle": "Virginia DHR Landmark #038-0006 · Mouth of Wilson, VA",
       "category": "Historic Building",
@@ -15666,6 +15907,12 @@ window.FAMILY_DATA = {
     },
     {
       "id": "art-damon-book",
+      "kind": "artifact",
+      "refCode": "ORLEANS SEMINARY · 1884–1906",
+      "sourceIds": [
+        "S11",
+        "S22"
+      ],
       "title": "Sketches and Incidents (1900) & Orleans Seminary",
       "subtitle": "Published autobiography, portrait & college still open today",
       "category": "Published Book",
@@ -15708,6 +15955,13 @@ window.FAMILY_DATA = {
     },
     {
       "id": "art-newfoundland-window",
+      "kind": "artifact",
+      "refCode": "BONAVISTA BAY · 1853 & 1993",
+      "sourceIds": [
+        "S23",
+        "S24",
+        "S25"
+      ],
       "title": "The 1853 Stained Glass Controversy & The Tulk Families",
       "subtitle": "Pinchard's Island church drama & 146-page outport chronicle",
       "category": "Archival Chronicle",
@@ -15753,6 +16007,11 @@ window.FAMILY_DATA = {
     },
     {
       "id": "art-guilford-ride",
+      "kind": "artifact",
+      "refCode": "LOW HAMPTON, NY · AUG 1831",
+      "sourceIds": [
+        "S17"
+      ],
       "title": "The August 1831 16-Mile Horseback Ride",
       "subtitle": "Irving Crosby Guilford & Uncle William Miller · Low Hampton, NY",
       "category": "Historic Story",
@@ -15790,6 +16049,14 @@ window.FAMILY_DATA = {
     },
     {
       "id": "art-ikdal-book",
+      "kind": "artifact",
+      "refCode": "ROGALAND ARCHIVE · 1658–1947",
+      "sourceIds": [
+        "S18",
+        "S26",
+        "S27",
+        "S33"
+      ],
       "title": "The Ikdal Family History (1947)",
       "subtitle": "From a 1658 Norwegian Lensmann to an Illinois Log Cabin",
       "category": "Published Book",
@@ -15834,6 +16101,14 @@ window.FAMILY_DATA = {
     },
     {
       "id": "art-polo-1888",
+      "kind": "artifact",
+      "refCode": "OGLE COUNTY, IL · MAR 1888",
+      "sourceIds": [
+        "S8",
+        "S34",
+        "S39",
+        "S40"
+      ],
       "title": "The March 14, 1888 Polo Tragedy & Naming of George D. Albright",
       "subtitle": "Nine days between a murder in Ogle County and a birth",
       "category": "Archival Story",
@@ -15869,6 +16144,13 @@ window.FAMILY_DATA = {
     },
     {
       "id": "art-ship-nancy",
+      "kind": "artifact",
+      "refCode": "PORT OF PHILADELPHIA · 1750",
+      "sourceIds": [
+        "S36",
+        "S37",
+        "S38"
+      ],
       "title": "The Ship Nancy (1750) & Two Converging Brethren Lines",
       "subtitle": "Germany → Philadelphia → Hagerstown, MD & Franklin/Bedford Co., PA",
       "category": "Colonial Migration",
@@ -15902,6 +16184,465 @@ window.FAMILY_DATA = {
         }
       ],
       "links": []
+    },
+    {
+      "id": "rec-ikdal-p48",
+      "kind": "record",
+      "refCode": "ARCHIVE.ORG · S18 / S26 · 1947 · P. 48",
+      "sourceIds": [
+        "S18",
+        "S26",
+        "S4",
+        "S9"
+      ],
+      "title": "The Ikdal Family History (1947, p. 48) — Four Generations of Hansons",
+      "subtitle": "Original typewritten lineage from Eli Serena Aursland & John Hanson Osteinstad down to James Allen Hanson",
+      "category": "Primary Record Scan",
+      "era": "1947 Archive",
+      "location": "Internet Archive · Digitized 1947 Edition",
+      "branch": "hanson",
+      "image": "media/records/rec-ikdal-p48-1947.jpg",
+      "imageCaption": "Direct scan of page 48 from Jesse Hart Rosdail's The Ikdal Family History (1947), recording Eli Serena Aursland, John Hanson Osteinstad (1827–1907), Hans Ole Hanson (1859–1915), Rachel Bergeson (b. 1867), Hiram Royal Hanson, Agnes Fonley, and all eight children including #2 James Allen Hanson.",
+      "personIds": [
+        "I1",
+        "I5",
+        "I6",
+        "I14",
+        "I15",
+        "I50",
+        "I51",
+        "I82",
+        "I83"
+      ],
+      "summary": "This 1947 typewritten page from Jesse Hart Rosdail's Ikdal Family History is the primary documentary spine of the Hanson paternal line — linking Eli Guttormsdatter Musland and Erik Nelson Tveit in Rogaland, Norway all the way down to Grandpa Jim (James Allen Hanson) and his seven brothers and sisters in Iowa.",
+      "callouts": [
+        {
+          "title": "Exact 1858 & 1889 Baker, IL Marriages",
+          "detail": "Records John Hanson Osteinstad's marriage to Eli Serine Aursland on Dec. 18, 1858 near Baker, IL, and son Hans Ole Hanson's marriage to Rachel Bergeson on Feb. 19, 1889."
+        },
+        {
+          "title": "All Eight Children of Hiram & Agnes Listed",
+          "detail": "Under '4. Hiram Royal Hanson m. Agnes Fonley,' Grandpa Jim appears right at #2 ('James Allen Hanson') alongside Robert Fay, Rachel Ann, Caroll Jean, John Hiram, Harold Orvis, Janet June, and Donna Lee."
+        }
+      ],
+      "links": [
+        {
+          "label": "View Full Book on Internet Archive (p. 48)",
+          "url": "https://archive.org/details/ikdalfamilyhisto00rosd/page/n67/mode/2up"
+        }
+      ]
+    },
+    {
+      "id": "rec-ikdal-p195",
+      "kind": "record",
+      "refCode": "ARCHIVE.ORG · S18 / S9 · 1947 · P. 195",
+      "sourceIds": [
+        "S18",
+        "S26",
+        "S9"
+      ],
+      "title": "The Ikdal Family History (1947, p. 195) — The Storesund Log Cabin & 1915 Trip",
+      "subtitle": "Narrative biography of Hans Ole Hanson & neighbor girl Rachel Bergeson",
+      "category": "Primary Record Scan",
+      "era": "1947 Archive",
+      "location": "LaSalle County, IL → Linn Grove, Iowa",
+      "branch": "hanson",
+      "image": "media/records/rec-ikdal-p195-1947.jpg",
+      "imageCaption": "Direct scan of page 195 from The Ikdal Family History (1947), recounting Hans Ole Hanson's birth in the Storesund log cabin, his marriage to neighbor Rachel Bergeson (daughter of Ole Bergeson Uhr of Årdal), their 80-acre Linn Grove farm, and their summer 1915 California trip.",
+      "personIds": [
+        "I14",
+        "I15",
+        "I16",
+        "I17",
+        "I50",
+        "I51",
+        "I52"
+      ],
+      "summary": "Beyond dates, page 195 preserves the living voice of the family: Hans Ole Hanson born inside the old Storesund log cabin, marrying neighbor Rachel Bergeson whose parents Ole Bergeson Uhr and Augusta Stakland farmed just east of the Storesund place, homesteading 80 acres south of Linn Grove, Iowa, and taking a memorable 1915 sightseeing trip to California months before Hans passed away.",
+      "callouts": [
+        {
+          "title": "The Årdal (Ørdal) Footnote",
+          "detail": "Footnote 1 explicitly identifies Ole Bergeson Uhr's homeland as 'In Aardal (or Ørdal)' in Rogaland, confirming the Hjelmeland parish bridge."
+        },
+        {
+          "title": "1915 California Sightseeing Trip",
+          "detail": "Records that in the summer of 1915 Hans and Rachel traveled to California with Linn Grove neighbors shortly before his death that October."
+        }
+      ],
+      "links": [
+        {
+          "label": "View Full Page on Internet Archive (p. 195)",
+          "url": "https://archive.org/details/ikdalfamilyhisto00rosd/page/n214/mode/2up"
+        }
+      ]
+    },
+    {
+      "id": "rec-brumbach-sig",
+      "kind": "record",
+      "refCode": "PA STATE LIBRARY · S37 · PLATE 49",
+      "sourceIds": [
+        "S37",
+        "S36"
+      ],
+      "title": "1750 Ship Nancy Signature Certificate — Johann Jacob Brumbach",
+      "subtitle": "Official 1906 Pennsylvania State Library tracing & embossed seal from the original 1750 immigrant list",
+      "category": "Primary Record Scan",
+      "era": "Aug 31, 1750",
+      "location": "Pennsylvania State Library, Harrisburg, PA",
+      "branch": "albright",
+      "image": "media/records/rec-brumbach-sig-1750.jpg",
+      "imageCaption": "Plate 49 from Gaius Marcus Brumbaugh's Genealogy of the Brumbach Families (1913): an official 1906 certified tracing by Custodian Luther R. Kelker showing Johann Jacob Brumbach's actual signature from the August 31, 1750 Ship Nancy passenger list.",
+      "personIds": [
+        "I136",
+        "I134",
+        "I133",
+        "I127",
+        "I122",
+        "I10",
+        "I2"
+      ],
+      "summary": "This sealed 1906 certificate reproduces a direct tracing of your 6th great-grandfather Johann Jacob Brumbach's own handwriting as he signed the colonial oath upon landing in Philadelphia aboard the Ship Nancy (Captain Thomas Coatam) from Rotterdam via Cowes on August 31, 1750.",
+      "callouts": [
+        {
+          "title": "Verified by the Custodian of Public Records",
+          "detail": "Signed and sealed July 23, 1906 by Luther R. Kelker, Division of Public Records, Pennsylvania State Library, Harrisburg."
+        },
+        {
+          "title": "Original German Script Signature",
+          "detail": "Shows Brumbach's cursive 18th-century Kurrentschrift signature 'Johann Jacob Brumbach' traced directly from the original 1750 oath sheet."
+        }
+      ],
+      "links": [
+        {
+          "label": "View Plate 49 on Internet Archive (1913 Book)",
+          "url": "https://archive.org/details/genealogyofbrumb00brum/page/n244/mode/2up"
+        }
+      ]
+    },
+    {
+      "id": "rec-brumbach-deed",
+      "kind": "record",
+      "refCode": "ARCHIVE.ORG · S37 · 1787–1788 · P. 150",
+      "sourceIds": [
+        "S37"
+      ],
+      "title": "1787 Morrison's Cove Bond & 1788 Benjamin Franklin Land Patent",
+      "subtitle": "Brumbach Families (1913, p. 150) — Jacob & Johannes Brumbach deeds in Huntingdon & Bedford Co., PA",
+      "category": "Primary Record Scan",
+      "era": "1787–1788",
+      "location": "Washington Co., MD → Bedford / Huntingdon Co., PA",
+      "branch": "albright",
+      "image": "media/records/rec-brumbach-deed-1787.jpg",
+      "imageCaption": "Direct scan of page 150 from Genealogy of the Brumbach Families (1913), printing the October 26, 1787 £1,000 Morrison's Cove bond signed by Jacob Brombach and son Johannes Brumbach, plus the November 17, 1788 'Springfield Farm' deed referencing a patent signed by His Excellency Benjamin Franklin.",
+      "personIds": [
+        "I136",
+        "I134",
+        "I133"
+      ],
+      "summary": "This 1913 archival transcript prints verbatim colonial deeds showing your 6th great-grandfather Jacob Brumbach and his son Johannes (your 5th great-grandfather) acquiring prime Morrison's Cove farmland in Pennsylvania — including a 362-acre tract patented under the hand and Great Seal of Benjamin Franklin as President of Pennsylvania's Supreme Executive Council.",
+      "callouts": [
+        {
+          "title": "Father & Son Together (1787)",
+          "detail": "'Jacob Broombaugh [C1] and John Broombaugh [C4], both of Washington Co., Md., 26 Oct., 1787, give bond £1,000... a tract in Morrises Cove.'"
+        },
+        {
+          "title": "Patent Under Benjamin Franklin's Seal",
+          "detail": "The Nov. 17, 1788 Springfield Farm indenture cites the May 15, 1786 patent granted by 'His Excellency Benjamin Franklin, President of the Supreme Executive Council of the Commonwealth of Penna.'"
+        }
+      ],
+      "links": [
+        {
+          "label": "View Page 150 on Internet Archive",
+          "url": "https://archive.org/details/genealogyofbrumb00brum/page/n243/mode/2up"
+        }
+      ]
+    },
+    {
+      "id": "rec-brewster-home",
+      "kind": "record",
+      "refCode": "BOSTON PUBLIC LIBRARY · S12 / S15 · 1908",
+      "sourceIds": [
+        "S12",
+        "S15",
+        "S16"
+      ],
+      "title": "The Home of Ichabod⁵ Brewster (Built Prior to 1743)",
+      "subtitle": "Original 1908 Boston Public Library archival plate from Emma C. Brewster Jones's Brewster Genealogy",
+      "category": "Primary Record Scan",
+      "era": "Built pre-1743",
+      "location": "Lebanon, Connecticut",
+      "branch": "parsons",
+      "image": "media/records/rec-brewster-home-1743.jpg",
+      "imageCaption": "Original 1908 halftone plate (stamped Boston Public Library) from The Brewster Genealogy, depicting the Lebanon, Connecticut farmhouse of your 8th great-grandfather Ichabod Brewster (1711–1797), built several years before 1743.",
+      "personIds": [
+        "I36",
+        "I37",
+        "I38",
+        "I34",
+        "I48"
+      ],
+      "summary": "Preserved in the Boston Public Library copy of The Brewster Genealogy (1908), this archival plate shows the pre-1743 Lebanon, Connecticut homestead of Ichabod Brewster (1711–1797) — great-great-grandson of Mayflower Elder William Brewster and father of William Brewster (1741–1821), where Path A of your double Mayflower descent took root.",
+      "callouts": [
+        {
+          "title": "Three Generations Under One Roof",
+          "detail": "Ichabod's elderly parents, William⁴ Brewster (1683–1768) and Hopestill Wadsworth, moved from Duxbury to live out their final years at this very Lebanon home."
+        },
+        {
+          "title": "1734 Original Duxbury Deed",
+          "detail": "On pages 55–56 of the same volume, Emma C. Brewster Jones documents the original August 5, 1734 land deed from William⁴ to 'my Dutiful son Ichabod Brewster,' now preserved at the Massachusetts Society of Mayflower Descendants."
+        }
+      ],
+      "links": [
+        {
+          "label": "View Plate in Brewster Genealogy (Archive.org)",
+          "url": "https://archive.org/details/brewstergenealog190801jone/page/n192/mode/2up"
+        }
+      ]
+    },
+    {
+      "id": "rec-brewster-sherman",
+      "kind": "record",
+      "refCode": "ARCHIVE.ORG · S12 / S14 · 1908 · P. 281",
+      "sourceIds": [
+        "S12",
+        "S13",
+        "S14"
+      ],
+      "title": "The Brewster Genealogy (1908, p. 281) — James Sherman & Ruth Brewster",
+      "subtitle": "Primary printed lineage proving Revolutionary War service, Rev. Josiah Sherman (b. 1800), and Mayflower ties",
+      "category": "Primary Record Scan",
+      "era": "1762–1845 (pub. 1908)",
+      "location": "Narragansett, RI → Rome & Moravia, NY",
+      "branch": "parsons",
+      "image": "media/records/rec-brewster-sherman-1908.jpg",
+      "imageCaption": "Direct scan of page 281 from The Brewster Genealogy (Vol. 1, 1908), recording the 1788 marriage of Ruth Brewster and Revolutionary War veteran James Sherman (1762–1839), listing their nine children including #725 Josiah (b. May 26, 1800), and noting additional Mayflower connections in the footnote.",
+      "personIds": [
+        "I32",
+        "I33",
+        "I30",
+        "I34",
+        "I35",
+        "I48"
+      ],
+      "summary": "Page 281 of Emma C. Brewster Jones's landmark 1908 volume bridges the colonial Brewster line directly into the Sherman family: recording James Sherman's baptism at St. Paul's Church in Narragansett, his Revolutionary War volunteer service at age 14 in 1776, and the May 26, 1800 birth of coverlet weaver Rev. Josiah Sherman (#725).",
+      "callouts": [
+        {
+          "title": "Volunteered at Age 14 in 1776",
+          "detail": "'The tradition is, that at the age of fourteen years, in 1776, he volunteered and served throughout the Revolutionary War.'"
+        },
+        {
+          "title": "Bonus Mayflower Footnote (Cooke & Warren)",
+          "detail": "Notice the bottom footnote on page 281 tracing James Sherman's grandmother Lydia Wilcox back to Mayflower passengers Francis Cooke and Richard Warren as well!"
+        }
+      ],
+      "links": [
+        {
+          "label": "View Page 281 on Internet Archive",
+          "url": "https://archive.org/details/brewstergenealog190801jone/page/n402/mode/2up"
+        }
+      ]
+    },
+    {
+      "id": "rec-grayson-survey",
+      "kind": "record",
+      "refCode": "VA DHR SURVEY · S19 / S20 · P. 35",
+      "sourceIds": [
+        "S19",
+        "S20"
+      ],
+      "title": "Virginia Dept. of Historic Resources Survey — Robert Parsons House",
+      "subtitle": "Official 2002 state architectural inventory entry (#038-0006) for Mouth of Wilson, Grayson County, VA",
+      "category": "Primary Record Scan",
+      "era": "1820s (Surveyed 2002)",
+      "location": "Mouth of Wilson, Grayson County, VA",
+      "branch": "parsons",
+      "image": "media/records/rec-grayson-parsons-2002.jpg",
+      "imageCaption": "Direct page render from the Virginia Department of Historic Resources 2002 Grayson County Architectural Survey (p. 35), officially documenting the Robert Parsons House (038-0006) built for Robert Parsons (1765–1846) and Anna Welborn Parsons.",
+      "personIds": [
+        "I55",
+        "I56",
+        "I53",
+        "I18",
+        "I12",
+        "I3"
+      ],
+      "summary": "In this official state architectural report, historic preservationist Gibson Worsham documents the Robert Parsons House (DHR #038-0006) in the Mouth of Wilson area of Grayson County as 'said to be the oldest brick house in the county,' confirming Robert and Anna (Welborn) Parsons's lasting footprint in southwest Virginia.",
+      "callouts": [
+        {
+          "title": "Oldest Brick House in Grayson County",
+          "detail": "'The two-story, brick, two-room, hall-chamber house has been said to be the oldest brick house in the county... retains many important features indicating a possible date in the 1820s.'"
+        },
+        {
+          "title": "From Mouth of Wilson to Cloverland, WA",
+          "detail": "Three generations later, Robert's great-grandson Charles Thomas Parsons left Mouth of Wilson for Washington — and his grandson Graeson Parsons carried the county's name forward."
+        }
+      ],
+      "links": [
+        {
+          "label": "Read Full Virginia DHR Survey PDF",
+          "url": "https://www.dhr.virginia.gov/pdf_files/SpecialCollections/GY-029_AH_Survey_Grayson_County_2002_WORSHAM_report_TEXT.pdf"
+        }
+      ]
+    },
+    {
+      "id": "rec-tulk-lineage",
+      "kind": "record",
+      "refCode": "MUN DIGITAL ARCHIVES · S23 / S29 · P. 35",
+      "sourceIds": [
+        "S23",
+        "S29"
+      ],
+      "title": "The Tulk Families (1993, p. 35) — Pinchard's Island to Lorraine Tulk",
+      "subtitle": "Original typewritten Newfoundland archive page linking four direct generations of Tulks",
+      "category": "Primary Record Scan",
+      "era": "1993 Archive",
+      "location": "Memorial University of Newfoundland Digital Archives",
+      "branch": "tulk",
+      "image": "media/records/rec-tulk-lineage-1993.jpg",
+      "imageCaption": "Direct archival excerpt from page 35 of Clifford Andrews's The Tulk Families (1993, Memorial University of Newfoundland Digital Archives), tracing Robert Tulk (b. 1837, son of James & Sarah Keats) → Martin Tulk & Beatrice Norris → George (b. 1902) & Clara Davis (b. 1910) → Lorraine (b. 1935) & Graeson Parsons.",
+      "personIds": [
+        "I4",
+        "I66",
+        "I67",
+        "I68",
+        "I69",
+        "I89",
+        "I90",
+        "I80",
+        "I81"
+      ],
+      "summary": "Compiled by Clifford Andrews from Bonavista Bay parish registers and family memory and digitized by Memorial University of Newfoundland, page 35 of The Tulk Families documents Grandma Lorraine's exact four-generation chain back to Pinchard's Island pioneers James Tulk and Sarah Anne Keats.",
+      "callouts": [
+        {
+          "title": "Bridging Four Generations on One Page",
+          "detail": "Connects #9 Robert Tulk (1837) & Hannah Hefferton → only child Martin Tulk & Beatrice Norris → #1 George (1902) & Clara Davis (1910) → Lorraine (1935) & Graeson Parsons."
+        },
+        {
+          "title": "Verified Against 1935 & 1945 Censuses",
+          "detail": "Cross-checked with Newfoundland's 1935 and 1945 Provincial Censuses for Newtown, Bonavista Bay, confirming George, Clara, and young Lorraine's household."
+        }
+      ],
+      "links": [
+        {
+          "label": "Open Full 146-Page PDF (MUN Digital Archives)",
+          "url": "https://dai.mun.ca/PDFs/cns/TheTulkFamiliesPinchardsIslandNewtownLadleCoveAspenCoveCarmanvilleMusgraveHarbourWesleyville.pdf"
+        }
+      ]
+    },
+    {
+      "id": "rec-tulk-original",
+      "kind": "record",
+      "refCode": "MUN DIGITAL ARCHIVES · S23 / S29 · P. 5",
+      "sourceIds": [
+        "S23",
+        "S29"
+      ],
+      "title": "The Original Tulk Family of Pinchard's Island (1993, p. 5)",
+      "subtitle": "Typewritten roster of pioneer Thomas Tulk's ten children born 1810–1834 in Bonavista Bay",
+      "category": "Primary Record Scan",
+      "era": "1810–1834 (pub. 1993)",
+      "location": "Pinchard's Island & Newtown, Newfoundland",
+      "branch": "tulk",
+      "image": "media/records/rec-tulk-original-1993.jpg",
+      "imageCaption": "Direct scan of page 5 from The Tulk Families (1993, MUN Digital Archives), listing 'The Original Tulk Family of Pinchard's Island' beginning with eldest son James (b. 1810) who married Sarah Keats (1820–1907) in 1836 and had 15 children.",
+      "personIds": [
+        "I80",
+        "I81",
+        "I93",
+        "I94",
+        "I95",
+        "I96"
+      ],
+      "summary": "This founding roster opens Clifford Andrews's chronicle with the ten children of Dorset-born pioneer Thomas Tulk (c. 1780) and Mary Brown on Pinchard's Island — headed by your 3rd great-grandparents James Tulk (b. 1810) and Sarah Anne Keats (1820–1907), through whom Grandma Lorraine descends TWICE.",
+      "callouts": [
+        {
+          "title": "Fifteen Children in Newtown",
+          "detail": "James Tulk (b. 1810) and Sarah Keats (1820–1907) married in 1836 and raised 15 children — including BOTH Robert Tulk (1837) and Dinah Tulk (1843), making George Tulk and Clara Davis 2nd cousins!"
+        }
+      ],
+      "links": [
+        {
+          "label": "Open Full 146-Page PDF (MUN Digital Archives)",
+          "url": "https://dai.mun.ca/PDFs/cns/TheTulkFamiliesPinchardsIslandNewtownLadleCoveAspenCoveCarmanvilleMusgraveHarbourWesleyville.pdf"
+        }
+      ]
+    },
+    {
+      "id": "rec-greenspond-1853",
+      "kind": "record",
+      "refCode": "MUN DIGITAL ARCHIVES · S24 / S25 · 2006",
+      "sourceIds": [
+        "S24",
+        "S25"
+      ],
+      "title": "Controversy at Pinchard's Island, 1853 — The Greenspond Letter",
+      "subtitle": "Archival journal quoting the September 27, 1853 Newfoundland Express & Bishop Feild's diary",
+      "category": "Primary Record Scan",
+      "era": "September 1853",
+      "location": "Pinchard's Island & Greenspond, NL",
+      "branch": "tulk",
+      "image": "media/records/rec-greenspond-1853.jpg",
+      "imageCaption": "Direct scan of page 11 from The Greenspond Letter (Vol. 13, No. 1, Winter 2006, MUN Digital Archives), quoting the September 27, 1853 St. John's newspaper report and Bishop Edward Feild's journal on the stained glass window donated by William & Sarah Davis.",
+      "personIds": [
+        "I74",
+        "I75",
+        "I72",
+        "I70",
+        "I67"
+      ],
+      "summary": "This 2006 archival issue preserves two primary 1853 eyewitness accounts — St. John's newspaper The Newfoundland Express and Bishop Edward Feild's personal journal — describing the day Pinchard's Island fishermen refused to let the Bishop officiate until William and Sarah Davis's memorial stained glass window for their 14-year-old daughter Sarah was boarded over.",
+      "callouts": [
+        {
+          "title": "Eyewitness 1853 Newspaper Quote",
+          "detail": "'The inhabitants would not permit his Lordship or any other Clergyman to officiate in the Church, unless the window was covered. Accordingly it was boarded up, the service proceeded...'"
+        },
+        {
+          "title": "Bishop Feild's Personal Journal",
+          "detail": "Notes the window was donated by 'a respectable planter' (William & Sarah Davis) in memory of daughter Sarah, who died March 1852 aged fourteen."
+        }
+      ],
+      "links": [
+        {
+          "label": "Read Full Issue PDF (MUN Digital Archives)",
+          "url": "https://dai.mun.ca/pdfs/greenspond/TheGreenspondLettervol13no01Winter2006.pdf"
+        }
+      ]
+    },
+    {
+      "id": "rec-damon-suggs",
+      "kind": "record",
+      "refCode": "UNC DOCSOUTH · S22 · 1906",
+      "sourceIds": [
+        "S22",
+        "S11"
+      ],
+      "title": "Shadow and Sunshine (1906) — Original Title Page",
+      "subtitle": "Omaha, Nebraska autobiography of Orleans Seminary alumna Eliza Suggs, introduced by Rev. C. M. Damon",
+      "category": "Primary Record Scan",
+      "era": "1906 Publication",
+      "location": "Omaha, Nebraska · UNC Documenting the American South",
+      "branch": "parsons",
+      "image": "media/records/rec-damon-suggs-1906.jpg",
+      "imageCaption": "Original 1906 title page of Eliza Suggs's autobiography Shadow and Sunshine (digitized by UNC's Documenting the American South), which opens with a heartfelt four-page Introduction written by your 3rd great-grandfather Rev. Charles Milton Damon.",
+      "personIds": [
+        "I63",
+        "I64",
+        "I20",
+        "I13"
+      ],
+      "summary": "Published in Omaha in 1906 and preserved in UNC's Documenting the American South collection, Shadow and Sunshine tells the life story of Eliza Suggs — born with osteogenesis imperfecta to formerly enslaved parents — who attended Rev. Charles Milton Damon's Orleans Seminary in Nebraska on scholarship. Damon authored the book's opening Introduction.",
+      "callouts": [
+        {
+          "title": "Rev. Charles Milton Damon's Introduction",
+          "detail": "In his signed preface, Damon praises Suggs's courage and scholarship at Orleans Seminary — showing the abolitionist and egalitarian ethos of his Free Methodist frontier ministry."
+        }
+      ],
+      "links": [
+        {
+          "label": "Read Full 1906 Text & Damon's Intro (UNC DocSouth)",
+          "url": "https://docsouth.unc.edu/neh/suggs/suggs.html"
+        }
+      ]
     }
   ],
   "journeys": [

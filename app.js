@@ -41,6 +41,9 @@
     treeMaxGen: 13,
     treeBranch: "all",
     treeHighlight: null, // null | "mayflower" | "nl" | "artifacts"
+    pedRoot: "I1", // Grandparent focus in Left-to-Right Collapsible Pedigree
+    pedExpandAll: false,
+    pedExpandedKeys: new Set(),
     selectedPersonId: null,
     profileTab: "story",
     zoom: 0.9,
@@ -54,6 +57,7 @@
     tourTimer: null,
     // Artifacts state
     artView: "gallery", // "gallery" | "index"
+    artFilter: "all", // "all" | "artifact" | "record"
     lbIndex: 0,
     lbZoom: 1,
     lbInfoOpen: true,
@@ -263,7 +267,13 @@
           <button class="ctrl-btn ${state.treeHighlight === "artifacts" ? "active" : ""}" data-tree-hl="artifacts">Artifacts</button>
         </div>`;
 
-      // Bottom-right floating tree controls (matching Tyler Beauchamp 00:00!)
+      // Bottom-right floating tree controls
+      const pedRoots = [
+        { id: "I1", label: "Jim" },
+        { id: "I2", label: "Virginia" },
+        { id: "I3", label: "Graeson" },
+        { id: "I4", label: "Lorraine" },
+      ];
       br.classList.remove("hidden");
       br.innerHTML = `
         ${
@@ -272,6 +282,16 @@
                 <button class="ctrl-btn ${state.treeMaxGen === 7 ? "active" : ""}" data-gen-cap="7">7 gen</button>
                 <button class="ctrl-btn ${state.treeMaxGen === 10 ? "active" : ""}" data-gen-cap="10">10 gen</button>
                 <button class="ctrl-btn ${state.treeMaxGen === 13 ? "active" : ""}" data-gen-cap="13">13 gen</button>
+              </div>`
+            : state.treeMode === "pedigree"
+            ? `<div class="glass-pill ctrl-pill">
+                ${pedRoots
+                  .map(
+                    (r) => `<button class="ctrl-btn ${state.pedRoot === r.id ? "active" : ""}" data-ped-root="${r.id}">${r.label}</button>`
+                  )
+                  .join("")}
+                <span class="ctrl-sep"></span>
+                <button class="ctrl-btn ${state.pedExpandAll ? "active" : ""}" id="pedExpandToggle">${state.pedExpandAll ? "4 Gen" : "Expand All"}</button>
               </div>`
             : ""
         }
@@ -294,19 +314,29 @@
         }`;
 
       // Wire tree chrome events
+      const branchToRoot = { hanson: "I1", albright: "I2", parsons: "I3", tulk: "I4" };
       tc.querySelectorAll("[data-tree-branch-filter]").forEach((b) =>
         b.addEventListener("click", () => {
           state.treeBranch = b.dataset.treeBranchFilter;
           state.treeHighlight = null;
+          if (branchToRoot[state.treeBranch]) {
+            state.pedRoot = branchToRoot[state.treeBranch];
+          }
           renderContextualChrome();
           renderTreeView();
+          if (state.treeMode === "pedigree") setTimeout(fitTreeCanvas, 25);
         })
       );
       tc.querySelectorAll("[data-tree-hl]").forEach((b) =>
         b.addEventListener("click", () => {
           const hl = b.dataset.treeHl;
           state.treeHighlight = state.treeHighlight === hl ? null : hl;
-          if (state.treeHighlight === "mayflower") state.treeBranch = "all";
+          if (state.treeHighlight === "mayflower") {
+            state.treeBranch = "all";
+            state.pedRoot = "I3";
+          } else if (state.treeHighlight === "nl") {
+            state.pedRoot = "I4";
+          }
           renderContextualChrome();
           renderTreeView();
         })
@@ -319,9 +349,29 @@
           setTimeout(fitTreeCanvas, 20);
         })
       );
+      br.querySelectorAll("[data-ped-root]").forEach((b) =>
+        b.addEventListener("click", () => {
+          state.pedRoot = b.dataset.pedRoot;
+          state.treeBranch = "all";
+          state.pedExpandedKeys = new Set();
+          renderContextualChrome();
+          renderTreeView();
+          setTimeout(fitTreeCanvas, 25);
+        })
+      );
+      document.getElementById("pedExpandToggle")?.addEventListener("click", () => {
+        state.pedExpandAll = !state.pedExpandAll;
+        if (!state.pedExpandAll) state.pedExpandedKeys = new Set();
+        renderContextualChrome();
+        renderTreeView();
+        setTimeout(fitTreeCanvas, 25);
+      });
       br.querySelectorAll("[data-tree-mode]").forEach((b) =>
         b.addEventListener("click", () => {
           state.treeMode = b.dataset.treeMode;
+          if (state.treeMode === "pedigree" && branchToRoot[state.treeBranch]) {
+            state.pedRoot = branchToRoot[state.treeBranch];
+          }
           renderContextualChrome();
           renderTreeView();
           if (state.treeMode !== "list") setTimeout(fitTreeCanvas, 30);
@@ -395,12 +445,25 @@
         fitMapBounds();
       });
     } else if (state.view === "artifacts") {
+      const nArt = artifacts.filter((a) => a.kind !== "record").length;
+      const nRec = artifacts.filter((a) => a.kind === "record").length;
       tc.classList.remove("hidden");
       tc.innerHTML = `
         <div class="glass-pill ctrl-pill">
-          <button class="ctrl-btn ${state.artView === "gallery" ? "active" : ""}" data-art-mode="gallery">Gallery</button>
-          <button class="ctrl-btn ${state.artView === "index" ? "active" : ""}" data-art-mode="index">Index</button>
+          <button class="ctrl-btn ${state.artFilter === "all" ? "active" : ""}" data-art-filter="all">All (${artifacts.length})</button>
+          <button class="ctrl-btn ${state.artFilter === "record" ? "active" : ""}" data-art-filter="record">Primary Records (${nRec})</button>
+          <button class="ctrl-btn ${state.artFilter === "artifact" ? "active" : ""}" data-art-filter="artifact">Artifacts &amp; Places (${nArt})</button>
+          <span class="ctrl-sep"></span>
+          <button class="ctrl-btn ${state.artView === "gallery" ? "active" : ""}" data-art-mode="gallery">Blog</button>
+          <button class="ctrl-btn ${state.artView === "index" ? "active" : ""}" data-art-mode="index">Catalog</button>
         </div>`;
+      tc.querySelectorAll("[data-art-filter]").forEach((b) =>
+        b.addEventListener("click", () => {
+          state.artFilter = b.dataset.artFilter;
+          renderContextualChrome();
+          renderArtifactsView();
+        })
+      );
       tc.querySelectorAll("[data-art-mode]").forEach((b) =>
         b.addEventListener("click", () => {
           state.artView = b.dataset.artMode;
@@ -1208,7 +1271,19 @@
     applyTreeTransform();
   }
 
-  // Sleek Modern Pedigree Tree Mode (optional toggle)
+  // Left-to-Right Collapsible Pedigree Tree (Option A: readable, crisp, unfoldable on demand)
+  function countHiddenAncestors(pid, seen = new Set()) {
+    const pars = parentsOf[pid]?.parents || [];
+    let total = 0;
+    for (const par of pars) {
+      if (!seen.has(par) && people[par]) {
+        seen.add(par);
+        total += 1 + countHiddenAncestors(par, seen);
+      }
+    }
+    return total;
+  }
+
   function renderModernPedigree() {
     const bg = document.getElementById("treeLayerBg");
     const edges = document.getElementById("treeLayerEdges");
@@ -1224,136 +1299,245 @@
       return n;
     };
 
-    const CW = 192, CH = 64, CGAP = 18, GGAP = 44, RH = 122;
+    const rootId = people[state.pedRoot] ? state.pedRoot : "I1";
+    const CW = 216, CH = 58, COL_GAP = 64, ROW_H = 74, PAD_X = 64, PAD_Y = 82;
+    const defaultMaxDepth = 3; // 4 generations visible by default for instant crisp readability
+
+    // Build recursive collapsible ancestor tree (left = Grandparent, expanding right = Parents)
+    function buildNode(pid, depth, pathKey) {
+      const p = people[pid];
+      if (!p) return null;
+      const pars = (parentsOf[pid]?.parents || []).filter((id) => people[id]);
+      // Sort father above mother for classic genealogical convention
+      pars.sort((a, b) => (people[a]?.sex === "M" ? -1 : 1) - (people[b]?.sex === "M" ? -1 : 1));
+      const hasParents = pars.length > 0;
+      const isExpanded =
+        hasParents &&
+        (state.pedExpandAll ||
+          depth < defaultMaxDepth ||
+          state.pedExpandedKeys.has(pathKey));
+      const children = isExpanded
+        ? pars.map((parId, i) => buildNode(parId, depth + 1, `${pathKey}.${i}`)).filter(Boolean)
+        : [];
+      return {
+        pid,
+        depth,
+        key: pathKey,
+        hasParents,
+        isExpanded,
+        hiddenCount: hasParents && !isExpanded ? countHiddenAncestors(pid, new Set([pid])) : 0,
+        children,
+        x: 0,
+        y: 0,
+      };
+    }
+
+    const rootNode = buildNode(rootId, 0, rootId);
+    if (!rootNode) return;
+
+    // Assign vertical positions via clean leaf-order traversal (parents centered over children)
+    let leafRow = 0;
+    let maxDepth = 0;
+    const allNodes = [];
     const positions = {};
-    const genUnits = {};
-    let maxW = 0;
 
-    for (let g = 0; g <= 12; g++) {
-      const ids = (genOrder[String(g)] || []).filter((id) => isPersonVisible(people[id]) && !people[id].isCollateral);
-      if (!ids.length) continue;
-      const used = new Set();
-      const units = [];
-      ids.forEach((id) => {
-        if (used.has(id)) return;
-        const sp = (spousesOf[id] || []).find((s) => ids.includes(s.id) && !used.has(s.id));
-        if (sp) {
-          used.add(id);
-          used.add(sp.id);
-          units.push([id, sp.id]);
-        } else {
-          used.add(id);
-          units.push([id]);
-        }
-      });
-      genUnits[g] = units;
-      let w = 0;
-      units.forEach((u, i) => {
-        w += u.length === 2 ? CW * 2 + CGAP : CW;
-        if (i < units.length - 1) w += GGAP;
-      });
-      if (w > maxW) maxW = w;
-    }
-
-    const centerX = Math.max(maxW / 2 + 120, 600);
-    let row = 0;
-    for (let g = 0; g <= 12; g++) {
-      const units = genUnits[g];
-      if (!units) continue;
-      let rw = 0;
-      units.forEach((u, i) => {
-        rw += u.length === 2 ? CW * 2 + CGAP : CW;
-        if (i < units.length - 1) rw += GGAP;
-      });
-      let x = centerX - rw / 2;
-      const y = 70 + row * RH;
-      const lbl = el("text", { x: 24, y: y - 14, fill: "#A29B90", "font-size": "11", "font-weight": "600" });
-      lbl.textContent = (genLabels[String(g)] || "").toUpperCase();
-      bg.appendChild(lbl);
-
-      units.forEach((u, i) => {
-        if (u.length === 2) {
-          positions[u[0]] = { x, y };
-          positions[u[1]] = { x: x + CW + CGAP, y };
-          x += CW * 2 + CGAP;
-        } else {
-          positions[u[0]] = { x, y };
-          x += CW;
-        }
-        if (i < units.length - 1) x += GGAP;
-      });
-      row++;
-    }
-
-    pedLayout = { positions, width: centerX * 2, height: 120 + row * RH, cw: CW, ch: CH };
-
-    // Fine hairline Bezier connectors
-    families.forEach((f) => {
-      const hp = f.husb && positions[f.husb];
-      const wp = f.wife && positions[f.wife];
-      if (!hp && !wp) return;
-      let ax, ay;
-      if (hp && wp) {
-        const y = hp.y + CH / 2;
-        const x1 = Math.min(hp.x, wp.x) + CW;
-        const x2 = Math.max(hp.x, wp.x);
-        edges.appendChild(el("line", { x1, y1: y, x2, y2: y, stroke: "rgba(28,26,23,0.22)", "stroke-width": "1.2" }));
-        ax = (x1 + x2) / 2;
-        ay = y;
+    function layoutTree(node) {
+      if (node.depth > maxDepth) maxDepth = node.depth;
+      node.x = PAD_X + node.depth * (CW + COL_GAP);
+      if (!node.children.length) {
+        node.y = PAD_Y + leafRow * ROW_H;
+        leafRow++;
       } else {
-        const p = hp || wp;
-        ax = p.x + CW / 2;
-        ay = p.y;
+        node.children.forEach(layoutTree);
+        const firstY = node.children[0].y;
+        const lastY = node.children[node.children.length - 1].y;
+        node.y = (firstY + lastY) / 2;
       }
-      f.chil.forEach((cid) => {
-        const cp = positions[cid];
-        if (!cp) return;
-        const cx = cp.x + CW / 2;
-        const cy = cp.y + CH;
-        const py = hp && wp ? hp.y : ay;
-        const my = (cy + py) / 2;
+      allNodes.push(node);
+      if (!positions[node.pid]) positions[node.pid] = { x: node.x, y: node.y };
+    }
+    layoutTree(rootNode);
+
+    const totalW = PAD_X * 2 + (maxDepth + 1) * CW + maxDepth * COL_GAP + 40;
+    const totalH = PAD_Y * 2 + Math.max(1, leafRow) * ROW_H;
+    pedLayout = { positions, width: totalW, height: totalH, cw: CW, ch: CH };
+
+    // Subtle vertical generation column headers across the top
+    const colTitles = [
+      "Grandparent",
+      "Parents",
+      "2nd Great",
+      "3rd Great",
+      "4th Great",
+      "5th Great",
+      "6th Great",
+      "7th Great",
+      "8th Great",
+      "9th Great",
+      "10th Great",
+      "11th Great",
+      "12th Great (1620)",
+    ];
+    for (let d = 0; d <= maxDepth; d++) {
+      const colX = PAD_X + d * (CW + COL_GAP);
+      bg.appendChild(
+        el("line", {
+          x1: colX - 18,
+          y1: 38,
+          x2: colX - 18,
+          y2: totalH - 24,
+          stroke: "rgba(42,34,24,0.06)",
+          "stroke-width": "1",
+          "stroke-dasharray": "3 5",
+        })
+      );
+      const hdr = el("text", {
+        x: colX + 4,
+        y: 52,
+        fill: "#867D71",
+        "font-family": "Inter, sans-serif",
+        "font-size": "10.5",
+        "font-weight": "600",
+        "letter-spacing": "0.08em",
+      });
+      hdr.textContent = (colTitles[d] || `Gen ${d}`).toUpperCase();
+      bg.appendChild(hdr);
+    }
+
+    // Smooth horizontal cubic Bezier connectors
+    allNodes.forEach((node) => {
+      const x1 = node.x + CW;
+      const y1 = node.y + CH / 2;
+      node.children.forEach((par) => {
+        const x2 = par.x;
+        const y2 = par.y + CH / 2;
+        const mx = (x1 + x2) / 2;
         edges.appendChild(
           el("path", {
-            d: `M ${cx} ${cy} C ${cx} ${my}, ${ax} ${my}, ${ax} ${hp && wp ? ay : py}`,
+            d: `M ${x1} ${y1} C ${mx} ${y1}, ${mx} ${y2}, ${x2} ${y2}`,
             fill: "none",
-            stroke: "rgba(28,26,23,0.18)",
-            "stroke-width": "1.2",
+            stroke: "rgba(42,34,24,0.22)",
+            "stroke-width": "1.5",
           })
         );
       });
     });
 
-    // Minimal glassmorphic cards
-    Object.entries(positions).forEach(([id, pos]) => {
-      const p = people[id];
-      const sel = state.selectedPersonId === id;
+    // Crisp horizontal ancestor cards + expand/collapse `+` toggles
+    allNodes.forEach((node) => {
+      const p = people[node.pid];
+      const sel = state.selectedPersonId === node.pid;
       const dim = isPersonDimmed(p);
       const hasArt = p.artifactIds && p.artifactIds.length > 0;
-      const g = el("g", { class: "ped-node", transform: `translate(${pos.x},${pos.y})`, opacity: dim ? "0.18" : "1" });
+      const g = el("g", {
+        class: "ped-node",
+        transform: `translate(${node.x},${node.y})`,
+        opacity: dim ? "0.22" : "1",
+      });
+
       g.appendChild(
         el("rect", {
           width: CW,
           height: CH,
           rx: 12,
-          fill: sel ? "#1C1A17" : "#FFFFFF",
-          stroke: sel ? "#1C1A17" : "rgba(28,26,23,0.12)",
-          "stroke-width": sel ? "1.6" : "1",
+          fill: sel ? "#1E1A15" : "#FFFDF9",
+          stroke: sel ? "#1E1A15" : "rgba(42,34,24,0.16)",
+          "stroke-width": sel ? "1.8" : "1.1",
         })
       );
-      g.appendChild(el("circle", { cx: 14, cy: 22, r: 4, fill: branchAccent(p.branch) }));
-      const nm = el("text", { x: 25, y: 26, fill: sel ? "#FFFFFF" : "#1C1A17", "font-family": "Newsreader, Georgia, serif", "font-size": "13.5", "font-weight": "500" });
-      nm.textContent = truncate(p.name, 22);
+      // Left branch accent stripe
+      g.appendChild(
+        el("rect", {
+          x: 0,
+          y: 10,
+          width: 4,
+          height: CH - 20,
+          rx: 2,
+          fill: branchAccent(p.branch),
+        })
+      );
+
+      const nm = el("text", {
+        x: 15,
+        y: 25,
+        fill: sel ? "#FFFFFF" : "#1E1A15",
+        "font-family": "Newsreader, Georgia, serif",
+        "font-size": "14.5",
+        "font-weight": "500",
+      });
+      nm.textContent = truncate(p.name, 23);
       g.appendChild(nm);
-      const sub = el("text", { x: 25, y: 45, fill: sel ? "rgba(255,255,255,0.68)" : "#8C857B", "font-size": "11" });
-      sub.textContent = truncate(shortYears(p) || p.birthPlace || "", 26);
+
+      const sub = el("text", {
+        x: 15,
+        y: 44,
+        fill: sel ? "rgba(255,255,255,0.72)" : "#7A7165",
+        "font-family": "Inter, sans-serif",
+        "font-size": "11",
+      });
+      const subText = shortYears(p) || p.birthPlace || "";
+      sub.textContent = truncate(subText, 28);
       g.appendChild(sub);
+
       if (hasArt) {
-        g.appendChild(el("circle", { cx: CW - 14, cy: 22, r: 3.5, fill: "#D97706" }));
+        g.appendChild(
+          el("circle", {
+            cx: CW - 14,
+            cy: 16,
+            r: 3.5,
+            fill: sel ? "#F5C26B" : "#C5892E",
+          })
+        );
       }
+
       g.addEventListener("click", () => {
-        openProfileSheet(id, { centerInTree: false });
+        openProfileSheet(node.pid, { centerInTree: false });
         renderModernPedigree();
       });
+
+      // Expand / Collapse toggle button on right edge for nodes with parents beyond default depth
+      if (node.hasParents && (node.depth >= defaultMaxDepth || state.pedExpandAll)) {
+        const tog = el("g", {
+          class: "ped-toggle",
+          transform: `translate(${CW + 12}, ${CH / 2})`,
+        });
+        tog.appendChild(
+          el("circle", {
+            cx: 0,
+            cy: 0,
+            r: 11,
+            fill: node.isExpanded ? "#EFEAE0" : "#FFFDF9",
+            stroke: "rgba(42,34,24,0.28)",
+            "stroke-width": "1.2",
+          })
+        );
+        const sym = el("text", {
+          x: 0,
+          y: 4,
+          "text-anchor": "middle",
+          fill: "#1E1A15",
+          "font-family": "Inter, sans-serif",
+          "font-size": node.isExpanded ? "13" : "10",
+          "font-weight": "600",
+        });
+        sym.textContent = node.isExpanded ? "−" : `+${Math.min(node.hiddenCount, 99)}`;
+        tog.appendChild(sym);
+        tog.addEventListener("click", (e) => {
+          e.stopPropagation();
+          if (state.pedExpandAll) {
+            state.pedExpandAll = false;
+            state.pedExpandedKeys = new Set();
+          } else if (state.pedExpandedKeys.has(node.key)) {
+            state.pedExpandedKeys.delete(node.key);
+          } else {
+            state.pedExpandedKeys.add(node.key);
+          }
+          renderContextualChrome();
+          renderModernPedigree();
+        });
+        g.appendChild(tog);
+      }
+
       nodes.appendChild(g);
     });
 
@@ -1373,21 +1557,52 @@
             ${ids
               .map((id) => {
                 const p = people[id];
+                const pars = (parentsOf[id]?.parents || []).filter((pid) => people[pid]);
+                const chs = (childrenOf[id] || []).filter((cid) => people[cid]);
+                const relChips = [
+                  ...pars.slice(0, 2).map((pid) => `<span class="index-rel-chip is-parent" data-open-person="${pid}" title="Parent: ${esc(people[pid].name)}">↑ ${esc(truncate(people[pid].name.split(" ")[0], 14))}</span>`),
+                  ...chs.slice(0, 2).map((cid) => `<span class="index-rel-chip is-child" data-open-person="${cid}" title="Child: ${esc(people[cid].name)}">↓ ${esc(truncate(people[cid].name.split(" ")[0], 14))}</span>`),
+                ].join("");
                 return `
-                <button class="index-card" data-open-person="${id}">
+                <div class="index-card" role="button" tabindex="0" data-open-person="${id}" data-idx-id="${id}" data-idx-parents="${pars.join(",")}" data-idx-children="${chs.join(",")}">
                   <div class="index-card-top">
                     <span class="index-card-name">${esc(p.name)}</span>
                     <span class="swatch-dot" style="background:${branchAccent(p.branch)}"></span>
                   </div>
                   <span class="index-card-meta">${esc(shortYears(p) || p.relationSummary)}</span>
                   <span class="index-card-meta">${esc(truncate(p.isCollateral ? p.relationSummary : (p.birthPlace || p.deathPlace || ""), 38))}</span>
-                </button>`;
+                  ${relChips ? `<div class="index-rel-tags">${relChips}</div>` : ""}
+                </div>`;
               })
               .join("")}
           </div>
         </section>`;
     }
     host.innerHTML = html;
+
+    // Bind hover lineage highlighting (parents in next generation + children in previous generation)
+    if (!host.dataset.hoverBound) {
+      host.dataset.hoverBound = "1";
+      host.addEventListener("mouseover", (e) => {
+        const card = e.target.closest(".index-card");
+        if (!card) return;
+        host.classList.add("has-hover");
+        host.querySelectorAll(".idx-hovered, .idx-rel-parent, .idx-rel-child").forEach((el) =>
+          el.classList.remove("idx-hovered", "idx-rel-parent", "idx-rel-child")
+        );
+        card.classList.add("idx-hovered");
+        const parIds = (card.dataset.idxParents || "").split(",").filter(Boolean);
+        const chIds = (card.dataset.idxChildren || "").split(",").filter(Boolean);
+        parIds.forEach((pid) => host.querySelector(`.index-card[data-idx-id="${pid}"]`)?.classList.add("idx-rel-parent"));
+        chIds.forEach((cid) => host.querySelector(`.index-card[data-idx-id="${cid}"]`)?.classList.add("idx-rel-child"));
+      });
+      host.addEventListener("mouseleave", () => {
+        host.classList.remove("has-hover");
+        host.querySelectorAll(".idx-hovered, .idx-rel-parent, .idx-rel-child").forEach((el) =>
+          el.classList.remove("idx-hovered", "idx-rel-parent", "idx-rel-child")
+        );
+      });
+    }
   }
 
   // Pan & Zoom helpers for Tree SVG
@@ -1477,10 +1692,10 @@
       state.tx = rect.width / 2 - fanGeometry.cx * state.zoom;
       state.ty = rect.height - 96 - fanGeometry.cy * state.zoom + (fanGeometry.maxR * 0.08 * state.zoom);
     } else if (pedLayout) {
-      const z = Math.min((rect.width - 80) / pedLayout.width, (rect.height - 140) / pedLayout.height);
-      state.zoom = Math.max(0.24, Math.min(0.95, z));
-      state.tx = (rect.width - pedLayout.width * state.zoom) / 2;
-      state.ty = 40;
+      const z = Math.min((rect.width - 100) / pedLayout.width, (rect.height - 150) / pedLayout.height);
+      state.zoom = Math.max(0.42, Math.min(1.05, z));
+      state.tx = Math.max(32, (rect.width - pedLayout.width * state.zoom) / 2);
+      state.ty = Math.max(54, (rect.height - pedLayout.height * state.zoom) / 2);
     }
     applyTreeTransform();
   }
@@ -1499,12 +1714,22 @@
       state.tx = targetCx - pt.x * state.zoom;
       state.ty = targetCy - pt.y * state.zoom;
       applyTreeTransform();
-    } else if (state.treeMode === "pedigree" && pedLayout && pedLayout.positions[pid]) {
-      const pos = pedLayout.positions[pid];
-      state.zoom = 0.95;
-      state.tx = targetCx - (pos.x + pedLayout.cw / 2) * state.zoom;
-      state.ty = targetCy - (pos.y + pedLayout.ch / 2) * state.zoom;
-      applyTreeTransform();
+    } else if (state.treeMode === "pedigree") {
+      const branchToRoot = { hanson: "I1", albright: "I2", parsons: "I3", tulk: "I4" };
+      const p = people[pid];
+      if (p && (!pedLayout || !pedLayout.positions[pid])) {
+        if (branchToRoot[p.branch]) state.pedRoot = branchToRoot[p.branch];
+        if ((p.gen ?? 0) > 3) state.pedExpandAll = true;
+        renderContextualChrome();
+        renderModernPedigree();
+      }
+      if (pedLayout && pedLayout.positions[pid]) {
+        const pos = pedLayout.positions[pid];
+        state.zoom = 0.95;
+        state.tx = targetCx - (pos.x + pedLayout.cw / 2) * state.zoom;
+        state.ty = targetCy - (pos.y + pedLayout.ch / 2) * state.zoom;
+        applyTreeTransform();
+      }
     }
   }
 
@@ -1631,13 +1856,43 @@
       ${chList.length ? `<div class="section-micro">Children in Tree (${chList.length})</div>${chList.map((cid) => relBtn(cid, "Child")).join("")}` : ""}
     `;
 
-    // Sources tab
+    // Sources tab — now embeds clickable archival scans directly under verified sources!
     const sourcesTabHTML =
       p.sources && p.sources.length
         ? p.sources
             .map((sid) => {
               const s = sources[sid];
-              return s ? `<div class="src-row"><strong>${esc(s.title)}</strong>${esc(s.pub)}</div>` : "";
+              if (!s) return "";
+              const linkedRecs = (s.recordIds || [])
+                .map((rid) => artifactsById[rid])
+                .filter((a) => a && a.kind === "record");
+              const fallbackArt = !linkedRecs.length
+                ? (s.recordIds || []).map((rid) => artifactsById[rid]).filter(Boolean).slice(0, 1)
+                : [];
+              const scans = [...linkedRecs.slice(0, 2), ...fallbackArt];
+              return `
+                <div class="src-row">
+                  <strong>${esc(s.title)}</strong>
+                  <div>${esc(s.pub)}</div>
+                  ${
+                    scans.length
+                      ? `<div class="src-scan-strip">
+                          ${scans
+                            .map(
+                              (sc) => `
+                            <button class="src-scan-card" data-open-lightbox="${sc.id}">
+                              <img src="${esc(sc.image)}" alt="${esc(sc.title)}" loading="lazy" />
+                              <span class="src-scan-meta">
+                                <span class="src-scan-title">${esc(truncate(sc.title, 48))}</span>
+                                <span class="src-scan-cta">${esc(sc.refCode || "PRIMARY SCAN")} · ZOOM ↗</span>
+                              </span>
+                            </button>`
+                            )
+                            .join("")}
+                        </div>`
+                      : ""
+                  }
+                </div>`;
             })
             .join("")
         : `<p style="color:var(--ink-3);font-size:13px">No additional source citations recorded.</p>`;
@@ -1917,7 +2172,7 @@
   }
 
   // =========================================================================
-  // VIEW 4: ARTIFACTS GALLERY + OBSIDIAN DARK-MODE LIGHTBOX
+  // VIEW 4: EDITORIAL BLOG-STYLE ARTIFACTS & PRIMARY RECORDS + DARK LIGHTBOX
   // =========================================================================
   function renderArtifactsView() {
     const gal = document.getElementById("artifactsGallery");
@@ -1925,33 +2180,72 @@
     gal.classList.toggle("hidden", state.artView !== "gallery");
     idx.classList.toggle("hidden", state.artView !== "index");
 
-    gal.innerHTML = artifacts
-      .map(
-        (a) => `
-      <article class="art-plate" data-open-lightbox="${a.id}">
-        <div class="art-plate-img-wrap">
+    const filtered = artifacts.filter((a) => {
+      if (state.artFilter === "record") return a.kind === "record";
+      if (state.artFilter === "artifact") return a.kind !== "record";
+      return true;
+    });
+
+    gal.innerHTML = filtered
+      .map((a) => {
+        const isRec = a.kind === "record";
+        const pids = (a.personIds || []).filter((pid) => people[pid]).slice(0, 5);
+        const firstLink = (a.links || [])[0];
+        return `
+      <article class="art-blog-post ${isRec ? "is-record" : ""}">
+        <button class="art-blog-media" data-open-lightbox="${a.id}" aria-label="Zoom ${esc(a.title)}">
           <img src="${esc(a.image)}" alt="${esc(a.title)}" loading="lazy" />
-        </div>
-        <div class="art-plate-meta">
-          <div class="art-plate-kicker">
-            <span>${esc(a.category)}</span>
-            <span>${esc(a.era)}</span>
+          <span class="art-blog-zoom-hint">
+            <span>${isRec ? "Original Archive Scan" : "Archival Plate"}</span>
+            <span>Zoom Plate ↗</span>
+          </span>
+        </button>
+        <div class="art-blog-body">
+          <div class="art-blog-meta-row">
+            ${a.refCode ? `<span class="ref-stamp">${esc(a.refCode)}</span>` : ""}
+            <span class="art-kind-badge">${esc(a.category)} · ${esc(a.era)}</span>
           </div>
-          <h2 class="art-plate-title">${esc(a.title)}</h2>
-          <p class="art-plate-sub">${esc(a.location)}</p>
+          <h2 class="art-blog-title">${esc(a.title)}</h2>
+          <p class="art-blog-sub">${esc(a.subtitle)}</p>
+          <p class="art-blog-summary">${esc(a.summary)}</p>
+          ${
+            a.callouts && a.callouts.length
+              ? `<div class="art-blog-callouts">
+                  ${a.callouts
+                    .slice(0, 2)
+                    .map(
+                      (c) => `<div class="art-blog-callout-line"><strong>${esc(c.title)}:</strong> ${esc(c.detail)}</div>`
+                    )
+                    .join("")}
+                </div>`
+              : ""
+          }
+          <div class="art-blog-footer">
+            <button class="btn-dark" data-open-lightbox="${a.id}">Inspect &amp; Zoom ↗</button>
+            ${
+              firstLink
+                ? `<a class="btn-glass" style="text-decoration:none" href="${esc(firstLink.url)}" target="_blank" rel="noopener noreferrer">${esc(truncate(firstLink.label, 34))} ↗</a>`
+                : ""
+            }
+            ${pids
+              .map(
+                (pid) => `<button class="person-chip-light" style="margin:0" data-jump-tree-person="${pid}"><span class="swatch-dot" style="background:${branchAccent(people[pid].branch)}"></span>${esc(people[pid].name)}</button>`
+              )
+              .join("")}
+          </div>
         </div>
-      </article>`
-      )
+      </article>`;
+      })
       .join("");
 
-    idx.innerHTML = artifacts
+    idx.innerHTML = filtered
       .map(
         (a) => `
       <button class="art-idx-row" data-open-lightbox="${a.id}">
         <span style="font-family:var(--serif);color:var(--ink-3)">${esc(a.era)}</span>
         <span>
           <strong style="display:block;font-family:var(--serif);font-size:17px;font-weight:500;color:var(--ink)">${esc(a.title)}</strong>
-          <span style="font-size:12.5px;color:var(--ink-3)">${esc(a.subtitle)}</span>
+          <span style="font-size:12.5px;color:var(--ink-3)">${esc(a.refCode ? a.refCode + " · " : "")}${esc(a.subtitle)}</span>
         </span>
         <span style="font-size:12px;color:var(--ink-3);text-align:right">${esc(a.category)}</span>
       </button>`
@@ -1988,7 +2282,7 @@
     document.getElementById("lbToggleInfo").classList.toggle("active", state.lbInfoOpen);
 
     document.getElementById("lbInfoBody").innerHTML = `
-      <div class="lb-eyebrow">${esc(a.category)} · ${esc(a.era)}</div>
+      <div class="lb-eyebrow">${a.refCode ? esc(a.refCode) + " · " : ""}${esc(a.category)} · ${esc(a.era)}</div>
       <h3 class="lb-panel-title">${esc(a.title)}</h3>
       <p class="lb-panel-summary">${esc(a.summary)}</p>
 
