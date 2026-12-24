@@ -1689,7 +1689,6 @@
     svg.addEventListener("pointerdown", (e) => {
       if (e.target.closest(".ped-toggle")) return;
       pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
-      try { svg.setPointerCapture(e.pointerId); } catch {}
 
       if (pointers.size === 1) {
         dragActive = true;
@@ -1699,6 +1698,7 @@
         startTx = state.tx;
         startTy = state.ty;
       } else if (pointers.size === 2) {
+        try { svg.setPointerCapture(e.pointerId); } catch {}
         dragActive = false;
         movedEnough = true;
         const m = getPinchMetrics();
@@ -1736,6 +1736,7 @@
         const dy = e.clientY - startY;
         if (!movedEnough && Math.hypot(dx, dy) > 6) {
           movedEnough = true;
+          try { svg.setPointerCapture(e.pointerId); } catch {}
         }
         if (movedEnough) {
           state.tx = startTx + dx;
