@@ -1548,21 +1548,41 @@
     const host = document.getElementById("treeListContainer");
     let html = "";
     for (let g = 0; g <= 12; g++) {
-      const ids = (genOrder[String(g)] || []).filter((id) => !isPersonDimmed(people[id]));
+      const allInGen = (genOrder[String(g)] || []).filter((id) => !isPersonDimmed(people[id]));
+      const ids = allInGen.filter((id) => !people[id].isCollateral);
+      const sibCountInGen = allInGen.length - ids.length;
       if (!ids.length) continue;
       html += `
         <section>
-          <h2 class="index-gen-head">${esc(genLabels[String(g)])}<span>${ids.length} people</span></h2>
+          <h2 class="index-gen-head">${esc(genLabels[String(g)])}<span>${ids.length} ${ids.length === 1 ? "ancestor" : "ancestors"}${sibCountInGen > 0 ? ` · +${sibCountInGen} siblings` : ""}</span></h2>
           <div class="index-grid">
             ${ids
               .map((id) => {
                 const p = people[id];
                 const pars = (parentsOf[id]?.parents || []).filter((pid) => people[pid]);
-                const chs = (childrenOf[id] || []).filter((cid) => people[cid]);
+                const chs = (childrenOf[id] || []).filter((cid) => people[cid] && !people[cid].isCollateral);
+                const sibs = (p.siblings || []).filter((sid) => people[sid] && people[sid].isCollateral && !isPersonDimmed(people[sid]));
                 const relChips = [
                   ...pars.slice(0, 2).map((pid) => `<span class="index-rel-chip is-parent" data-open-person="${pid}" title="Parent: ${esc(people[pid].name)}">↑ ${esc(truncate(people[pid].name.split(" ")[0], 14))}</span>`),
                   ...chs.slice(0, 2).map((cid) => `<span class="index-rel-chip is-child" data-open-person="${cid}" title="Child: ${esc(people[cid].name)}">↓ ${esc(truncate(people[cid].name.split(" ")[0], 14))}</span>`),
                 ].join("");
+                const sibDrawer = sibs.length
+                  ? `<details class="index-sib-drawer">
+                      <summary class="index-sib-toggle">+ ${sibs.length} ${sibs.length === 1 ? "sibling" : "siblings"} ▾</summary>
+                      <div class="index-sib-list">
+                        ${sibs
+                          .map((sid) => {
+                            const sp = people[sid];
+                            const yrs = shortYears(sp);
+                            return `<button type="button" class="index-sib-item" data-open-person="${sid}">
+                              <span class="index-sib-name">${esc(sp.name)}</span>
+                              ${yrs ? `<span class="index-sib-yr">${esc(yrs)}</span>` : ""}
+                            </button>`;
+                          })
+                          .join("")}
+                      </div>
+                    </details>`
+                  : "";
                 return `
                 <div class="index-card" role="button" tabindex="0" data-open-person="${id}" data-idx-id="${id}" data-idx-parents="${pars.join(",")}" data-idx-children="${chs.join(",")}">
                   <div class="index-card-top">
@@ -1570,8 +1590,9 @@
                     <span class="swatch-dot" style="background:${branchAccent(p.branch)}"></span>
                   </div>
                   <span class="index-card-meta">${esc(shortYears(p) || p.relationSummary)}</span>
-                  <span class="index-card-meta">${esc(truncate(p.isCollateral ? p.relationSummary : (p.birthPlace || p.deathPlace || ""), 38))}</span>
+                  <span class="index-card-meta">${esc(truncate(p.birthPlace || p.deathPlace || "", 38))}</span>
                   ${relChips ? `<div class="index-rel-tags">${relChips}</div>` : ""}
+                  ${sibDrawer}
                 </div>`;
               })
               .join("")}
@@ -2986,11 +3007,12 @@
         navigate(go.dataset.go);
         return;
       }
+      if (e.target.closest(".index-sib-toggle")) return;
       const op = e.target.closest("[data-open-person]");
       if (op) {
         const pid = op.dataset.openPerson;
         openProfileSheet(pid, { centerInTree: state.view === "tree" });
-        if (state.view === "tree") renderTreeView();
+        if (state.view === "tree" && state.treeMode !== "list") renderTreeView();
         return;
       }
       const jtp = e.target.closest("[data-jump-tree-person]");

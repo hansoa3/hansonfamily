@@ -930,6 +930,83 @@ button, input, a {
   background: #EDF3F8;
 }
 
+.index-sib-drawer {
+  margin-top: 7px;
+  padding-top: 6px;
+  border-top: 1px solid var(--hairline);
+}
+
+.index-sib-toggle {
+  list-style: none;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--ink-3);
+  user-select: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 6px;
+  margin-left: -6px;
+  border-radius: 6px;
+  transition: color 0.14s, background 0.14s;
+}
+
+.index-sib-toggle::-webkit-details-marker {
+  display: none;
+}
+
+.index-sib-toggle:hover {
+  color: var(--ink);
+  background: var(--surface-tint);
+}
+
+.index-sib-drawer[open] .index-sib-toggle {
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+
+.index-sib-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-left: 8px;
+  border-left: 1.5px solid var(--hairline-strong);
+}
+
+.index-sib-item {
+  width: 100%;
+  border: 1px solid var(--hairline);
+  background: var(--canvas);
+  border-radius: 8px;
+  padding: 5px 8px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.14s, background 0.14s;
+}
+
+.index-sib-item:hover {
+  border-color: var(--hairline-strong);
+  background: var(--surface);
+}
+
+.index-sib-name {
+  font-family: var(--serif);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.index-sib-yr {
+  font-size: 10.5px;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+
 .ped-toggle {
   cursor: pointer;
 }
