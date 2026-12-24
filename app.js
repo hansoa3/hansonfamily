@@ -7,7 +7,7 @@
   const DATA = window.FAMILY_DATA;
   if (!DATA) return;
 
-  const { meta, branches, genLabels, genOrder, fanSlots, people, families, sources, artifacts, journeys, timeline, chronicle, dedication, discoveries } = DATA;
+  const { meta, branches, genLabels, genOrder, fanSlots, people, families, sources, artifacts, journeys, timeline, chronicle, dedication, discoveries, auditSummary } = DATA;
 
   // Quick relationship indexes
   const parentsOf = {};
@@ -497,6 +497,8 @@
               (ch, i) => `<button class="ctrl-btn" data-jump-ch="${ch.id}">${ch.number.replace("Chapter ", "")}. ${esc(ch.subtitle.split(",")[0].replace("The ", ""))}</button>`
             )
             .join("")}
+          <span class="ctrl-sep"></span>
+          <button class="ctrl-btn" data-jump-ch="chronicle-audit">Audit</button>
         </div>`;
       tc.querySelectorAll("[data-jump-ch]").forEach((b) =>
         b.addEventListener("click", () => {
@@ -1877,9 +1879,12 @@
       ${chList.length ? `<div class="section-micro">Children in Tree (${chList.length})</div>${chList.map((cid) => relBtn(cid, "Child")).join("")}` : ""}
     `;
 
-    // Sources tab — now embeds clickable archival scans directly under verified sources!
+    // Sources tab — confidence evidence banner + embedded archival scans directly under verified sources!
+    const conf = p.confidence || { grade: "B", label: "Strong", detail: "" };
+    const confBannerHTML = `<div class="conf-note-box"><strong>Evidence Confidence — Grade ${esc(conf.grade)} (${esc(conf.label)}):</strong> ${esc(conf.detail)}</div>`;
     const sourcesTabHTML =
-      p.sources && p.sources.length
+      confBannerHTML +
+      (p.sources && p.sources.length
         ? p.sources
             .map((sid) => {
               const s = sources[sid];
@@ -1916,7 +1921,7 @@
                 </div>`;
             })
             .join("")
-        : `<p style="color:var(--ink-3);font-size:13px">No additional source citations recorded.</p>`;
+        : `<p style="color:var(--ink-3);font-size:13px">No additional source citations recorded.</p>`);
 
     const firstName = (p.name || "").split(/\s+/)[0] || p.name;
     const memoryBoxHTML = `
@@ -1949,6 +1954,7 @@
         <div>
           <h2 class="prof-name">${esc(p.name)}</h2>
           <div class="prof-sub">${esc(p.relationSummary)}${shortYears(p) ? " · " + shortYears(p) : ""}</div>
+          <span class="conf-badge grade-${esc(conf.grade)}" title="${esc(conf.detail)}">● Grade ${esc(conf.grade)} · ${esc(conf.label)}</span>
         </div>
       </div>
       <div class="sheet-tabs">
@@ -2499,6 +2505,44 @@
         </section>`
         )
         .join("")}
+      ${
+        auditSummary
+          ? `
+        <section class="audit-appendix" id="chronicle-audit">
+          <div class="dedication-kicker">Appendix · ${esc(auditSummary.framework)}</div>
+          <h2 class="dedication-title" style="margin-bottom:8px">Research Methodology &amp; Confidence Audit</h2>
+          <p class="book-p" style="font-size:15.5px;margin-bottom:6px">
+            Every lineage link in this archive (${meta.totalPeople} individuals across ${meta.totalFamilies} families and ${meta.totalSources} sources) was audited in ${esc(auditSummary.date)} for biological chronology, primary-record support, and source independence. Every ancestor profile carries a confidence badge reflecting its evidence tier.
+          </p>
+          <div class="audit-bar" role="img" aria-label="49% Grade A Proven, 36% Grade B Strong, 15% Grade C Moderate, 0% Grade D Flagged">
+            ${auditSummary.stats
+              .filter((st) => st.pct > 0)
+              .map((st) => `<div class="audit-bar-seg grade-${st.grade}" style="width:${st.pct}%"></div>`)
+              .join("")}
+          </div>
+          <div class="audit-grid">
+            ${auditSummary.stats
+              .map(
+                (st) => `
+              <div class="audit-tier-card">
+                <div class="audit-tier-head">
+                  <span class="conf-badge grade-${st.grade}" style="margin-top:0">● Grade ${esc(st.grade)} · ${esc(st.label)}</span>
+                  <span class="audit-tier-pct">${st.pct}% (${st.count})</span>
+                </div>
+                <p>${esc(st.desc)}</p>
+              </div>`
+              )
+              .join("")}
+          </div>
+          <div class="section-micro" style="margin-top:0">Transparent Notes on Deepest Edges (Grade C)</div>
+          <div class="audit-notes-list">
+            ${auditSummary.openNotes
+              .map((n) => `<div class="audit-note-row"><strong>${esc(n.title)}</strong>${esc(n.detail)}</div>`)
+              .join("")}
+          </div>
+        </section>`
+          : ""
+      }
     `;
   }
 

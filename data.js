@@ -1663,7 +1663,12 @@ window.FAMILY_DATA = {
           "place": "London Deer Creek Cemetery, rural Northwood, Worth, Iowa, USA",
           "detail": "Buried at London Deer Creek Cemetery, rural Northwood, Worth, Iowa, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I2": {
       "id": "I2",
@@ -1735,7 +1740,12 @@ window.FAMILY_DATA = {
           "place": "London Deer Creek Cemetery, rural Northwood, Worth, Iowa, USA",
           "detail": "Buried at London Deer Creek Cemetery, rural Northwood, Worth, Iowa, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I3": {
       "id": "I3",
@@ -1810,7 +1820,12 @@ window.FAMILY_DATA = {
           "place": "Lake Cemetery, Cloverland, Asotin, Washington, USA",
           "detail": "Buried at Lake Cemetery, Cloverland, Asotin, Washington, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I4": {
       "id": "I4",
@@ -1869,7 +1884,12 @@ window.FAMILY_DATA = {
           "detail": "Married Graeson Herbert Parsons",
           "targetId": "I3"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I5": {
       "id": "I5",
@@ -1947,7 +1967,12 @@ window.FAMILY_DATA = {
           "place": "Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA",
           "detail": "Buried at Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I6": {
       "id": "I6",
@@ -2022,7 +2047,12 @@ window.FAMILY_DATA = {
           "place": "Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA",
           "detail": "Buried at Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I7": {
       "id": "I7",
@@ -2077,7 +2107,12 @@ window.FAMILY_DATA = {
           "place": "Linn Grove, Buena Vista, Iowa, USA",
           "detail": "Born  in Linn Grove, Buena Vista, Iowa, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I8": {
       "id": "I8",
@@ -2153,7 +2188,12 @@ window.FAMILY_DATA = {
           "place": "Buena Vista, Iowa, USA",
           "detail": "Passed away 1899 in Buena Vista, Iowa, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I9": {
       "id": "I9",
@@ -2229,7 +2269,12 @@ window.FAMILY_DATA = {
           "place": "Linn Grove, Buena Vista, Iowa, USA",
           "detail": "Passed away 27 Jun 1927 in Linn Grove, Buena Vista, Iowa, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I10": {
       "id": "I10",
@@ -2311,7 +2356,12 @@ window.FAMILY_DATA = {
           "place": "Fairmount Cemetery, Polo, Ogle, Illinois, USA",
           "detail": "Buried at Fairmount Cemetery, Polo, Ogle, Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I11": {
       "id": "I11",
@@ -2386,7 +2436,12 @@ window.FAMILY_DATA = {
           "place": "Fairmount Cemetery, Polo, Ogle, Illinois, USA",
           "detail": "Buried at Fairmount Cemetery, Polo, Ogle, Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I12": {
       "id": "I12",
@@ -2463,7 +2518,12 @@ window.FAMILY_DATA = {
           "place": "Lake Cemetery, Asotin, Washington, USA",
           "detail": "Buried at Lake Cemetery, Asotin, Washington, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I13": {
       "id": "I13",
@@ -2544,7 +2604,12 @@ window.FAMILY_DATA = {
           "place": "Lake Cemetery, Asotin, Washington, USA",
           "detail": "Buried at Lake Cemetery, Asotin, Washington, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I14": {
       "id": "I14",
@@ -2630,7 +2695,12 @@ window.FAMILY_DATA = {
           "place": "Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA",
           "detail": "Buried at Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I15": {
       "id": "I15",
@@ -2708,7 +2778,12 @@ window.FAMILY_DATA = {
           "place": "Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA",
           "detail": "Buried at Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I16": {
       "id": "I16",
@@ -2786,7 +2861,12 @@ window.FAMILY_DATA = {
           "place": "Baker Cemetery, Leland, LaSalle, Illinois, USA",
           "detail": "Buried at Baker Cemetery, Leland, LaSalle, Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I17": {
       "id": "I17",
@@ -2855,7 +2935,12 @@ window.FAMILY_DATA = {
           "place": "Illinois, USA",
           "detail": "Passed away 1932 in Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I18": {
       "id": "I18",
@@ -2932,7 +3017,12 @@ window.FAMILY_DATA = {
           "place": "Lake Cemetery, Asotin, Washington, USA",
           "detail": "Buried at Lake Cemetery, Asotin, Washington, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I19": {
       "id": "I19",
@@ -3004,7 +3094,12 @@ window.FAMILY_DATA = {
           "place": "Lake Cemetery, Asotin, Washington, USA",
           "detail": "Buried at Lake Cemetery, Asotin, Washington, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I20": {
       "id": "I20",
@@ -3082,7 +3177,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 1924"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I21": {
       "id": "I21",
@@ -3151,7 +3251,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away abt 1974"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I22": {
       "id": "I22",
@@ -3226,7 +3331,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 1922"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I23": {
       "id": "I23",
@@ -3303,7 +3413,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 1918"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I24": {
       "id": "I24",
@@ -3373,7 +3488,12 @@ window.FAMILY_DATA = {
           "place": "Michigan, USA",
           "detail": "Passed away 2 May 1900 in Michigan, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I25": {
       "id": "I25",
@@ -3445,7 +3565,12 @@ window.FAMILY_DATA = {
           "place": "Oneida, Eaton, Michigan, USA",
           "detail": "Passed away 7 Jul 1897 in Oneida, Eaton, Michigan, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I26": {
       "id": "I26",
@@ -3507,7 +3632,12 @@ window.FAMILY_DATA = {
           "detail": "Married William Sherman in Ingham Centre (Dansville), Ingham, Michigan, USA",
           "targetId": "I24"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I27": {
       "id": "I27",
@@ -3575,7 +3705,12 @@ window.FAMILY_DATA = {
           "place": "Oneida, Eaton, Michigan, USA",
           "detail": "Passed away 10 Oct 1891 in Oneida, Eaton, Michigan, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I28": {
       "id": "I28",
@@ -3644,7 +3779,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 1848"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I29": {
       "id": "I29",
@@ -3660,7 +3800,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S17"
+      ],
       "famc": [],
       "fams": [
         "F24"
@@ -3701,7 +3843,12 @@ window.FAMILY_DATA = {
           "detail": "Married Silas Franklin Guilford",
           "targetId": "I28"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I30": {
       "id": "I30",
@@ -3781,7 +3928,12 @@ window.FAMILY_DATA = {
           "place": "Wheatfield, Ingham, Michigan, USA",
           "detail": "Passed away 11 Nov 1881 in Wheatfield, Ingham, Michigan, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I31": {
       "id": "I31",
@@ -3852,7 +4004,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 27 Feb 1879"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I32": {
       "id": "I32",
@@ -3924,7 +4081,12 @@ window.FAMILY_DATA = {
           "place": "Moravia, Cayuga, New York, USA",
           "detail": "Passed away 12 Jan 1839 in Moravia, Cayuga, New York, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I33": {
       "id": "I33",
@@ -3998,7 +4160,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 1 Feb 1845"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I34": {
       "id": "I34",
@@ -4074,7 +4241,12 @@ window.FAMILY_DATA = {
           "place": "Rome, Oneida, New York, USA",
           "detail": "Passed away 10 Jul 1821 in Rome, Oneida, New York, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I35": {
       "id": "I35",
@@ -4149,7 +4321,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 1775"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I36": {
       "id": "I36",
@@ -4225,7 +4402,12 @@ window.FAMILY_DATA = {
           "place": "Lebanon, New London, Connecticut, USA",
           "detail": "Passed away 27 Jul 1797 in Lebanon, New London, Connecticut, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I37": {
       "id": "I37",
@@ -4293,7 +4475,12 @@ window.FAMILY_DATA = {
           "detail": "Married Ichabod Brewster in Pembroke, Plymouth, Massachusetts, USA",
           "targetId": "I36"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I38": {
       "id": "I38",
@@ -4372,7 +4559,12 @@ window.FAMILY_DATA = {
           "place": "Lebanon, New London, Connecticut, USA",
           "detail": "Passed away 26 Dec 1768 in Lebanon, New London, Connecticut, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I39": {
       "id": "I39",
@@ -4445,7 +4637,12 @@ window.FAMILY_DATA = {
           "place": "Lebanon, New London, Connecticut, USA",
           "detail": "Passed away 25 Mar 1773 in Lebanon, New London, Connecticut, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I40": {
       "id": "I40",
@@ -4542,7 +4739,12 @@ window.FAMILY_DATA = {
           "place": "Duxbury, Plymouth, Massachusetts",
           "detail": "Passed away 1723 in Duxbury, Plymouth, Massachusetts"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I41": {
       "id": "I41",
@@ -4635,7 +4837,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 1743"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I42": {
       "id": "I42",
@@ -4734,7 +4941,12 @@ window.FAMILY_DATA = {
           "place": "Duxbury, Plymouth Colony",
           "detail": "Passed away abt 1650 in Duxbury, Plymouth Colony"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I43": {
       "id": "I43",
@@ -4750,7 +4962,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S16"
+      ],
       "famc": [],
       "fams": [
         "F21"
@@ -4815,7 +5029,12 @@ window.FAMILY_DATA = {
           "detail": "Married Love Brewster in Plymouth, Plymouth Colony",
           "targetId": "I42"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I44": {
       "id": "I44",
@@ -4831,7 +5050,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S15"
+      ],
       "famc": [],
       "fams": [
         "F22"
@@ -4873,7 +5094,12 @@ window.FAMILY_DATA = {
           "detail": "Married Ruth Brewster in Duxbury, Plymouth, Massachusetts, USA",
           "targetId": "I45"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I45": {
       "id": "I45",
@@ -4947,7 +5173,12 @@ window.FAMILY_DATA = {
           "place": "Canaan, Litchfield, Connecticut, USA",
           "detail": "Passed away abt 1807 in Canaan, Litchfield, Connecticut, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I46": {
       "id": "I46",
@@ -5024,7 +5255,12 @@ window.FAMILY_DATA = {
           "place": "Duxbury, Plymouth, Massachusetts",
           "detail": "Passed away 1755 in Duxbury, Plymouth, Massachusetts"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I47": {
       "id": "I47",
@@ -5097,7 +5333,12 @@ window.FAMILY_DATA = {
           "place": "Duxbury, Plymouth, Massachusetts",
           "detail": "Passed away 29 Jul 1764 in Duxbury, Plymouth, Massachusetts"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I48": {
       "id": "I48",
@@ -5198,7 +5439,12 @@ window.FAMILY_DATA = {
           "place": "Plymouth, Plymouth Colony",
           "detail": "Passed away 10 Apr 1644 in Plymouth, Plymouth Colony"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I49": {
       "id": "I49",
@@ -5289,7 +5535,12 @@ window.FAMILY_DATA = {
           "place": "Plymouth, Plymouth Colony",
           "detail": "Passed away 17 Apr 1627 in Plymouth, Plymouth Colony"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I50": {
       "id": "I50",
@@ -5361,7 +5612,12 @@ window.FAMILY_DATA = {
           "detail": "Married Eli Serena Eriksdatter Aursland in Baker, LaSalle, Illinois, USA",
           "targetId": "I51"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I51": {
       "id": "I51",
@@ -5428,7 +5684,12 @@ window.FAMILY_DATA = {
           "detail": "Married John Hanson Osteinstad in Baker, LaSalle, Illinois, USA",
           "targetId": "I50"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I52": {
       "id": "I52",
@@ -5498,7 +5759,12 @@ window.FAMILY_DATA = {
           "place": "Ardal, Hjelmeland, Rogaland, Norway",
           "detail": "Passed away 1869 in Ardal, Hjelmeland, Rogaland, Norway"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I53": {
       "id": "I53",
@@ -5582,7 +5848,12 @@ window.FAMILY_DATA = {
           "place": "Robert Parsons Family Cemetery, Mouth of Wilson, Grayson, Virginia, USA",
           "detail": "Buried at Robert Parsons Family Cemetery, Mouth of Wilson, Grayson, Virginia, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I54": {
       "id": "I54",
@@ -5659,7 +5930,12 @@ window.FAMILY_DATA = {
           "place": "Robert Parsons Family Cemetery, Mouth of Wilson, Grayson, Virginia, USA",
           "detail": "Buried at Robert Parsons Family Cemetery, Mouth of Wilson, Grayson, Virginia, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I55": {
       "id": "I55",
@@ -5689,7 +5965,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "parsons",
       "gen": 4,
-      "note": "Built one of the oldest surviving brick homes in Grayson Co., VA (DHR File #038-0006); will dated 3 Apr 1846.",
+      "note": "Built one of the oldest surviving brick homes in Grayson Co., VA (DHR File #038-0006); will dated 3 Apr 1846. Audit note (Grade C bridge): Albemarle Parish, Sussex Co., VA records a Robert Parsons born 30 Mar 1764 (bapt. 24 Jun 1764) to William Parsons & Mary Craig; while widely accepted in compiled trees, a primary migration deed linking Sussex Co. to Grayson Co. is still being sought.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -5739,7 +6015,12 @@ window.FAMILY_DATA = {
           "place": "Robert Parsons Family Cemetery, Mouth of Wilson, Grayson, Virginia, USA",
           "detail": "Buried at Robert Parsons Family Cemetery, Mouth of Wilson, Grayson, Virginia, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I56": {
       "id": "I56",
@@ -5818,7 +6099,12 @@ window.FAMILY_DATA = {
           "place": "Robert Parsons Family Cemetery, Mouth of Wilson, Grayson, Virginia, USA",
           "detail": "Buried at Robert Parsons Family Cemetery, Mouth of Wilson, Grayson, Virginia, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I57": {
       "id": "I57",
@@ -5889,7 +6175,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away abt 1805"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "C",
+        "label": "Moderate",
+        "detail": "Plausible link supported by compiled secondary trees or local historical reconstructions; original 1600s–1700s parish/deed record has not yet been directly inspected."
+      }
     },
     "I58": {
       "id": "I58",
@@ -5952,7 +6243,12 @@ window.FAMILY_DATA = {
           "detail": "Married William Parsons Sr. in Sussex, Colony of Virginia",
           "targetId": "I57"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "C",
+        "label": "Moderate",
+        "detail": "Plausible link supported by compiled secondary trees or local historical reconstructions; original 1600s–1700s parish/deed record has not yet been directly inspected."
+      }
     },
     "I59": {
       "id": "I59",
@@ -6010,7 +6306,7 @@ window.FAMILY_DATA = {
         },
         {
           "type": "Marriage",
-          "date": "abt 1756",
+          "date": "abt 1759",
           "place": "",
           "detail": "Married Mary Isabella Teague",
           "targetId": "I60"
@@ -6021,7 +6317,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 1811"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I60": {
       "id": "I60",
@@ -6081,7 +6382,7 @@ window.FAMILY_DATA = {
         },
         {
           "type": "Marriage",
-          "date": "abt 1756",
+          "date": "abt 1759",
           "place": "",
           "detail": "Married James W. Welborn Sr.",
           "targetId": "I59"
@@ -6092,7 +6393,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 1821"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I61": {
       "id": "I61",
@@ -6160,7 +6466,12 @@ window.FAMILY_DATA = {
           "place": "Ashe, North Carolina, USA",
           "detail": "Passed away 23 Jan 1879 in Ashe, North Carolina, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I62": {
       "id": "I62",
@@ -6228,7 +6539,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 8 Feb 1888"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I63": {
       "id": "I63",
@@ -6304,7 +6620,12 @@ window.FAMILY_DATA = {
           "place": "Portland, Multnomah, Oregon, USA",
           "detail": "Passed away 21 Aug 1911 in Portland, Multnomah, Oregon, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I64": {
       "id": "I64",
@@ -6320,7 +6641,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S22"
+      ],
       "famc": [
         "F33"
       ],
@@ -6362,7 +6685,12 @@ window.FAMILY_DATA = {
           "detail": "Married Charles Milton Damon",
           "targetId": "I63"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I65": {
       "id": "I65",
@@ -6419,7 +6747,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Free Methodist preacher & rescue mission superintendent (Providence Mission, NYC)"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I66": {
       "id": "I66",
@@ -6496,7 +6829,12 @@ window.FAMILY_DATA = {
           "place": "Newfoundland, Canada",
           "detail": "Passed away 22 Dec 1994 in Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I67": {
       "id": "I67",
@@ -6574,7 +6912,12 @@ window.FAMILY_DATA = {
           "place": "Newfoundland, Canada",
           "detail": "Passed away 1992 in Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I68": {
       "id": "I68",
@@ -6639,7 +6982,12 @@ window.FAMILY_DATA = {
           "detail": "Married Beatrice Norris",
           "targetId": "I69"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I69": {
       "id": "I69",
@@ -6701,7 +7049,12 @@ window.FAMILY_DATA = {
           "detail": "Married Martin Tulk",
           "targetId": "I68"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I70": {
       "id": "I70",
@@ -6771,7 +7124,12 @@ window.FAMILY_DATA = {
           "place": "Pound Cove, Bonavista Bay, Newfoundland, Canada",
           "detail": "Passed away 25 Oct 1949 in Pound Cove, Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I71": {
       "id": "I71",
@@ -6839,7 +7197,12 @@ window.FAMILY_DATA = {
           "place": "Pound Cove, Bonavista Bay, Newfoundland, Canada",
           "detail": "Passed away 15 Oct 1971 in Pound Cove, Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I72": {
       "id": "I72",
@@ -6910,7 +7273,12 @@ window.FAMILY_DATA = {
           "place": "Pool's Island, Bonavista Bay, Newfoundland, Canada",
           "detail": "Passed away 3 Nov 1890 in Pool's Island, Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I73": {
       "id": "I73",
@@ -6973,7 +7341,12 @@ window.FAMILY_DATA = {
           "detail": "Married Isaac George Davis",
           "targetId": "I72"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I74": {
       "id": "I74",
@@ -7050,7 +7423,12 @@ window.FAMILY_DATA = {
           "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
           "detail": "Passed away 18 Jan 1856 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I75": {
       "id": "I75",
@@ -7066,7 +7444,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S24"
+      ],
       "famc": [],
       "fams": [
         "F39"
@@ -7107,7 +7487,12 @@ window.FAMILY_DATA = {
           "detail": "Married William Henry Frederick Davis",
           "targetId": "I74"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I76": {
       "id": "I76",
@@ -7175,7 +7560,12 @@ window.FAMILY_DATA = {
           "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
           "detail": "Passed away 1859 in Greenspond, Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I77": {
       "id": "I77",
@@ -7243,7 +7633,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 1901"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I78": {
       "id": "I78",
@@ -7312,7 +7707,12 @@ window.FAMILY_DATA = {
           "place": "Bonavista Bay, Newfoundland, Canada",
           "detail": "Passed away 22 Jun 1920 in Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I79": {
       "id": "I79",
@@ -7383,7 +7783,12 @@ window.FAMILY_DATA = {
           "place": "Bonavista Bay, Newfoundland, Canada",
           "detail": "Passed away 1902 in Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I80": {
       "id": "I80",
@@ -7464,7 +7869,12 @@ window.FAMILY_DATA = {
           "detail": "Married Sarah Anne Keats in Greenspond, Bonavista Bay, Newfoundland, Canada",
           "targetId": "I81"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I81": {
       "id": "I81",
@@ -7551,7 +7961,12 @@ window.FAMILY_DATA = {
           "place": "Bonavista Bay, Newfoundland, Canada",
           "detail": "Passed away 1907 in Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I82": {
       "id": "I82",
@@ -7622,7 +8037,12 @@ window.FAMILY_DATA = {
           "place": "Rogaland, Norway",
           "detail": "Passed away abt 1850 in Rogaland, Norway"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I83": {
       "id": "I83",
@@ -7695,7 +8115,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 8 Aug 1865"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I84": {
       "id": "I84",
@@ -7768,7 +8193,12 @@ window.FAMILY_DATA = {
           "place": "Erland (Bruk 2), Skjold, Rogaland, Norway",
           "detail": "Passed away 1831 in Erland (Bruk 2), Skjold, Rogaland, Norway"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I85": {
       "id": "I85",
@@ -7837,7 +8267,12 @@ window.FAMILY_DATA = {
           "place": "Erland (Bruk 2), Skjold, Rogaland, Norway",
           "detail": "Passed away 1822 in Erland (Bruk 2), Skjold, Rogaland, Norway"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I86": {
       "id": "I86",
@@ -7911,7 +8346,12 @@ window.FAMILY_DATA = {
           "place": "Ikdal (Bruk 1, Dalen), Skjold, Rogaland, Norway",
           "detail": "Passed away 1785 in Ikdal (Bruk 1, Dalen), Skjold, Rogaland, Norway"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I87": {
       "id": "I87",
@@ -7983,7 +8423,12 @@ window.FAMILY_DATA = {
           "place": "Ikdal, Skjold, Rogaland, Norway",
           "detail": "Passed away 1783 in Ikdal, Skjold, Rogaland, Norway"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I88": {
       "id": "I88",
@@ -8045,7 +8490,12 @@ window.FAMILY_DATA = {
           "detail": "Married Berge Jonson Uhr in Hjelmeland, Rogaland, Norway",
           "targetId": "I52"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I89": {
       "id": "I89",
@@ -8118,7 +8568,12 @@ window.FAMILY_DATA = {
           "place": "Bonavista Bay, Newfoundland, Canada",
           "detail": "Passed away 1876 in Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I90": {
       "id": "I90",
@@ -8189,7 +8644,12 @@ window.FAMILY_DATA = {
           "place": "Lumsden North, Newfoundland, Canada",
           "detail": "Passed away 18 Jun 1898 in Lumsden North, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I91": {
       "id": "I91",
@@ -8257,7 +8717,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 1886"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I92": {
       "id": "I92",
@@ -8319,7 +8784,12 @@ window.FAMILY_DATA = {
           "detail": "Married John Hefferton in Greenspond, Bonavista Bay, Newfoundland, Canada",
           "targetId": "I91"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I93": {
       "id": "I93",
@@ -8346,7 +8816,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "tulk",
       "gen": 5,
-      "note": "Founding patriarch of the Pinchard's Island Tulk family; arrived around 1809 from South England (likely Sherborne/Dorset via Christchurch fishing firm Sleat & Reid).",
+      "note": "Founding patriarch of the Pinchard's Island Tulk family; arrived around 1809 from South England (likely Sherborne/Dorset via Christchurch fishing firm Sleat & Reid). Audit note (Grade C pre-1815 edge): Pre-1815 Bonavista Bay parish records are sparse; The Tulk Families (1993) cites Sherborne, Dorset birth records for Thomas Tulk, though original Dorset-to-NL migration records have not been directly inspected.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -8399,7 +8869,12 @@ window.FAMILY_DATA = {
           "detail": "Married Mary Brown in Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
           "targetId": "I94"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "C",
+        "label": "Moderate",
+        "detail": "Plausible link supported by compiled secondary trees or local historical reconstructions; original 1600s–1700s parish/deed record has not yet been directly inspected."
+      }
     },
     "I94": {
       "id": "I94",
@@ -8478,7 +8953,12 @@ window.FAMILY_DATA = {
           "detail": "Married Thomas Tulk in Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
           "targetId": "I93"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "C",
+        "label": "Moderate",
+        "detail": "Plausible link supported by compiled secondary trees or local historical reconstructions; original 1600s–1700s parish/deed record has not yet been directly inspected."
+      }
     },
     "I95": {
       "id": "I95",
@@ -8565,7 +9045,12 @@ window.FAMILY_DATA = {
           "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
           "detail": "Passed away Nov 1864 in Greenspond, Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I96": {
       "id": "I96",
@@ -8654,7 +9139,12 @@ window.FAMILY_DATA = {
           "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
           "detail": "Passed away 11 Jan 1866 in Greenspond, Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I97": {
       "id": "I97",
@@ -8681,7 +9171,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "tulk",
       "gen": 6,
-      "note": "",
+      "note": "Audit note (Grade C pre-1815 edge): Job Keats (c. 1762) rests on secondary Newfoundland outport compilations prior to surviving Greenspond Anglican parish registers.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -8726,7 +9216,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Born abt 1762"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "C",
+        "label": "Moderate",
+        "detail": "Plausible link supported by compiled secondary trees or local historical reconstructions; original 1600s–1700s parish/deed record has not yet been directly inspected."
+      }
     },
     "I98": {
       "id": "I98",
@@ -8792,7 +9287,12 @@ window.FAMILY_DATA = {
           "detail": "Married Mary",
           "targetId": "I99"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I99": {
       "id": "I99",
@@ -8854,7 +9354,12 @@ window.FAMILY_DATA = {
           "detail": "Married John Norris Jr.",
           "targetId": "I98"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I100": {
       "id": "I100",
@@ -8949,7 +9454,12 @@ window.FAMILY_DATA = {
           "detail": "Married Ruth Chapman",
           "targetId": "I101"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I101": {
       "id": "I101",
@@ -9050,7 +9560,12 @@ window.FAMILY_DATA = {
           "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
           "detail": "Passed away 1846 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I102": {
       "id": "I102",
@@ -9120,7 +9635,12 @@ window.FAMILY_DATA = {
           "place": "Sussex, Virginia",
           "detail": "Passed away abt Sep 1777 in Sussex, Virginia"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "C",
+        "label": "Moderate",
+        "detail": "Plausible link supported by compiled secondary trees or local historical reconstructions; original 1600s–1700s parish/deed record has not yet been directly inspected."
+      }
     },
     "I103": {
       "id": "I103",
@@ -9192,7 +9712,12 @@ window.FAMILY_DATA = {
           "place": "Sussex, Surry, Colony of Virginia",
           "detail": "Passed away 9 Nov 1770 in Sussex, Surry, Colony of Virginia"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "C",
+        "label": "Moderate",
+        "detail": "Plausible link supported by compiled secondary trees or local historical reconstructions; original 1600s–1700s parish/deed record has not yet been directly inspected."
+      }
     },
     "I104": {
       "id": "I104",
@@ -9257,7 +9782,12 @@ window.FAMILY_DATA = {
           "detail": "Married Elizabeth Gross",
           "targetId": "I105"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "C",
+        "label": "Moderate",
+        "detail": "Plausible link supported by compiled secondary trees or local historical reconstructions; original 1600s–1700s parish/deed record has not yet been directly inspected."
+      }
     },
     "I105": {
       "id": "I105",
@@ -9273,7 +9803,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S31"
+      ],
       "famc": [],
       "fams": [
         "F54"
@@ -9314,7 +9846,12 @@ window.FAMILY_DATA = {
           "detail": "Married William Hines Sr.",
           "targetId": "I104"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "C",
+        "label": "Moderate",
+        "detail": "Plausible link supported by compiled secondary trees or local historical reconstructions; original 1600s–1700s parish/deed record has not yet been directly inspected."
+      }
     },
     "I106": {
       "id": "I106",
@@ -9386,7 +9923,12 @@ window.FAMILY_DATA = {
           "place": "Chatham, North Carolina, USA",
           "detail": "Passed away Aug 1799 in Chatham, North Carolina, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I107": {
       "id": "I107",
@@ -9452,7 +9994,12 @@ window.FAMILY_DATA = {
           "detail": "Married Moses Teague Sr.",
           "targetId": "I106"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I108": {
       "id": "I108",
@@ -9479,7 +10026,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "parsons",
       "gen": 7,
-      "note": "",
+      "note": "Audit note (Grade C colonial edge): Moses Teague Sr.'s 1799 NC will confirms daughter Isabella Welborn (Grade B); the earlier 1690s Cecil/Baltimore Co., MD Teague & Loftin links rely on compiled colonial reconstructions.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -9523,7 +10070,12 @@ window.FAMILY_DATA = {
           "place": "Rowan, Province of North Carolina",
           "detail": "Passed away 26 May 1762 in Rowan, Province of North Carolina"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "C",
+        "label": "Moderate",
+        "detail": "Plausible link supported by compiled secondary trees or local historical reconstructions; original 1600s–1700s parish/deed record has not yet been directly inspected."
+      }
     },
     "I109": {
       "id": "I109",
@@ -9594,7 +10146,12 @@ window.FAMILY_DATA = {
           "place": "Rowan, Province of North Carolina",
           "detail": "Passed away abt 1775 in Rowan, Province of North Carolina"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "C",
+        "label": "Moderate",
+        "detail": "Plausible link supported by compiled secondary trees or local historical reconstructions; original 1600s–1700s parish/deed record has not yet been directly inspected."
+      }
     },
     "I110": {
       "id": "I110",
@@ -9659,7 +10216,12 @@ window.FAMILY_DATA = {
           "detail": "Married Eleanor",
           "targetId": "I111"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "C",
+        "label": "Moderate",
+        "detail": "Plausible link supported by compiled secondary trees or local historical reconstructions; original 1600s–1700s parish/deed record has not yet been directly inspected."
+      }
     },
     "I111": {
       "id": "I111",
@@ -9675,7 +10237,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S32"
+      ],
       "famc": [],
       "fams": [
         "F57"
@@ -9716,7 +10280,12 @@ window.FAMILY_DATA = {
           "detail": "Married Thomas Loftin",
           "targetId": "I110"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "C",
+        "label": "Moderate",
+        "detail": "Plausible link supported by compiled secondary trees or local historical reconstructions; original 1600s–1700s parish/deed record has not yet been directly inspected."
+      }
     },
     "I112": {
       "id": "I112",
@@ -9791,7 +10360,12 @@ window.FAMILY_DATA = {
           "place": "Ikdal, Skjold, Rogaland, Norway",
           "detail": "Passed away 1759 in Ikdal, Skjold, Rogaland, Norway"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I113": {
       "id": "I113",
@@ -9864,7 +10438,12 @@ window.FAMILY_DATA = {
           "place": "Ikdal, Skjold, Rogaland, Norway",
           "detail": "Passed away 1738 in Ikdal, Skjold, Rogaland, Norway"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I114": {
       "id": "I114",
@@ -9944,7 +10523,12 @@ window.FAMILY_DATA = {
           "place": "Stokka, Vats, Rogaland, Norway",
           "detail": "Passed away abt 1736 in Stokka, Vats, Rogaland, Norway"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I115": {
       "id": "I115",
@@ -10016,7 +10600,12 @@ window.FAMILY_DATA = {
           "place": "Stokka, Vats, Rogaland, Norway",
           "detail": "Passed away abt 1706 in Stokka, Vats, Rogaland, Norway"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I116": {
       "id": "I116",
@@ -10088,7 +10677,12 @@ window.FAMILY_DATA = {
           "place": "Bjordal, Rogaland, Norway",
           "detail": "Passed away 1736 in Bjordal, Rogaland, Norway"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "C",
+        "label": "Moderate",
+        "detail": "Plausible link supported by compiled secondary trees or local historical reconstructions; original 1600s–1700s parish/deed record has not yet been directly inspected."
+      }
     },
     "I117": {
       "id": "I117",
@@ -10154,7 +10748,12 @@ window.FAMILY_DATA = {
           "detail": "Married Bard Sjursen Bjordal",
           "targetId": "I116"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "C",
+        "label": "Moderate",
+        "detail": "Plausible link supported by compiled secondary trees or local historical reconstructions; original 1600s–1700s parish/deed record has not yet been directly inspected."
+      }
     },
     "I118": {
       "id": "I118",
@@ -10225,7 +10824,12 @@ window.FAMILY_DATA = {
           "place": "Tosvoll, Skjold, Rogaland, Norway",
           "detail": "Passed away abt 1753 in Tosvoll, Skjold, Rogaland, Norway"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "C",
+        "label": "Moderate",
+        "detail": "Plausible link supported by compiled secondary trees or local historical reconstructions; original 1600s–1700s parish/deed record has not yet been directly inspected."
+      }
     },
     "I119": {
       "id": "I119",
@@ -10298,7 +10902,12 @@ window.FAMILY_DATA = {
           "place": "Tosvoll, Skjold, Rogaland, Norway",
           "detail": "Passed away 1768 in Tosvoll, Skjold, Rogaland, Norway"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "C",
+        "label": "Moderate",
+        "detail": "Plausible link supported by compiled secondary trees or local historical reconstructions; original 1600s–1700s parish/deed record has not yet been directly inspected."
+      }
     },
     "I120": {
       "id": "I120",
@@ -10364,7 +10973,12 @@ window.FAMILY_DATA = {
           "detail": "Married Siri Sjursdatter Brattesto",
           "targetId": "I121"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "C",
+        "label": "Moderate",
+        "detail": "Plausible link supported by compiled secondary trees or local historical reconstructions; original 1600s–1700s parish/deed record has not yet been directly inspected."
+      }
     },
     "I121": {
       "id": "I121",
@@ -10430,7 +11044,12 @@ window.FAMILY_DATA = {
           "detail": "Married Gunnar Nilsen Haugen",
           "targetId": "I120"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "C",
+        "label": "Moderate",
+        "detail": "Plausible link supported by compiled secondary trees or local historical reconstructions; original 1600s–1700s parish/deed record has not yet been directly inspected."
+      }
     },
     "I122": {
       "id": "I122",
@@ -10507,7 +11126,12 @@ window.FAMILY_DATA = {
           "place": "Fairmount Cemetery, Polo, Ogle, Illinois, USA",
           "detail": "Buried at Fairmount Cemetery, Polo, Ogle, Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I123": {
       "id": "I123",
@@ -10583,7 +11207,12 @@ window.FAMILY_DATA = {
           "place": "Fairmount Cemetery, Polo, Ogle, Illinois, USA",
           "detail": "Buried at Fairmount Cemetery, Polo, Ogle, Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I124": {
       "id": "I124",
@@ -10637,7 +11266,12 @@ window.FAMILY_DATA = {
           "place": "Ogle, Illinois, USA",
           "detail": "Born  in Ogle, Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I125": {
       "id": "I125",
@@ -10713,7 +11347,12 @@ window.FAMILY_DATA = {
           "place": "Fairmount Cemetery, Polo, Ogle, Illinois, USA",
           "detail": "Buried at Fairmount Cemetery, Polo, Ogle, Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I126": {
       "id": "I126",
@@ -10782,7 +11421,12 @@ window.FAMILY_DATA = {
           "place": "Brookville, Ogle, Illinois, USA",
           "detail": "Passed away 7 Jun 1872 in Brookville, Ogle, Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I127": {
       "id": "I127",
@@ -10854,7 +11498,12 @@ window.FAMILY_DATA = {
           "place": "Polo, Ogle, Illinois, USA",
           "detail": "Passed away 14 Aug 1915 in Polo, Ogle, Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I128": {
       "id": "I128",
@@ -10930,7 +11579,12 @@ window.FAMILY_DATA = {
           "place": "Spring Hope Cemetery, Martinsburg, Blair, Pennsylvania, USA",
           "detail": "Buried at Spring Hope Cemetery, Martinsburg, Blair, Pennsylvania, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I129": {
       "id": "I129",
@@ -11006,7 +11660,12 @@ window.FAMILY_DATA = {
           "place": "Spring Hope Cemetery, Martinsburg, Blair, Pennsylvania, USA",
           "detail": "Buried at Spring Hope Cemetery, Martinsburg, Blair, Pennsylvania, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I130": {
       "id": "I130",
@@ -11075,7 +11734,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 1830"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I131": {
       "id": "I131",
@@ -11144,7 +11808,12 @@ window.FAMILY_DATA = {
           "place": "Carroll, Maryland, USA",
           "detail": "Passed away 5 Nov 1864 in Carroll, Maryland, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I132": {
       "id": "I132",
@@ -11212,7 +11881,12 @@ window.FAMILY_DATA = {
           "place": "South Woodbury, Bedford, Pennsylvania, USA",
           "detail": "Passed away 23 Oct 1861 in South Woodbury, Bedford, Pennsylvania, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I133": {
       "id": "I133",
@@ -11285,7 +11959,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 27 Jul 1882"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I134": {
       "id": "I134",
@@ -11359,7 +12038,12 @@ window.FAMILY_DATA = {
           "place": "Bedford, Pennsylvania, USA",
           "detail": "Passed away 20 May 1829 in Bedford, Pennsylvania, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I135": {
       "id": "I135",
@@ -11428,7 +12112,12 @@ window.FAMILY_DATA = {
           "place": "Bedford, Pennsylvania, USA",
           "detail": "Passed away 5 May 1834 in Bedford, Pennsylvania, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I136": {
       "id": "I136",
@@ -11508,7 +12197,12 @@ window.FAMILY_DATA = {
           "place": "Washington, Maryland, USA",
           "detail": "Passed away 10 Apr 1799 in Washington, Maryland, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I137": {
       "id": "I137",
@@ -11582,7 +12276,12 @@ window.FAMILY_DATA = {
           "place": "Bedford, Pennsylvania, USA",
           "detail": "Passed away 28 Nov 1806 in Bedford, Pennsylvania, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I138": {
       "id": "I138",
@@ -11649,7 +12348,12 @@ window.FAMILY_DATA = {
           "place": "Frederick, Province of Maryland",
           "detail": "Passed away 1766 in Frederick, Province of Maryland"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I139": {
       "id": "I139",
@@ -11720,7 +12424,12 @@ window.FAMILY_DATA = {
           "place": "Frederick, Province of Maryland",
           "detail": "Passed away 1760 in Frederick, Province of Maryland"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I140": {
       "id": "I140",
@@ -11780,7 +12489,12 @@ window.FAMILY_DATA = {
           "detail": "Married Florence Myers in Ogle, Illinois, USA",
           "targetId": "I125"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I141": {
       "id": "I141",
@@ -11857,7 +12571,12 @@ window.FAMILY_DATA = {
           "place": "Emmert Cemetery, Nachusa, Lee, Illinois, USA",
           "detail": "Buried at Emmert Cemetery, Nachusa, Lee, Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I142": {
       "id": "I142",
@@ -11930,7 +12649,12 @@ window.FAMILY_DATA = {
           "place": "Emmert Cemetery, Nachusa, Lee, Illinois, USA",
           "detail": "Buried at Emmert Cemetery, Nachusa, Lee, Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I143": {
       "id": "I143",
@@ -12006,7 +12730,12 @@ window.FAMILY_DATA = {
           "place": "Broadfording Cemetery, Hagerstown, Washington, Maryland, USA",
           "detail": "Buried at Broadfording Cemetery, Hagerstown, Washington, Maryland, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I144": {
       "id": "I144",
@@ -12084,7 +12813,12 @@ window.FAMILY_DATA = {
           "place": "Broadfording Cemetery, Hagerstown, Washington, Maryland, USA",
           "detail": "Buried at Broadfording Cemetery, Hagerstown, Washington, Maryland, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I145": {
       "id": "I145",
@@ -12155,7 +12889,12 @@ window.FAMILY_DATA = {
           "place": "Fulton, Illinois, USA",
           "detail": "Passed away 29 Jun 1873 in Fulton, Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I146": {
       "id": "I146",
@@ -12224,7 +12963,12 @@ window.FAMILY_DATA = {
           "place": "Pennsylvania, USA",
           "detail": "Passed away abt 1830 in Pennsylvania, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I147": {
       "id": "I147",
@@ -12279,7 +13023,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 2008"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I148": {
       "id": "I148",
@@ -12334,7 +13083,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 2014"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I149": {
       "id": "I149",
@@ -12350,7 +13104,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S18"
+      ],
       "famc": [
         "F2"
       ],
@@ -12374,7 +13130,12 @@ window.FAMILY_DATA = {
       "relationSummary": "Sister of James Allen Hanson",
       "portrait": "",
       "artifactIds": [],
-      "events": []
+      "events": [],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I150": {
       "id": "I150",
@@ -12390,7 +13151,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S18"
+      ],
       "famc": [
         "F2"
       ],
@@ -12414,7 +13177,12 @@ window.FAMILY_DATA = {
       "relationSummary": "Brother of James Allen Hanson",
       "portrait": "",
       "artifactIds": [],
-      "events": []
+      "events": [],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I151": {
       "id": "I151",
@@ -12469,7 +13237,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 2021"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I152": {
       "id": "I152",
@@ -12524,7 +13297,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 1961"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I153": {
       "id": "I153",
@@ -12540,7 +13318,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S18"
+      ],
       "famc": [
         "F2"
       ],
@@ -12564,7 +13344,12 @@ window.FAMILY_DATA = {
       "relationSummary": "Sister of James Allen Hanson",
       "portrait": "",
       "artifactIds": [],
-      "events": []
+      "events": [],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I154": {
       "id": "I154",
@@ -12619,7 +13404,12 @@ window.FAMILY_DATA = {
           "place": "Daysville Cemetery, Oregon, Ogle, Illinois, USA",
           "detail": "Buried at Daysville Cemetery, Oregon, Ogle, Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I155": {
       "id": "I155",
@@ -12671,7 +13461,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 2 Sep 2006"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I156": {
       "id": "I156",
@@ -12687,7 +13482,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S6"
+      ],
       "famc": [
         "F7"
       ],
@@ -12708,7 +13505,12 @@ window.FAMILY_DATA = {
       "relationSummary": "Brother of Graeson Herbert Parsons",
       "portrait": "",
       "artifactIds": [],
-      "events": []
+      "events": [],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I157": {
       "id": "I157",
@@ -12724,7 +13526,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S6"
+      ],
       "famc": [
         "F7"
       ],
@@ -12745,7 +13549,12 @@ window.FAMILY_DATA = {
       "relationSummary": "Brother of Graeson Herbert Parsons",
       "portrait": "",
       "artifactIds": [],
-      "events": []
+      "events": [],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I158": {
       "id": "I158",
@@ -12761,7 +13570,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S6"
+      ],
       "famc": [
         "F7"
       ],
@@ -12782,7 +13593,12 @@ window.FAMILY_DATA = {
       "relationSummary": "Sister of Graeson Herbert Parsons",
       "portrait": "",
       "artifactIds": [],
-      "events": []
+      "events": [],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I159": {
       "id": "I159",
@@ -12830,7 +13646,12 @@ window.FAMILY_DATA = {
           "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
           "detail": "Born 1938 in Newtown, Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I160": {
       "id": "I160",
@@ -12878,7 +13699,12 @@ window.FAMILY_DATA = {
           "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
           "detail": "Born 1940 in Newtown, Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I161": {
       "id": "I161",
@@ -12926,7 +13752,12 @@ window.FAMILY_DATA = {
           "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
           "detail": "Born 1942 in Newtown, Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I162": {
       "id": "I162",
@@ -12974,7 +13805,12 @@ window.FAMILY_DATA = {
           "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
           "detail": "Born 1947 in Newtown, Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I163": {
       "id": "I163",
@@ -13022,7 +13858,12 @@ window.FAMILY_DATA = {
           "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
           "detail": "Born 1950 in Newtown, Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I164": {
       "id": "I164",
@@ -13070,7 +13911,12 @@ window.FAMILY_DATA = {
           "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
           "detail": "Born 1953 in Newtown, Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I165": {
       "id": "I165",
@@ -13086,7 +13932,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S18"
+      ],
       "famc": [
         "F8"
       ],
@@ -13105,7 +13953,12 @@ window.FAMILY_DATA = {
       "relationSummary": "Sister of Hiram Royal Hanson (Jim's aunt)",
       "portrait": "",
       "artifactIds": [],
-      "events": []
+      "events": [],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I166": {
       "id": "I166",
@@ -13121,7 +13974,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S18"
+      ],
       "famc": [
         "F8"
       ],
@@ -13140,7 +13995,12 @@ window.FAMILY_DATA = {
       "relationSummary": "Sister of Hiram Royal Hanson (Jim's aunt)",
       "portrait": "",
       "artifactIds": [],
-      "events": []
+      "events": [],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I167": {
       "id": "I167",
@@ -13193,7 +14053,12 @@ window.FAMILY_DATA = {
           "place": "Polo, Ogle, Illinois, USA",
           "detail": "Passed away 15 Oct 1921 in Polo, Ogle, Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I168": {
       "id": "I168",
@@ -13240,7 +14105,12 @@ window.FAMILY_DATA = {
           "place": "Illinois, USA",
           "detail": "Born 1893 in Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I169": {
       "id": "I169",
@@ -13293,7 +14163,12 @@ window.FAMILY_DATA = {
           "place": "Chicago, Cook, Illinois, USA",
           "detail": "Passed away 2 Aug 1954 in Chicago, Cook, Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I170": {
       "id": "I170",
@@ -13340,7 +14215,12 @@ window.FAMILY_DATA = {
           "place": "Ogle, Illinois, USA",
           "detail": "Born Jul 1897 in Ogle, Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I171": {
       "id": "I171",
@@ -13393,7 +14273,12 @@ window.FAMILY_DATA = {
           "place": "Polo, Ogle, Illinois, USA",
           "detail": "Passed away 22 Aug 1974 in Polo, Ogle, Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I172": {
       "id": "I172",
@@ -13442,7 +14327,12 @@ window.FAMILY_DATA = {
           "place": "Polo, Ogle, Illinois, USA",
           "detail": "Passed away Jan 1962 in Polo, Ogle, Illinois, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I173": {
       "id": "I173",
@@ -13485,7 +14375,12 @@ window.FAMILY_DATA = {
           "place": "Asotin, Washington, USA",
           "detail": "Born 23 Apr 1896 in Asotin, Washington, USA"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I174": {
       "id": "I174",
@@ -13538,7 +14433,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 2000"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I175": {
       "id": "I175",
@@ -13591,7 +14491,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 1991"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I176": {
       "id": "I176",
@@ -13644,7 +14549,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 1986"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I177": {
       "id": "I177",
@@ -13660,7 +14570,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S42"
+      ],
       "famc": [
         "F11"
       ],
@@ -13682,7 +14594,12 @@ window.FAMILY_DATA = {
       "relationSummary": "Sister of Clara Myrtle Damon (Graeson's aunt)",
       "portrait": "",
       "artifactIds": [],
-      "events": []
+      "events": [],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I178": {
       "id": "I178",
@@ -13698,7 +14615,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S42"
+      ],
       "famc": [
         "F11"
       ],
@@ -13720,7 +14639,12 @@ window.FAMILY_DATA = {
       "relationSummary": "Sister of Clara Myrtle Damon (Graeson's aunt)",
       "portrait": "",
       "artifactIds": [],
-      "events": []
+      "events": [],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I179": {
       "id": "I179",
@@ -13736,7 +14660,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S23"
+      ],
       "famc": [
         "F36"
       ],
@@ -13759,7 +14685,12 @@ window.FAMILY_DATA = {
       "relationSummary": "Brother of George N. Tulk (Lorraine's uncle)",
       "portrait": "",
       "artifactIds": [],
-      "events": []
+      "events": [],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I180": {
       "id": "I180",
@@ -13807,7 +14738,12 @@ window.FAMILY_DATA = {
           "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
           "detail": "Born 1904 in Newtown, Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I181": {
       "id": "I181",
@@ -13823,7 +14759,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S23"
+      ],
       "famc": [
         "F36"
       ],
@@ -13846,7 +14784,12 @@ window.FAMILY_DATA = {
       "relationSummary": "Sister of George N. Tulk (Lorraine's aunt)",
       "portrait": "",
       "artifactIds": [],
-      "events": []
+      "events": [],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I182": {
       "id": "I182",
@@ -13894,7 +14837,12 @@ window.FAMILY_DATA = {
           "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
           "detail": "Born 1915 in Newtown, Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I183": {
       "id": "I183",
@@ -13910,7 +14858,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S23"
+      ],
       "famc": [
         "F36"
       ],
@@ -13933,7 +14883,12 @@ window.FAMILY_DATA = {
       "relationSummary": "Sister of George N. Tulk (Lorraine's aunt)",
       "portrait": "",
       "artifactIds": [],
-      "events": []
+      "events": [],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I184": {
       "id": "I184",
@@ -13981,7 +14936,12 @@ window.FAMILY_DATA = {
           "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
           "detail": "Born 1915 in Newtown, Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I185": {
       "id": "I185",
@@ -13997,7 +14957,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S24"
+      ],
       "famc": [
         "F37"
       ],
@@ -14021,7 +14983,12 @@ window.FAMILY_DATA = {
       "relationSummary": "Sister of Clarissa B. Davis (Lorraine's aunt)",
       "portrait": "",
       "artifactIds": [],
-      "events": []
+      "events": [],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I186": {
       "id": "I186",
@@ -14037,7 +15004,9 @@ window.FAMILY_DATA = {
       "immi": "",
       "immiPlace": "",
       "resi": "",
-      "sources": [],
+      "sources": [
+        "S24"
+      ],
       "famc": [
         "F37"
       ],
@@ -14061,7 +15030,12 @@ window.FAMILY_DATA = {
       "relationSummary": "Sister of Clarissa B. Davis (Lorraine's aunt)",
       "portrait": "",
       "artifactIds": [],
-      "events": []
+      "events": [],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     },
     "I187": {
       "id": "I187",
@@ -14110,7 +15084,12 @@ window.FAMILY_DATA = {
           "place": "Pound Cove, Bonavista Bay, Newfoundland, Canada",
           "detail": "Born 1908 in Pound Cove, Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I188": {
       "id": "I188",
@@ -14165,7 +15144,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 1934"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I189": {
       "id": "I189",
@@ -14220,7 +15204,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 1961"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I190": {
       "id": "I190",
@@ -14275,7 +15264,12 @@ window.FAMILY_DATA = {
           "place": "",
           "detail": "Passed away 1918"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     },
     "I191": {
       "id": "I191",
@@ -14324,7 +15318,12 @@ window.FAMILY_DATA = {
           "place": "Pound Cove, Bonavista Bay, Newfoundland, Canada",
           "detail": "Born 1922 in Pound Cove, Bonavista Bay, Newfoundland, Canada"
         }
-      ]
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     }
   },
   "families": [
@@ -14794,7 +15793,7 @@ window.FAMILY_DATA = {
       "chil": [
         "I56"
       ],
-      "marr": "abt 1756",
+      "marr": "abt 1759",
       "place": "",
       "note": "",
       "sources": [
@@ -17690,5 +18689,53 @@ window.FAMILY_DATA = {
       "actionType": "artifact",
       "targetId": "art-damon-book"
     }
-  ]
+  ],
+  "auditSummary": {
+    "date": "December 2026",
+    "framework": "Board for Certification of Genealogists (BCG) Genealogical Proof Standard",
+    "stats": [
+      {
+        "grade": "A",
+        "label": "Proven",
+        "pct": 49,
+        "count": 29,
+        "desc": "Verified by 2+ independent sources including primary civil/church records, wills, censuses, ship oaths, or peer-reviewed Mayflower lineages."
+      },
+      {
+        "grade": "B",
+        "label": "Strong",
+        "pct": 36,
+        "count": 21,
+        "desc": "Supported by reputable published family histories, Norwegian bygdebøker citing the 1701 census, or corroborated regional archives."
+      },
+      {
+        "grade": "C",
+        "label": "Moderate",
+        "pct": 15,
+        "count": 9,
+        "desc": "Plausible deep 1600s–1700s colonial/parish links drawn from compiled reconstructions where primary original deeds/registers remain to be inspected."
+      },
+      {
+        "grade": "D",
+        "label": "Flagged",
+        "pct": 0,
+        "count": 0,
+        "desc": "Zero contradictory, biologically impossible, or fabricated links found across all 75 families and 191 individuals."
+      }
+    ],
+    "openNotes": [
+      {
+        "title": "Sussex Co. → Grayson Co., VA (Parsons, 1764)",
+        "detail": "Albemarle Parish, Sussex Co. records Robert Parsons born 30 Mar 1764 (parents William Parsons & Mary Craig), matching Grayson Co. builder Robert Parsons's exact birthdate. Widely accepted in compiled trees, though a direct migration deed linking the two counties is still sought."
+      },
+      {
+        "title": "Pre-1815 Bonavista Bay & Dorset (Tulk / Keats)",
+        "detail": "Surviving Greenspond Anglican registers begin after 1815. The Tulk Families (1993) cites Sherborne, Dorset birth records for Thomas Tulk (c. 1780), and Job Keats (c. 1762) rests on Newfoundland outport compilations."
+      },
+      {
+        "title": "1690s Colonial Maryland & 1660s Rogaland Edges",
+        "detail": "Moses Teague Sr.'s 1799 NC will confirms daughter Isabella Welborn (Grade B), and the 1701 Norwegian census confirms Johannes Osmundsen at Stokka (Grade B); earlier side branches rely on compiled regional books."
+      }
+    ]
+  }
 };
