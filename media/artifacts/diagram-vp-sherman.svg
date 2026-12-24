@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 960" width="1120" height="960">
+  <defs>
+    <style>
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .sans  { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono  { font-family: ui-monospace, Menlo, Consolas, monospace; }
+    </style>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1E1A15" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Warm Archival Parchment Background & Museum Border -->
+  <rect width="1120" height="960" fill="#F8F5EE"/>
+  <rect x="20" y="20" width="1080" height="920" rx="14" fill="#FFFDF8" stroke="#D4C9B6" stroke-width="1.5"/>
+  <rect x="28" y="28" width="1064" height="904" rx="10" fill="none" stroke="#E8DFCF" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="560" y="66" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#867D71">PARSONS · SHERMAN LINEAGE DIAGRAM · 1610 – 2017</text>
+  <text x="560" y="102" text-anchor="middle" class="serif" font-size="30" fill="#1E1A15">Connection to Vice President James S. Sherman</text>
+  <text x="560" y="126" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#544D43">How Grandpa Graeson Parsons &amp; Taft’s 27th U.S. Vice President both descend from Rhode Island’s First Colonial Secretary</text>
+  <line x1="220" y1="144" x2="900" y2="144" stroke="#E3DACB" stroke-width="1"/>
+
+  <!-- Shared Root Ancestor: Philip Sherman (1610-1687) -->
+  <g filter="url(#cardShadow)">
+    <rect x="330" y="162" width="460" height="66" rx="12" fill="#1E1A15"/>
+    <text x="560" y="188" text-anchor="middle" class="serif" font-size="18.5" font-weight="bold" fill="#FFFDF8">Philip Sherman (1610–1687) &amp; Sarah Odding</text>
+    <text x="560" y="211" text-anchor="middle" class="sans" font-size="12" fill="#D8CFC0">Founder &amp; First Secretary of the Colony of Rhode Island · Portsmouth, RI</text>
+  </g>
+
+  <!-- Column Headers -->
+  <text x="295" y="264" text-anchor="middle" class="mono" font-size="11" font-weight="600" letter-spacing="1.5" fill="#7C5E36">VICE PRESIDENTIAL BRANCH (7 GENERATIONS)</text>
+  <text x="825" y="264" text-anchor="middle" class="mono" font-size="11" font-weight="600" letter-spacing="1.5" fill="#4A6A87">YOUR FAMILY BRANCH (10 GENERATIONS)</text>
+
+  <!-- Main Branching Paths from Philip Sherman -->
+  <path d="M 560 228 L 560 245 C 560 265, 295 255, 295 282" fill="none" stroke="#8E6F46" stroke-width="2.2"/>
+  <path d="M 560 228 L 560 245 C 560 265, 825 255, 825 282" fill="none" stroke="#4A6A87" stroke-width="2.2"/>
+
+  <!-- Vertical Spines -->
+  <line x1="295" y1="330" x2="295" y2="682" stroke="#8E6F46" stroke-width="2"/>
+  <line x1="825" y1="330" x2="825" y2="826" stroke="#4A6A87" stroke-width="2"/>
+
+  <!-- Horizontal Cousin Callout Line (Warren Sherman b.1855 <-> VP James S. Sherman b.1855) -->
+  <line x1="468" y1="680" x2="652" y2="660" stroke="#B08A4F" stroke-width="1.6" stroke-dasharray="5 5"/>
+  <rect x="498" y="646" width="124" height="44" rx="10" fill="#FBF5E8" stroke="#C6A46C" stroke-width="1.2"/>
+  <text x="560" y="665" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#6E5028">6th Cousins</text>
+  <text x="560" y="681" text-anchor="middle" class="sans" font-size="10.5" fill="#866A43">Both born 1855</text>
+
+  <!-- LEFT COLUMN: VP JAMES S. SHERMAN BRANCH -->
+  <!-- Gen 1: Benjamin -->
+  <g filter="url(#cardShadow)">
+    <rect x="130" y="282" width="330" height="48" rx="9" fill="#FFFDF9" stroke="#D5C8B3" stroke-width="1.2"/>
+    <rect x="130" y="290" width="4" height="32" rx="2" fill="#8E6F46"/>
+    <text x="148" y="303" class="serif" font-size="14.5" font-weight="bold" fill="#1E1A15">Benjamin Sherman (1650–1719)</text>
+    <text x="148" y="320" class="sans" font-size="11" fill="#6E665C">m. Hannah Mowry · Portsmouth, RI</text>
+  </g>
+  <!-- Gen 2: Jonathan -->
+  <g filter="url(#cardShadow)">
+    <rect x="130" y="346" width="330" height="48" rx="9" fill="#FFFDF9" stroke="#D5C8B3" stroke-width="1.2"/>
+    <rect x="130" y="354" width="4" height="32" rx="2" fill="#8E6F46"/>
+    <text x="148" y="367" class="serif" font-size="14.5" font-weight="bold" fill="#1E1A15">Jonathan Sherman (1676–1752)</text>
+    <text x="148" y="384" class="sans" font-size="11" fill="#6E665C">Kingstown &amp; Exeter, Rhode Island</text>
+  </g>
+  <!-- Gen 3: Jonathan Jr. -->
+  <g filter="url(#cardShadow)">
+    <rect x="130" y="410" width="330" height="48" rx="9" fill="#FFFDF9" stroke="#D5C8B3" stroke-width="1.2"/>
+    <rect x="130" y="418" width="4" height="32" rx="2" fill="#8E6F46"/>
+    <text x="148" y="431" class="serif" font-size="14.5" font-weight="bold" fill="#1E1A15">Jonathan Sherman Jr. (1705–1778)</text>
+    <text x="148" y="448" class="sans" font-size="11" fill="#6E665C">m. Mary Card · South Kingstown, RI</text>
+  </g>
+  <!-- Gen 4: Robert -->
+  <g filter="url(#cardShadow)">
+    <rect x="130" y="474" width="330" height="48" rx="9" fill="#FFFDF9" stroke="#D5C8B3" stroke-width="1.2"/>
+    <rect x="130" y="482" width="4" height="32" rx="2" fill="#8E6F46"/>
+    <text x="148" y="495" class="serif" font-size="14.5" font-weight="bold" fill="#1E1A15">Robert Sherman (1752–1829)</text>
+    <text x="148" y="512" class="sans" font-size="11" fill="#6E665C">m. Honor Brown · Exeter &amp; South Kingstown, RI</text>
+  </g>
+  <!-- Gen 5: Willett Helme -->
+  <g filter="url(#cardShadow)">
+    <rect x="130" y="538" width="330" height="48" rx="9" fill="#FFFDF9" stroke="#D5C8B3" stroke-width="1.2"/>
+    <rect x="130" y="546" width="4" height="32" rx="2" fill="#8E6F46"/>
+    <text x="148" y="559" class="serif" font-size="14.5" font-weight="bold" fill="#1E1A15">Willett Helme Sherman (1792–1868)</text>
+    <text x="148" y="576" class="sans" font-size="11" fill="#6E665C">m. Anna Catherine Schoolcraft · Vernon, NY</text>
+  </g>
+  <!-- Gen 6: Richard Updike -->
+  <g filter="url(#cardShadow)">
+    <rect x="130" y="602" width="330" height="48" rx="9" fill="#FFFDF9" stroke="#D5C8B3" stroke-width="1.2"/>
+    <rect x="130" y="610" width="4" height="32" rx="2" fill="#8E6F46"/>
+    <text x="148" y="623" class="serif" font-size="14.5" font-weight="bold" fill="#1E1A15">Richard Updike Sherman (1819–1895)</text>
+    <text x="148" y="640" class="sans" font-size="11" fill="#6E665C">NY State Assemblyman &amp; Utica Newspaper Editor</text>
+  </g>
+  <!-- Gen 7: VP JAMES S. SHERMAN (FEATURE CARD) -->
+  <g filter="url(#cardShadow)">
+    <rect x="115" y="670" width="360" height="94" rx="12" fill="#233342" stroke="#C6A46C" stroke-width="2"/>
+    <text x="295" y="694" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#E8C987">★ 27TH VICE PRESIDENT OF THE UNITED STATES</text>
+    <text x="295" y="722" text-anchor="middle" class="serif" font-size="20" font-weight="bold" fill="#FFFFFF">James Schoolcraft Sherman</text>
+    <text x="295" y="746" text-anchor="middle" class="sans" font-size="12" fill="#D5DEE7">1855–1912 · Served 1909–1912 under William Howard Taft</text>
+  </g>
+
+  <!-- Fun Historical Note Box on Left Below VP -->
+  <rect x="115" y="786" width="360" height="94" rx="10" fill="#F5EFE3" stroke="#DED4C3" stroke-width="1"/>
+  <text x="133" y="809" class="sans" font-size="11.5" font-weight="700" fill="#5E4524">“Sunny Jim” Sherman &amp; Shared Roots</text>
+  <text x="133" y="828" class="sans" font-size="11.5" fill="#544D43">Both branches migrated from South Kingstown, RI to</text>
+  <text x="133" y="845" class="sans" font-size="11.5" fill="#544D43">Oneida County, New York (Rome &amp; Utica — just 15 miles</text>
+  <text x="133" y="862" class="sans" font-size="11.5" fill="#544D43">apart!) before your line pushed west to Michigan.</text>
+
+  <!-- RIGHT COLUMN: YOUR FAMILY BRANCH -->
+  <!-- Gen 1: Peleg -->
+  <g filter="url(#cardShadow)">
+    <rect x="660" y="282" width="330" height="44" rx="9" fill="#FFFDF9" stroke="#C4D3E0" stroke-width="1.2"/>
+    <rect x="660" y="289" width="4" height="30" rx="2" fill="#4A6A87"/>
+    <text x="678" y="301" class="serif" font-size="14" font-weight="bold" fill="#1E1A15">Peleg Sherman (1638–1719)</text>
+    <text x="678" y="317" class="sans" font-size="10.5" fill="#6E665C">m. Elizabeth Lawton · Portsmouth, RI</text>
+  </g>
+  <!-- Gen 2: Thomas -->
+  <g filter="url(#cardShadow)">
+    <rect x="660" y="338" width="330" height="44" rx="9" fill="#FFFDF9" stroke="#C4D3E0" stroke-width="1.2"/>
+    <rect x="660" y="345" width="4" height="30" rx="2" fill="#4A6A87"/>
+    <text x="678" y="357" class="serif" font-size="14" font-weight="bold" fill="#1E1A15">Thomas Sherman (1658–1719)</text>
+    <text x="678" y="373" class="sans" font-size="10.5" fill="#6E665C">m. Lydia Wilcox · South Kingstown, RI</text>
+  </g>
+  <!-- Gen 3: Benjamin -->
+  <g filter="url(#cardShadow)">
+    <rect x="660" y="394" width="330" height="44" rx="9" fill="#FFFDF9" stroke="#C4D3E0" stroke-width="1.2"/>
+    <rect x="660" y="401" width="4" height="30" rx="2" fill="#4A6A87"/>
+    <text x="678" y="413" class="serif" font-size="14" font-weight="bold" fill="#1E1A15">Benjamin Sherman (1712–1788)</text>
+    <text x="678" y="429" class="sans" font-size="10.5" fill="#6E665C">m. Mary Sherman · South Kingstown, RI</text>
+  </g>
+  <!-- Gen 4: James & Ruth Brewster -->
+  <g filter="url(#cardShadow)">
+    <rect x="660" y="450" width="330" height="48" rx="9" fill="#F2F6FA" stroke="#4A6A87" stroke-width="1.4"/>
+    <rect x="660" y="457" width="4" height="34" rx="2" fill="#4A6A87"/>
+    <text x="678" y="470" class="serif" font-size="14" font-weight="bold" fill="#1E1A15">James Sherman (1762–1839)</text>
+    <text x="678" y="487" class="sans" font-size="10.5" fill="#3D5A74">m. Ruth Brewster (Double Mayflower) · Rev. War</text>
+  </g>
+  <!-- Gen 5: Rev. Josiah -->
+  <g filter="url(#cardShadow)">
+    <rect x="660" y="510" width="330" height="46" rx="9" fill="#FFFDF9" stroke="#C4D3E0" stroke-width="1.2"/>
+    <rect x="660" y="517" width="4" height="32" rx="2" fill="#4A6A87"/>
+    <text x="678" y="530" class="serif" font-size="14" font-weight="bold" fill="#1E1A15">Rev. Josiah Sherman (1800–1881)</text>
+    <text x="678" y="546" class="sans" font-size="10.5" fill="#6E665C">Signed Jacquard Coverlet Weaver · Rome, NY → MI</text>
+  </g>
+  <!-- Gen 6: William -->
+  <g filter="url(#cardShadow)">
+    <rect x="660" y="568" width="330" height="44" rx="9" fill="#FFFDF9" stroke="#C4D3E0" stroke-width="1.2"/>
+    <rect x="660" y="575" width="4" height="30" rx="2" fill="#4A6A87"/>
+    <text x="678" y="587" class="serif" font-size="14" font-weight="bold" fill="#1E1A15">William Sherman (1822–1900)</text>
+    <text x="678" y="603" class="sans" font-size="10.5" fill="#6E665C">m. Charlotte Esther Cobb · Ingham Co., MI</text>
+  </g>
+  <!-- Gen 7: Warren (1855) -->
+  <g filter="url(#cardShadow)">
+    <rect x="660" y="624" width="330" height="48" rx="9" fill="#FBF5E8" stroke="#C6A46C" stroke-width="1.5"/>
+    <rect x="660" y="631" width="4" height="34" rx="2" fill="#8E6F46"/>
+    <text x="678" y="644" class="serif" font-size="14" font-weight="bold" fill="#1E1A15">Warren Sherman (1855–1922)</text>
+    <text x="678" y="661" class="sans" font-size="10.5" fill="#6E5028">m. Mary Marguerite Guilford · 6th Cousin of VP</text>
+  </g>
+  <!-- Gen 8: Edna Marietta -->
+  <g filter="url(#cardShadow)">
+    <rect x="660" y="684" width="330" height="44" rx="9" fill="#FFFDF9" stroke="#C4D3E0" stroke-width="1.2"/>
+    <rect x="660" y="691" width="4" height="30" rx="2" fill="#4A6A87"/>
+    <text x="678" y="703" class="serif" font-size="14" font-weight="bold" fill="#1E1A15">Edna Marietta Sherman (1882–1974)</text>
+    <text x="678" y="719" class="sans" font-size="10.5" fill="#6E665C">m. Rev. Herbert Milton Damon · MI → India → WA</text>
+  </g>
+  <!-- Gen 9: Clara Myrtle Damon -->
+  <g filter="url(#cardShadow)">
+    <rect x="660" y="740" width="330" height="44" rx="9" fill="#FFFDF9" stroke="#C4D3E0" stroke-width="1.2"/>
+    <rect x="660" y="747" width="4" height="30" rx="2" fill="#4A6A87"/>
+    <text x="678" y="760" class="serif" font-size="14" font-weight="bold" fill="#1E1A15">Clara Myrtle Damon (1911–1999)</text>
+    <text x="678" y="775" class="sans" font-size="10.5" fill="#6E665C">m. John McCoy Parsons · Cloverland, WA</text>
+  </g>
+  <!-- Gen 10: Graeson Herbert Parsons -->
+  <g filter="url(#cardShadow)">
+    <rect x="645" y="798" width="360" height="82" rx="12" fill="#4A6A87" stroke="#2D455C" stroke-width="1.5"/>
+    <text x="825" y="821" text-anchor="middle" class="mono" font-size="10" font-weight="700" letter-spacing="1.4" fill="#D2E2F0">MATERNAL GRANDFATHER</text>
+    <text x="825" y="846" text-anchor="middle" class="serif" font-size="19" font-weight="bold" fill="#FFFFFF">Graeson Herbert Parsons</text>
+    <text x="825" y="867" text-anchor="middle" class="sans" font-size="11.5" fill="#E3EDF6">1936–2017 · 6th Cousin 3× Removed of VP Sherman</text>
+  </g>
+
+  <!-- Footer Source Citation -->
+  <text x="560" y="914" text-anchor="middle" class="sans" font-size="11" fill="#867D71">Sources: The Brewster Genealogy (1908, Vol. 1, p. 281 footnote) · The Whitney Family of Connecticut (1878) · Biographical Directory of the U.S. Congress</text>
+</svg>

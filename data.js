@@ -4,7 +4,7 @@ window.FAMILY_DATA = {
     "totalPeople": 191,
     "totalFamilies": 75,
     "totalSources": 42,
-    "totalArtifacts": 21,
+    "totalArtifacts": 23,
     "totalGenerations": 13,
     "totalFanSlots": 163,
     "yearSpan": "1471 – 2017"
@@ -1786,6 +1786,7 @@ window.FAMILY_DATA = {
       "relationSummary": "Grandparent",
       "portrait": "",
       "artifactIds": [
+        "art-vp-sherman",
         "rec-grayson-survey"
       ],
       "events": [
@@ -1868,6 +1869,7 @@ window.FAMILY_DATA = {
       "relationSummary": "Grandparent",
       "portrait": "",
       "artifactIds": [
+        "art-tulk-convergence",
         "rec-tulk-lineage"
       ],
       "events": [
@@ -2576,6 +2578,7 @@ window.FAMILY_DATA = {
       "relationSummary": "Mother to Graeson",
       "portrait": "",
       "artifactIds": [
+        "art-vp-sherman",
         "rec-damon-suggs"
       ],
       "events": [
@@ -3230,7 +3233,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Grandmother to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "art-vp-sherman"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -3304,7 +3309,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Great-grandfather to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "art-vp-sherman"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -3467,7 +3474,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "2nd great-grandfather to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "art-vp-sherman"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -3900,6 +3909,7 @@ window.FAMILY_DATA = {
       "portrait": "",
       "artifactIds": [
         "art-sherman-coverlets",
+        "art-vp-sherman",
         "rec-brewster-sherman"
       ],
       "events": [
@@ -4059,6 +4069,7 @@ window.FAMILY_DATA = {
       "relationSummary": "4th great-grandfather to Graeson",
       "portrait": "",
       "artifactIds": [
+        "art-vp-sherman",
         "rec-brewster-sherman"
       ],
       "events": [
@@ -6807,6 +6818,7 @@ window.FAMILY_DATA = {
       "relationSummary": "Father to Lorraine",
       "portrait": "",
       "artifactIds": [
+        "art-tulk-convergence",
         "rec-tulk-lineage"
       ],
       "events": [
@@ -6889,6 +6901,7 @@ window.FAMILY_DATA = {
       "relationSummary": "Mother to Lorraine",
       "portrait": "",
       "artifactIds": [
+        "art-tulk-convergence",
         "rec-tulk-lineage",
         "rec-greenspond-1853"
       ],
@@ -6966,6 +6979,7 @@ window.FAMILY_DATA = {
       "relationSummary": "Grandfather to Lorraine",
       "portrait": "",
       "artifactIds": [
+        "art-tulk-convergence",
         "rec-tulk-lineage"
       ],
       "events": [
@@ -7176,7 +7190,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Grandmother to Lorraine",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "art-tulk-convergence"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -7686,7 +7702,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Great-grandfather to Lorraine",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "art-tulk-convergence"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -7762,7 +7780,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "Great-grandmother to Lorraine",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "art-tulk-convergence"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -7852,6 +7872,7 @@ window.FAMILY_DATA = {
       "portrait": "",
       "artifactIds": [
         "art-newfoundland-window",
+        "art-tulk-convergence",
         "rec-tulk-lineage",
         "rec-tulk-original"
       ],
@@ -7938,6 +7959,7 @@ window.FAMILY_DATA = {
       "portrait": "",
       "artifactIds": [
         "art-newfoundland-window",
+        "art-tulk-convergence",
         "rec-tulk-lineage",
         "rec-tulk-original"
       ],
@@ -8546,6 +8568,7 @@ window.FAMILY_DATA = {
       "relationSummary": "Great-grandfather to Lorraine",
       "portrait": "",
       "artifactIds": [
+        "art-tulk-convergence",
         "rec-tulk-lineage"
       ],
       "events": [
@@ -9117,6 +9140,7 @@ window.FAMILY_DATA = {
       "relationSummary": "3rd great-grandmother (2 paths to Lorraine)",
       "portrait": "",
       "artifactIds": [
+        "art-tulk-convergence",
         "rec-tulk-original"
       ],
       "events": [
@@ -9272,7 +9296,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "2nd great-grandfather to Lorraine",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "art-tulk-convergence"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -9438,7 +9464,8 @@ window.FAMILY_DATA = {
       "relationSummary": "4th great-grandfather (3 paths to Lorraine)",
       "portrait": "",
       "artifactIds": [
-        "art-newfoundland-window"
+        "art-newfoundland-window",
+        "art-tulk-convergence"
       ],
       "events": [
         {
@@ -9538,7 +9565,8 @@ window.FAMILY_DATA = {
       "relationSummary": "4th great-grandmother (3 paths to Lorraine)",
       "portrait": "",
       "artifactIds": [
-        "art-newfoundland-window"
+        "art-newfoundland-window",
+        "art-tulk-convergence"
       ],
       "events": [
         {
@@ -16440,6 +16468,7 @@ window.FAMILY_DATA = {
       "pub": "Archive.org / Wikimedia Commons",
       "note": "",
       "recordIds": [
+        "art-vp-sherman",
         "rec-brewster-home",
         "rec-brewster-sherman"
       ]
@@ -16451,6 +16480,7 @@ window.FAMILY_DATA = {
       "note": "",
       "recordIds": [
         "art-sherman-coverlets",
+        "art-vp-sherman",
         "rec-brewster-sherman"
       ]
     },
@@ -16460,6 +16490,7 @@ window.FAMILY_DATA = {
       "pub": "CT State Library / WikiTree / The Brewster Genealogy",
       "note": "",
       "recordIds": [
+        "art-vp-sherman",
         "rec-brewster-sherman"
       ]
     },
@@ -16546,6 +16577,7 @@ window.FAMILY_DATA = {
       "note": "",
       "recordIds": [
         "art-newfoundland-window",
+        "art-tulk-convergence",
         "rec-tulk-lineage",
         "rec-tulk-original"
       ]
@@ -16567,6 +16599,7 @@ window.FAMILY_DATA = {
       "note": "",
       "recordIds": [
         "art-newfoundland-window",
+        "art-tulk-convergence",
         "rec-greenspond-1853"
       ]
     },
@@ -16605,6 +16638,7 @@ window.FAMILY_DATA = {
       "pub": "Newfoundland Vital Statistics (1753-1893) / WikiTree / FamilySearch",
       "note": "",
       "recordIds": [
+        "art-tulk-convergence",
         "rec-tulk-lineage",
         "rec-tulk-original"
       ]
@@ -16614,7 +16648,9 @@ window.FAMILY_DATA = {
       "title": "Pinchard's Island & Greenspond Parish Records for John Norris Sr. (b. 1770), Ruth Chapman (1769-1846), John Norris Jr. (b. 1798), Mahala Norris (1799-1866), and David Norris (1834-1920)",
       "pub": "WikiTree / FamilySearch / Newfoundland's Grand Banks",
       "note": "",
-      "recordIds": []
+      "recordIds": [
+        "art-tulk-convergence"
+      ]
     },
     "S31": {
       "id": "S31",
@@ -16792,7 +16828,7 @@ window.FAMILY_DATA = {
         },
         {
           "title": "Vice Presidential Cousin",
-          "detail": "Josiah's older brother James Sherman Jr. (1796–1865) was the direct ancestor of U.S. Vice President James S. Sherman (1909–1912)."
+          "detail": "Both Josiah Sherman and 27th U.S. Vice President James S. Sherman (1909–1912, under Taft) descend from Rhode Island's first Colonial Secretary Philip Sherman (1610–1687) — making Warren Sherman and VP Sherman 6th cousins born the exact same year (1855)."
         }
       ],
       "links": [
@@ -17183,6 +17219,104 @@ window.FAMILY_DATA = {
         }
       ],
       "links": []
+    },
+    {
+      "id": "art-vp-sherman",
+      "kind": "artifact",
+      "refCode": "U.S. ARCHIVES · SHERMAN COUSIN LINE",
+      "sourceIds": [
+        "S12",
+        "S13",
+        "S14"
+      ],
+      "title": "Cousin to Vice President James S. Sherman (1909–1912)",
+      "subtitle": "27th Vice President of the United States under William Howard Taft · Shared ancestor Philip Sherman (1610–1687)",
+      "category": "Lineage Diagram",
+      "era": "1610–2017",
+      "location": "Portsmouth, RI → Oneida County, NY → Washington, D.C.",
+      "branch": "parsons",
+      "image": "media/artifacts/diagram-vp-sherman.svg",
+      "secondaryImage": "media/artifacts/vp-james-sherman.jpg",
+      "secondaryCaption": "James Schoolcraft Sherman (1855–1912), 27th U.S. Vice President under William Howard Taft (1909 portrait).",
+      "imageCaption": "Verified lineage diagram showing how Vice President James S. Sherman (1855–1912) and Grandpa Graeson Parsons both descend from Rhode Island's first Colonial Secretary Philip Sherman (1610–1687). Click zoom to read every generation.",
+      "personIds": [
+        "I3",
+        "I13",
+        "I21",
+        "I22",
+        "I24",
+        "I30",
+        "I32"
+      ],
+      "summary": "James Schoolcraft Sherman — nicknamed 'Sunny Jim' — served as the 27th Vice President of the United States under President William Howard Taft (1909–1912). Both he and your Sherman line descend from Philip Sherman (1610–1687), founder and first Colonial Secretary of Rhode Island (documented right in the footnote of our 1908 Brewster Genealogy scan, p. 281). Remarkably, your great-great-grandfather Warren Sherman and Vice President James S. Sherman were 6th cousins born in the exact same year — 1855.",
+      "callouts": [
+        {
+          "title": "6th Cousins Born in 1855",
+          "detail": "Warren Sherman (1855–1922) and Vice President James S. Sherman (1855–1912) were 6th cousins born the same year; Grandpa Graeson Parsons is VP Sherman's 6th cousin 3× removed."
+        },
+        {
+          "title": "15 Miles Apart in Oneida County, NY",
+          "detail": "Both branches migrated from South Kingstown, RI to Oneida County, NY — James & Ruth (Brewster) Sherman settled near Rome, NY while Willett & Richard Updike Sherman settled just 15 miles away in Utica & Vernon, NY."
+        }
+      ],
+      "links": [
+        {
+          "label": "U.S. Senate Biography — James S. Sherman",
+          "url": "https://www.senate.gov/about/officers-staff/vice-president/VP_James_Sherman.htm"
+        }
+      ]
+    },
+    {
+      "id": "art-tulk-convergence",
+      "kind": "artifact",
+      "refCode": "PINCHARD'S ISLAND · PEDIGREE COLLAPSE",
+      "sourceIds": [
+        "S23",
+        "S25",
+        "S29",
+        "S30"
+      ],
+      "title": "Outport Convergence on Pinchard's Island — Tulk & Norris Lineage Map",
+      "subtitle": "Visualizing 2nd-cousin marriage & triple descent across Bonavista Bay, Newfoundland (1770–1935)",
+      "category": "Lineage Diagram",
+      "era": "1770–1935",
+      "location": "Pinchard's Island & Newtown, Newfoundland",
+      "branch": "tulk",
+      "image": "media/artifacts/diagram-tulk-convergence.svg",
+      "imageCaption": "Lineage diagram mapping pedigree collapse in the Tulk, Davis & Norris line: George N. Tulk & Clara B. Davis were 2nd cousins via siblings Robert & Dinah Tulk, and three separate paths converge from Pinchard's Island founders John Norris Sr. & Ruth Chapman onto Grandma Lorraine.",
+      "personIds": [
+        "I4",
+        "I66",
+        "I67",
+        "I68",
+        "I71",
+        "I78",
+        "I79",
+        "I80",
+        "I81",
+        "I89",
+        "I96",
+        "I98",
+        "I100",
+        "I101"
+      ],
+      "summary": "In 1827, Pinchard's Island had only 171 residents — growing to just 359 by 1857. Like many historic Newfoundland outports, families intermarried across generations, creating classic 'pedigree collapse.' This diagram traces all three converging bloodlines from island founders John Norris Sr. (c. 1770) & Ruth Chapman (1769–1846) and both branches from James Tulk (b. 1810) & Sarah Anne Keats (1820–1907) down to Grandma Lorraine.",
+      "callouts": [
+        {
+          "title": "2nd Cousins in Newtown",
+          "detail": "George N. Tulk (1902–1994) descended from Robert Tulk (1837), while his wife Clarissa B. Davis (1910–1992) descended from Robert's younger sister Dinah/Caroline Tulk (1843) — making them 2nd cousins."
+        },
+        {
+          "title": "Triple Descent from John Norris Sr. & Ruth Chapman",
+          "detail": "Grandma Lorraine descends 3 separate times from John Norris Sr. & Ruth Chapman: twice via daughter Mahala Norris (through Robert & Dinah Tulk) and once via son John Norris Jr. (through David Norris)."
+        }
+      ],
+      "links": [
+        {
+          "label": "The Tulk Families (1993 Full PDF — MUN Archives)",
+          "url": "https://dai.mun.ca/PDFs/cns/TheTulkFamiliesPinchardsIslandNewtownLadleCoveAspenCoveCarmanvilleMusgraveHarbourWesleyville.pdf"
+        }
+      ]
     },
     {
       "id": "rec-ikdal-p48",
@@ -18629,10 +18763,21 @@ window.FAMILY_DATA = {
       "title": "Twice Back to the Mayflower (Plus a U.S. Vice President Cousin)",
       "branch": "parsons",
       "image": "media/artifacts/mayflower.jpg",
-      "text": "Grandpa Graeson descends from Mayflower passenger Elder William Brewster TWICE — through 2nd cousins William Brewster (1741–1821) and Olive Morgan (1737–1775). And U.S. Vice President James S. Sherman descends from the older brother of your coverlet-weaving ancestor Rev. Josiah Sherman.",
+      "text": "Grandpa Graeson descends from Mayflower passenger Elder William Brewster TWICE — through 2nd cousins William Brewster (1741–1821) and Olive Morgan (1737–1775). And through Ruth Brewster's husband James Sherman, your family also shares Rhode Island founder Philip Sherman (1610–1687) with 27th U.S. Vice President James S. Sherman (1909–1912, under President William Howard Taft) — making Warren Sherman and VP Sherman 6th cousins born the exact same year (1855).",
       "actionLabel": "Inspect Mayflower artifact & story →",
       "actionType": "artifact",
-      "targetId": "art-brewster-chair"
+      "targetId": "art-brewster-chair",
+      "spotlight": {
+        "image": "media/artifacts/vp-james-sherman.jpg",
+        "kicker": "Presidential Cousin · 1909–1912",
+        "title": "James Schoolcraft Sherman — 27th Vice President of the United States",
+        "text": "Serving under President William Howard Taft from 1909 until his death in 1912, 'Sunny Jim' Sherman was 6th cousin to your ancestor Warren Sherman (both born in 1855) and 6th cousin 3× removed to Grandpa Graeson Parsons. Both branches lived just 15 miles apart in Oneida County, NY (Rome & Utica) before your Sherman line moved west to Michigan."
+      },
+      "diagram": {
+        "image": "media/artifacts/diagram-vp-sherman.svg",
+        "caption": "Verified lineage diagram from Rhode Island's First Colonial Secretary Philip Sherman (1610–1687) to both VP James S. Sherman and Grandpa Graeson Parsons. Click diagram to zoom in full screen.",
+        "artifactId": "art-vp-sherman"
+      }
     },
     {
       "id": "disc-risvolloftet",
@@ -18662,10 +18807,15 @@ window.FAMILY_DATA = {
       "title": "Second Cousins & Triple Descent on Pinchard's Island",
       "branch": "tulk",
       "image": "media/places/bonavista.jpg",
-      "text": "Clifford Andrews's 1993 book proves Grandma Lorraine's parents George N. Tulk and Clara B. Davis were 2nd cousins — and Lorraine descends at least THREE separate times from Pinchard's Island pioneers John Norris Sr. (c. 1770) and Ruth Chapman (1769–1846).",
+      "text": "Clifford Andrews's 1993 book proves Grandma Lorraine's parents George N. Tulk and Clara B. Davis were 2nd cousins — and Lorraine descends at least THREE separate times from Pinchard's Island pioneers John Norris Sr. (c. 1770) and Ruth Chapman (1769–1846). On an island of only ~170–350 residents in the 1800s, this 'pedigree collapse' wove the outport's founding families closely together.",
       "actionLabel": "Inspect Newfoundland story & records →",
       "actionType": "artifact",
-      "targetId": "art-newfoundland-window"
+      "targetId": "art-newfoundland-window",
+      "diagram": {
+        "image": "media/artifacts/diagram-tulk-convergence.svg",
+        "caption": "Pedigree collapse diagram mapping all three converging bloodlines from Pinchard's Island founders John Norris Sr. & Ruth Chapman and both Tulk branches from James Tulk & Sarah Anne Keats down to Grandma Lorraine. Click diagram to zoom.",
+        "artifactId": "art-tulk-convergence"
+      }
     },
     {
       "id": "disc-coverlet",

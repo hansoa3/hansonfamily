@@ -1746,6 +1746,117 @@ button, input, a {
   background: var(--surface-tint);
 }
 
+.art-blog-media img.is-diagram {
+  object-fit: contain;
+  background: #F8F5EE;
+  height: 235px;
+}
+
+.art-secondary-portrait {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  background: var(--surface-tint);
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+}
+
+.art-secondary-portrait img {
+  width: 58px;
+  height: 72px;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 6px;
+  border: 1px solid var(--hairline-strong);
+  flex-shrink: 0;
+}
+
+.art-secondary-portrait span {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+/* Discoveries Spotlight (VP Portrait) & Clickable Diagram Plate */
+.disc-spotlight {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 20px;
+  align-items: center;
+  padding: 20px 22px;
+  margin: 24px 0;
+  background: linear-gradient(135deg, #FFFDF9 0%, #F3ECE0 100%);
+  border: 1px solid rgba(142, 111, 70, 0.28);
+  border-radius: 16px;
+  box-shadow: 0 6px 22px rgba(30, 24, 16, 0.06);
+}
+
+.disc-spotlight img {
+  width: 150px;
+  height: 186px;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 10px;
+  padding: 5px;
+  background: #FFFFFF;
+  border: 1px solid var(--hairline-strong);
+  box-shadow: 0 4px 14px rgba(30, 24, 16, 0.12);
+}
+
+.disc-spotlight-kicker {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #7A5C34;
+  margin-bottom: 5px;
+}
+
+.disc-spotlight h3 {
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 500;
+  color: var(--ink);
+  margin: 0 0 8px;
+  line-height: 1.25;
+}
+
+.disc-spotlight p {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--ink-2);
+  margin: 0;
+}
+
+.disc-diagram-figure {
+  margin: 26px 0;
+  cursor: pointer;
+}
+
+.disc-diagram-figure img {
+  width: 100%;
+  max-height: none;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+  padding: 6px;
+  background: #FFFDF8;
+  border: 1px solid var(--hairline-strong);
+  box-shadow: 0 8px 28px rgba(30, 24, 16, 0.09);
+  display: block;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.disc-diagram-figure:hover img {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 36px rgba(30, 24, 16, 0.14);
+}
+
 .art-blog-zoom-hint {
   display: flex;
   align-items: center;
@@ -2898,6 +3009,11 @@ button, input, a {
   }
   .audit-grid {
     grid-template-columns: 1fr;
+  }
+  .disc-spotlight {
+    grid-template-columns: 1fr;
+    text-align: center;
+    justify-items: center;
   }
   .chrome-tc {
     top: 56px;

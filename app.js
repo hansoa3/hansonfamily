@@ -2223,9 +2223,9 @@
         return `
       <article class="art-blog-post ${isRec ? "is-record" : ""}">
         <button class="art-blog-media" data-open-lightbox="${a.id}" aria-label="Zoom ${esc(a.title)}">
-          <img src="${esc(a.image)}" alt="${esc(a.title)}" loading="lazy" />
+          <img class="${a.image.endsWith(".svg") ? "is-diagram" : ""}" src="${esc(a.image)}" alt="${esc(a.title)}" loading="lazy" />
           <span class="art-blog-zoom-hint">
-            <span>${isRec ? "Original Archive Scan" : "Archival Plate"}</span>
+            <span>${isRec ? "Original Archive Scan" : a.image.endsWith(".svg") ? "Lineage Diagram" : "Archival Plate"}</span>
             <span>Zoom Plate ↗</span>
           </span>
         </button>
@@ -2236,6 +2236,14 @@
           </div>
           <h2 class="art-blog-title">${esc(a.title)}</h2>
           <p class="art-blog-sub">${esc(a.subtitle)}</p>
+          ${
+            a.secondaryImage
+              ? `<div class="art-secondary-portrait">
+                  <img src="${esc(a.secondaryImage)}" alt="${esc(a.secondaryCaption || a.title)}" loading="lazy" />
+                  <span>${esc(a.secondaryCaption || "")}</span>
+                </div>`
+              : ""
+          }
           <p class="art-blog-summary">${esc(a.summary)}</p>
           ${
             a.callouts && a.callouts.length
@@ -2708,6 +2716,26 @@
             <figcaption>${esc(art?.imageCaption || art?.location || d.kicker)}</figcaption>
           </figure>
           <p class="book-p">${esc(d.text || "")}</p>
+          ${
+            d.spotlight
+              ? `<div class="disc-spotlight">
+                  <img src="${esc(d.spotlight.image)}" alt="${esc(d.spotlight.title)}" loading="lazy" />
+                  <div>
+                    <div class="disc-spotlight-kicker">${esc(d.spotlight.kicker)}</div>
+                    <h3>${esc(d.spotlight.title)}</h3>
+                    <p>${esc(d.spotlight.text)}</p>
+                  </div>
+                </div>`
+              : ""
+          }
+          ${
+            d.diagram
+              ? `<figure class="book-figure disc-diagram-figure" data-open-lightbox="${esc(d.diagram.artifactId)}">
+                  <img src="${esc(d.diagram.image)}" alt="${esc(d.title)} diagram" loading="lazy" />
+                  <figcaption>${esc(d.diagram.caption)}</figcaption>
+                </figure>`
+              : ""
+          }
           ${art?.summary ? `<p class="book-p">${esc(art.summary)}</p>` : ""}
           ${
             callouts.length

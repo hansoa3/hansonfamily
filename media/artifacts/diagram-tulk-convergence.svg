@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 880" width="1120" height="880">
+  <defs>
+    <style>
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .sans  { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono  { font-family: ui-monospace, Menlo, Consolas, monospace; }
+    </style>
+    <filter id="sh" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1E1A15" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Warm Archival Parchment Background & Museum Border -->
+  <rect width="1120" height="880" fill="#F8F5EE"/>
+  <rect x="20" y="20" width="1080" height="840" rx="14" fill="#FFFDF8" stroke="#D4C9B6" stroke-width="1.5"/>
+  <rect x="28" y="28" width="1064" height="824" rx="10" fill="none" stroke="#E8DFCF" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="560" y="64" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#867D71">NEWFOUNDLAND PEDIGREE COLLAPSE DIAGRAM · 1770 – 1935</text>
+  <text x="560" y="100" text-anchor="middle" class="serif" font-size="30" fill="#1E1A15">Outport Convergence on Pinchard’s Island</text>
+  <text x="560" y="124" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#544D43">How three generations of island families wove together — making George Tulk &amp; Clara Davis 2nd cousins and Lorraine a 3× Norris descendant</text>
+  <line x1="180" y1="142" x2="940" y2="142" stroke="#E3DACB" stroke-width="1"/>
+
+  <!-- ==================== CONNECTING PATH LINES (DRAWN BEHIND CARDS) ==================== -->
+  <!-- Path 1 & 2 from John Norris Sr. & Ruth Chapman -> Mahala Norris (left) -->
+  <path d="M 650 226 C 650 250, 395 238, 395 268" fill="none" stroke="#9A5F54" stroke-width="2.6"/>
+  <!-- Path 3 from John Norris Sr. & Ruth Chapman -> John Norris Jr. (right) -->
+  <path d="M 730 226 C 730 250, 845 238, 845 268" fill="none" stroke="#735887" stroke-width="2.6"/>
+
+  <!-- Mahala Norris & Robert Keats -> Sarah Anne Keats (joins James Tulk) -->
+  <path d="M 395 322 C 395 344, 460 344, 460 364" fill="none" stroke="#9A5F54" stroke-width="2.6"/>
+  <!-- Thomas Tulk & Mary Brown -> James Tulk -->
+  <path d="M 195 322 C 195 344, 340 344, 340 364" fill="none" stroke="#9A5F54" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <!-- James Tulk & Sarah Anne Keats -> Robert Tulk (Path 1 - Left) -->
+  <path d="M 340 434 C 340 460, 240 452, 240 484" fill="none" stroke="#9A5F54" stroke-width="2.8"/>
+  <!-- James Tulk & Sarah Anne Keats -> Dinah Tulk (Path 2 - Center) -->
+  <path d="M 460 434 C 460 460, 560 452, 560 484" fill="none" stroke="#B07B3B" stroke-width="2.8"/>
+
+  <!-- John Norris Jr. -> David Norris (Path 3 - Right) -->
+  <path d="M 845 322 L 845 484" fill="none" stroke="#735887" stroke-width="2.8"/>
+
+  <!-- Marriage tie between Dinah Tulk & David Norris -->
+  <line x1="680" y1="512" x2="720" y2="512" stroke="#1E1A15" stroke-width="2"/>
+  <text x="700" y="504" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#544D43">m. 1862</text>
+
+  <!-- Robert Tulk -> Martin Tulk -->
+  <line x1="240" y1="540" x2="240" y2="582" stroke="#9A5F54" stroke-width="2.8"/>
+  <!-- Dinah Tulk + David Norris -> Susanna Norris -->
+  <path d="M 700 512 L 700 582" fill="none" stroke="#B07B3B" stroke-width="2.8"/>
+  <path d="M 704 512 L 704 582" fill="none" stroke="#735887" stroke-width="2.2"/>
+
+  <!-- Martin Tulk -> George N. Tulk -->
+  <path d="M 240 636 C 240 658, 360 650, 360 676" fill="none" stroke="#9A5F54" stroke-width="2.8"/>
+  <!-- Susanna Norris -> Clarissa B. Davis -->
+  <path d="M 700 636 C 700 658, 760 650, 760 676" fill="none" stroke="#B07B3B" stroke-width="2.8"/>
+  <path d="M 704 636 C 704 658, 764 650, 764 676" fill="none" stroke="#735887" stroke-width="2.2"/>
+
+  <!-- Marriage / 2nd Cousins Bridge between George N. Tulk & Clarissa B. Davis -->
+  <line x1="485" y1="704" x2="635" y2="704" stroke="#C5892E" stroke-width="2.4" stroke-dasharray="5 4"/>
+  <rect x="504" y="684" width="112" height="38" rx="19" fill="#FBF2DF" stroke="#C5892E" stroke-width="1.5"/>
+  <text x="560" y="700" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#784E14">2nd Cousins</text>
+  <text x="560" y="714" text-anchor="middle" class="sans" font-size="9.5" fill="#8C6329">Married in Newtown</text>
+
+  <!-- Converging Down to Beatrice Lorraine Tulk -->
+  <line x1="560" y1="722" x2="560" y2="754" stroke="#1E1A15" stroke-width="2.4"/>
+
+  <!-- ==================== ROW 1: PINCHARD'S ISLAND FOUNDERS (c. 1770) ==================== -->
+  <g filter="url(#sh)">
+    <rect x="465" y="160" width="450" height="66" rx="12" fill="#1E1A15"/>
+    <text x="690" y="184" text-anchor="middle" class="mono" font-size="10" font-weight="700" letter-spacing="1.4" fill="#E8C987">APPEARS 3 SEPARATE TIMES IN LORRAINE’S ANCESTRY</text>
+    <text x="690" y="206" text-anchor="middle" class="serif" font-size="18" font-weight="bold" fill="#FFFFFF">John Norris Sr. (c. 1770) &amp; Ruth Chapman (1769–1846)</text>
+    <text x="690" y="220" text-anchor="middle" class="sans" font-size="10.5" fill="#CFC6B8">Early Pinchard’s Island Settlers · Bonavista Bay, Newfoundland</text>
+  </g>
+
+  <!-- ==================== ROW 2: CHILDREN OF FOUNDERS ==================== -->
+  <g filter="url(#sh)">
+    <rect x="75" y="268" width="240" height="54" rx="10" fill="#FFFDF9" stroke="#D4C9B6" stroke-width="1.2"/>
+    <text x="195" y="291" text-anchor="middle" class="serif" font-size="14" font-weight="bold" fill="#1E1A15">Thomas Tulk &amp; Mary Brown</text>
+    <text x="195" y="309" text-anchor="middle" class="sans" font-size="11" fill="#6E665C">c. 1780 · From Dorset, England</text>
+  </g>
+
+  <g filter="url(#sh)">
+    <rect x="335" y="268" width="260" height="54" rx="10" fill="#FDF6F4" stroke="#9A5F54" stroke-width="1.5"/>
+    <text x="465" y="291" text-anchor="middle" class="serif" font-size="14.5" font-weight="bold" fill="#1E1A15">Mahala Norris (1799–1866)</text>
+    <text x="465" y="309" text-anchor="middle" class="sans" font-size="11" fill="#7B453C">m. Robert Keats (1789–1864)</text>
+  </g>
+
+  <g filter="url(#sh)">
+    <rect x="715" y="268" width="260" height="54" rx="10" fill="#F7F3FA" stroke="#735887" stroke-width="1.5"/>
+    <text x="845" y="291" text-anchor="middle" class="serif" font-size="14.5" font-weight="bold" fill="#1E1A15">John Norris Jr. (b. 1798)</text>
+    <text x="845" y="309" text-anchor="middle" class="sans" font-size="11" fill="#5A426B">m. Mary · Pinchard’s Island</text>
+  </g>
+
+  <!-- ==================== ROW 3: SHARED TULK GREAT-GREAT-GRANDPARENTS (APPEARS 2x!) ==================== -->
+  <g filter="url(#sh)">
+    <rect x="200" y="364" width="400" height="70" rx="12" fill="#9A5F54"/>
+    <text x="400" y="385" text-anchor="middle" class="mono" font-size="10" font-weight="700" letter-spacing="1.4" fill="#FBE3DC">APPEARS 2× · GREAT-GRANDPARENTS OF BOTH GEORGE &amp; CLARA</text>
+    <text x="400" y="408" text-anchor="middle" class="serif" font-size="18" font-weight="bold" fill="#FFFFFF">James Tulk (b. 1810) &amp; Sarah Anne Keats (1820–1907)</text>
+    <text x="400" y="425" text-anchor="middle" class="sans" font-size="11" fill="#F5DCD5">Married 26 Oct 1836 in Greenspond · 15 Children in Newtown</text>
+  </g>
+
+  <!-- ==================== ROW 4: SIBLINGS ROBERT & DINAH TULK + DAVID NORRIS ==================== -->
+  <g filter="url(#sh)">
+    <rect x="105" y="484" width="270" height="56" rx="10" fill="#FDF6F4" stroke="#9A5F54" stroke-width="1.6"/>
+    <text x="240" y="507" text-anchor="middle" class="serif" font-size="15" font-weight="bold" fill="#1E1A15">Robert Tulk (1837–1876)</text>
+    <text x="240" y="526" text-anchor="middle" class="sans" font-size="11" fill="#7B453C">Brother · m. Hannah Hefferton</text>
+  </g>
+
+  <g filter="url(#sh)">
+    <rect x="440" y="484" width="240" height="56" rx="10" fill="#FBF5E8" stroke="#B07B3B" stroke-width="1.6"/>
+    <text x="560" y="507" text-anchor="middle" class="serif" font-size="15" font-weight="bold" fill="#1E1A15">Dinah Tulk (1843–1902)</text>
+    <text x="560" y="526" text-anchor="middle" class="sans" font-size="11" fill="#7D5624">Sister (Caroline Jane Tulk)</text>
+  </g>
+
+  <g filter="url(#sh)">
+    <rect x="720" y="484" width="250" height="56" rx="10" fill="#F7F3FA" stroke="#735887" stroke-width="1.6"/>
+    <text x="845" y="507" text-anchor="middle" class="serif" font-size="15" font-weight="bold" fill="#1E1A15">David Norris (1834–1920)</text>
+    <text x="845" y="526" text-anchor="middle" class="sans" font-size="11" fill="#5A426B">1st Cousin Once Removed to Dinah</text>
+  </g>
+
+  <!-- ==================== ROW 5: FIRST COUSINS MARTIN TULK & SUSANNA NORRIS ==================== -->
+  <g filter="url(#sh)">
+    <rect x="105" y="582" width="270" height="54" rx="10" fill="#FFFDF9" stroke="#9A5F54" stroke-width="1.4"/>
+    <text x="240" y="605" text-anchor="middle" class="serif" font-size="15" font-weight="bold" fill="#1E1A15">Martin Tulk (b. 1875)</text>
+    <text x="240" y="623" text-anchor="middle" class="sans" font-size="11" fill="#6E665C">m. Beatrice Norris · Newtown, NL</text>
+  </g>
+
+  <g filter="url(#sh)">
+    <rect x="560" y="582" width="280" height="54" rx="10" fill="#FFFDF9" stroke="#8F6A52" stroke-width="1.4"/>
+    <text x="700" y="605" text-anchor="middle" class="serif" font-size="15" font-weight="bold" fill="#1E1A15">Susanna Norris (1881–1971)</text>
+    <text x="700" y="623" text-anchor="middle" class="sans" font-size="11" fill="#6E665C">m. Gilbert Davis (1873–1949)</text>
+  </g>
+
+  <!-- ==================== ROW 6: 2ND COUSINS GEORGE N. TULK & CLARISSA B. DAVIS ==================== -->
+  <g filter="url(#sh)">
+    <rect x="235" y="676" width="250" height="56" rx="10" fill="#FDF6F4" stroke="#9A5F54" stroke-width="1.8"/>
+    <text x="360" y="699" text-anchor="middle" class="serif" font-size="15.5" font-weight="bold" fill="#1E1A15">George N. Tulk (1902–1994)</text>
+    <text x="360" y="718" text-anchor="middle" class="sans" font-size="11" fill="#7B453C">Path 1 via Robert Tulk</text>
+  </g>
+
+  <g filter="url(#sh)">
+    <rect x="635" y="676" width="250" height="56" rx="10" fill="#FBF5E8" stroke="#B07B3B" stroke-width="1.8"/>
+    <text x="760" y="699" text-anchor="middle" class="serif" font-size="15.5" font-weight="bold" fill="#1E1A15">Clarissa B. Davis (1910–1992)</text>
+    <text x="760" y="718" text-anchor="middle" class="sans" font-size="11" fill="#7D5624">Paths 2 &amp; 3 via Dinah &amp; David</text>
+  </g>
+
+  <!-- ==================== ROW 7: GRANDMA LORRAINE ==================== -->
+  <g filter="url(#sh)">
+    <rect x="330" y="754" width="460" height="62" rx="12" fill="#1E1A15"/>
+    <text x="560" y="778" text-anchor="middle" class="serif" font-size="18.5" font-weight="bold" fill="#FFFFFF">Beatrice Lorraine (Tulk) Parsons (b. 1935)</text>
+    <text x="560" y="799" text-anchor="middle" class="sans" font-size="11.5" fill="#E4D7C5">3× Descendant of John Norris Sr. &amp; Ruth Chapman · 2× Descendant of James Tulk &amp; Sarah Keats</text>
+  </g>
+
+  <!-- Legend / Historical Context Footer -->
+  <text x="560" y="842" text-anchor="middle" class="sans" font-size="11" fill="#867D71">Why this happened: Pinchard’s Island had only ~170–350 residents in the 1800s — pedigree collapse is a classic signature of historic Newfoundland outports. Sources: The Tulk Families (1993, pp. 5, 35, 41) · Greenspond Parish Registers</text>
+</svg>
