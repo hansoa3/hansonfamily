@@ -41,8 +41,8 @@
   <path d="M 845 322 L 845 484" fill="none" stroke="#735887" stroke-width="2.8"/>
 
   <!-- Marriage tie between Dinah Tulk & David Norris -->
-  <line x1="680" y1="512" x2="720" y2="512" stroke="#1E1A15" stroke-width="2"/>
-  <text x="700" y="504" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#544D43">m. 1862</text>
+  <line x1="668" y1="512" x2="732" y2="512" stroke="#1E1A15" stroke-width="2"/>
+  <text x="700" y="503" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#544D43">m. 1862</text>
 
   <!-- Robert Tulk -> Martin Tulk -->
   <line x1="240" y1="540" x2="240" y2="582" stroke="#9A5F54" stroke-width="2.8"/>
@@ -67,9 +67,9 @@
 
   <!-- ==================== ROW 1: PINCHARD'S ISLAND FOUNDERS (c. 1770) ==================== -->
   <g filter="url(#sh)">
-    <rect x="465" y="160" width="450" height="66" rx="12" fill="#1E1A15"/>
-    <text x="690" y="184" text-anchor="middle" class="mono" font-size="10" font-weight="700" letter-spacing="1.4" fill="#E8C987">APPEARS 3 SEPARATE TIMES IN LORRAINE’S ANCESTRY</text>
-    <text x="690" y="206" text-anchor="middle" class="serif" font-size="18" font-weight="bold" fill="#FFFFFF">John Norris Sr. (c. 1770) &amp; Ruth Chapman (1769–1846)</text>
+    <rect x="410" y="160" width="560" height="68" rx="12" fill="#1E1A15"/>
+    <text x="690" y="182" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#E8C987">APPEARS 3 SEPARATE TIMES IN LORRAINE’S ANCESTRY</text>
+    <text x="690" y="204" text-anchor="middle" class="serif" font-size="16.5" font-weight="bold" fill="#FFFFFF">John Norris Sr. (c. 1770) &amp; Ruth Chapman (1769–1846)</text>
     <text x="690" y="220" text-anchor="middle" class="sans" font-size="10.5" fill="#CFC6B8">Early Pinchard’s Island Settlers · Bonavista Bay, Newfoundland</text>
   </g>
 
@@ -94,10 +94,10 @@
 
   <!-- ==================== ROW 3: SHARED TULK GREAT-GREAT-GRANDPARENTS (APPEARS 2x!) ==================== -->
   <g filter="url(#sh)">
-    <rect x="200" y="364" width="400" height="70" rx="12" fill="#9A5F54"/>
-    <text x="400" y="385" text-anchor="middle" class="mono" font-size="10" font-weight="700" letter-spacing="1.4" fill="#FBE3DC">APPEARS 2× · GREAT-GRANDPARENTS OF BOTH GEORGE &amp; CLARA</text>
-    <text x="400" y="408" text-anchor="middle" class="serif" font-size="18" font-weight="bold" fill="#FFFFFF">James Tulk (b. 1810) &amp; Sarah Anne Keats (1820–1907)</text>
-    <text x="400" y="425" text-anchor="middle" class="sans" font-size="11" fill="#F5DCD5">Married 26 Oct 1836 in Greenspond · 15 Children in Newtown</text>
+    <rect x="145" y="364" width="510" height="72" rx="12" fill="#9A5F54"/>
+    <text x="400" y="385" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.0" fill="#FBE3DC">APPEARS 2× · GREAT-GRANDPARENTS OF BOTH GEORGE &amp; CLARA</text>
+    <text x="400" y="408" text-anchor="middle" class="serif" font-size="16.5" font-weight="bold" fill="#FFFFFF">James Tulk (b. 1810) &amp; Sarah Anne Keats (1820–1907)</text>
+    <text x="400" y="426" text-anchor="middle" class="sans" font-size="11" fill="#F5DCD5">Married 26 Oct 1836 in Greenspond · 15 Children in Newtown</text>
   </g>
 
   <!-- ==================== ROW 4: SIBLINGS ROBERT & DINAH TULK + DAVID NORRIS ==================== -->
@@ -108,15 +108,15 @@
   </g>
 
   <g filter="url(#sh)">
-    <rect x="440" y="484" width="240" height="56" rx="10" fill="#FBF5E8" stroke="#B07B3B" stroke-width="1.6"/>
-    <text x="560" y="507" text-anchor="middle" class="serif" font-size="15" font-weight="bold" fill="#1E1A15">Dinah Tulk (1843–1902)</text>
-    <text x="560" y="526" text-anchor="middle" class="sans" font-size="11" fill="#7D5624">Sister (Caroline Jane Tulk)</text>
+    <rect x="428" y="484" width="240" height="56" rx="10" fill="#FBF5E8" stroke="#B07B3B" stroke-width="1.6"/>
+    <text x="548" y="507" text-anchor="middle" class="serif" font-size="15" font-weight="bold" fill="#1E1A15">Dinah Tulk (1843–1902)</text>
+    <text x="548" y="526" text-anchor="middle" class="sans" font-size="11" fill="#7D5624">Sister (Caroline Jane Tulk)</text>
   </g>
 
   <g filter="url(#sh)">
-    <rect x="720" y="484" width="250" height="56" rx="10" fill="#F7F3FA" stroke="#735887" stroke-width="1.6"/>
-    <text x="845" y="507" text-anchor="middle" class="serif" font-size="15" font-weight="bold" fill="#1E1A15">David Norris (1834–1920)</text>
-    <text x="845" y="526" text-anchor="middle" class="sans" font-size="11" fill="#5A426B">1st Cousin Once Removed to Dinah</text>
+    <rect x="732" y="484" width="250" height="56" rx="10" fill="#F7F3FA" stroke="#735887" stroke-width="1.6"/>
+    <text x="857" y="507" text-anchor="middle" class="serif" font-size="15" font-weight="bold" fill="#1E1A15">David Norris (1834–1920)</text>
+    <text x="857" y="526" text-anchor="middle" class="sans" font-size="11" fill="#5A426B">1st Cousin Once Removed to Dinah</text>
   </g>
 
   <!-- ==================== ROW 5: FIRST COUSINS MARTIN TULK & SUSANNA NORRIS ==================== -->
@@ -147,11 +147,12 @@
 
   <!-- ==================== ROW 7: GRANDMA LORRAINE ==================== -->
   <g filter="url(#sh)">
-    <rect x="330" y="754" width="460" height="62" rx="12" fill="#1E1A15"/>
-    <text x="560" y="778" text-anchor="middle" class="serif" font-size="18.5" font-weight="bold" fill="#FFFFFF">Beatrice Lorraine (Tulk) Parsons (b. 1935)</text>
-    <text x="560" y="799" text-anchor="middle" class="sans" font-size="11.5" fill="#E4D7C5">3× Descendant of John Norris Sr. &amp; Ruth Chapman · 2× Descendant of James Tulk &amp; Sarah Keats</text>
+    <rect x="260" y="752" width="600" height="62" rx="12" fill="#1E1A15"/>
+    <text x="560" y="777" text-anchor="middle" class="serif" font-size="18" font-weight="bold" fill="#FFFFFF">Beatrice Lorraine (Tulk) Parsons (b. 1935)</text>
+    <text x="560" y="798" text-anchor="middle" class="sans" font-size="11" fill="#E4D7C5">3× Descendant of John Norris Sr. &amp; Ruth Chapman · 2× Descendant of James Tulk &amp; Sarah Keats</text>
   </g>
 
-  <!-- Legend / Historical Context Footer -->
-  <text x="560" y="842" text-anchor="middle" class="sans" font-size="11" fill="#867D71">Why this happened: Pinchard’s Island had only ~170–350 residents in the 1800s — pedigree collapse is a classic signature of historic Newfoundland outports. Sources: The Tulk Families (1993, pp. 5, 35, 41) · Greenspond Parish Registers</text>
+  <!-- Legend / Historical Context Footer (2 crisp lines inside museum border) -->
+  <text x="560" y="833" text-anchor="middle" class="sans" font-size="10.5" fill="#867D71">Why this happened: Pinchard’s Island had only ~170–350 residents in the 1800s — pedigree collapse is a classic signature of historic Newfoundland outports.</text>
+  <text x="560" y="848" text-anchor="middle" class="sans" font-size="10.5" fill="#867D71">Sources: The Tulk Families (Clifford Andrews, 1993, pp. 5, 35, 41) · Greenspond Anglican Parish Registers</text>
 </svg>
