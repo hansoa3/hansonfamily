@@ -544,8 +544,9 @@
     homeLeafletMap = L.map("homeMap", {
       center: [48, -48],
       zoom: 3,
-      minZoom: 2,
+      minZoom: 1,
       maxZoom: 10,
+      zoomSnap: 0.25,
       zoomControl: false,
       attributionControl: true,
     });
@@ -594,7 +595,21 @@
 
   function fitHomeMapView() {
     if (!homeLeafletMap) return;
-    // Frame North America, Newfoundland, UK, Netherlands, Germany & Norway crisply (with room for hero card bottom-left)
+    if (window.innerWidth <= 768) {
+      // On mobile portrait, reserve bottom half for the hero card so America, Atlantic arcs & Europe appear cleanly in the open top half (not Greenland!)
+      const heroEl = document.querySelector(".home-hero-card");
+      const heroH = heroEl ? heroEl.getBoundingClientRect().height : Math.round(window.innerHeight * 0.42);
+      const padBottom = Math.min(window.innerHeight * 0.58, heroH + 118);
+      homeLeafletMap.fitBounds(
+        [
+          [32, -108],
+          [60, 14],
+        ],
+        { paddingTopLeft: [10, 104], paddingBottomRight: [10, Math.round(padBottom)] }
+      );
+      return;
+    }
+    // Desktop: frame North America, Newfoundland, UK, Netherlands, Germany & Norway crisply
     homeLeafletMap.fitBounds(
       [
         [24, -124],
@@ -1638,28 +1653,117 @@
     }
   }
 
-  // Pan & Zoom helpers for Tree SVG
+  // Pan & Pinch-to-Zoom helpers for Tree SVG (works cleanly on mobile touch & desktop, even when dragging on wedges!)
   function initTreeInteractions() {
     const svg = document.getElementById("treeSvg");
-    let dragging = false, sx = 0, sy = 0, stx = 0, sty = 0;
+    const pointers = new Map();
+    let dragActive = false;
+    let movedEnough = false;
+    let startX = 0, startY = 0, startTx = 0, startTy = 0;
+    let pinchDist = 0, pinchMidX = 0, pinchMidY = 0, pinchStartZoom = 1, pinchStartTx = 0, pinchStartTy = 0;
+    let suppressClickUntil = 0;
+
+    function getPinchMetrics() {
+      const pts = Array.from(pointers.values());
+      const dx = pts[1].x - pts[0].x;
+      const dy = pts[1].y - pts[0].y;
+      return {
+        dist: Math.hypot(dx, dy) || 1,
+        mx: (pts[0].x + pts[1].x) / 2,
+        my: (pts[0].y + pts[1].y) / 2,
+      };
+    }
+
+    // Intercept clicks right after a drag or pinch so swiping on a wedge doesn't accidentally open a profile
+    svg.addEventListener(
+      "click",
+      (e) => {
+        if (performance.now() < suppressClickUntil) {
+          e.stopPropagation();
+          e.preventDefault();
+        }
+      },
+      true
+    );
 
     svg.addEventListener("pointerdown", (e) => {
-      if (e.target.closest(".fan-wedge") || e.target.closest(".ped-node")) return;
-      dragging = true;
-      sx = e.clientX;
-      sy = e.clientY;
-      stx = state.tx;
-      sty = state.ty;
-      svg.setPointerCapture(e.pointerId);
+      if (e.target.closest(".ped-toggle")) return;
+      pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      try { svg.setPointerCapture(e.pointerId); } catch {}
+
+      if (pointers.size === 1) {
+        dragActive = true;
+        movedEnough = false;
+        startX = e.clientX;
+        startY = e.clientY;
+        startTx = state.tx;
+        startTy = state.ty;
+      } else if (pointers.size === 2) {
+        dragActive = false;
+        movedEnough = true;
+        const m = getPinchMetrics();
+        const rect = svg.getBoundingClientRect();
+        pinchDist = m.dist;
+        pinchMidX = m.mx - rect.left;
+        pinchMidY = m.my - rect.top;
+        pinchStartZoom = state.zoom;
+        pinchStartTx = state.tx;
+        pinchStartTy = state.ty;
+      }
     });
+
     svg.addEventListener("pointermove", (e) => {
-      if (!dragging) return;
-      state.tx = stx + (e.clientX - sx);
-      state.ty = sty + (e.clientY - sy);
-      applyTreeTransform();
+      if (!pointers.has(e.pointerId)) return;
+      pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+      if (pointers.size === 2) {
+        const m = getPinchMetrics();
+        const rect = svg.getBoundingClientRect();
+        const curMidX = m.mx - rect.left;
+        const curMidY = m.my - rect.top;
+        const nextZoom = Math.max(0.2, Math.min(3.8, pinchStartZoom * (m.dist / pinchDist)));
+        const ratio = nextZoom / pinchStartZoom;
+        state.zoom = nextZoom;
+        state.tx = curMidX - (pinchMidX - pinchStartTx) * ratio;
+        state.ty = curMidY - (pinchMidY - pinchStartTy) * ratio;
+        suppressClickUntil = performance.now() + 300;
+        applyTreeTransform();
+        return;
+      }
+
+      if (pointers.size === 1 && dragActive) {
+        const dx = e.clientX - startX;
+        const dy = e.clientY - startY;
+        if (!movedEnough && Math.hypot(dx, dy) > 6) {
+          movedEnough = true;
+        }
+        if (movedEnough) {
+          state.tx = startTx + dx;
+          state.ty = startTy + dy;
+          suppressClickUntil = performance.now() + 260;
+          applyTreeTransform();
+        }
+      }
     });
-    svg.addEventListener("pointerup", () => (dragging = false));
-    svg.addEventListener("pointercancel", () => (dragging = false));
+
+    function endPointer(e) {
+      pointers.delete(e.pointerId);
+      if (pointers.size === 1) {
+        // Smooth handoff from 2-finger pinch back to 1-finger pan
+        const rem = Array.from(pointers.values())[0];
+        dragActive = true;
+        movedEnough = true;
+        startX = rem.x;
+        startY = rem.y;
+        startTx = state.tx;
+        startTy = state.ty;
+      } else if (pointers.size === 0) {
+        dragActive = false;
+      }
+    }
+
+    svg.addEventListener("pointerup", endPointer);
+    svg.addEventListener("pointercancel", endPointer);
 
     svg.addEventListener(
       "wheel",
