@@ -25259,9 +25259,15 @@ window.FAMILY_DATA = {
             "I56",
             "I53",
             "I54",
-            "I18"
+            "I18",
+            "I237",
+            "I233",
+            "I235",
+            "I231",
+            "I232",
+            "I19"
           ],
-          "desc": "Robert Parsons built his surviving 1820s brick house here; son John Welborn Parsons served in the Virginia House of Delegates; Charles Thomas Parsons was born here in 1872."
+          "desc": "Robert Parsons built his 1820s brick house here, Long Island pioneer Moses Halsey (1760) settled nearby, and Charles Thomas Parsons married Robert McCoy Halsey's daughter Alice Edna Halsey before migrating west."
         },
         {
           "name": "Cloverland, Washington",
@@ -25444,6 +25450,43 @@ window.FAMILY_DATA = {
           "desc": "BOTH sides of Virginia's ancestry lived here: Brumbach patented 'Ill Will' near Hagerstown, while Peter Myers & Susan Teach rest at Broadfording Bible Brethren Cemetery."
         },
         {
+          "name": "Sainte-Anne-de-Beaupré, Québec",
+          "region": "Nouvelle-France → Ontario",
+          "lat": 47.0244,
+          "lng": -70.9286,
+          "year": "1727–1854",
+          "image": "media/places/bonavista.jpg",
+          "people": [
+            "I229",
+            "I230",
+            "I227",
+            "I228",
+            "I225",
+            "I226",
+            "I223",
+            "I210"
+          ],
+          "desc": "Surprise French-Canadian roots on Virginia's Horton side! Jean Baptiste Bolduc (1727) and Louis-Marie Allaire (1746) lived along the St. Lawrence before Benjamin Allaire ('DeLair') moved via South Cayuga, Ontario to Ogle County, IL in 1854."
+        },
+        {
+          "name": "Sheshequin & Dauphin Co., PA",
+          "region": "Bradford & Dauphin Counties",
+          "lat": 41.84,
+          "lng": -76.5,
+          "year": "1768–1862",
+          "image": "media/places/hagerstown-pa.jpg",
+          "people": [
+            "I217",
+            "I213",
+            "I215",
+            "I211",
+            "I209",
+            "I124",
+            "I243"
+          ],
+          "desc": "Home of War of 1812 veteran Rufus Montague Cooley, Civil War casualty Sylvester Horton (1814–1862, Cave Hill National Cemetery, KY), and Dauphin County gunsmith David Beck (1809–1873) before all moved west to Ogle County, IL."
+        },
+        {
           "name": "Morrison's Cove, PA",
           "region": "Blair & Bedford Counties",
           "lat": 40.25,
@@ -25461,22 +25504,26 @@ window.FAMILY_DATA = {
           "desc": "George Albright (1792–1875) & Elizabeth Martin and Christian Kochendarfer & Mary Brumbaugh farmed the historic Brethren valley of Morrison's Cove."
         },
         {
-          "name": "Polo & Nachusa, Illinois",
+          "name": "Polo & Rochelle, Illinois",
           "region": "Ogle & Lee Counties",
           "lat": 41.9861,
           "lng": -89.5796,
-          "year": "1860s–1970",
+          "year": "1854–1970",
           "image": "media/places/ogle-il.jpg",
           "people": [
             "I122",
             "I123",
+            "I124",
+            "I209",
+            "I210",
+            "I140",
             "I141",
             "I125",
             "I10",
             "I11",
             "I2"
           ],
-          "desc": "George Albright Sr., Barbara Kochendarfer, and Civil War veteran Mathias Myers settled around Polo — where George D. Albright married Eva Mae Horton and Virginia was born in 1928."
+          "desc": "Albrights, gunsmith David Beck, Charles Horton & Eliza Jane DeLair, and Civil War veteran Mathias Myers all converged in Ogle County — where George D. Albright married Eva Mae Horton and Virginia was born in 1928."
         },
         {
           "name": "Northwood, Iowa",
@@ -25632,6 +25679,23 @@ window.FAMILY_DATA = {
       "text": "Robert Parsons (I) was born in Sussex County, Virginia, while William Able Teague Sr. and Moses Teague Sr. farmed colonial Maryland before pioneering Abbott's Creek, North Carolina."
     },
     {
+      "year": "1727",
+      "title": "French-Canadian Roots Along the St. Lawrence in Québec",
+      "branch": "albright",
+      "people": [
+        "I229",
+        "I230",
+        "I227",
+        "I228",
+        "I225",
+        "I223",
+        "I210"
+      ],
+      "image": "media/places/bonavista.jpg",
+      "context": "Nouvelle-France parishes",
+      "text": "Jean Baptiste Bolduc dit St-Germain (1727) and Louis-Marie Allaire (1746) were baptized in Saint-Joachim and Sainte-Anne-de-Beaupré, Québec — ancestors of Eliza Jane DeLair (Allaire), who moved via Ontario to Ogle County, IL in 1854."
+    },
+    {
       "year": "1750",
       "title": "Johann Jacob Brumbach Arrives on the Ship Nancy",
       "branch": "albright",
@@ -25748,17 +25812,19 @@ window.FAMILY_DATA = {
       "text": "Newly married Norwegian emigrants John Hanson Osteinstad and Eli Serena Aursland welcomed son Hans Ole Hanson in the Storesund log cabin near Baker, Illinois."
     },
     {
-      "year": "1861",
-      "title": "Mathias Myers Serves in the Civil War",
+      "year": "1861–62",
+      "title": "Mathias Myers & Sylvester Horton in the Civil War",
       "branch": "albright",
       "people": [
         "I141",
-        "I142"
+        "I142",
+        "I211",
+        "I209"
       ],
       "artifactId": "art-polo-1888",
       "image": "media/places/hagerstown-pa.jpg",
       "context": "American Civil War",
-      "text": "Born in Franklin County, Pennsylvania to Peter Myers and Susan Teach, Mathias Myers served as a soldier before settling in Ogle and Lee Counties, Illinois."
+      "text": "Both sides of Eva Mae Horton's family served in the Civil War: Sylvester Horton (1814–1862) died in Kentucky and rests at Cave Hill National Cemetery, while Mathias Myers (1841–1919) survived to settle near Polo, Illinois."
     },
     {
       "year": "1871",
@@ -25884,7 +25950,7 @@ window.FAMILY_DATA = {
         },
         {
           "type": "p",
-          "text": "Meanwhile, Graeson's paternal line reached back to 1693 Maryland (William Able Teague & Isabella Loftin) and 1720 Sussex County, Virginia (Robert Parsons & Eleanor Hines). In Mouth of Wilson, Grayson County, Robert Parsons (1764–1846) raised a two-story brick house that still stands today. His grandson Charles Thomas Parsons later joined Grayson neighbors crossing the continent to settle Washington's 'Virginia Colony' in Asotin County."
+          "text": "Meanwhile, Graeson's paternal line reached back to 1693 Maryland (William Able Teague & Isabella Loftin) and 1720 Sussex County, Virginia (Robert Parsons & Eleanor Hines). In Mouth of Wilson, Grayson County, Robert Parsons (1764–1846) raised a two-story brick house that still stands today, while Long Island-born pioneer Moses Halsey (1760–c.1856) settled the same valley. Their descendants Charles Thomas Parsons and Alice Edna Halsey (daughter of Robert McCoy Halsey — namesake of John McCoy Parsons) married in 1893 before crossing the continent to Washington's 'Virginia Colony' in Asotin County."
         }
       ],
       "featuredPeople": [
@@ -25897,7 +25963,10 @@ window.FAMILY_DATA = {
         "I32",
         "I48",
         "I53",
-        "I55"
+        "I55",
+        "I19",
+        "I231",
+        "I237"
       ]
     },
     {
@@ -25989,7 +26058,11 @@ window.FAMILY_DATA = {
         },
         {
           "type": "p",
-          "text": "George D. Albright married Eva Mae Horton (1891–1937), whose mother Florence Myers had married John A. Horton in Ogle County in May 1891. Tracing Florence backward revealed Civil War veteran Mathias Myers (1841–1919) and his parents Peter Myers (1812–1888) and Susan Teach (1821–1886) of Welsh Run, Pennsylvania — resting at Broadfording Bible Brethren Cemetery just miles from Brumbach's 1750 homestead."
+          "text": "George D. Albright married Eva Mae Horton (1891–1937), whose mother Florence Myers had married John A. Horton (1864–1950) in Ogle County in May 1891. Tracing Florence backward revealed Civil War veteran Mathias Myers (1841–1919) and his parents Peter Myers (1812–1888) and Susan Teach (1821–1886) of Welsh Run, Pennsylvania — resting at Broadfording Bible Brethren Cemetery just miles from Brumbach's 1750 homestead."
+        },
+        {
+          "type": "p",
+          "text": "And tracing John A. Horton and Maggie Beck uncovered three more remarkable threads converging in Ogle County: Maggie's father David Beck (1809–1873) was a Pennsylvania Dutch gunsmith from Dauphin County; John's grandfather Sylvester Horton (1814–1862) fell in the Civil War and rests at Cave Hill National Cemetery in Louisville, Kentucky (his wife Abigail Cooley was the daughter of War of 1812 veteran Rufus Montague Cooley); and John's mother Eliza Jane DeLair (1843–1925) carried the anglicized French-Canadian surname Allaire — tracing straight back to 1720s Nouvelle-France parishes at Sainte-Anne-de-Beaupré and Saint-Joachim, Québec!"
         }
       ],
       "featuredPeople": [
@@ -25997,11 +26070,18 @@ window.FAMILY_DATA = {
         "I10",
         "I11",
         "I122",
+        "I124",
         "I125",
         "I127",
+        "I140",
         "I141",
         "I143",
-        "I136"
+        "I136",
+        "I209",
+        "I210",
+        "I211",
+        "I215",
+        "I227"
       ]
     },
     {
@@ -26091,7 +26171,7 @@ window.FAMILY_DATA = {
       "title": "A 550-Year-Old Building Still Standing From Anne Risvoll's Farm",
       "branch": "hanson",
       "image": "media/artifacts/risvolloftet.jpg",
-      "text": "Risvolloftet — officially dated to 1471, twenty-one years before Columbus sailed — stood on your 3rd great-grandmother Anne Olsdatter Risvoll's childhood farm in Hjartdal before she sailed to America in 1871. It is protected today under Norwegian Heritage ID 86724.",
+      "text": "Risvolloftet — officially dated to 1471, twenty-one years before Columbus sailed — stood on Anne Olsdatter Risvoll's childhood farm in Hjartdal before she married Halvor Fonnli (20 Apr 1871) and sailed on the S/S Hero. Even wilder: Halvor's own birthplace at the Sneie crofter's farm in Åmotsdal (home of his father Sigurd 'Brattstaulbjønn' Sneie) ALSO still stands today as the Eva Bull Holte Museum!",
       "actionLabel": "Inspect artifact & heritage map",
       "actionType": "artifact",
       "targetId": "art-risvolloftet"
@@ -26102,7 +26182,7 @@ window.FAMILY_DATA = {
       "title": "Two Brethren Lines Converging — & Nine Days in Polo",
       "branch": "albright",
       "image": "media/places/ogle-il.jpg",
-      "text": "Both Grandma Virginia's Albright/Brumbaugh side (1750 Ship Nancy) AND Florence (Myers) Horton's Myers/Teach side came from the exact same Hagerstown, MD / PA Brethren valley before meeting in Polo, IL — where George D. Albright was born 9 days after his uncle's 1888 tragedy.",
+      "text": "Grandma Virginia's Polo, IL roots weave together four unexpected worlds: BOTH her Albright/Brumbaugh (1750 Ship Nancy) and Myers/Teach lines came from the same MD/PA Brethren valley; David Beck (1809–1873) was a PA gunsmith; Sylvester Horton (1814–1862) fell in the Civil War; and Eliza Jane DeLair ('Allaire') brings surprise 1720s French-Canadian heritage from Sainte-Anne-de-Beaupré, Québec!",
       "actionLabel": "Read the Polo & Brethren story",
       "actionType": "artifact",
       "targetId": "art-polo-1888"
