@@ -1,12 +1,12 @@
 // Auto-generated from tree.ged by scripts/build_site_data.py
 window.FAMILY_DATA = {
   "meta": {
-    "totalPeople": 245,
-    "totalFamilies": 102,
-    "totalSources": 56,
+    "totalPeople": 266,
+    "totalFamilies": 112,
+    "totalSources": 59,
     "totalArtifacts": 24,
     "totalGenerations": 13,
-    "totalFanSlots": 219,
+    "totalFanSlots": 240,
     "yearSpan": "1471 – 2017"
   },
   "branches": {
@@ -168,6 +168,8 @@ window.FAMILY_DATA = {
       "I23",
       "I89",
       "I90",
+      "I246",
+      "I247",
       "I72",
       "I73",
       "I78",
@@ -198,6 +200,8 @@ window.FAMILY_DATA = {
       "I224",
       "I143",
       "I144",
+      "I265",
+      "I266",
       "I55",
       "I56",
       "I61",
@@ -206,6 +210,9 @@ window.FAMILY_DATA = {
       "I234",
       "I235",
       "I236",
+      "I257",
+      "I258",
+      "I254",
       "I65",
       "I24",
       "I26",
@@ -213,6 +220,10 @@ window.FAMILY_DATA = {
       "I27",
       "I91",
       "I92",
+      "I248",
+      "I249",
+      "I250",
+      "I251",
       "I74",
       "I75",
       "I76",
@@ -253,6 +264,12 @@ window.FAMILY_DATA = {
       "I240",
       "I241",
       "I242",
+      "I259",
+      "I260",
+      "I261",
+      "I262",
+      "I255",
+      "I256",
       "I30",
       "I31",
       "I28",
@@ -260,7 +277,9 @@ window.FAMILY_DATA = {
       "I93",
       "I94",
       "I95",
-      "I96"
+      "I96",
+      "I252",
+      "I253"
     ],
     "6": [
       "I86",
@@ -281,6 +300,8 @@ window.FAMILY_DATA = {
       "I103",
       "I106",
       "I107",
+      "I263",
+      "I264",
       "I32",
       "I33",
       "I97",
@@ -1152,6 +1173,22 @@ window.FAMILY_DATA = {
       "total": 8
     },
     {
+      "id": "I265",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 4,
+      "idx": 14,
+      "total": 16
+    },
+    {
+      "id": "I266",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 4,
+      "idx": 15,
+      "total": 16
+    },
+    {
       "id": "I3",
       "branch": "parsons",
       "quad": 2,
@@ -1464,12 +1501,100 @@ window.FAMILY_DATA = {
       "total": 8
     },
     {
+      "id": "I257",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 4,
+      "idx": 8,
+      "total": 16
+    },
+    {
+      "id": "I259",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 16,
+      "total": 32
+    },
+    {
+      "id": "I260",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 17,
+      "total": 32
+    },
+    {
+      "id": "I258",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 4,
+      "idx": 9,
+      "total": 16
+    },
+    {
+      "id": "I261",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 18,
+      "total": 32
+    },
+    {
+      "id": "I263",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 6,
+      "idx": 36,
+      "total": 64
+    },
+    {
+      "id": "I264",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 6,
+      "idx": 37,
+      "total": 64
+    },
+    {
+      "id": "I262",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 19,
+      "total": 32
+    },
+    {
       "id": "I64",
       "branch": "parsons",
       "quad": 2,
       "gen": 3,
       "idx": 5,
       "total": 8
+    },
+    {
+      "id": "I254",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 4,
+      "idx": 10,
+      "total": 16
+    },
+    {
+      "id": "I255",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 20,
+      "total": 32
+    },
+    {
+      "id": "I256",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 21,
+      "total": 32
     },
     {
       "id": "I65",
@@ -1894,6 +2019,70 @@ window.FAMILY_DATA = {
       "gen": 2,
       "idx": 1,
       "total": 4
+    },
+    {
+      "id": "I246",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 3,
+      "idx": 2,
+      "total": 8
+    },
+    {
+      "id": "I248",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 4,
+      "idx": 4,
+      "total": 16
+    },
+    {
+      "id": "I249",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 4,
+      "idx": 5,
+      "total": 16
+    },
+    {
+      "id": "I252",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 5,
+      "idx": 10,
+      "total": 32
+    },
+    {
+      "id": "I253",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 5,
+      "idx": 11,
+      "total": 32
+    },
+    {
+      "id": "I247",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 3,
+      "idx": 3,
+      "total": 8
+    },
+    {
+      "id": "I250",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 4,
+      "idx": 6,
+      "total": 16
+    },
+    {
+      "id": "I251",
+      "branch": "tulk",
+      "quad": 3,
+      "gen": 4,
+      "idx": 7,
+      "total": 16
     },
     {
       "id": "I67",
@@ -3394,9 +3583,9 @@ window.FAMILY_DATA = {
       "name": "Augusta Agatha Stockland",
       "nick": "",
       "sex": "F",
-      "birth": "1842",
-      "birthPlace": "Norway",
-      "death": "1932",
+      "birth": "2 Aug 1842",
+      "birthPlace": "Hardanger, Hordaland, Norway",
+      "death": "Oct 1932",
       "deathPlace": "Illinois, USA",
       "burial": "",
       "occu": "",
@@ -3414,7 +3603,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "hanson",
       "gen": 3,
-      "note": "Recorded as Augusta Stockland Bergeson (1842-1932); born in Norway; second wife of Ole Bergeson.",
+      "note": "Recorded as Augusta Stockland Bergeson (2 Aug 1842 - Oct 1932); Earlville Leader obituary notes she was born in Hardanger, Norway, moved as a child with her parents to Skjold, Rogaland (where she was confirmed), emigrated to Illinois, and married Civil War veteran Ole Bergeson in Earlville, IL in 1863.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -3439,9 +3628,9 @@ window.FAMILY_DATA = {
       "events": [
         {
           "type": "Birth",
-          "date": "1842",
-          "place": "Norway",
-          "detail": "Born 1842 in Norway"
+          "date": "2 Aug 1842",
+          "place": "Hardanger, Hordaland, Norway",
+          "detail": "Born 2 Aug 1842 in Hardanger, Hordaland, Norway"
         },
         {
           "type": "Marriage",
@@ -3452,9 +3641,9 @@ window.FAMILY_DATA = {
         },
         {
           "type": "Death",
-          "date": "1932",
+          "date": "Oct 1932",
           "place": "Illinois, USA",
-          "detail": "Passed away 1932 in Illinois, USA"
+          "detail": "Passed away Oct 1932 in Illinois, USA"
         }
       ],
       "confidence": {
@@ -7091,15 +7280,18 @@ window.FAMILY_DATA = {
       "birthPlace": "Rushford, Allegany, New York, USA",
       "death": "21 Aug 1911",
       "deathPlace": "Portland, Multnomah, Oregon, USA",
-      "burial": "",
+      "burial": "Mount Pleasant Cemetery, Seattle, King, Washington, USA",
       "occu": "Free Methodist minister, evangelist, educator; 1st President of Orleans Seminary (NE)",
       "immi": "",
       "immiPlace": "",
       "resi": "",
       "sources": [
-        "S22"
+        "S22",
+        "S57"
       ],
-      "famc": [],
+      "famc": [
+        "F104"
+      ],
       "fams": [
         "F32"
       ],
@@ -7107,7 +7299,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "parsons",
       "gen": 3,
-      "note": "",
+      "note": "FamilySearch L5NM-NVZ (15 sources); son of Alfonso Warren Eaton Damon (1812-1870) and Emily Kimball (1814-1872) of Rushford, NY. Married Frances Ellen Dunning in 1869; author of Sketches and Incidents (1900).",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -7156,6 +7348,12 @@ window.FAMILY_DATA = {
           "date": "21 Aug 1911",
           "place": "Portland, Multnomah, Oregon, USA",
           "detail": "Passed away 21 Aug 1911 in Portland, Multnomah, Oregon, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Mount Pleasant Cemetery, Seattle, King, Washington, USA",
+          "detail": "Buried at Mount Pleasant Cemetery, Seattle, King, Washington, USA"
         }
       ],
       "confidence": {
@@ -7169,16 +7367,17 @@ window.FAMILY_DATA = {
       "name": "Frances Ellen Dunning",
       "nick": "Frankie",
       "sex": "F",
-      "birth": "",
-      "birthPlace": "",
-      "death": "",
-      "deathPlace": "",
-      "burial": "",
+      "birth": "2 Jan 1848",
+      "birthPlace": "Honesdale, Wayne, Pennsylvania, USA",
+      "death": "19 Oct 1931",
+      "deathPlace": "Seattle, King, Washington, USA",
+      "burial": "Mount Pleasant Cemetery, Seattle, King, Washington, USA",
       "occu": "",
       "immi": "",
       "immiPlace": "",
       "resi": "",
       "sources": [
+        "S57",
         "S22"
       ],
       "famc": [
@@ -7191,7 +7390,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "parsons",
       "gen": 3,
-      "note": "",
+      "note": "FamilySearch GZ63-Z8Y (14 sources); daughter of Rhesa Hall Dunning (1813-1890) and Jane Shuart (1823-1890). Married Rev. Charles Milton Damon in 1869.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -7217,34 +7416,53 @@ window.FAMILY_DATA = {
       ],
       "events": [
         {
+          "type": "Birth",
+          "date": "2 Jan 1848",
+          "place": "Honesdale, Wayne, Pennsylvania, USA",
+          "detail": "Born 2 Jan 1848 in Honesdale, Wayne, Pennsylvania, USA"
+        },
+        {
           "type": "Marriage",
           "date": "abt 1869",
           "place": "",
           "detail": "Married Charles Milton Damon",
           "targetId": "I63"
+        },
+        {
+          "type": "Death",
+          "date": "19 Oct 1931",
+          "place": "Seattle, King, Washington, USA",
+          "detail": "Passed away 19 Oct 1931 in Seattle, King, Washington, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Mount Pleasant Cemetery, Seattle, King, Washington, USA",
+          "detail": "Buried at Mount Pleasant Cemetery, Seattle, King, Washington, USA"
         }
       ],
       "confidence": {
-        "grade": "B",
-        "label": "Strong",
-        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
       }
     },
     "I65": {
       "id": "I65",
-      "name": "Jane Dunning",
-      "nick": "",
+      "name": "Jane Shuart",
+      "nick": "Jane Dunning",
       "sex": "F",
-      "birth": "",
-      "birthPlace": "",
-      "death": "",
-      "deathPlace": "",
-      "burial": "",
+      "birth": "27 Nov 1823",
+      "birthPlace": "Crystal Run, Orange, New York, USA",
+      "death": "26 Dec 1890",
+      "deathPlace": "Burlington, Des Moines, Iowa, USA",
+      "burial": "Orleans Cemetery, Orleans, Harlan, Nebraska, USA",
       "occu": "Free Methodist preacher & rescue mission superintendent (Providence Mission, NYC)",
       "immi": "",
       "immiPlace": "",
       "resi": "",
       "sources": [
+        "S57",
         "S22"
       ],
       "famc": [],
@@ -7255,7 +7473,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "parsons",
       "gen": 4,
-      "note": "",
+      "note": "FamilySearch LZJZ-NJK (12 sources, including Rev. C. M. Damon's Sketches and Incidents, 1900); daughter of James Shuart (1791-1880) and Mary Elizabeth Sofer (1793-1870). Married Rhesa Hall Dunning in 1847.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -7281,16 +7499,41 @@ window.FAMILY_DATA = {
       ],
       "events": [
         {
+          "type": "Birth",
+          "date": "27 Nov 1823",
+          "place": "Crystal Run, Orange, New York, USA",
+          "detail": "Born 27 Nov 1823 in Crystal Run, Orange, New York, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "1847",
+          "place": "",
+          "detail": "Married Rhesa Hall Dunning",
+          "targetId": "I254"
+        },
+        {
           "type": "Vocation",
           "date": "",
           "place": "",
           "detail": "Free Methodist preacher & rescue mission superintendent (Providence Mission, NYC)"
+        },
+        {
+          "type": "Death",
+          "date": "26 Dec 1890",
+          "place": "Burlington, Des Moines, Iowa, USA",
+          "detail": "Passed away 26 Dec 1890 in Burlington, Des Moines, Iowa, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Orleans Cemetery, Orleans, Harlan, Nebraska, USA",
+          "detail": "Buried at Orleans Cemetery, Orleans, Harlan, Nebraska, USA"
         }
       ],
       "confidence": {
-        "grade": "B",
-        "label": "Strong",
-        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
       }
     },
     "I66": {
@@ -7465,17 +7708,17 @@ window.FAMILY_DATA = {
       "name": "Martin Tulk",
       "nick": "",
       "sex": "M",
-      "birth": "abt 1875",
+      "birth": "14 Aug 1873",
       "birthPlace": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
-      "death": "",
-      "deathPlace": "",
+      "death": "16 Jul 1956",
+      "deathPlace": "Newtown, Bonavista Bay, Newfoundland, Canada",
       "burial": "",
       "occu": "",
       "immi": "",
       "immiPlace": "",
       "resi": "Newtown, Bonavista Bay, Newfoundland, Canada",
       "sources": [
-        "S23",
+        "S59",
         "S24"
       ],
       "famc": [
@@ -7488,7 +7731,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "tulk",
       "gen": 2,
-      "note": "Only child of Robert Tulk (1837-1876) and Hannah Hefferton (1853-1898); confirmed in Clifford Andrews, The Tulk Families (1993), p. 35. Father of 7 children with Beatrice Norris.",
+      "note": "FamilySearch GMTJ-FHH (5 primary NL vital/census sources); only child of Robert Tulk (1837-1876) and Hannah Hefferton (1853-1898); confirmed in Clifford Andrews, The Tulk Families (1993), p. 35. Married Beatrice Ann Norris on 11 Jun 1897 in Newtown, NL; father of 7 children.",
       "mayflower": false,
       "nlConvergence": true,
       "paths": [
@@ -7513,16 +7756,22 @@ window.FAMILY_DATA = {
       "events": [
         {
           "type": "Birth",
-          "date": "abt 1875",
+          "date": "14 Aug 1873",
           "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
-          "detail": "Born abt 1875 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+          "detail": "Born 14 Aug 1873 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
         },
         {
           "type": "Marriage",
-          "date": "Date unrecorded",
-          "place": "",
-          "detail": "Married Beatrice Norris",
+          "date": "11 Jun 1897",
+          "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Married Beatrice Ann Norris in Newtown, Bonavista Bay, Newfoundland, Canada",
           "targetId": "I69"
+        },
+        {
+          "type": "Death",
+          "date": "16 Jul 1956",
+          "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 16 Jul 1956 in Newtown, Bonavista Bay, Newfoundland, Canada"
         }
       ],
       "confidence": {
@@ -7533,22 +7782,25 @@ window.FAMILY_DATA = {
     },
     "I69": {
       "id": "I69",
-      "name": "Beatrice Norris",
+      "name": "Beatrice Ann Norris",
       "nick": "",
       "sex": "F",
-      "birth": "",
-      "birthPlace": "Newtown, Bonavista Bay, Newfoundland, Canada",
-      "death": "",
-      "deathPlace": "",
+      "birth": "4 Dec 1879",
+      "birthPlace": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+      "death": "10 Nov 1922",
+      "deathPlace": "Newtown, Bonavista Bay, Newfoundland, Canada",
       "burial": "",
       "occu": "",
       "immi": "",
       "immiPlace": "",
-      "resi": "Newtown, Bonavista Bay, Newfoundland, Canada",
+      "resi": "",
       "sources": [
+        "S59",
         "S24"
       ],
-      "famc": [],
+      "famc": [
+        "F108"
+      ],
       "fams": [
         "F36"
       ],
@@ -7556,7 +7808,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "tulk",
       "gen": 2,
-      "note": "",
+      "note": "FamilySearch LT6S-QVQ (1879 NL birth, 1897 marriage, Find a Grave); daughter of George Norris (1850-1902) and Leah Knee (1854-1883). Married Martin Tulk on 11 Jun 1897 in Newtown, Bonavista Bay, NL.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -7580,16 +7832,22 @@ window.FAMILY_DATA = {
       "events": [
         {
           "type": "Birth",
-          "date": "Date unknown",
-          "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
-          "detail": "Born  in Newtown, Bonavista Bay, Newfoundland, Canada"
+          "date": "4 Dec 1879",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 4 Dec 1879 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
         },
         {
           "type": "Marriage",
-          "date": "Date unrecorded",
-          "place": "",
-          "detail": "Married Martin Tulk",
+          "date": "11 Jun 1897",
+          "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Married Martin Tulk in Newtown, Bonavista Bay, Newfoundland, Canada",
           "targetId": "I68"
+        },
+        {
+          "type": "Death",
+          "date": "10 Nov 1922",
+          "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 10 Nov 1922 in Newtown, Bonavista Bay, Newfoundland, Canada"
         }
       ],
       "confidence": {
@@ -13153,9 +13411,9 @@ window.FAMILY_DATA = {
         },
         {
           "type": "Marriage",
-          "date": "Date unrecorded",
-          "place": "",
-          "detail": "Married Nancy Ellen Davis",
+          "date": "6 Jun 1865",
+          "place": "Greencastle, Franklin, Pennsylvania, USA",
+          "detail": "Married Nancy Ellen Davis in Greencastle, Franklin, Pennsylvania, USA",
           "targetId": "I142"
         },
         {
@@ -13192,9 +13450,12 @@ window.FAMILY_DATA = {
       "immiPlace": "",
       "resi": "",
       "sources": [
-        "S40"
+        "S40",
+        "S58"
       ],
-      "famc": [],
+      "famc": [
+        "F112"
+      ],
       "fams": [
         "F73"
       ],
@@ -13202,7 +13463,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "albright",
       "gen": 3,
-      "note": "WikiTree Davis-63801; Find a Grave QVGY-96BJ. Wife of Mathias Myers.",
+      "note": "FamilySearch LBNJ-ZXL (24 sources); WikiTree Davis-63801. Her 1917 Illinois death certificate (N3N3-VR4) names mother Elizabeth Mowery and father Davis (Robert Davis, d. c.1849). Married Mathias Myers on 6 Jun 1865 in Greencastle, Franklin Co., PA.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -13231,9 +13492,9 @@ window.FAMILY_DATA = {
         },
         {
           "type": "Marriage",
-          "date": "Date unrecorded",
-          "place": "",
-          "detail": "Married Mathias Myers",
+          "date": "6 Jun 1865",
+          "place": "Greencastle, Franklin, Pennsylvania, USA",
+          "detail": "Married Mathias Myers in Greencastle, Franklin, Pennsylvania, USA",
           "targetId": "I141"
         },
         {
@@ -20078,6 +20339,1599 @@ window.FAMILY_DATA = {
         "label": "Strong",
         "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
       }
+    },
+    "I246": {
+      "id": "I246",
+      "name": "George Norris",
+      "nick": "",
+      "sex": "M",
+      "birth": "bef 7 Nov 1850",
+      "birthPlace": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+      "death": "8 Feb 1902",
+      "deathPlace": "Newtown, Bonavista Bay, Newfoundland, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S59"
+      ],
+      "famc": [
+        "F109"
+      ],
+      "fams": [
+        "F108"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "tulk",
+      "gen": 3,
+      "note": "FamilySearch LBBZ-7W7 (11 primary NL Vital Statistics sources); son of Levi Norris (c.1813-1875) and Eleanor Blackmore (c.1826-1882). Married Leah Knee on 5 Dec 1876 in Greenspond, NL.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 3,
+          "label": "Great-grandfather",
+          "chain": [
+            "I246",
+            "I69",
+            "I66",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandfather to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "bef 7 Nov 1850",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born bef 7 Nov 1850 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "5 Dec 1876",
+          "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Married Leah Knee in Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "targetId": "I247"
+        },
+        {
+          "type": "Death",
+          "date": "8 Feb 1902",
+          "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 8 Feb 1902 in Newtown, Bonavista Bay, Newfoundland, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I247": {
+      "id": "I247",
+      "name": "Leah Knee",
+      "nick": "",
+      "sex": "F",
+      "birth": "bef 4 Apr 1854",
+      "birthPlace": "Fool's Island, Bonavista Bay, Newfoundland, Canada",
+      "death": "27 Nov 1883",
+      "deathPlace": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S59"
+      ],
+      "famc": [
+        "F110"
+      ],
+      "fams": [
+        "F108"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "tulk",
+      "gen": 3,
+      "note": "FamilySearch LLW5-R4C (5 primary NL Vital Statistics sources); daughter of Capt. William Knee (1821-1902) and Priscilla \"Scilla\" Brown (1824-1885). Married George Norris on 5 Dec 1876 in Greenspond, NL.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 3,
+          "label": "Great-grandmother",
+          "chain": [
+            "I247",
+            "I69",
+            "I66",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandmother to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "bef 4 Apr 1854",
+          "place": "Fool's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born bef 4 Apr 1854 in Fool's Island, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "5 Dec 1876",
+          "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Married George Norris in Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "targetId": "I246"
+        },
+        {
+          "type": "Death",
+          "date": "27 Nov 1883",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 27 Nov 1883 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I248": {
+      "id": "I248",
+      "name": "Levi Norris",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1813",
+      "birthPlace": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+      "death": "6 Mar 1875",
+      "deathPlace": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S59"
+      ],
+      "famc": [],
+      "fams": [
+        "F109"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "tulk",
+      "gen": 4,
+      "note": "FamilySearch LBRT-2K4 (12 primary NL Vital Statistics sources); christened 9 Jun 1830 in Greenspond (the exact same day John Norris Sr. was christened at Pinchard's Island, though his baptism QK9T-YQ3C lists father only as \"Norris\"). Married Eleanor Blackmore on 21 Oct 1845 in Greenspond. (Conflated Kent, England parents on FamilySearch were rejected during audit.)",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I248",
+            "I246",
+            "I69",
+            "I66",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1813",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born abt 1813 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "21 Oct 1845",
+          "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Married Eleanor Blackmore in Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "targetId": "I249"
+        },
+        {
+          "type": "Death",
+          "date": "6 Mar 1875",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 6 Mar 1875 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I249": {
+      "id": "I249",
+      "name": "Eleanor Blackmore",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1826",
+      "birthPlace": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+      "death": "14 Mar 1882",
+      "deathPlace": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S59"
+      ],
+      "famc": [
+        "F111"
+      ],
+      "fams": [
+        "F109"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "tulk",
+      "gen": 4,
+      "note": "FamilySearch LVLF-F41 (12 primary NL Vital Statistics sources); daughter of Patrick Blackmore (1795-1878) and Elizabeth Gill (1800-1877). Married Levi Norris on 21 Oct 1845 in Greenspond, NL.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I249",
+            "I246",
+            "I69",
+            "I66",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1826",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born abt 1826 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "21 Oct 1845",
+          "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Married Levi Norris in Greenspond, Bonavista Bay, Newfoundland, Canada",
+          "targetId": "I248"
+        },
+        {
+          "type": "Death",
+          "date": "14 Mar 1882",
+          "place": "Pinchard's Island, Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 14 Mar 1882 in Pinchard's Island, Bonavista Bay, Newfoundland, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I250": {
+      "id": "I250",
+      "name": "William Knee",
+      "nick": "",
+      "sex": "M",
+      "birth": "1821",
+      "birthPlace": "Bonavista Bay, Newfoundland, Canada",
+      "death": "1902",
+      "deathPlace": "Bonavista Bay, Newfoundland, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S59"
+      ],
+      "famc": [],
+      "fams": [
+        "F110"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "tulk",
+      "gen": 4,
+      "note": "FamilySearch L2K7-LH3; father of Leah Knee (1854-1883).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I250",
+            "I247",
+            "I69",
+            "I66",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1821",
+          "place": "Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1821 in Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Priscilla Brown",
+          "targetId": "I251"
+        },
+        {
+          "type": "Death",
+          "date": "1902",
+          "place": "Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 1902 in Bonavista Bay, Newfoundland, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I251": {
+      "id": "I251",
+      "name": "Priscilla Brown",
+      "nick": "Scilla",
+      "sex": "F",
+      "birth": "1824",
+      "birthPlace": "Bonavista Bay, Newfoundland, Canada",
+      "death": "1885",
+      "deathPlace": "Bonavista Bay, Newfoundland, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S59"
+      ],
+      "famc": [],
+      "fams": [
+        "F110"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "tulk",
+      "gen": 4,
+      "note": "FamilySearch LVVH-BFV; wife of Capt. William Knee and mother of Leah Knee (1854-1883).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I251",
+            "I247",
+            "I69",
+            "I66",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1824",
+          "place": "Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1824 in Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married William Knee",
+          "targetId": "I250"
+        },
+        {
+          "type": "Death",
+          "date": "1885",
+          "place": "Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 1885 in Bonavista Bay, Newfoundland, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I252": {
+      "id": "I252",
+      "name": "Patrick Blackmore",
+      "nick": "",
+      "sex": "M",
+      "birth": "1795",
+      "birthPlace": "Bonavista Bay, Newfoundland, Canada",
+      "death": "1878",
+      "deathPlace": "Bonavista Bay, Newfoundland, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S59"
+      ],
+      "famc": [],
+      "fams": [
+        "F111"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "tulk",
+      "gen": 5,
+      "note": "FamilySearch P7KB-L5R; father of Eleanor Blackmore (c.1826-1882).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I252",
+            "I249",
+            "I246",
+            "I69",
+            "I66",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1795",
+          "place": "Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1795 in Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Elizabeth Gill",
+          "targetId": "I253"
+        },
+        {
+          "type": "Death",
+          "date": "1878",
+          "place": "Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 1878 in Bonavista Bay, Newfoundland, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I253": {
+      "id": "I253",
+      "name": "Elizabeth Gill",
+      "nick": "",
+      "sex": "F",
+      "birth": "1800",
+      "birthPlace": "Bonavista Bay, Newfoundland, Canada",
+      "death": "1877",
+      "deathPlace": "Bonavista Bay, Newfoundland, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S59"
+      ],
+      "famc": [],
+      "fams": [
+        "F111"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "tulk",
+      "gen": 5,
+      "note": "FamilySearch L8SR-QL9; wife of Patrick Blackmore and mother of Eleanor Blackmore (c.1826-1882).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Lorraine",
+          "anchorId": "I4",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I253",
+            "I249",
+            "I246",
+            "I69",
+            "I66",
+            "I4"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Lorraine",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1800",
+          "place": "Bonavista Bay, Newfoundland, Canada",
+          "detail": "Born 1800 in Bonavista Bay, Newfoundland, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Patrick Blackmore",
+          "targetId": "I252"
+        },
+        {
+          "type": "Death",
+          "date": "1877",
+          "place": "Bonavista Bay, Newfoundland, Canada",
+          "detail": "Passed away 1877 in Bonavista Bay, Newfoundland, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I254": {
+      "id": "I254",
+      "name": "Rhesa Hall Dunning",
+      "nick": "",
+      "sex": "M",
+      "birth": "1813",
+      "birthPlace": "Fairfield, Connecticut, USA",
+      "death": "Sep 1890",
+      "deathPlace": "Harlan, Nebraska, USA",
+      "burial": "Orleans Cemetery, Orleans, Harlan, Nebraska, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S57"
+      ],
+      "famc": [
+        "F103"
+      ],
+      "fams": [
+        "F33"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 4,
+      "note": "FamilySearch LZJZ-NVT (12 primary sources: 1840-1880 US Censuses, 1867 CA Great Registers, History of Wayne Co. PA); son of Levi Dunning and Hannah Hoyt. Married Jane Shuart in 1847; later moved to Orleans, Harlan Co., NE where son-in-law Rev. Charles Milton Damon founded Orleans Seminary.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I254",
+            "I64",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1813",
+          "place": "Fairfield, Connecticut, USA",
+          "detail": "Born 1813 in Fairfield, Connecticut, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "1847",
+          "place": "",
+          "detail": "Married Jane Shuart",
+          "targetId": "I65"
+        },
+        {
+          "type": "Death",
+          "date": "Sep 1890",
+          "place": "Harlan, Nebraska, USA",
+          "detail": "Passed away Sep 1890 in Harlan, Nebraska, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Orleans Cemetery, Orleans, Harlan, Nebraska, USA",
+          "detail": "Buried at Orleans Cemetery, Orleans, Harlan, Nebraska, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I255": {
+      "id": "I255",
+      "name": "Levi Dunning",
+      "nick": "",
+      "sex": "M",
+      "birth": "7 Oct 1770",
+      "birthPlace": "Connecticut, USA",
+      "death": "24 May 1856",
+      "deathPlace": "Hartford, Connecticut, USA",
+      "burial": "Great Plain Cemetery, Danbury, Fairfield, Connecticut, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S57"
+      ],
+      "famc": [],
+      "fams": [
+        "F103"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 5,
+      "note": "FamilySearch LZJZ-VW1 (9 sources); son of Gideon Dunning; married Hannah Hoyt abt 1785 in Danbury, CT.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I255",
+            "I254",
+            "I64",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "7 Oct 1770",
+          "place": "Connecticut, USA",
+          "detail": "Born 7 Oct 1770 in Connecticut, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1785",
+          "place": "Danbury, Fairfield, Connecticut, USA",
+          "detail": "Married Hannah Hoyt in Danbury, Fairfield, Connecticut, USA",
+          "targetId": "I256"
+        },
+        {
+          "type": "Death",
+          "date": "24 May 1856",
+          "place": "Hartford, Connecticut, USA",
+          "detail": "Passed away 24 May 1856 in Hartford, Connecticut, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Great Plain Cemetery, Danbury, Fairfield, Connecticut, USA",
+          "detail": "Buried at Great Plain Cemetery, Danbury, Fairfield, Connecticut, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I256": {
+      "id": "I256",
+      "name": "Hannah Hoyt",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "29 Oct 1835",
+      "deathPlace": "Danbury, Fairfield, Connecticut, USA",
+      "burial": "Great Plain Cemetery, Danbury, Fairfield, Connecticut, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S57"
+      ],
+      "famc": [],
+      "fams": [
+        "F103"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 5,
+      "note": "FamilySearch KFY7-DHM (4 sources); daughter of Justus Hoyt (1744-1827) and Hannah Anne Wood (1748-1832); married Levi Dunning abt 1785 in Danbury, CT.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I256",
+            "I254",
+            "I64",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "abt 1785",
+          "place": "Danbury, Fairfield, Connecticut, USA",
+          "detail": "Married Levi Dunning in Danbury, Fairfield, Connecticut, USA",
+          "targetId": "I255"
+        },
+        {
+          "type": "Death",
+          "date": "29 Oct 1835",
+          "place": "Danbury, Fairfield, Connecticut, USA",
+          "detail": "Passed away 29 Oct 1835 in Danbury, Fairfield, Connecticut, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Great Plain Cemetery, Danbury, Fairfield, Connecticut, USA",
+          "detail": "Buried at Great Plain Cemetery, Danbury, Fairfield, Connecticut, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I257": {
+      "id": "I257",
+      "name": "Alfonso Warren Eaton Damon",
+      "nick": "",
+      "sex": "M",
+      "birth": "15 May 1812",
+      "birthPlace": "Reading, Windsor, Vermont, USA",
+      "death": "23 Nov 1870",
+      "deathPlace": "Rushford, Allegany, New York, USA",
+      "burial": "Rushford Cemetery, Rushford, Allegany, New York, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S57"
+      ],
+      "famc": [
+        "F105"
+      ],
+      "fams": [
+        "F104"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 4,
+      "note": "FamilySearch L745-33T (9 primary sources: 1850-1870 US Censuses, 1855/1865 NY State Censuses, Find a Grave); son of Dimmick Damon and Debby Eaton. Father of Rev. Charles Milton Damon (1846-1911).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I257",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "15 May 1812",
+          "place": "Reading, Windsor, Vermont, USA",
+          "detail": "Born 15 May 1812 in Reading, Windsor, Vermont, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Emily Kimball",
+          "targetId": "I258"
+        },
+        {
+          "type": "Death",
+          "date": "23 Nov 1870",
+          "place": "Rushford, Allegany, New York, USA",
+          "detail": "Passed away 23 Nov 1870 in Rushford, Allegany, New York, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Rushford Cemetery, Rushford, Allegany, New York, USA",
+          "detail": "Buried at Rushford Cemetery, Rushford, Allegany, New York, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I258": {
+      "id": "I258",
+      "name": "Emily Kimball",
+      "nick": "",
+      "sex": "F",
+      "birth": "1814",
+      "birthPlace": "Rushford, Allegany, New York, USA",
+      "death": "26 Mar 1872",
+      "deathPlace": "Rushford, Allegany, New York, USA",
+      "burial": "Rushford Cemetery, Rushford, Allegany, New York, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S57"
+      ],
+      "famc": [
+        "F106"
+      ],
+      "fams": [
+        "F104"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 4,
+      "note": "FamilySearch L745-4T7 (8 primary sources: 1850-1870 US Censuses, 1855/1865 NY State Censuses, Find a Grave); daughter of Nathan Cutter Kimball and Lydia Wait. Mother of Rev. Charles Milton Damon.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I258",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1814",
+          "place": "Rushford, Allegany, New York, USA",
+          "detail": "Born 1814 in Rushford, Allegany, New York, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Alfonso Warren Eaton Damon",
+          "targetId": "I257"
+        },
+        {
+          "type": "Death",
+          "date": "26 Mar 1872",
+          "place": "Rushford, Allegany, New York, USA",
+          "detail": "Passed away 26 Mar 1872 in Rushford, Allegany, New York, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Rushford Cemetery, Rushford, Allegany, New York, USA",
+          "detail": "Buried at Rushford Cemetery, Rushford, Allegany, New York, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I259": {
+      "id": "I259",
+      "name": "Dimmick Damon",
+      "nick": "",
+      "sex": "M",
+      "birth": "28 Apr 1790",
+      "birthPlace": "Manchester, Bennington, Vermont, USA",
+      "death": "8 Oct 1844",
+      "deathPlace": "Sewickley, Allegheny, Pennsylvania, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S57"
+      ],
+      "famc": [],
+      "fams": [
+        "F105"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 5,
+      "note": "FamilySearch MTF9-LJB (1830 Orwell, Oswego, NY Census; 1836 NY Land Records); married Debby Eaton on 15 May 1812.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I259",
+            "I257",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "28 Apr 1790",
+          "place": "Manchester, Bennington, Vermont, USA",
+          "detail": "Born 28 Apr 1790 in Manchester, Bennington, Vermont, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "15 May 1812",
+          "place": "",
+          "detail": "Married Debby Eaton",
+          "targetId": "I260"
+        },
+        {
+          "type": "Death",
+          "date": "8 Oct 1844",
+          "place": "Sewickley, Allegheny, Pennsylvania, USA",
+          "detail": "Passed away 8 Oct 1844 in Sewickley, Allegheny, Pennsylvania, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I260": {
+      "id": "I260",
+      "name": "Debby Eaton",
+      "nick": "",
+      "sex": "F",
+      "birth": "10 Feb 1788",
+      "birthPlace": "Haverhill, Essex, Massachusetts, USA",
+      "death": "11 Feb 1864",
+      "deathPlace": "Reading, Windsor, Vermont, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S57"
+      ],
+      "famc": [],
+      "fams": [
+        "F105"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 5,
+      "note": "FamilySearch KCY2-X33 (1855 NY State Census, Find a Grave); daughter of Enoch Eaton (b. 1748 Haverhill, MA) and Esther Williams. Married Dimmick Damon on 15 May 1812.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I260",
+            "I257",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "10 Feb 1788",
+          "place": "Haverhill, Essex, Massachusetts, USA",
+          "detail": "Born 10 Feb 1788 in Haverhill, Essex, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "15 May 1812",
+          "place": "",
+          "detail": "Married Dimmick Damon",
+          "targetId": "I259"
+        },
+        {
+          "type": "Death",
+          "date": "11 Feb 1864",
+          "place": "Reading, Windsor, Vermont, USA",
+          "detail": "Passed away 11 Feb 1864 in Reading, Windsor, Vermont, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I261": {
+      "id": "I261",
+      "name": "Nathan Cutter Kimball",
+      "nick": "",
+      "sex": "M",
+      "birth": "4 Apr 1786",
+      "birthPlace": "Rindge, Cheshire, New Hampshire, USA",
+      "death": "1855",
+      "deathPlace": "Rushford, Allegany, New York, USA",
+      "burial": "First Burial Ground, Rushford, Allegany, New York, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S57"
+      ],
+      "famc": [
+        "F107"
+      ],
+      "fams": [
+        "F106"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 5,
+      "note": "FamilySearch L4WG-566 (7 primary sources: 1786 NH Town Clerk Vitals, 1808 VT Vital Records, 1850 US Census, Find a Grave); son of Andrew Kimball and Rachel Cutter. Married Lydia Wait on 28 Aug 1808 in Windsor, VT.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I261",
+            "I258",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "4 Apr 1786",
+          "place": "Rindge, Cheshire, New Hampshire, USA",
+          "detail": "Born 4 Apr 1786 in Rindge, Cheshire, New Hampshire, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "28 Aug 1808",
+          "place": "Windsor, Vermont, USA",
+          "detail": "Married Lydia Wait in Windsor, Vermont, USA",
+          "targetId": "I262"
+        },
+        {
+          "type": "Death",
+          "date": "1855",
+          "place": "Rushford, Allegany, New York, USA",
+          "detail": "Passed away 1855 in Rushford, Allegany, New York, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "First Burial Ground, Rushford, Allegany, New York, USA",
+          "detail": "Buried at First Burial Ground, Rushford, Allegany, New York, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I262": {
+      "id": "I262",
+      "name": "Lydia Wait",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1782",
+      "birthPlace": "Vermont, USA",
+      "death": "1819",
+      "deathPlace": "Catharine, Schuyler, New York, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S57"
+      ],
+      "famc": [],
+      "fams": [
+        "F106"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 5,
+      "note": "FamilySearch L4WG-5X5 (1808 VT Vital Records marriage); married Nathan Cutter Kimball on 28 Aug 1808 in Windsor, VT.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I262",
+            "I258",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1782",
+          "place": "Vermont, USA",
+          "detail": "Born abt 1782 in Vermont, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "28 Aug 1808",
+          "place": "Windsor, Vermont, USA",
+          "detail": "Married Nathan Cutter Kimball in Windsor, Vermont, USA",
+          "targetId": "I261"
+        },
+        {
+          "type": "Death",
+          "date": "1819",
+          "place": "Catharine, Schuyler, New York, USA",
+          "detail": "Passed away 1819 in Catharine, Schuyler, New York, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I263": {
+      "id": "I263",
+      "name": "Andrew Kimball",
+      "nick": "",
+      "sex": "M",
+      "birth": "28 Aug 1756",
+      "birthPlace": "Boxford, Essex, Massachusetts, USA",
+      "death": "9 Sep 1821",
+      "deathPlace": "Rindge, Cheshire, New Hampshire, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S57"
+      ],
+      "famc": [],
+      "fams": [
+        "F107"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 6,
+      "note": "FamilySearch LTHB-P8G (15 primary MA & NH vital sources); son of Richard Kimball (1710-1785) and Elizabeth Seeton (1721-1811). Married Rachel Cutter on 23 Feb 1783 in Rindge, NH.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I263",
+            "I261",
+            "I258",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "28 Aug 1756",
+          "place": "Boxford, Essex, Massachusetts, USA",
+          "detail": "Born 28 Aug 1756 in Boxford, Essex, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "23 Feb 1783",
+          "place": "Rindge, Cheshire, New Hampshire, USA",
+          "detail": "Married Rachel Cutter in Rindge, Cheshire, New Hampshire, USA",
+          "targetId": "I264"
+        },
+        {
+          "type": "Death",
+          "date": "9 Sep 1821",
+          "place": "Rindge, Cheshire, New Hampshire, USA",
+          "detail": "Passed away 9 Sep 1821 in Rindge, Cheshire, New Hampshire, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I264": {
+      "id": "I264",
+      "name": "Rachel Cutter",
+      "nick": "",
+      "sex": "F",
+      "birth": "6 Apr 1763",
+      "birthPlace": "Boxford, Essex, Massachusetts, USA",
+      "death": "10 Apr 1786",
+      "deathPlace": "Rindge, Cheshire, New Hampshire, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S57"
+      ],
+      "famc": [],
+      "fams": [
+        "F107"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 6,
+      "note": "FamilySearch L447-4XC (6 primary MA & NH vital sources); married Andrew Kimball on 23 Feb 1783 in Rindge, NH; died 6 days after giving birth to son Nathan Cutter Kimball.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 6,
+          "label": "4th great-grandmother",
+          "chain": [
+            "I264",
+            "I261",
+            "I258",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "6 Apr 1763",
+          "place": "Boxford, Essex, Massachusetts, USA",
+          "detail": "Born 6 Apr 1763 in Boxford, Essex, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "23 Feb 1783",
+          "place": "Rindge, Cheshire, New Hampshire, USA",
+          "detail": "Married Andrew Kimball in Rindge, Cheshire, New Hampshire, USA",
+          "targetId": "I263"
+        },
+        {
+          "type": "Death",
+          "date": "10 Apr 1786",
+          "place": "Rindge, Cheshire, New Hampshire, USA",
+          "detail": "Passed away 10 Apr 1786 in Rindge, Cheshire, New Hampshire, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I265": {
+      "id": "I265",
+      "name": "Robert Davis",
+      "nick": "",
+      "sex": "M",
+      "birth": "",
+      "birthPlace": "Maryland, USA",
+      "death": "abt 1849",
+      "deathPlace": "Franklin, Pennsylvania, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S58"
+      ],
+      "famc": [],
+      "fams": [
+        "F112"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 4,
+      "note": "FamilySearch LR9H-CZZ (1879 IL marriage records & daughter Nancy Ellen Myers's 1917 IL death certificate N3N3-VR4). Husband of Elizabeth Mowery.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I265",
+            "I142",
+            "I125",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "Date unknown",
+          "place": "Maryland, USA",
+          "detail": "Born  in Maryland, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Elizabeth Mowery",
+          "targetId": "I266"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1849",
+          "place": "Franklin, Pennsylvania, USA",
+          "detail": "Passed away abt 1849 in Franklin, Pennsylvania, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I266": {
+      "id": "I266",
+      "name": "Elizabeth Mowery",
+      "nick": "",
+      "sex": "F",
+      "birth": "1807",
+      "birthPlace": "Maryland, USA",
+      "death": "1889",
+      "deathPlace": "Greencastle, Franklin, Pennsylvania, USA",
+      "burial": "Macedonia United Brethren Church Cemetery, Greencastle, Franklin, Pennsylvania, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S58"
+      ],
+      "famc": [],
+      "fams": [
+        "F112"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 4,
+      "note": "FamilySearch LVMC-QFG (8 primary sources: 1850 & 1870 Montgomery Twp, Franklin Co., PA Censuses as widow, 1879 IL marriages, and explicitly named as mother \"Elizabeth Mowery\" on daughter Nancy Ellen Myers's 1917 IL death certificate N3N3-VR4).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I266",
+            "I142",
+            "I125",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1807",
+          "place": "Maryland, USA",
+          "detail": "Born 1807 in Maryland, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Robert Davis",
+          "targetId": "I265"
+        },
+        {
+          "type": "Death",
+          "date": "1889",
+          "place": "Greencastle, Franklin, Pennsylvania, USA",
+          "detail": "Passed away 1889 in Greencastle, Franklin, Pennsylvania, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Macedonia United Brethren Church Cemetery, Greencastle, Franklin, Pennsylvania, USA",
+          "detail": "Buried at Macedonia United Brethren Church Cemetery, Greencastle, Franklin, Pennsylvania, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     }
   },
   "families": [
@@ -20534,15 +22388,17 @@ window.FAMILY_DATA = {
     },
     {
       "id": "F33",
-      "husb": null,
+      "husb": "I254",
       "wife": "I65",
       "chil": [
         "I64"
       ],
-      "marr": "",
+      "marr": "1847",
       "place": "",
       "note": "",
-      "sources": []
+      "sources": [
+        "S57"
+      ]
     },
     {
       "id": "F34",
@@ -20589,10 +22445,12 @@ window.FAMILY_DATA = {
         "I183",
         "I184"
       ],
-      "marr": "",
-      "place": "",
+      "marr": "11 Jun 1897",
+      "place": "Newtown, Bonavista Bay, Newfoundland, Canada",
       "note": "",
-      "sources": []
+      "sources": [
+        "S59"
+      ]
     },
     {
       "id": "F37",
@@ -21070,10 +22928,12 @@ window.FAMILY_DATA = {
       "chil": [
         "I125"
       ],
-      "marr": "",
-      "place": "",
+      "marr": "6 Jun 1865",
+      "place": "Greencastle, Franklin, Pennsylvania, USA",
       "note": "",
-      "sources": []
+      "sources": [
+        "S58"
+      ]
     },
     {
       "id": "F74",
@@ -21471,6 +23331,138 @@ window.FAMILY_DATA = {
       "sources": [
         "S56"
       ]
+    },
+    {
+      "id": "F103",
+      "husb": "I255",
+      "wife": "I256",
+      "chil": [
+        "I254"
+      ],
+      "marr": "abt 1785",
+      "place": "Danbury, Fairfield, Connecticut, USA",
+      "note": "",
+      "sources": [
+        "S57"
+      ]
+    },
+    {
+      "id": "F104",
+      "husb": "I257",
+      "wife": "I258",
+      "chil": [
+        "I63"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F105",
+      "husb": "I259",
+      "wife": "I260",
+      "chil": [
+        "I257"
+      ],
+      "marr": "15 May 1812",
+      "place": "",
+      "note": "",
+      "sources": [
+        "S57"
+      ]
+    },
+    {
+      "id": "F106",
+      "husb": "I261",
+      "wife": "I262",
+      "chil": [
+        "I258"
+      ],
+      "marr": "28 Aug 1808",
+      "place": "Windsor, Vermont, USA",
+      "note": "",
+      "sources": [
+        "S57"
+      ]
+    },
+    {
+      "id": "F107",
+      "husb": "I263",
+      "wife": "I264",
+      "chil": [
+        "I261"
+      ],
+      "marr": "23 Feb 1783",
+      "place": "Rindge, Cheshire, New Hampshire, USA",
+      "note": "",
+      "sources": [
+        "S57"
+      ]
+    },
+    {
+      "id": "F108",
+      "husb": "I246",
+      "wife": "I247",
+      "chil": [
+        "I69"
+      ],
+      "marr": "5 Dec 1876",
+      "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
+      "note": "",
+      "sources": [
+        "S59"
+      ]
+    },
+    {
+      "id": "F109",
+      "husb": "I248",
+      "wife": "I249",
+      "chil": [
+        "I246"
+      ],
+      "marr": "21 Oct 1845",
+      "place": "Greenspond, Bonavista Bay, Newfoundland, Canada",
+      "note": "",
+      "sources": [
+        "S59"
+      ]
+    },
+    {
+      "id": "F110",
+      "husb": "I250",
+      "wife": "I251",
+      "chil": [
+        "I247"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F111",
+      "husb": "I252",
+      "wife": "I253",
+      "chil": [
+        "I249"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F112",
+      "husb": "I265",
+      "wife": "I266",
+      "chil": [
+        "I142"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
     }
   ],
   "sources": {
@@ -21953,6 +23945,27 @@ window.FAMILY_DATA = {
       "id": "S56",
       "title": "Pennsylvania Baptisms (1809 Summer Hill St. Paul's Church), 1850 Dauphin Co. PA & 1860/1870 Ogle Co. IL Censuses (MXHJ-HTK/HTZ), Dauphin Co. Deeds (1842-1852) & Brookville Cemetery for David Beck (LHD1-8YD), Susanna Fagley (LHD1-DDG), Johan Henry Beck (LD58-NJL) & Susanna Grunzweig (LHCQ-1Q6)",
       "pub": "FamilySearch / Historical Society of Pennsylvania / Illinois Vital Records",
+      "note": "",
+      "recordIds": []
+    },
+    "S57": {
+      "id": "S57",
+      "title": "NY/VT/NH/MA Vital Records, 1840-1900 US Censuses, WA Deaths (1931) & Orleans/Rushford Cemeteries for Rev. Charles Milton Damon (L5NM-NVZ), Frances Ellen Dunning (GZ63-Z8Y), Rhesa Hall Dunning (LZJZ-NVT), Jane Shuart (LZJZ-NJK), Alfonso W. E. Damon (L745-33T), Emily Kimball (L745-4T7), Nathan Cutter Kimball (L4WG-566) & Andrew Kimball (LTHB-P8G)",
+      "pub": "FamilySearch / NH & VT Town Clerk Vital Records / Washington State Archives",
+      "note": "",
+      "recordIds": []
+    },
+    "S58": {
+      "id": "S58",
+      "title": "Illinois Deaths and Stillbirths (1917: N3N3-VR4 Nancy Ellen Myers), 1850 & 1870 Franklin Co. PA Censuses & Macedonia Cemetery for Nancy Ellen Davis (LBNJ-ZXL), Robert Davis (LR9H-CZZ) & Elizabeth Mowery (LVMC-QFG)",
+      "pub": "FamilySearch / Illinois State Archives / Find a Grave",
+      "note": "",
+      "recordIds": []
+    },
+    "S59": {
+      "id": "S59",
+      "title": "Newfoundland Vital Statistics & Greenspond Parish Registers (1830-1956) for Martin Tulk (GMTJ-FHH), Beatrice Ann Norris (LT6S-QVQ), George Norris (LBBZ-7W7), Leah Knee (LLW5-R4C), Levi Norris (LBRT-2K4, QK9T-YQ3C) & Eleanor Blackmore (LVLF-F41)",
+      "pub": "FamilySearch / Newfoundland Vital Statistics (1753-1949)",
       "note": "",
       "recordIds": []
     }
@@ -24163,7 +26176,7 @@ window.FAMILY_DATA = {
         "label": "Flagged",
         "pct": 0,
         "count": 0,
-        "desc": "Zero contradictory, biologically impossible, or fabricated links found across all 102 families and 245 individuals."
+        "desc": "Zero contradictory, biologically impossible, or fabricated links found across all 112 families and 266 individuals."
       }
     ],
     "openNotes": [
