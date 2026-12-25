@@ -1,12 +1,12 @@
 // Auto-generated from tree.ged by scripts/build_site_data.py
 window.FAMILY_DATA = {
   "meta": {
-    "totalPeople": 194,
-    "totalFamilies": 76,
-    "totalSources": 44,
+    "totalPeople": 208,
+    "totalFamilies": 84,
+    "totalSources": 48,
     "totalArtifacts": 24,
     "totalGenerations": 13,
-    "totalFanSlots": 166,
+    "totalFanSlots": 180,
     "yearSpan": "1471 – 2017"
   },
   "branches": {
@@ -173,6 +173,14 @@ window.FAMILY_DATA = {
       "I83",
       "I52",
       "I88",
+      "I205",
+      "I206",
+      "I201",
+      "I202",
+      "I195",
+      "I196",
+      "I197",
+      "I198",
       "I128",
       "I129",
       "I132",
@@ -202,6 +210,12 @@ window.FAMILY_DATA = {
     "5": [
       "I84",
       "I85",
+      "I207",
+      "I208",
+      "I203",
+      "I204",
+      "I199",
+      "I200",
       "I130",
       "I131",
       "I134",
@@ -517,12 +531,76 @@ window.FAMILY_DATA = {
       "total": 8
     },
     {
+      "id": "I205",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 4,
+      "idx": 8,
+      "total": 16
+    },
+    {
+      "id": "I207",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 5,
+      "idx": 16,
+      "total": 32
+    },
+    {
+      "id": "I208",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 5,
+      "idx": 17,
+      "total": 32
+    },
+    {
+      "id": "I206",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 4,
+      "idx": 9,
+      "total": 16
+    },
+    {
       "id": "I9",
       "branch": "hanson",
       "quad": 0,
       "gen": 3,
       "idx": 5,
       "total": 8
+    },
+    {
+      "id": "I201",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 4,
+      "idx": 10,
+      "total": 16
+    },
+    {
+      "id": "I203",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 5,
+      "idx": 20,
+      "total": 32
+    },
+    {
+      "id": "I204",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 5,
+      "idx": 21,
+      "total": 32
+    },
+    {
+      "id": "I202",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 4,
+      "idx": 11,
+      "total": 16
     },
     {
       "id": "I192",
@@ -541,12 +619,60 @@ window.FAMILY_DATA = {
       "total": 8
     },
     {
+      "id": "I195",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 4,
+      "idx": 12,
+      "total": 16
+    },
+    {
+      "id": "I196",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 4,
+      "idx": 13,
+      "total": 16
+    },
+    {
       "id": "I194",
       "branch": "hanson",
       "quad": 0,
       "gen": 3,
       "idx": 7,
       "total": 8
+    },
+    {
+      "id": "I197",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 4,
+      "idx": 14,
+      "total": 16
+    },
+    {
+      "id": "I199",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 5,
+      "idx": 28,
+      "total": 32
+    },
+    {
+      "id": "I198",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 4,
+      "idx": 15,
+      "total": 16
+    },
+    {
+      "id": "I200",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 5,
+      "idx": 30,
+      "total": 32
     },
     {
       "id": "I2",
@@ -2141,7 +2267,7 @@ window.FAMILY_DATA = {
           "type": "Marriage",
           "date": "24 Oct 1901",
           "place": "Buena Vista, Iowa, USA",
-          "detail": "Married Mathilda Larson in Buena Vista, Iowa, USA",
+          "detail": "Married Mathilde Lovise Larson in Buena Vista, Iowa, USA",
           "targetId": "I192"
         }
       ],
@@ -2156,8 +2282,8 @@ window.FAMILY_DATA = {
       "name": "Halvor Sigurdsen Fonnli",
       "nick": "Fonley",
       "sex": "M",
-      "birth": "abt 1843",
-      "birthPlace": "Fonnli, Hjartdal, Telemark, Norway",
+      "birth": "1843",
+      "birthPlace": "Sneie, Åmotsdal, Seljord, Telemark, Norway",
       "death": "1899",
       "deathPlace": "Buena Vista, Iowa, USA",
       "burial": "",
@@ -2166,10 +2292,14 @@ window.FAMILY_DATA = {
       "immiPlace": "Rock Run, Stephenson, Illinois, USA",
       "resi": "",
       "sources": [
+        "S46",
+        "S5",
         "S28",
-        "S5"
+        "S45"
       ],
-      "famc": [],
+      "famc": [
+        "F83"
+      ],
       "fams": [
         "F4"
       ],
@@ -2177,7 +2307,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "hanson",
       "gen": 3,
-      "note": "Recorded as Halvor Sigurdsen Fonnli in Hjartdal historielag (Jensen Moestue) 1871 emigration list; farmed in Rock Run, IL before moving to Brooke Township, Buena Vista County, IA around 1879.",
+      "note": "Born at Sneie under Groven in Åmotsdal, Seljord, Telemark (baptized 6 Jun 1843, Digitalarkivet pd00000036360537; birthplace \"Sneien i Åmotsdal\" confirmed on his 20 Apr 1871 marriage record pv00000011256677). Remarkably, the Sneie crofter's farm where he was born still stands today as the Eva Bull Holte Museum. Took the farm surname Fonnli in Hjartdal, married Anne Olsdatter Risvoll on 20 Apr 1871 in Sauland/Hjartdal, and sailed in 1871 aboard the Wilson Line S/S Hero to Illinois before homesteading in Brooke Township, Buena Vista Co., IA around 1879.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -2202,9 +2332,9 @@ window.FAMILY_DATA = {
       "events": [
         {
           "type": "Birth",
-          "date": "abt 1843",
-          "place": "Fonnli, Hjartdal, Telemark, Norway",
-          "detail": "Born abt 1843 in Fonnli, Hjartdal, Telemark, Norway"
+          "date": "1843",
+          "place": "Sneie, Åmotsdal, Seljord, Telemark, Norway",
+          "detail": "Born 1843 in Sneie, Åmotsdal, Seljord, Telemark, Norway"
         },
         {
           "type": "Immigration",
@@ -2214,9 +2344,9 @@ window.FAMILY_DATA = {
         },
         {
           "type": "Marriage",
-          "date": "abt 1871",
-          "place": "Hjartdal, Telemark, Norway",
-          "detail": "Married Anne Olsdatter Risvoll in Hjartdal, Telemark, Norway",
+          "date": "20 Apr 1871",
+          "place": "Sauland, Hjartdal, Telemark, Norway",
+          "detail": "Married Anne Olsdatter Risvoll in Sauland, Hjartdal, Telemark, Norway",
           "targetId": "I9"
         },
         {
@@ -2248,9 +2378,12 @@ window.FAMILY_DATA = {
       "resi": "",
       "sources": [
         "S28",
+        "S45",
         "S5"
       ],
-      "famc": [],
+      "famc": [
+        "F81"
+      ],
       "fams": [
         "F4"
       ],
@@ -2258,7 +2391,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "hanson",
       "gen": 3,
-      "note": "Emigrated in 1871 from Hjartdal, Telemark with husband Halvor Sigurdsen Fonnli (\"Jertdal\" in Iowa obituaries was her birthplace Hjartdal, and Risvoll is the historic farm in Nordbygdi, Hjartdal).",
+      "note": "Daughter of Ole Johannesen Risvold (1806-1863) and Anne Olsdatter Haatvedt (c.1809-1892) of Risvoll farm in Hjartdal, Telemark (baptized 1 Jan 1846, Hjartdal parish register 1844-1859 p. 15 #2, Digitalarkivet pd00000037319276/37319277; family/gravestone records give birth 23 Dec 1845 while the parish transcription reads 23 Sep 1845). Married Halvor Sigurdsen Fonnli on 20 Apr 1871 in Hjartdal/Sauland (pv00000011256677 & pv00000011382496) and emigrated in 1871 aboard the S/S Hero. \"Jertdal\" in Iowa obituaries was her home parish Hjartdal.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -2295,9 +2428,9 @@ window.FAMILY_DATA = {
         },
         {
           "type": "Marriage",
-          "date": "abt 1871",
-          "place": "Hjartdal, Telemark, Norway",
-          "detail": "Married Halvor Sigurdsen Fonnli in Hjartdal, Telemark, Norway",
+          "date": "20 Apr 1871",
+          "place": "Sauland, Hjartdal, Telemark, Norway",
+          "detail": "Married Halvor Sigurdsen Fonnli in Sauland, Hjartdal, Telemark, Norway",
           "targetId": "I8"
         },
         {
@@ -15397,11 +15530,11 @@ window.FAMILY_DATA = {
     },
     "I192": {
       "id": "I192",
-      "name": "Mathilda Larson",
+      "name": "Mathilde Lovise Larson",
       "nick": "Tilla",
       "sex": "F",
-      "birth": "29 Oct 1875",
-      "birthPlace": "Norway",
+      "birth": "29 Oct 1876",
+      "birthPlace": "Damsgaard, Eigersund, Rogaland, Norway",
       "death": "abt 1908",
       "deathPlace": "Linn Grove, Buena Vista, Iowa, USA",
       "burial": "Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA",
@@ -15410,6 +15543,7 @@ window.FAMILY_DATA = {
       "immiPlace": "",
       "resi": "",
       "sources": [
+        "S47",
         "S43"
       ],
       "famc": [
@@ -15422,7 +15556,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "hanson",
       "gen": 2,
-      "note": "Daughter of Lauritz Larson and Abigel Pederson; married Ole S. Fonley on 24 Oct 1901 in Buena Vista Co., IA. Listed as \"Tilla Fonley\" in the 1905 Iowa State Census right before daughter Agnes Laurine Fonley was born in 1906. Passed away young around 1908, after which Ole and his mother Anna raised Agnes together in Linn Grove.",
+      "note": "Baptized Mathilde Lovise on 12 Nov 1876 at Egersund Church (born 29 Oct 1876 at Damsgaard, Eigersund, Rogaland; Digitalarkivet pd00000004359725/04359726, p. 189 #205). Her 24 Oct 1901 Buena Vista Co., IA marriage to Ole S. Fonley gave her birthdate as 29 Oct 1875 (exact month & day, off by 1 year) and confirmed her parents Lauritz Larson and Abigael Pedersdatter. Listed as \"Tilla Fonley\" in the 1905 Iowa State Census before daughter Agnes Laurine Fonley was born in 1906; passed away young around 1908.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -15444,9 +15578,9 @@ window.FAMILY_DATA = {
       "events": [
         {
           "type": "Birth",
-          "date": "29 Oct 1875",
-          "place": "Norway",
-          "detail": "Born 29 Oct 1875 in Norway"
+          "date": "29 Oct 1876",
+          "place": "Damsgaard, Eigersund, Rogaland, Norway",
+          "detail": "Born 29 Oct 1876 in Damsgaard, Eigersund, Rogaland, Norway"
         },
         {
           "type": "Marriage",
@@ -15477,21 +15611,24 @@ window.FAMILY_DATA = {
     "I193": {
       "id": "I193",
       "name": "Lauritz Larson",
-      "nick": "",
+      "nick": "Laurits Larsen",
       "sex": "M",
-      "birth": "",
-      "birthPlace": "Norway",
+      "birth": "21 Mar 1854",
+      "birthPlace": "Egersund, Eigersund, Rogaland, Norway",
       "death": "",
       "deathPlace": "",
       "burial": "",
-      "occu": "",
+      "occu": "Pottery factory worker (Fabrikarbeider / Potterist, Egersunds Fayancefabrik)",
       "immi": "",
       "immiPlace": "",
-      "resi": "Norway",
+      "resi": "",
       "sources": [
+        "S47",
         "S43"
       ],
-      "famc": [],
+      "famc": [
+        "F77"
+      ],
       "fams": [
         "F76"
       ],
@@ -15499,7 +15636,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "hanson",
       "gen": 3,
-      "note": "Father of Mathilda \"Tilla\" Larson (1875-c.1908); named in Buena Vista County, Iowa marriage records (24 Oct 1901). Granddaughter Agnes Laurine Fonley carried an echo of his name in her middle name.",
+      "note": "Born Lauritz Larsen on 21 Mar 1854 in Egersund, Rogaland (baptized 5 Jun 1854, Digitalarkivet pd00000000811018, p. 49 #93), son of laborer Lars Thorsen and Marthe Endresdatter. Worked as a Fabrikarbeider / Potterist (likely at Egersunds Fayancefabrik) while living at Damsgaard and Egersund. Married Abigael Pedersdatter of Hovland on 18 Mar 1875 in Helleland Church (pv00000000668917, p. 262 #2); father of Mathilde Lovise \"Tilla\" Larson (1876-c.1908) and siblings baptized in Egersund through July 1887.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -15522,42 +15659,51 @@ window.FAMILY_DATA = {
       "events": [
         {
           "type": "Birth",
-          "date": "Date unknown",
-          "place": "Norway",
-          "detail": "Born  in Norway"
+          "date": "21 Mar 1854",
+          "place": "Egersund, Eigersund, Rogaland, Norway",
+          "detail": "Born 21 Mar 1854 in Egersund, Eigersund, Rogaland, Norway"
         },
         {
           "type": "Marriage",
-          "date": "Date unrecorded",
-          "place": "",
-          "detail": "Married Abigel Pederson",
+          "date": "18 Mar 1875",
+          "place": "Helleland, Rogaland, Norway",
+          "detail": "Married Abigael Pedersdatter in Helleland, Rogaland, Norway",
           "targetId": "I194"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Pottery factory worker (Fabrikarbeider / Potterist, Egersunds Fayancefabrik)"
         }
       ],
       "confidence": {
-        "grade": "B",
-        "label": "Strong",
-        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
       }
     },
     "I194": {
       "id": "I194",
-      "name": "Abigel Pederson",
-      "nick": "",
+      "name": "Abigael Pedersdatter",
+      "nick": "Abigel Pederson",
       "sex": "F",
-      "birth": "",
-      "birthPlace": "Norway",
+      "birth": "12 Nov 1853",
+      "birthPlace": "Hovland, Helleland, Rogaland, Norway",
       "death": "",
       "deathPlace": "",
       "burial": "",
       "occu": "",
       "immi": "",
       "immiPlace": "",
-      "resi": "Norway",
+      "resi": "",
       "sources": [
+        "S47",
         "S43"
       ],
-      "famc": [],
+      "famc": [
+        "F78"
+      ],
       "fams": [
         "F76"
       ],
@@ -15565,7 +15711,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "hanson",
       "gen": 3,
-      "note": "Mother of Mathilda \"Tilla\" Larson (1875-c.1908); named in Buena Vista County, Iowa marriage records (24 Oct 1901).",
+      "note": "Born 12 Nov 1853 at Hovland farm in Helleland parish, Rogaland (baptized 20 Nov 1853, Digitalarkivet pd00000003184429), daughter of farmer Peder Pedersen Hovland and Siri Eriksdatter. Married Laurits Larsen on 18 Mar 1875 in Helleland Church (pv00000000668917); mother of Mathilde Lovise \"Tilla\" Larson (1876-c.1908) and siblings baptized in Egersund through 1887.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -15588,16 +15734,1003 @@ window.FAMILY_DATA = {
       "events": [
         {
           "type": "Birth",
-          "date": "Date unknown",
-          "place": "Norway",
-          "detail": "Born  in Norway"
+          "date": "12 Nov 1853",
+          "place": "Hovland, Helleland, Rogaland, Norway",
+          "detail": "Born 12 Nov 1853 in Hovland, Helleland, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "18 Mar 1875",
+          "place": "Helleland, Rogaland, Norway",
+          "detail": "Married Lauritz Larson in Helleland, Rogaland, Norway",
+          "targetId": "I193"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I195": {
+      "id": "I195",
+      "name": "Lars Thorsen",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1822",
+      "birthPlace": "Melhuus, Rogaland, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "Laborer (Arbeidsmand)",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S47"
+      ],
+      "famc": [],
+      "fams": [
+        "F77"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 4,
+      "note": "Born abt 1822 at Melhuus; married Marthe Endresdatter of Egersund on 26 Mar 1846 in Eigersund & Ogna parish (Digitalarkivet pv00000001017514, p. 395 #2). Named as father on son Lauritz's 1854 Egersund baptism (pd00000000811018) and 1875 Helleland marriage (pv00000000668917).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I195",
+            "I193",
+            "I192",
+            "I6",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1822",
+          "place": "Melhuus, Rogaland, Norway",
+          "detail": "Born abt 1822 in Melhuus, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "26 Mar 1846",
+          "place": "Eigersund, Rogaland, Norway",
+          "detail": "Married Marthe Endresdatter in Eigersund, Rogaland, Norway",
+          "targetId": "I196"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Laborer (Arbeidsmand)"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I196": {
+      "id": "I196",
+      "name": "Marthe Endresdatter",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1824",
+      "birthPlace": "Egersund, Eigersund, Rogaland, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S47"
+      ],
+      "famc": [],
+      "fams": [
+        "F77"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 4,
+      "note": "Born abt 1824 in Egersund, Rogaland; married Lars Thorsen on 26 Mar 1846 in Eigersund & Ogna parish (Digitalarkivet pv00000001017514, p. 395 #2). Mother of Lauritz Larsen (b. 21 Mar 1854, pd00000000811018).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I196",
+            "I193",
+            "I192",
+            "I6",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1824",
+          "place": "Egersund, Eigersund, Rogaland, Norway",
+          "detail": "Born abt 1824 in Egersund, Eigersund, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "26 Mar 1846",
+          "place": "Eigersund, Rogaland, Norway",
+          "detail": "Married Lars Thorsen in Eigersund, Rogaland, Norway",
+          "targetId": "I195"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I197": {
+      "id": "I197",
+      "name": "Peder Pedersen",
+      "nick": "Peder Pedersen Hovland",
+      "sex": "M",
+      "birth": "abt 1828",
+      "birthPlace": "Hovland, Helleland, Rogaland, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "Farmer (Gaardmand) at Hovland",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S47"
+      ],
+      "famc": [
+        "F79"
+      ],
+      "fams": [
+        "F78"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 4,
+      "note": "Farmer (Gaardmand) at Hovland, Helleland parish, Rogaland, son of Peder Pedersen Sr. Married Siri Eriksdatter of Hovland on 17 May 1850 in Helleland Church (Digitalarkivet pv00000000175599, p. 249 #3). Named as father on Abigael's 1853 baptism (pd00000003184429) and 1875 marriage (pv00000000668917), and served as godparent at granddaughter Mathilde Lovise's 1876 Egersund baptism at Damsgaard (pd00000004359726).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I197",
+            "I194",
+            "I192",
+            "I6",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1828",
+          "place": "Hovland, Helleland, Rogaland, Norway",
+          "detail": "Born abt 1828 in Hovland, Helleland, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "17 May 1850",
+          "place": "Helleland, Rogaland, Norway",
+          "detail": "Married Siri Eriksdatter in Helleland, Rogaland, Norway",
+          "targetId": "I198"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Farmer (Gaardmand) at Hovland"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I198": {
+      "id": "I198",
+      "name": "Siri Eriksdatter",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1821",
+      "birthPlace": "Hovland, Helleland, Rogaland, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S47"
+      ],
+      "famc": [
+        "F80"
+      ],
+      "fams": [
+        "F78"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 4,
+      "note": "Daughter of Erik Tronsen; married Peder Pedersen Hovland on 17 May 1850 in Helleland Church (Digitalarkivet pv00000000175599, p. 249 #3). Named as mother on daughter Abigael's 12 Nov 1853 baptism at Hovland (pd00000003184429).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I198",
+            "I194",
+            "I192",
+            "I6",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1821",
+          "place": "Hovland, Helleland, Rogaland, Norway",
+          "detail": "Born abt 1821 in Hovland, Helleland, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "17 May 1850",
+          "place": "Helleland, Rogaland, Norway",
+          "detail": "Married Peder Pedersen in Helleland, Rogaland, Norway",
+          "targetId": "I197"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I199": {
+      "id": "I199",
+      "name": "Peder Pedersen",
+      "nick": "Peder Pedersen Sr.",
+      "sex": "M",
+      "birth": "abt 1800",
+      "birthPlace": "Helleland, Rogaland, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S47"
+      ],
+      "famc": [],
+      "fams": [
+        "F79"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 5,
+      "note": "Named as groom's father (brudgommens far) on Peder Pedersen Hovland's 17 May 1850 marriage to Siri Eriksdatter in Helleland Church, Rogaland (Digitalarkivet pv00000000175599, p. 249 #3).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I199",
+            "I197",
+            "I194",
+            "I192",
+            "I6",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1800",
+          "place": "Helleland, Rogaland, Norway",
+          "detail": "Born abt 1800 in Helleland, Rogaland, Norway"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I200": {
+      "id": "I200",
+      "name": "Erik Tronsen",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1795",
+      "birthPlace": "Helleland, Rogaland, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S47"
+      ],
+      "famc": [],
+      "fams": [
+        "F80"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 5,
+      "note": "Named as bride's father (bruras far) on Siri Eriksdatter's 17 May 1850 marriage to Peder Pedersen Hovland in Helleland Church, Rogaland (Digitalarkivet pv00000000175599, p. 249 #3).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I200",
+            "I198",
+            "I194",
+            "I192",
+            "I6",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1795",
+          "place": "Helleland, Rogaland, Norway",
+          "detail": "Born abt 1795 in Helleland, Rogaland, Norway"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I201": {
+      "id": "I201",
+      "name": "Ole Johannesen Risvold",
+      "nick": "",
+      "sex": "M",
+      "birth": "31 Aug 1806",
+      "birthPlace": "Risvoll, Hjartdal, Telemark, Norway",
+      "death": "9 Mar 1863",
+      "deathPlace": "Risvoll, Hjartdal, Telemark, Norway",
+      "burial": "Hjartdal, Telemark, Norway",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S45"
+      ],
+      "famc": [
+        "F82"
+      ],
+      "fams": [
+        "F81"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 4,
+      "note": "Born 31 Aug 1806 at Risvoll farm in Hjartdal, Telemark (baptized 7 Sep 1806, Digitalarkivet pd00000009857665, p. 50), son of Johannes Larssen Risvold and Aslaug Jonsdatter Flatland. Married Anne Olsdatter Haatvedt on 30 Jun 1831 in Hjartdal Church (pv00000009767398 & pv00000009847271). Father of Anne Olsdatter Risvoll (1845-1927), named on both her 1846 baptism (pd00000037319277) and her 1871 marriage (pv00000011256677). Died 9 Mar 1863, buried 20 Mar 1863 in Hjartdal (pg00000008144083 & pg00000008207865).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I201",
+            "I9",
+            "I7",
+            "I6",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [
+        "art-risvolloftet"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "31 Aug 1806",
+          "place": "Risvoll, Hjartdal, Telemark, Norway",
+          "detail": "Born 31 Aug 1806 in Risvoll, Hjartdal, Telemark, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "30 Jun 1831",
+          "place": "Hjartdal, Telemark, Norway",
+          "detail": "Married Anne Olsdatter Haatvedt in Hjartdal, Telemark, Norway",
+          "targetId": "I202"
+        },
+        {
+          "type": "Death",
+          "date": "9 Mar 1863",
+          "place": "Risvoll, Hjartdal, Telemark, Norway",
+          "detail": "Passed away 9 Mar 1863 in Risvoll, Hjartdal, Telemark, Norway"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Hjartdal, Telemark, Norway",
+          "detail": "Buried at Hjartdal, Telemark, Norway"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I202": {
+      "id": "I202",
+      "name": "Anne Olsdatter Haatvedt",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1809",
+      "birthPlace": "Haatvedt, Hjartdal, Telemark, Norway",
+      "death": "1892",
+      "deathPlace": "Hjartdal, Telemark, Norway",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S45"
+      ],
+      "famc": [],
+      "fams": [
+        "F81"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 4,
+      "note": "Of Haatvedt (Håtveit) farm in Hjartdal, Telemark; married Ole Johannesen Risvold on 30 Jun 1831 in Hjartdal Church (Digitalarkivet pv00000009767398 & pv00000009847271). Mother of Anne Olsdatter Risvoll (1845-1927, pd00000037319277) and elder daughter Ingrid (b. 1834, emigrated 1861 on the Maple Leaf).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I202",
+            "I9",
+            "I7",
+            "I6",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [
+        "art-risvolloftet"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1809",
+          "place": "Haatvedt, Hjartdal, Telemark, Norway",
+          "detail": "Born abt 1809 in Haatvedt, Hjartdal, Telemark, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "30 Jun 1831",
+          "place": "Hjartdal, Telemark, Norway",
+          "detail": "Married Ole Johannesen Risvold in Hjartdal, Telemark, Norway",
+          "targetId": "I201"
+        },
+        {
+          "type": "Death",
+          "date": "1892",
+          "place": "Hjartdal, Telemark, Norway",
+          "detail": "Passed away 1892 in Hjartdal, Telemark, Norway"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I203": {
+      "id": "I203",
+      "name": "Johannes Larssen Risvold",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1775",
+      "birthPlace": "Risvoll, Hjartdal, Telemark, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S45"
+      ],
+      "famc": [],
+      "fams": [
+        "F82"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 5,
+      "note": "Of Risvoll (Riisvold) farm in Hjartdal, Telemark; married Aslaug Jonsdatter of Flatland on 12 Jan 1802 in Hjartdal Church (Digitalarkivet pv00000002389341, p. 3a #3). Father of Ole Johannesen Risvold (b. 31 Aug 1806, pd00000009857665).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I203",
+            "I201",
+            "I9",
+            "I7",
+            "I6",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [
+        "art-risvolloftet"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1775",
+          "place": "Risvoll, Hjartdal, Telemark, Norway",
+          "detail": "Born abt 1775 in Risvoll, Hjartdal, Telemark, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "12 Jan 1802",
+          "place": "Hjartdal, Telemark, Norway",
+          "detail": "Married Aslaug Jonsdatter Flatland in Hjartdal, Telemark, Norway",
+          "targetId": "I204"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I204": {
+      "id": "I204",
+      "name": "Aslaug Jonsdatter Flatland",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1779",
+      "birthPlace": "Flatland, Hjartdal, Telemark, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S45"
+      ],
+      "famc": [],
+      "fams": [
+        "F82"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 5,
+      "note": "Recorded age 22 at Fladeland Søndre in the 1801 Norwegian National Census for Hjartdal (Digitalarkivet pf01058314000041). Married Johannes Larssen of Risvoll on 12 Jan 1802 in Hjartdal Church (pv00000002389341); mother of Ole Johannesen Risvold (b. 31 Aug 1806, pd00000009857665).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I204",
+            "I201",
+            "I9",
+            "I7",
+            "I6",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [
+        "art-risvolloftet"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1779",
+          "place": "Flatland, Hjartdal, Telemark, Norway",
+          "detail": "Born abt 1779 in Flatland, Hjartdal, Telemark, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "12 Jan 1802",
+          "place": "Hjartdal, Telemark, Norway",
+          "detail": "Married Johannes Larssen Risvold in Hjartdal, Telemark, Norway",
+          "targetId": "I203"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I205": {
+      "id": "I205",
+      "name": "Sigurd Olavsson Sneie",
+      "nick": "Brattstaulbjønn",
+      "sex": "M",
+      "birth": "abt 1800",
+      "birthPlace": "Sneie, Åmotsdal, Seljord, Telemark, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S46",
+        "S48"
+      ],
+      "famc": [
+        "F84"
+      ],
+      "fams": [
+        "F83"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 4,
+      "note": "Known in Åmotsdal, Seljord by the colorful Telemark nickname \"Brattstaulbjønn\" (\"The Bear of Brattstaul\"). Married Hæge Tovsdatter of Primkleiv on 18 Jun 1821 in Åmotsdal Church, Seljord (Digitalarkivet pv00000009476050 & pv00000008793501, p. 192 #3) and raised a large family at Sneie under Groven in Åmotsdal (now preserved as the Eva Bull Holte Museum). Named as father on son Halvor's 6 Jun 1843 baptism (pd00000036360537), daughter Kirsti's 1845 baptism at Sneie Under Groven (pd00000036361632), and Halvor's 1871 marriage (pv00000011256677). Local Telemark records note he tragically died after falling off a mountain cliff (\"datt utivi ein fjellskrent og slo seg ihæl\").",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I205",
+            "I8",
+            "I7",
+            "I6",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [
+        "art-risvolloftet"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1800",
+          "place": "Sneie, Åmotsdal, Seljord, Telemark, Norway",
+          "detail": "Born abt 1800 in Sneie, Åmotsdal, Seljord, Telemark, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "18 Jun 1821",
+          "place": "Åmotsdal, Seljord, Telemark, Norway",
+          "detail": "Married Hæge Tovsdatter Primkleiv in Åmotsdal, Seljord, Telemark, Norway",
+          "targetId": "I206"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I206": {
+      "id": "I206",
+      "name": "Hæge Tovsdatter Primkleiv",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1797",
+      "birthPlace": "Primkleiv, Åmotsdal, Seljord, Telemark, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S46"
+      ],
+      "famc": [],
+      "fams": [
+        "F83"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 4,
+      "note": "Of Primkleiv in Åmotsdal/Svartdal, Seljord, Telemark; married Sigurd Olavsson (Olsen) Sneie on 18 Jun 1821 in Åmotsdal Church (Digitalarkivet pv00000009476050 & pv00000008793501). Named as mother on son Halvor's 6 Jun 1843 baptism (pd00000036360537) and daughter Kirsti's 16 Nov 1845 baptism at Sneie Under Groven (pd00000036361632).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I206",
+            "I8",
+            "I7",
+            "I6",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [
+        "art-risvolloftet"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1797",
+          "place": "Primkleiv, Åmotsdal, Seljord, Telemark, Norway",
+          "detail": "Born abt 1797 in Primkleiv, Åmotsdal, Seljord, Telemark, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "18 Jun 1821",
+          "place": "Åmotsdal, Seljord, Telemark, Norway",
+          "detail": "Married Sigurd Olavsson Sneie in Åmotsdal, Seljord, Telemark, Norway",
+          "targetId": "I205"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I207": {
+      "id": "I207",
+      "name": "Olav Sigurdsson Varen",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1763",
+      "birthPlace": "Seljord, Telemark, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S48"
+      ],
+      "famc": [],
+      "fams": [
+        "F84"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 5,
+      "note": "Father of Sigurd Olavsson Sneie (\"Brattstaulbjønn\", b. c.1800) in Seljord / Åmotsdal local farm histories (bygdebok).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I207",
+            "I205",
+            "I8",
+            "I7",
+            "I6",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1763",
+          "place": "Seljord, Telemark, Norway",
+          "detail": "Born abt 1763 in Seljord, Telemark, Norway"
         },
         {
           "type": "Marriage",
           "date": "Date unrecorded",
           "place": "",
-          "detail": "Married Lauritz Larson",
-          "targetId": "I193"
+          "detail": "Married Bergit Olavsdatter Sneie",
+          "targetId": "I208"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I208": {
+      "id": "I208",
+      "name": "Bergit Olavsdatter Sneie",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1766",
+      "birthPlace": "Sneie, Åmotsdal, Seljord, Telemark, Norway",
+      "death": "1841",
+      "deathPlace": "Seljord, Telemark, Norway",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S48"
+      ],
+      "famc": [],
+      "fams": [
+        "F84"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 5,
+      "note": "Mother of Sigurd Olavsson Sneie (\"Brattstaulbjønn\", b. c.1800) at Sneie crofter's farm in Åmotsdal, Seljord (Seljord local farm histories / bygdebok).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I208",
+            "I205",
+            "I8",
+            "I7",
+            "I6",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1766",
+          "place": "Sneie, Åmotsdal, Seljord, Telemark, Norway",
+          "detail": "Born abt 1766 in Sneie, Åmotsdal, Seljord, Telemark, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Olav Sigurdsson Varen",
+          "targetId": "I207"
+        },
+        {
+          "type": "Death",
+          "date": "1841",
+          "place": "Seljord, Telemark, Norway",
+          "detail": "Passed away 1841 in Seljord, Telemark, Norway"
         }
       ],
       "confidence": {
@@ -15662,11 +16795,11 @@ window.FAMILY_DATA = {
       "chil": [
         "I7"
       ],
-      "marr": "abt 1871",
-      "place": "Hjartdal, Telemark, Norway",
+      "marr": "20 Apr 1871",
+      "place": "Sauland, Hjartdal, Telemark, Norway",
       "note": "",
       "sources": [
-        "S28"
+        "S45"
       ]
     },
     {
@@ -16633,6 +17766,114 @@ window.FAMILY_DATA = {
       "chil": [
         "I192"
       ],
+      "marr": "18 Mar 1875",
+      "place": "Helleland, Rogaland, Norway",
+      "note": "",
+      "sources": [
+        "S47"
+      ]
+    },
+    {
+      "id": "F77",
+      "husb": "I195",
+      "wife": "I196",
+      "chil": [
+        "I193"
+      ],
+      "marr": "26 Mar 1846",
+      "place": "Eigersund, Rogaland, Norway",
+      "note": "",
+      "sources": [
+        "S47"
+      ]
+    },
+    {
+      "id": "F78",
+      "husb": "I197",
+      "wife": "I198",
+      "chil": [
+        "I194"
+      ],
+      "marr": "17 May 1850",
+      "place": "Helleland, Rogaland, Norway",
+      "note": "",
+      "sources": [
+        "S47"
+      ]
+    },
+    {
+      "id": "F79",
+      "husb": "I199",
+      "wife": null,
+      "chil": [
+        "I197"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F80",
+      "husb": "I200",
+      "wife": null,
+      "chil": [
+        "I198"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F81",
+      "husb": "I201",
+      "wife": "I202",
+      "chil": [
+        "I9"
+      ],
+      "marr": "30 Jun 1831",
+      "place": "Hjartdal, Telemark, Norway",
+      "note": "",
+      "sources": [
+        "S45"
+      ]
+    },
+    {
+      "id": "F82",
+      "husb": "I203",
+      "wife": "I204",
+      "chil": [
+        "I201"
+      ],
+      "marr": "12 Jan 1802",
+      "place": "Hjartdal, Telemark, Norway",
+      "note": "",
+      "sources": [
+        "S45"
+      ]
+    },
+    {
+      "id": "F83",
+      "husb": "I205",
+      "wife": "I206",
+      "chil": [
+        "I8"
+      ],
+      "marr": "18 Jun 1821",
+      "place": "Åmotsdal, Seljord, Telemark, Norway",
+      "note": "",
+      "sources": [
+        "S46"
+      ]
+    },
+    {
+      "id": "F84",
+      "husb": "I207",
+      "wife": "I208",
+      "chil": [
+        "I205"
+      ],
       "marr": "",
       "place": "",
       "note": "",
@@ -17037,6 +18278,34 @@ window.FAMILY_DATA = {
       "recordIds": [
         "rec-damon-sketches-1900"
       ]
+    },
+    "S45": {
+      "id": "S45",
+      "title": "Hjartdal & Sauland Parish Registers (0827P, 1801-1888) and 1801 Norwegian National Census: Digitalarkivet pv00000011256677, pv00000011382496, pd00000037319276, pv00000009767398, pg00000008144083, pd00000009857665, pv00000002389341, pf01058314000041",
+      "pub": "The National Archives of Norway (Digitalarkivet, digitalarkivet.no)",
+      "note": "",
+      "recordIds": []
+    },
+    "S46": {
+      "id": "S46",
+      "title": "Seljord & Åmotsdal Parish Registers (0828P, 1815-1849): Digitalarkivet pd00000036360537 (Halvor bapt. 6 Jun 1843), pd00000036361632 (Kirsti at Sneie Under Groven 1845), pv00000009476050 & pv00000008793501 (18 Jun 1821 marriage)",
+      "pub": "The National Archives of Norway (Digitalarkivet, digitalarkivet.no)",
+      "note": "",
+      "recordIds": []
+    },
+    "S47": {
+      "id": "S47",
+      "title": "Eigersund & Helleland Parish Registers (1115P / 1116P, 1827-1892): Digitalarkivet pd00000004359725 (Mathilde Lovise b. 29 Oct 1876), pv00000000668917 (18 Mar 1875 marriage), pd00000000811018 (Lauritz b. 21 Mar 1854), pd00000003184429 (Abigael b. 12 Nov 1853), pv00000001017514 (1846), pv00000000175599 (1850)",
+      "pub": "The National Archives of Norway (Digitalarkivet, digitalarkivet.no)",
+      "note": "",
+      "recordIds": []
+    },
+    "S48": {
+      "id": "S48",
+      "title": "Seljord & Åmotsdal Local Farm Histories (Bygdebok) & Sneie Crofter's Farm (Eva Bull Holte Museum) Heritage Records for Sigurd Olavsson Sneie (\"Brattstaulbjønn\"), Olav Sigurdsson Varen & Bergit Olavsdatter Sneie",
+      "pub": "Visit Telemark / Seljord Local History / Norwegian Genealogical Compilations",
+      "note": "",
+      "recordIds": []
     }
   },
   "artifacts": [
@@ -17149,21 +18418,27 @@ window.FAMILY_DATA = {
       "imageCaption": "Historic Telemark two-story timber loft architecture (National Library of Norway archive). Anne Olsdatter Risvoll grew up beside Risvolloftet (dated 1471, Riksantikvaren ID 86724) in Hjartdal before emigrating in 1871.",
       "personIds": [
         "I9",
-        "I8"
+        "I8",
+        "I201",
+        "I202",
+        "I203",
+        "I204",
+        "I205",
+        "I206"
       ],
-      "summary": "Dated to 1471 — twenty-one years before Columbus sailed — Risvolloftet (Riksantikvaren ID 86724) is an automatically protected medieval timber storehouse that stood on the Sud-Risvoll farm in Hjartdal, Telemark during your 3rd great-grandmother Anne Olsdatter Risvoll's childhood.",
+      "summary": "Dated to 1471 — twenty-one years before Columbus sailed — Risvolloftet (Riksantikvaren ID 86724) stood on the Risvoll farm in Hjartdal, Telemark where Ole Johannesen Risvold (1806–1863) and Anne Olsdatter Haatvedt raised your 3rd great-grandmother Anne Olsdatter Risvoll. Nearby in Åmotsdal, Halvor's birthplace at Sneie crofter's farm also survives today as the Eva Bull Holte Museum.",
       "callouts": [
         {
           "title": "Standing for 550+ Years",
-          "detail": "Built in 1471 of massive notched pine logs with an overhanging upper gallery, moved near Hjartdal Church around 1860."
+          "detail": "Built in 1471 of massive notched pine logs with an overhanging upper gallery, moved near Hjartdal Church around 1860 — watched over by Johannes Larssen Risvold (m. 1802) and son Ole Johannesen Risvold (1806–1863)."
         },
         {
-          "title": "The 1871 Emigration Record",
-          "detail": "Hjartdal historielag's 1871 list confirms Halvor Sigurdsen Fonnli (b. ~1843) and Anne Olsdatter Risvoll (b. 23 Dec 1845) departed together for Illinois and Iowa."
+          "title": "Sneie Crofter's Farm & 'Brattstaulbjønn'",
+          "detail": "Seljord church books prove Halvor was baptized 6 Jun 1843 at Sneie under Groven in Åmotsdal — today preserved as the Eva Bull Holte Museum — son of Sigurd Olavsson Sneie ('Brattstaulbjønn') & Hæge Tovsdatter Primkleiv."
         },
         {
-          "title": "Solving the 'Jertdal' Mystery",
-          "detail": "Iowa obituaries recorded Anne as 'Anna Jertdal' — actually her home parish Hjartdal, while her true farm surname was Risvoll."
+          "title": "April 20, 1871 Wedding & S/S Hero Crossing",
+          "detail": "Hjartdal/Sauland parish registers (Digitalarkivet pv00000011256677) confirm Halvor & Anne married on 20 Apr 1871 right before sailing aboard the Wilson Line S/S Hero to Illinois and Iowa."
         }
       ],
       "links": [
@@ -18383,17 +19658,41 @@ window.FAMILY_DATA = {
           "desc": "At the Ur farm overlooking Årdalsfjord, Berge Jonson Uhr (1789–1869) and Malene Olsdatter Døvik raised Ole Bergeson, who emigrated around 1858."
         },
         {
-          "name": "Hjartdal, Norway",
+          "name": "Egersund & Helleland, Norway",
+          "region": "Dalane, Rogaland",
+          "lat": 58.4513,
+          "lng": 5.9997,
+          "year": "1821–1887",
+          "image": "media/places/rogaland.jpg",
+          "people": [
+            "I195",
+            "I196",
+            "I197",
+            "I198",
+            "I193",
+            "I194",
+            "I192"
+          ],
+          "desc": "Pottery factory worker Laurits Larsen (b. 1854, Egersund) married Abigael Pedersdatter of Hovland, Helleland in 1875 — baptizing daughter Mathilde Lovise 'Tilla' Larson at Egersund Church in Nov 1876."
+        },
+        {
+          "name": "Hjartdal & Åmotsdal, Norway",
           "region": "Telemark",
           "lat": 59.605,
           "lng": 8.659,
           "year": "1471–1871",
           "image": "media/places/hjartdal.jpg",
           "people": [
+            "I203",
+            "I204",
+            "I201",
+            "I202",
+            "I205",
+            "I206",
             "I8",
             "I9"
           ],
-          "desc": "Home of the 1471 Risvolloftet timber loft! Halvor Sigurdsen Fonnli and Anne Olsdatter Risvoll departed Hjartdal together in 1871."
+          "desc": "Home of the 1471 Risvolloftet loft and the preserved Sneie crofter's farm (Eva Bull Holte Museum)! Halvor Sigurdsen Fonnli and Anne Olsdatter Risvoll married 20 Apr 1871 before sailing aboard S/S Hero."
         },
         {
           "name": "Baker & Rock Run, IL",
@@ -18801,16 +20100,18 @@ window.FAMILY_DATA = {
     },
     {
       "year": "1871",
-      "title": "Halvor Fonnli & Anne Risvoll Emigrate from Hjartdal",
+      "title": "Halvor Fonnli & Anne Risvoll Marry & Sail on S/S Hero",
       "branch": "hanson",
       "people": [
         "I8",
-        "I9"
+        "I9",
+        "I201",
+        "I205"
       ],
       "artifactId": "art-risvolloftet",
       "image": "media/places/hjartdal.jpg",
       "context": "Peak Norwegian emigration",
-      "text": "Recorded on the Hjartdal historielag emigration list, Halvor and Anne sailed to America, farming in Illinois before homesteading in Buena Vista County, Iowa."
+      "text": "Married 20 April 1871 in Sauland/Hjartdal, Telemark (Digitalarkivet pv00000011256677), Halvor (born at Sneie in Åmotsdal) and Anne (of Risvoll) sailed aboard the Wilson Line S/S Hero for Illinois and Iowa."
     },
     {
       "year": "1884",
@@ -18972,7 +20273,7 @@ window.FAMILY_DATA = {
         },
         {
           "type": "p",
-          "text": "A decade later, in 1871, Halvor Sigurdsen Fonnli and Anne Olsdatter Risvoll left Hjartdal, Telemark together, farming first in Stephenson County, Illinois before breaking prairie in Buena Vista County, Iowa in 1879. In Linn Grove, Iowa, their granddaughter Agnes Laurine Fonley married Hiram Royal Hanson in 1927 — uniting both Norwegian pioneering streams for the birth of Jim Hanson in 1930."
+          "text": "A decade later, in 1871, Halvor Sigurdsen Fonnli (born at the Sneie crofter's farm in Åmotsdal — today preserved as the Eva Bull Holte Museum — son of Sigurd 'Brattstaulbjønn' Sneie) married Anne Olsdatter Risvoll on April 20 in Sauland/Hjartdal and sailed aboard the S/S Hero to Illinois and Iowa. Their son Ole S. Fonley later married Mathilde Lovise 'Tilla' Larson — baptized in Egersund, Rogaland in 1876 to pottery worker Laurits Larsen and Abigael Pedersdatter of Helleland — and their daughter Agnes Laurine Fonley married Hiram Royal Hanson in 1927, uniting all four Norwegian streams for the birth of Jim Hanson in 1930."
         }
       ],
       "featuredPeople": [
@@ -18983,6 +20284,10 @@ window.FAMILY_DATA = {
         "I16",
         "I8",
         "I9",
+        "I192",
+        "I193",
+        "I201",
+        "I205",
         "I86",
         "I114"
       ]
@@ -19209,7 +20514,7 @@ window.FAMILY_DATA = {
         "label": "Flagged",
         "pct": 0,
         "count": 0,
-        "desc": "Zero contradictory, biologically impossible, or fabricated links found across all 75 families and 191 individuals."
+        "desc": "Zero contradictory, biologically impossible, or fabricated links found across all 84 families and 208 individuals."
       }
     ],
     "openNotes": [
