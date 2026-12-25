@@ -7,7 +7,7 @@
   const DATA = window.FAMILY_DATA;
   if (!DATA) return;
 
-  const { meta, branches, genLabels, genOrder, fanSlots, people, families, sources, artifacts, journeys, timeline, chronicle, dedication, discoveries, auditSummary } = DATA;
+  const { meta, branches, genLabels, genOrder, fanSlots, people, families, sources, artifacts, journeys, heatmapPlaces = [], timeline, chronicle, dedication, discoveries, auditSummary } = DATA;
 
   // Quick relationship indexes
   const parentsOf = {};
@@ -50,9 +50,13 @@
     tx: 0,
     ty: 0,
     // Map state
+    mapMode: "journeys", // "journeys" | "heatmap"
     mapJourneyId: "all",
-    mapStyle: "minimal", // "minimal" | "atlas"
+    mapStyle: "minimal", // "minimal" | "atlas" | "dark"
     mapShowArcs: true,
+    heatBranch: "all",
+    heatEra: "all", // "all" | "pre1800" | "1800s" | "1900s"
+    selectedHeatId: null,
     tourIndex: -1,
     tourTimer: null,
     // Artifacts state
@@ -386,31 +390,90 @@
       });
     } else if (state.view === "map") {
       tc.classList.remove("hidden");
-      tc.innerHTML = `
-        <div class="glass-pill ctrl-pill">
-          <button class="ctrl-btn ${state.mapJourneyId === "all" ? "active" : ""}" data-map-filter="all">All Routes</button>
-          ${journeys
-            .map(
-              (j) =>
-                `<button class="ctrl-btn ${state.mapJourneyId === j.id ? "active" : ""}" data-map-filter="${j.id}">
-                  <span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:${j.color};margin-right:4px"></span>${esc(j.name.split(" ")[0])}
-                </button>`
-            )
-            .join("")}
-        </div>`;
-      br.classList.remove("hidden");
-      br.innerHTML = `
-        <div class="glass-pill ctrl-pill">
-          <button class="ctrl-btn ${state.mapShowArcs ? "active" : ""}" id="mapToggleArcs">Arcs</button>
-          <span class="ctrl-sep"></span>
-          <button class="ctrl-btn ${state.mapStyle === "minimal" ? "active" : ""}" data-map-style="minimal">Minimal</button>
-          <button class="ctrl-btn ${state.mapStyle === "atlas" ? "active" : ""}" data-map-style="atlas">Atlas</button>
-        </div>
-        <div class="glass-pill ctrl-pill">
-          <button class="ctrl-btn" id="mapZoomOut">−</button>
-          <button class="ctrl-btn" id="mapZoomIn">+</button>
-          <button class="ctrl-btn" id="mapFitBtn" title="Fit all stops">⊡</button>
-        </div>`;
+      const isHeat = state.mapMode === "heatmap";
+      if (!isHeat) {
+        tc.innerHTML = `
+          <div class="glass-pill ctrl-pill">
+            <button class="ctrl-btn active" data-map-mode="journeys">Journeys</button>
+            <button class="ctrl-btn" data-map-mode="heatmap">Heatmap</button>
+            <span class="ctrl-sep"></span>
+            <button class="ctrl-btn ${state.mapJourneyId === "all" ? "active" : ""}" data-map-filter="all">All Routes</button>
+            ${journeys
+              .map(
+                (j) =>
+                  `<button class="ctrl-btn ${state.mapJourneyId === j.id ? "active" : ""}" data-map-filter="${j.id}">
+                    <span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:${j.color};margin-right:4px"></span>${esc(j.name.split(" ")[0])}
+                  </button>`
+              )
+              .join("")}
+          </div>`;
+        br.classList.remove("hidden");
+        br.innerHTML = `
+          <div class="glass-pill ctrl-pill">
+            <button class="ctrl-btn ${state.mapShowArcs ? "active" : ""}" id="mapToggleArcs">Arcs</button>
+            <span class="ctrl-sep"></span>
+            <button class="ctrl-btn ${state.mapStyle === "minimal" ? "active" : ""}" data-map-style="minimal">Minimal</button>
+            <button class="ctrl-btn ${state.mapStyle === "atlas" ? "active" : ""}" data-map-style="atlas">Atlas</button>
+          </div>
+          <div class="glass-pill ctrl-pill">
+            <button class="ctrl-btn" id="mapZoomOut">−</button>
+            <button class="ctrl-btn" id="mapZoomIn">+</button>
+            <button class="ctrl-btn" id="mapFitBtn" title="Fit all stops">⊡</button>
+          </div>`;
+      } else {
+        tc.innerHTML = `
+          <div class="glass-pill ctrl-pill dark-glass">
+            <button class="ctrl-btn" data-map-mode="journeys">Journeys</button>
+            <button class="ctrl-btn active" data-map-mode="heatmap">Heatmap</button>
+            <span class="ctrl-sep"></span>
+            ${["all", "hanson", "albright", "parsons", "tulk"]
+              .map(
+                (k) =>
+                  `<button class="ctrl-btn ${state.heatBranch === k ? "active" : ""}" data-heat-branch="${k}">${
+                    k === "all" ? "All" : `<span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:${branchAccent(k)};margin-right:4px"></span>${esc(branches[k].short.split(" · ")[0])}`
+                  }</button>`
+              )
+              .join("")}
+            <span class="ctrl-sep"></span>
+            <button class="ctrl-btn ${state.heatEra === "all" ? "active" : ""}" data-heat-era="all">All Eras</button>
+            <button class="ctrl-btn ${state.heatEra === "pre1800" ? "active" : ""}" data-heat-era="pre1800">1600–1799</button>
+            <button class="ctrl-btn ${state.heatEra === "1800s" ? "active" : ""}" data-heat-era="1800s">1800–1879</button>
+            <button class="ctrl-btn ${state.heatEra === "1900s" ? "active" : ""}" data-heat-era="1900s">1880+</button>
+          </div>`;
+        br.classList.remove("hidden");
+        br.innerHTML = `
+          <div class="glass-pill ctrl-pill dark-glass">
+            <button class="ctrl-btn ${state.mapStyle === "dark" ? "active" : ""}" data-map-style="dark">Dark</button>
+            <button class="ctrl-btn ${state.mapStyle === "minimal" ? "active" : ""}" data-map-style="minimal">Minimal</button>
+            <button class="ctrl-btn ${state.mapStyle === "atlas" ? "active" : ""}" data-map-style="atlas">Atlas</button>
+          </div>
+          <div class="glass-pill ctrl-pill dark-glass">
+            <button class="ctrl-btn" id="mapZoomOut">−</button>
+            <button class="ctrl-btn" id="mapZoomIn">+</button>
+            <button class="ctrl-btn" id="mapFitBtn" title="Fit all locations">⊡</button>
+          </div>`;
+      }
+
+      tc.querySelectorAll("[data-map-mode]").forEach((b) =>
+        b.addEventListener("click", () => {
+          const nextMode = b.dataset.mapMode;
+          if (state.mapMode === nextMode) return;
+          stopTourPlayback();
+          state.mapMode = nextMode;
+          state.selectedHeatId = null;
+          state.tourIndex = -1;
+          document.getElementById("placeSheet").classList.add("hidden");
+          if (nextMode === "heatmap") {
+            state.mapStyle = "dark";
+          } else if (state.mapStyle === "dark") {
+            state.mapStyle = "minimal";
+          }
+          applyMapStyle();
+          renderContextualChrome();
+          renderMapFeatures();
+          fitMapBounds();
+        })
+      );
 
       tc.querySelectorAll("[data-map-filter]").forEach((b) =>
         b.addEventListener("click", () => {
@@ -424,6 +487,24 @@
             document.getElementById("placeSheet").classList.add("hidden");
             fitMapBounds();
           }
+        })
+      );
+      tc.querySelectorAll("[data-heat-branch]").forEach((b) =>
+        b.addEventListener("click", () => {
+          state.heatBranch = b.dataset.heatBranch;
+          state.selectedHeatId = null;
+          document.getElementById("placeSheet").classList.add("hidden");
+          renderContextualChrome();
+          renderMapFeatures();
+        })
+      );
+      tc.querySelectorAll("[data-heat-era]").forEach((b) =>
+        b.addEventListener("click", () => {
+          state.heatEra = b.dataset.heatEra;
+          state.selectedHeatId = null;
+          document.getElementById("placeSheet").classList.add("hidden");
+          renderContextualChrome();
+          renderMapFeatures();
         })
       );
       document.getElementById("mapToggleArcs")?.addEventListener("click", () => {
@@ -2124,6 +2205,9 @@
     });
     mapOverlayGroup = L.layerGroup().addTo(leafletMap);
     applyMapStyle();
+    leafletMap.on("move zoom resize", () => {
+      if (state.mapMode === "heatmap") drawHeatmapCanvas();
+    });
     mapInitialized = true;
 
     document.getElementById("tourPrevBtn").addEventListener("click", () => {
@@ -2152,7 +2236,18 @@
     if (tileRefLayer) leafletMap.removeLayer(tileRefLayer);
 
     const tilePane = leafletMap.getPane("tilePane");
-    if (state.mapStyle === "minimal") {
+    tilePane?.classList.remove("minimal-tone", "dark-tone");
+    if (state.mapStyle === "dark") {
+      tilePane?.classList.add("dark-tone");
+      tileBaseLayer = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+        attribution: "&copy; Esri · World Dark Gray",
+        maxZoom: 12,
+      }).addTo(leafletMap);
+      tileRefLayer = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}", {
+        maxZoom: 12,
+        opacity: 0.72,
+      }).addTo(leafletMap);
+    } else if (state.mapStyle === "minimal") {
       tilePane?.classList.add("minimal-tone");
       tileBaseLayer = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
         attribution: "&copy; Esri · World Light Gray",
@@ -2163,7 +2258,6 @@
         opacity: 0.78,
       }).addTo(leafletMap);
     } else {
-      tilePane?.classList.remove("minimal-tone");
       tileBaseLayer = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/NatGeo_World_Map/MapServer/tile/{z}/{y}/{x}", {
         attribution: "&copy; Esri · National Geographic",
         maxZoom: 12,
@@ -2184,9 +2278,172 @@
     return out;
   }
 
+  function matchesHeatEra(yr) {
+    if (state.heatEra === "all") return true;
+    if (!yr) return false;
+    if (state.heatEra === "pre1800") return yr < 1800;
+    if (state.heatEra === "1800s") return yr >= 1800 && yr <= 1879;
+    if (state.heatEra === "1900s") return yr >= 1880;
+    return true;
+  }
+
+  function getActiveHeatmapPlaces() {
+    const out = [];
+    heatmapPlaces.forEach((loc) => {
+      const filtered = loc.people.filter((entry) => {
+        if (!people[entry.id]) return false;
+        if (state.heatBranch !== "all" && entry.branch !== state.heatBranch) return false;
+        if (!matchesHeatEra(entry.year)) return false;
+        return true;
+      });
+      if (filtered.length) {
+        out.push({ ...loc, filteredPeople: filtered, count: filtered.length });
+      }
+    });
+    return out;
+  }
+
+  function drawHeatmapCanvas() {
+    const canvas = document.getElementById("heatmapCanvas");
+    if (!canvas || !leafletMap) return;
+    if (state.mapMode !== "heatmap") {
+      canvas.classList.add("hidden");
+      return;
+    }
+    canvas.classList.remove("hidden");
+    const size = leafletMap.getSize();
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    if (canvas.width !== Math.round(size.x * dpr) || canvas.height !== Math.round(size.y * dpr)) {
+      canvas.width = Math.round(size.x * dpr);
+      canvas.height = Math.round(size.y * dpr);
+      canvas.style.width = `${size.x}px`;
+      canvas.style.height = `${size.y}px`;
+    }
+    const ctx = canvas.getContext("2d");
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, size.x, size.y);
+
+    const active = getActiveHeatmapPlaces();
+    if (!active.length) return;
+    const z = leafletMap.getZoom();
+    const zoomScale = Math.max(0.72, Math.min(1.85, 0.55 + z * 0.14));
+    const isDark = state.mapStyle === "dark";
+
+    // Additive thermal glow on dark canvas (or soft multiply/source-over on light maps)
+    ctx.globalCompositeOperation = isDark ? "lighter" : "source-over";
+    active.forEach((loc) => {
+      const pt = leafletMap.latLngToContainerPoint([loc.lat, loc.lng]);
+      if (pt.x < -120 || pt.y < -120 || pt.x > size.x + 120 || pt.y > size.y + 120) return;
+      const weight = Math.min(1, Math.log1p(loc.count) / Math.log1p(22));
+      const r = (24 + weight * 48) * zoomScale;
+      const alphaCore = isDark ? (0.28 + weight * 0.42) : (0.24 + weight * 0.34);
+
+      const g = ctx.createRadialGradient(pt.x, pt.y, 0, pt.x, pt.y, r);
+      if (isDark) {
+        g.addColorStop(0, `rgba(255, 245, 200, ${Math.min(0.82, alphaCore * 1.15)})`);
+        g.addColorStop(0.24, `rgba(255, 190, 72, ${alphaCore})`);
+        g.addColorStop(0.58, `rgba(218, 92, 36, ${alphaCore * 0.55})`);
+        g.addColorStop(1, "rgba(180, 40, 20, 0)");
+      } else {
+        g.addColorStop(0, `rgba(220, 90, 32, ${alphaCore})`);
+        g.addColorStop(0.45, `rgba(232, 152, 46, ${alphaCore * 0.55})`);
+        g.addColorStop(1, "rgba(232, 152, 46, 0)");
+      }
+      ctx.fillStyle = g;
+      ctx.beginPath();
+      ctx.arc(pt.x, pt.y, r, 0, Math.PI * 2);
+      ctx.fill();
+    });
+    ctx.globalCompositeOperation = "source-over";
+  }
+
+  function focusHeatPlace(locId) {
+    const active = getActiveHeatmapPlaces();
+    const loc = active.find((x) => x.id === locId);
+    if (!loc) return;
+    state.selectedHeatId = locId;
+    renderMapFeatures();
+
+    const sheet = document.getElementById("placeSheet");
+    sheet.classList.remove("hidden");
+    const roleCounts = { Born: 0, Lived: 0, Married: 0, Died: 0, Buried: 0, Settled: 0 };
+    loc.filteredPeople.forEach((e) => e.roles.forEach((r) => { if (r in roleCounts) roleCounts[r]++; }));
+    const roleSummary = Object.entries(roleCounts)
+      .filter(([, c]) => c > 0)
+      .map(([k, c]) => `<span class="hm-role-pill">${c} ${k}</span>`)
+      .join("");
+
+    const years = loc.filteredPeople.map((e) => e.year).filter(Boolean);
+    const span = years.length ? (Math.min(...years) === Math.max(...years) ? `${Math.min(...years)}` : `${Math.min(...years)} – ${Math.max(...years)}`) : "";
+
+    document.getElementById("placeSheetBadge").textContent = `Heatmap Hotspot · ${loc.count} ${loc.count === 1 ? "Ancestor" : "Ancestors"}`;
+    document.getElementById("placeSheetBody").innerHTML = `
+      <h2 class="prof-name" style="margin-bottom:4px">${esc(loc.name)}</h2>
+      <div class="prof-sub" style="margin-bottom:10px">${esc(loc.region)}${span ? " · " + span : ""}</div>
+      <div class="hm-role-row">${roleSummary}</div>
+      <div class="section-micro" style="margin-top:14px">Ancestors at this Location (${loc.count})</div>
+      ${loc.filteredPeople
+        .map((e) => {
+          const p = people[e.id];
+          return `
+            <button class="rel-row" data-open-person="${e.id}">
+              <span>
+                <span class="rel-row-name"><span class="hm-branch-dot" style="background:${branchAccent(e.branch)}"></span>${esc(p.name)}</span>
+                <span class="rel-row-sub">${esc(e.roles.join(" · "))}${shortYears(p) ? " · " + shortYears(p) : ""}</span>
+              </span>
+              <span class="hm-open-lbl">Profile →</span>
+            </button>`;
+        })
+        .join("")}
+    `;
+
+    if (leafletMap) {
+      const targetZoom = Math.max(leafletMap.getZoom(), 6);
+      const mobileOffsetLat = window.innerWidth <= 768 ? -1.2 : 0;
+      leafletMap.flyTo([loc.lat + mobileOffsetLat, loc.lng], targetZoom, { duration: 0.9 });
+    }
+  }
+
   function renderMapFeatures() {
     if (!mapOverlayGroup) return;
     mapOverlayGroup.clearLayers();
+    const viewEl = document.getElementById("view-map");
+    const tourZone = document.getElementById("mapTourZone");
+    const legendEl = document.getElementById("heatmapLegend");
+    const isHeat = state.mapMode === "heatmap";
+
+    viewEl?.classList.toggle("is-heatmap", isHeat && state.mapStyle === "dark");
+    tourZone?.classList.toggle("hidden", isHeat);
+    legendEl?.classList.toggle("hidden", !isHeat);
+
+    if (isHeat) {
+      const active = getActiveHeatmapPlaces();
+      const uniq = new Set();
+      active.forEach((l) => l.filteredPeople.forEach((e) => uniq.add(e.id)));
+      const statsEl = document.getElementById("heatmapStats");
+      if (statsEl) {
+        statsEl.textContent = `${uniq.size} ${uniq.size === 1 ? "ancestor" : "ancestors"} · ${active.length} ${active.length === 1 ? "place" : "places"}`;
+      }
+
+      active.forEach((loc) => {
+        const isSel = loc.id === state.selectedHeatId;
+        const tier = loc.count >= 12 ? "hot" : loc.count >= 4 ? "warm" : "cool";
+        const sz = tier === "hot" ? 28 : tier === "warm" ? 22 : 14;
+        const icon = L.divIcon({
+          className: "",
+          html: `<div class="heat-pin is-${tier} ${isSel ? "active" : ""}">${loc.count >= 3 ? loc.count : ""}</div>`,
+          iconSize: [sz, sz],
+          iconAnchor: [sz / 2, sz / 2],
+        });
+        const m = L.marker([loc.lat, loc.lng], { icon, zIndexOffset: isSel ? 900 : 100 + loc.count * 10 }).addTo(mapOverlayGroup);
+        m.bindTooltip(`<strong>${esc(loc.name)}</strong> · ${loc.count} ${loc.count === 1 ? "ancestor" : "ancestors"}`, { direction: "top", offset: [0, -10] });
+        m.on("click", () => focusHeatPlace(loc.id));
+      });
+      drawHeatmapCanvas();
+      return;
+    }
+
+    document.getElementById("heatmapCanvas")?.classList.add("hidden");
     const activeJ = getActiveJourneys();
     const stops = getActiveStops();
 
@@ -2272,6 +2529,13 @@
 
   function fitMapBounds() {
     if (!leafletMap) return;
+    if (state.mapMode === "heatmap") {
+      const active = getActiveHeatmapPlaces();
+      if (!active.length) return;
+      const bounds = L.latLngBounds(active.map((l) => [l.lat, l.lng]));
+      leafletMap.fitBounds(bounds, { padding: [70, 70], maxZoom: 6 });
+      return;
+    }
     const stops = getActiveStops();
     if (!stops.length) return;
     const bounds = L.latLngBounds(stops.map((s) => [s.lat, s.lng]));

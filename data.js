@@ -25626,6 +25626,5047 @@ window.FAMILY_DATA = {
       ]
     }
   ],
+  "heatmapPlaces": [
+    {
+      "id": "hm-pinchard-s-island-nl",
+      "name": "Pinchard's Island, NL",
+      "region": "Bonavista Bay, Newfoundland",
+      "lat": 49.095,
+      "lng": -53.562,
+      "people": [
+        {
+          "id": "I100",
+          "roles": [
+            "Born"
+          ],
+          "year": 1770,
+          "branch": "tulk"
+        },
+        {
+          "id": "I98",
+          "roles": [
+            "Born"
+          ],
+          "year": 1798,
+          "branch": "tulk"
+        },
+        {
+          "id": "I96",
+          "roles": [
+            "Born"
+          ],
+          "year": 1799,
+          "branch": "tulk"
+        },
+        {
+          "id": "I93",
+          "roles": [
+            "Married"
+          ],
+          "year": 1809,
+          "branch": "tulk"
+        },
+        {
+          "id": "I94",
+          "roles": [
+            "Married"
+          ],
+          "year": 1809,
+          "branch": "tulk"
+        },
+        {
+          "id": "I80",
+          "roles": [
+            "Born"
+          ],
+          "year": 1810,
+          "branch": "tulk"
+        },
+        {
+          "id": "I248",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1813,
+          "branch": "tulk"
+        },
+        {
+          "id": "I249",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1826,
+          "branch": "tulk"
+        },
+        {
+          "id": "I78",
+          "roles": [
+            "Born"
+          ],
+          "year": 1834,
+          "branch": "tulk"
+        },
+        {
+          "id": "I72",
+          "roles": [
+            "Born"
+          ],
+          "year": 1835,
+          "branch": "tulk"
+        },
+        {
+          "id": "I89",
+          "roles": [
+            "Born"
+          ],
+          "year": 1837,
+          "branch": "tulk"
+        },
+        {
+          "id": "I79",
+          "roles": [
+            "Born"
+          ],
+          "year": 1843,
+          "branch": "tulk"
+        },
+        {
+          "id": "I101",
+          "roles": [
+            "Died"
+          ],
+          "year": 1846,
+          "branch": "tulk"
+        },
+        {
+          "id": "I246",
+          "roles": [
+            "Born"
+          ],
+          "year": 1850,
+          "branch": "tulk"
+        },
+        {
+          "id": "I90",
+          "roles": [
+            "Born"
+          ],
+          "year": 1853,
+          "branch": "tulk"
+        },
+        {
+          "id": "I74",
+          "roles": [
+            "Died"
+          ],
+          "year": 1856,
+          "branch": "tulk"
+        },
+        {
+          "id": "I68",
+          "roles": [
+            "Born"
+          ],
+          "year": 1873,
+          "branch": "tulk"
+        },
+        {
+          "id": "I69",
+          "roles": [
+            "Born"
+          ],
+          "year": 1879,
+          "branch": "tulk"
+        },
+        {
+          "id": "I71",
+          "roles": [
+            "Born"
+          ],
+          "year": 1881,
+          "branch": "tulk"
+        },
+        {
+          "id": "I247",
+          "roles": [
+            "Died"
+          ],
+          "year": 1883,
+          "branch": "tulk"
+        }
+      ]
+    },
+    {
+      "id": "hm-mouth-of-wilson-va",
+      "name": "Mouth of Wilson, VA",
+      "region": "Grayson County, Virginia",
+      "lat": 36.589,
+      "lng": -81.3376,
+      "people": [
+        {
+          "id": "I240",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1776,
+          "branch": "parsons"
+        },
+        {
+          "id": "I56",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1776,
+          "branch": "parsons"
+        },
+        {
+          "id": "I233",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1801,
+          "branch": "parsons"
+        },
+        {
+          "id": "I235",
+          "roles": [
+            "Born",
+            "Married",
+            "Died",
+            "Buried"
+          ],
+          "year": 1811,
+          "branch": "parsons"
+        },
+        {
+          "id": "I234",
+          "roles": [
+            "Married",
+            "Buried"
+          ],
+          "year": 1819,
+          "branch": "parsons"
+        },
+        {
+          "id": "I236",
+          "roles": [
+            "Married",
+            "Buried"
+          ],
+          "year": 1834,
+          "branch": "parsons"
+        },
+        {
+          "id": "I238",
+          "roles": [
+            "Died"
+          ],
+          "year": 1840,
+          "branch": "parsons"
+        },
+        {
+          "id": "I232",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1843,
+          "branch": "parsons"
+        },
+        {
+          "id": "I231",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1844,
+          "branch": "parsons"
+        },
+        {
+          "id": "I55",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1846,
+          "branch": "parsons"
+        },
+        {
+          "id": "I237",
+          "roles": [
+            "Died"
+          ],
+          "year": 1856,
+          "branch": "parsons"
+        },
+        {
+          "id": "I239",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1857,
+          "branch": "parsons"
+        },
+        {
+          "id": "I18",
+          "roles": [
+            "Born"
+          ],
+          "year": 1872,
+          "branch": "parsons"
+        },
+        {
+          "id": "I54",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1873,
+          "branch": "parsons"
+        },
+        {
+          "id": "I19",
+          "roles": [
+            "Born"
+          ],
+          "year": 1875,
+          "branch": "parsons"
+        },
+        {
+          "id": "I53",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1900,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-greenspond-nl",
+      "name": "Greenspond, NL",
+      "region": "Bonavista Bay, Newfoundland",
+      "lat": 49.0695,
+      "lng": -53.5705,
+      "people": [
+        {
+          "id": "I95",
+          "roles": [
+            "Married",
+            "Died"
+          ],
+          "year": 1815,
+          "branch": "tulk"
+        },
+        {
+          "id": "I96",
+          "roles": [
+            "Married",
+            "Died"
+          ],
+          "year": 1815,
+          "branch": "tulk"
+        },
+        {
+          "id": "I81",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1820,
+          "branch": "tulk"
+        },
+        {
+          "id": "I80",
+          "roles": [
+            "Married"
+          ],
+          "year": 1836,
+          "branch": "tulk"
+        },
+        {
+          "id": "I73",
+          "roles": [
+            "Born"
+          ],
+          "year": 1840,
+          "branch": "tulk"
+        },
+        {
+          "id": "I248",
+          "roles": [
+            "Married"
+          ],
+          "year": 1845,
+          "branch": "tulk"
+        },
+        {
+          "id": "I249",
+          "roles": [
+            "Married"
+          ],
+          "year": 1845,
+          "branch": "tulk"
+        },
+        {
+          "id": "I91",
+          "roles": [
+            "Married"
+          ],
+          "year": 1852,
+          "branch": "tulk"
+        },
+        {
+          "id": "I92",
+          "roles": [
+            "Married"
+          ],
+          "year": 1852,
+          "branch": "tulk"
+        },
+        {
+          "id": "I76",
+          "roles": [
+            "Died"
+          ],
+          "year": 1859,
+          "branch": "tulk"
+        },
+        {
+          "id": "I78",
+          "roles": [
+            "Married"
+          ],
+          "year": 1862,
+          "branch": "tulk"
+        },
+        {
+          "id": "I79",
+          "roles": [
+            "Married"
+          ],
+          "year": 1862,
+          "branch": "tulk"
+        },
+        {
+          "id": "I246",
+          "roles": [
+            "Married"
+          ],
+          "year": 1876,
+          "branch": "tulk"
+        },
+        {
+          "id": "I247",
+          "roles": [
+            "Married"
+          ],
+          "year": 1876,
+          "branch": "tulk"
+        }
+      ]
+    },
+    {
+      "id": "hm-newtown-nl",
+      "name": "Newtown, NL",
+      "region": "Bonavista Bay, Newfoundland",
+      "lat": 49.2055,
+      "lng": -53.5045,
+      "people": [
+        {
+          "id": "I68",
+          "roles": [
+            "Lived",
+            "Married",
+            "Died"
+          ],
+          "year": 1897,
+          "branch": "tulk"
+        },
+        {
+          "id": "I69",
+          "roles": [
+            "Married",
+            "Died"
+          ],
+          "year": 1897,
+          "branch": "tulk"
+        },
+        {
+          "id": "I246",
+          "roles": [
+            "Died"
+          ],
+          "year": 1902,
+          "branch": "tulk"
+        },
+        {
+          "id": "I66",
+          "roles": [
+            "Born"
+          ],
+          "year": 1902,
+          "branch": "tulk"
+        },
+        {
+          "id": "I180",
+          "roles": [
+            "Born"
+          ],
+          "year": 1904,
+          "branch": "tulk"
+        },
+        {
+          "id": "I182",
+          "roles": [
+            "Born"
+          ],
+          "year": 1915,
+          "branch": "tulk"
+        },
+        {
+          "id": "I184",
+          "roles": [
+            "Born"
+          ],
+          "year": 1915,
+          "branch": "tulk"
+        },
+        {
+          "id": "I4",
+          "roles": [
+            "Born"
+          ],
+          "year": 1935,
+          "branch": "tulk"
+        },
+        {
+          "id": "I159",
+          "roles": [
+            "Born"
+          ],
+          "year": 1938,
+          "branch": "tulk"
+        },
+        {
+          "id": "I160",
+          "roles": [
+            "Born"
+          ],
+          "year": 1940,
+          "branch": "tulk"
+        },
+        {
+          "id": "I161",
+          "roles": [
+            "Born"
+          ],
+          "year": 1942,
+          "branch": "tulk"
+        },
+        {
+          "id": "I162",
+          "roles": [
+            "Born"
+          ],
+          "year": 1947,
+          "branch": "tulk"
+        },
+        {
+          "id": "I163",
+          "roles": [
+            "Born"
+          ],
+          "year": 1950,
+          "branch": "tulk"
+        },
+        {
+          "id": "I164",
+          "roles": [
+            "Born"
+          ],
+          "year": 1953,
+          "branch": "tulk"
+        }
+      ]
+    },
+    {
+      "id": "hm-linn-grove-ia",
+      "name": "Linn Grove, IA",
+      "region": "Buena Vista County, Iowa",
+      "lat": 42.8936,
+      "lng": -95.2422,
+      "people": [
+        {
+          "id": "I7",
+          "roles": [
+            "Lived"
+          ],
+          "year": 1872,
+          "branch": "hanson"
+        },
+        {
+          "id": "I5",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1905,
+          "branch": "hanson"
+        },
+        {
+          "id": "I6",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1906,
+          "branch": "hanson"
+        },
+        {
+          "id": "I192",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1908,
+          "branch": "hanson"
+        },
+        {
+          "id": "I14",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1915,
+          "branch": "hanson"
+        },
+        {
+          "id": "I9",
+          "roles": [
+            "Died"
+          ],
+          "year": 1927,
+          "branch": "hanson"
+        },
+        {
+          "id": "I147",
+          "roles": [
+            "Born"
+          ],
+          "year": 1929,
+          "branch": "hanson"
+        },
+        {
+          "id": "I1",
+          "roles": [
+            "Born"
+          ],
+          "year": 1930,
+          "branch": "hanson"
+        },
+        {
+          "id": "I148",
+          "roles": [
+            "Born"
+          ],
+          "year": 1931,
+          "branch": "hanson"
+        },
+        {
+          "id": "I151",
+          "roles": [
+            "Born"
+          ],
+          "year": 1936,
+          "branch": "hanson"
+        },
+        {
+          "id": "I152",
+          "roles": [
+            "Born"
+          ],
+          "year": 1938,
+          "branch": "hanson"
+        },
+        {
+          "id": "I15",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1954,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-polo-il",
+      "name": "Polo, IL",
+      "region": "Ogle County, Illinois",
+      "lat": 41.9861,
+      "lng": -89.5796,
+      "people": [
+        {
+          "id": "I10",
+          "roles": [
+            "Born",
+            "Buried"
+          ],
+          "year": 1888,
+          "branch": "albright"
+        },
+        {
+          "id": "I243",
+          "roles": [
+            "Died"
+          ],
+          "year": 1895,
+          "branch": "albright"
+        },
+        {
+          "id": "I171",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1899,
+          "branch": "albright"
+        },
+        {
+          "id": "I127",
+          "roles": [
+            "Died"
+          ],
+          "year": 1915,
+          "branch": "albright"
+        },
+        {
+          "id": "I141",
+          "roles": [
+            "Died"
+          ],
+          "year": 1919,
+          "branch": "albright"
+        },
+        {
+          "id": "I167",
+          "roles": [
+            "Died"
+          ],
+          "year": 1921,
+          "branch": "albright"
+        },
+        {
+          "id": "I2",
+          "roles": [
+            "Born"
+          ],
+          "year": 1928,
+          "branch": "albright"
+        },
+        {
+          "id": "I122",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1931,
+          "branch": "albright"
+        },
+        {
+          "id": "I11",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1937,
+          "branch": "albright"
+        },
+        {
+          "id": "I123",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1946,
+          "branch": "albright"
+        },
+        {
+          "id": "I125",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1946,
+          "branch": "albright"
+        },
+        {
+          "id": "I172",
+          "roles": [
+            "Died"
+          ],
+          "year": 1962,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-bonavista-bay-nl",
+      "name": "Bonavista Bay, NL",
+      "region": "Newfoundland, Canada",
+      "lat": 49.13,
+      "lng": -53.56,
+      "people": [
+        {
+          "id": "I252",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1795,
+          "branch": "tulk"
+        },
+        {
+          "id": "I253",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1800,
+          "branch": "tulk"
+        },
+        {
+          "id": "I250",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1821,
+          "branch": "tulk"
+        },
+        {
+          "id": "I251",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1824,
+          "branch": "tulk"
+        },
+        {
+          "id": "I89",
+          "roles": [
+            "Died"
+          ],
+          "year": 1876,
+          "branch": "tulk"
+        },
+        {
+          "id": "I70",
+          "roles": [
+            "Married"
+          ],
+          "year": 1902,
+          "branch": "tulk"
+        },
+        {
+          "id": "I71",
+          "roles": [
+            "Married"
+          ],
+          "year": 1902,
+          "branch": "tulk"
+        },
+        {
+          "id": "I79",
+          "roles": [
+            "Died"
+          ],
+          "year": 1902,
+          "branch": "tulk"
+        },
+        {
+          "id": "I81",
+          "roles": [
+            "Died"
+          ],
+          "year": 1907,
+          "branch": "tulk"
+        },
+        {
+          "id": "I78",
+          "roles": [
+            "Died"
+          ],
+          "year": 1920,
+          "branch": "tulk"
+        }
+      ]
+    },
+    {
+      "id": "hm-duxbury-ma",
+      "name": "Duxbury, MA",
+      "region": "Plymouth County, Massachusetts",
+      "lat": 42.0418,
+      "lng": -70.6723,
+      "people": [
+        {
+          "id": "I40",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1645,
+          "branch": "parsons"
+        },
+        {
+          "id": "I42",
+          "roles": [
+            "Died"
+          ],
+          "year": 1650,
+          "branch": "parsons"
+        },
+        {
+          "id": "I41",
+          "roles": [
+            "Married"
+          ],
+          "year": 1672,
+          "branch": "parsons"
+        },
+        {
+          "id": "I46",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1676,
+          "branch": "parsons"
+        },
+        {
+          "id": "I38",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1683,
+          "branch": "parsons"
+        },
+        {
+          "id": "I39",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1686,
+          "branch": "parsons"
+        },
+        {
+          "id": "I47",
+          "roles": [
+            "Married",
+            "Died"
+          ],
+          "year": 1705,
+          "branch": "parsons"
+        },
+        {
+          "id": "I36",
+          "roles": [
+            "Born"
+          ],
+          "year": 1711,
+          "branch": "parsons"
+        },
+        {
+          "id": "I45",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1711,
+          "branch": "parsons"
+        },
+        {
+          "id": "I44",
+          "roles": [
+            "Married"
+          ],
+          "year": 1735,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-ogle-county-il",
+      "name": "Ogle County, IL",
+      "region": "Illinois, USA",
+      "lat": 42.04,
+      "lng": -89.32,
+      "people": [
+        {
+          "id": "I210",
+          "roles": [
+            "Settled",
+            "Married"
+          ],
+          "year": 1854,
+          "branch": "albright"
+        },
+        {
+          "id": "I123",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1859,
+          "branch": "albright"
+        },
+        {
+          "id": "I209",
+          "roles": [
+            "Married"
+          ],
+          "year": 1863,
+          "branch": "albright"
+        },
+        {
+          "id": "I122",
+          "roles": [
+            "Married"
+          ],
+          "year": 1878,
+          "branch": "albright"
+        },
+        {
+          "id": "I11",
+          "roles": [
+            "Born"
+          ],
+          "year": 1891,
+          "branch": "albright"
+        },
+        {
+          "id": "I125",
+          "roles": [
+            "Married"
+          ],
+          "year": 1891,
+          "branch": "albright"
+        },
+        {
+          "id": "I140",
+          "roles": [
+            "Married"
+          ],
+          "year": 1891,
+          "branch": "albright"
+        },
+        {
+          "id": "I170",
+          "roles": [
+            "Born"
+          ],
+          "year": 1897,
+          "branch": "albright"
+        },
+        {
+          "id": "I154",
+          "roles": [
+            "Born"
+          ],
+          "year": 1917,
+          "branch": "albright"
+        },
+        {
+          "id": "I10",
+          "roles": [
+            "Died"
+          ],
+          "year": 1970,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-plymouth-ma",
+      "name": "Plymouth, MA",
+      "region": "Plymouth Colony, Massachusetts",
+      "lat": 41.9584,
+      "lng": -70.6673,
+      "people": [
+        {
+          "id": "I49",
+          "roles": [
+            "Died"
+          ],
+          "year": 1627,
+          "branch": "parsons"
+        },
+        {
+          "id": "I42",
+          "roles": [
+            "Married"
+          ],
+          "year": 1634,
+          "branch": "parsons"
+        },
+        {
+          "id": "I43",
+          "roles": [
+            "Married"
+          ],
+          "year": 1634,
+          "branch": "parsons"
+        },
+        {
+          "id": "I48",
+          "roles": [
+            "Died"
+          ],
+          "year": 1644,
+          "branch": "parsons"
+        },
+        {
+          "id": "I47",
+          "roles": [
+            "Born"
+          ],
+          "year": 1684,
+          "branch": "parsons"
+        },
+        {
+          "id": "I36",
+          "roles": [
+            "Married"
+          ],
+          "year": 1735,
+          "branch": "parsons"
+        },
+        {
+          "id": "I37",
+          "roles": [
+            "Married"
+          ],
+          "year": 1735,
+          "branch": "parsons"
+        },
+        {
+          "id": "I34",
+          "roles": [
+            "Born"
+          ],
+          "year": 1741,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-pound-cove-nl",
+      "name": "Pound Cove, NL",
+      "region": "Bonavista Bay, Newfoundland",
+      "lat": 49.1745,
+      "lng": -53.5535,
+      "people": [
+        {
+          "id": "I187",
+          "roles": [
+            "Born"
+          ],
+          "year": 1908,
+          "branch": "tulk"
+        },
+        {
+          "id": "I188",
+          "roles": [
+            "Born"
+          ],
+          "year": 1910,
+          "branch": "tulk"
+        },
+        {
+          "id": "I67",
+          "roles": [
+            "Born"
+          ],
+          "year": 1910,
+          "branch": "tulk"
+        },
+        {
+          "id": "I189",
+          "roles": [
+            "Born"
+          ],
+          "year": 1916,
+          "branch": "tulk"
+        },
+        {
+          "id": "I190",
+          "roles": [
+            "Born"
+          ],
+          "year": 1917,
+          "branch": "tulk"
+        },
+        {
+          "id": "I191",
+          "roles": [
+            "Born"
+          ],
+          "year": 1922,
+          "branch": "tulk"
+        },
+        {
+          "id": "I70",
+          "roles": [
+            "Died"
+          ],
+          "year": 1949,
+          "branch": "tulk"
+        },
+        {
+          "id": "I71",
+          "roles": [
+            "Died"
+          ],
+          "year": 1971,
+          "branch": "tulk"
+        }
+      ]
+    },
+    {
+      "id": "hm-sheshequin-pa",
+      "name": "Sheshequin, PA",
+      "region": "Bradford County, Pennsylvania",
+      "lat": 41.8415,
+      "lng": -76.4844,
+      "people": [
+        {
+          "id": "I217",
+          "roles": [
+            "Married",
+            "Died",
+            "Buried"
+          ],
+          "year": 1791,
+          "branch": "albright"
+        },
+        {
+          "id": "I218",
+          "roles": [
+            "Married",
+            "Died",
+            "Buried"
+          ],
+          "year": 1791,
+          "branch": "albright"
+        },
+        {
+          "id": "I216",
+          "roles": [
+            "Born"
+          ],
+          "year": 1796,
+          "branch": "albright"
+        },
+        {
+          "id": "I213",
+          "roles": [
+            "Married",
+            "Died",
+            "Buried"
+          ],
+          "year": 1813,
+          "branch": "albright"
+        },
+        {
+          "id": "I214",
+          "roles": [
+            "Married",
+            "Died",
+            "Buried"
+          ],
+          "year": 1813,
+          "branch": "albright"
+        },
+        {
+          "id": "I211",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1814,
+          "branch": "albright"
+        },
+        {
+          "id": "I212",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1817,
+          "branch": "albright"
+        },
+        {
+          "id": "I219",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1857,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-grayson-county-va",
+      "name": "Grayson County, VA",
+      "region": "Virginia, USA",
+      "lat": 36.655,
+      "lng": -81.225,
+      "people": [
+        {
+          "id": "I239",
+          "roles": [
+            "Married"
+          ],
+          "year": 1796,
+          "branch": "parsons"
+        },
+        {
+          "id": "I240",
+          "roles": [
+            "Married",
+            "Died"
+          ],
+          "year": 1796,
+          "branch": "parsons"
+        },
+        {
+          "id": "I236",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1816,
+          "branch": "parsons"
+        },
+        {
+          "id": "I53",
+          "roles": [
+            "Born"
+          ],
+          "year": 1818,
+          "branch": "parsons"
+        },
+        {
+          "id": "I61",
+          "roles": [
+            "Born"
+          ],
+          "year": 1825,
+          "branch": "parsons"
+        },
+        {
+          "id": "I231",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1844,
+          "branch": "parsons"
+        },
+        {
+          "id": "I234",
+          "roles": [
+            "Died"
+          ],
+          "year": 1888,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-asotin-wa",
+      "name": "Asotin, WA",
+      "region": "Asotin County, Washington",
+      "lat": 46.3393,
+      "lng": -117.0482,
+      "people": [
+        {
+          "id": "I18",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1872,
+          "branch": "parsons"
+        },
+        {
+          "id": "I19",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1875,
+          "branch": "parsons"
+        },
+        {
+          "id": "I173",
+          "roles": [
+            "Born"
+          ],
+          "year": 1896,
+          "branch": "parsons"
+        },
+        {
+          "id": "I12",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1900,
+          "branch": "parsons"
+        },
+        {
+          "id": "I13",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1911,
+          "branch": "parsons"
+        },
+        {
+          "id": "I155",
+          "roles": [
+            "Born"
+          ],
+          "year": 1938,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-helleland-norway",
+      "name": "Helleland, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 58.526,
+      "lng": 6.122,
+      "people": [
+        {
+          "id": "I200",
+          "roles": [
+            "Born"
+          ],
+          "year": 1795,
+          "branch": "hanson"
+        },
+        {
+          "id": "I199",
+          "roles": [
+            "Born"
+          ],
+          "year": 1800,
+          "branch": "hanson"
+        },
+        {
+          "id": "I197",
+          "roles": [
+            "Married"
+          ],
+          "year": 1850,
+          "branch": "hanson"
+        },
+        {
+          "id": "I198",
+          "roles": [
+            "Married"
+          ],
+          "year": 1850,
+          "branch": "hanson"
+        },
+        {
+          "id": "I193",
+          "roles": [
+            "Married"
+          ],
+          "year": 1875,
+          "branch": "hanson"
+        },
+        {
+          "id": "I194",
+          "roles": [
+            "Married"
+          ],
+          "year": 1875,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-sussex-county-va",
+      "name": "Sussex County, VA",
+      "region": "Albemarle Parish, Virginia",
+      "lat": 36.9154,
+      "lng": -77.2694,
+      "people": [
+        {
+          "id": "I102",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1720,
+          "branch": "parsons"
+        },
+        {
+          "id": "I57",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1745,
+          "branch": "parsons"
+        },
+        {
+          "id": "I58",
+          "roles": [
+            "Married"
+          ],
+          "year": 1763,
+          "branch": "parsons"
+        },
+        {
+          "id": "I55",
+          "roles": [
+            "Born"
+          ],
+          "year": 1764,
+          "branch": "parsons"
+        },
+        {
+          "id": "I103",
+          "roles": [
+            "Died"
+          ],
+          "year": 1770,
+          "branch": "parsons"
+        },
+        {
+          "id": "I104",
+          "roles": [
+            "Born",
+            "Lived"
+          ],
+          "year": null,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-baker-leland-il",
+      "name": "Baker / Leland, IL",
+      "region": "LaSalle County, Illinois",
+      "lat": 41.584,
+      "lng": -88.814,
+      "people": [
+        {
+          "id": "I16",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1822,
+          "branch": "hanson"
+        },
+        {
+          "id": "I50",
+          "roles": [
+            "Married"
+          ],
+          "year": 1858,
+          "branch": "hanson"
+        },
+        {
+          "id": "I51",
+          "roles": [
+            "Married"
+          ],
+          "year": 1858,
+          "branch": "hanson"
+        },
+        {
+          "id": "I14",
+          "roles": [
+            "Born"
+          ],
+          "year": 1859,
+          "branch": "hanson"
+        },
+        {
+          "id": "I15",
+          "roles": [
+            "Born"
+          ],
+          "year": 1867,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-ikdal-skjold-norway",
+      "name": "Ikdal, Skjold, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.5126,
+      "lng": 5.5964,
+      "people": [
+        {
+          "id": "I86",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1722,
+          "branch": "hanson"
+        },
+        {
+          "id": "I113",
+          "roles": [
+            "Died"
+          ],
+          "year": 1738,
+          "branch": "hanson"
+        },
+        {
+          "id": "I112",
+          "roles": [
+            "Died"
+          ],
+          "year": 1759,
+          "branch": "hanson"
+        },
+        {
+          "id": "I84",
+          "roles": [
+            "Born"
+          ],
+          "year": 1760,
+          "branch": "hanson"
+        },
+        {
+          "id": "I87",
+          "roles": [
+            "Died"
+          ],
+          "year": 1783,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-bedford-county-pa",
+      "name": "Bedford County, PA",
+      "region": "Pennsylvania, USA",
+      "lat": 40.018,
+      "lng": -78.503,
+      "people": [
+        {
+          "id": "I132",
+          "roles": [
+            "Born"
+          ],
+          "year": 1783,
+          "branch": "albright"
+        },
+        {
+          "id": "I137",
+          "roles": [
+            "Died"
+          ],
+          "year": 1806,
+          "branch": "albright"
+        },
+        {
+          "id": "I134",
+          "roles": [
+            "Died"
+          ],
+          "year": 1829,
+          "branch": "albright"
+        },
+        {
+          "id": "I135",
+          "roles": [
+            "Died"
+          ],
+          "year": 1834,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-franklin-county-pa",
+      "name": "Franklin County, PA",
+      "region": "Pennsylvania, USA",
+      "lat": 39.92,
+      "lng": -77.72,
+      "people": [
+        {
+          "id": "I143",
+          "roles": [
+            "Married"
+          ],
+          "year": 1839,
+          "branch": "albright"
+        },
+        {
+          "id": "I144",
+          "roles": [
+            "Married"
+          ],
+          "year": 1839,
+          "branch": "albright"
+        },
+        {
+          "id": "I265",
+          "roles": [
+            "Died"
+          ],
+          "year": 1849,
+          "branch": "albright"
+        },
+        {
+          "id": "I125",
+          "roles": [
+            "Born"
+          ],
+          "year": 1869,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-hjartdal-norway",
+      "name": "Hjartdal, Norway",
+      "region": "Telemark, Norway",
+      "lat": 59.605,
+      "lng": 8.659,
+      "people": [
+        {
+          "id": "I203",
+          "roles": [
+            "Married"
+          ],
+          "year": 1802,
+          "branch": "hanson"
+        },
+        {
+          "id": "I204",
+          "roles": [
+            "Married"
+          ],
+          "year": 1802,
+          "branch": "hanson"
+        },
+        {
+          "id": "I201",
+          "roles": [
+            "Married",
+            "Buried"
+          ],
+          "year": 1831,
+          "branch": "hanson"
+        },
+        {
+          "id": "I202",
+          "roles": [
+            "Married",
+            "Died"
+          ],
+          "year": 1831,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-lebanon-ct",
+      "name": "Lebanon, CT",
+      "region": "New London County, Connecticut",
+      "lat": 41.6354,
+      "lng": -72.2126,
+      "people": [
+        {
+          "id": "I33",
+          "roles": [
+            "Born"
+          ],
+          "year": 1764,
+          "branch": "parsons"
+        },
+        {
+          "id": "I38",
+          "roles": [
+            "Died"
+          ],
+          "year": 1768,
+          "branch": "parsons"
+        },
+        {
+          "id": "I39",
+          "roles": [
+            "Died"
+          ],
+          "year": 1773,
+          "branch": "parsons"
+        },
+        {
+          "id": "I36",
+          "roles": [
+            "Died"
+          ],
+          "year": 1797,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-morrison-s-cove-woodbury-pa",
+      "name": "Morrison's Cove (Woodbury), PA",
+      "region": "Bedford / Blair Co., PA",
+      "lat": 40.215,
+      "lng": -78.365,
+      "people": [
+        {
+          "id": "I127",
+          "roles": [
+            "Born"
+          ],
+          "year": 1830,
+          "branch": "albright"
+        },
+        {
+          "id": "I132",
+          "roles": [
+            "Died"
+          ],
+          "year": 1861,
+          "branch": "albright"
+        },
+        {
+          "id": "I129",
+          "roles": [
+            "Died"
+          ],
+          "year": 1873,
+          "branch": "albright"
+        },
+        {
+          "id": "I128",
+          "roles": [
+            "Died"
+          ],
+          "year": 1875,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-rogaland-norway",
+      "name": "Rogaland, Norway",
+      "region": "Western Norway",
+      "lat": 59.32,
+      "lng": 5.75,
+      "people": [
+        {
+          "id": "I115",
+          "roles": [
+            "Born"
+          ],
+          "year": 1659,
+          "branch": "hanson"
+        },
+        {
+          "id": "I117",
+          "roles": [
+            "Born"
+          ],
+          "year": 1670,
+          "branch": "hanson"
+        },
+        {
+          "id": "I82",
+          "roles": [
+            "Died"
+          ],
+          "year": 1850,
+          "branch": "hanson"
+        },
+        {
+          "id": "I50",
+          "roles": [
+            "Born",
+            "Lived"
+          ],
+          "year": null,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-rowan-county-nc",
+      "name": "Rowan County, NC",
+      "region": "North Carolina, USA",
+      "lat": 35.64,
+      "lng": -80.52,
+      "people": [
+        {
+          "id": "I108",
+          "roles": [
+            "Died"
+          ],
+          "year": 1762,
+          "branch": "parsons"
+        },
+        {
+          "id": "I109",
+          "roles": [
+            "Died"
+          ],
+          "year": 1775,
+          "branch": "parsons"
+        },
+        {
+          "id": "I55",
+          "roles": [
+            "Married"
+          ],
+          "year": 1795,
+          "branch": "parsons"
+        },
+        {
+          "id": "I56",
+          "roles": [
+            "Married"
+          ],
+          "year": 1795,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-rushford-ny",
+      "name": "Rushford, NY",
+      "region": "Allegany County, New York",
+      "lat": 42.3906,
+      "lng": -78.2536,
+      "people": [
+        {
+          "id": "I258",
+          "roles": [
+            "Born",
+            "Died",
+            "Buried"
+          ],
+          "year": 1814,
+          "branch": "parsons"
+        },
+        {
+          "id": "I63",
+          "roles": [
+            "Born"
+          ],
+          "year": 1846,
+          "branch": "parsons"
+        },
+        {
+          "id": "I261",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1855,
+          "branch": "parsons"
+        },
+        {
+          "id": "I257",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1870,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-saint-joachim-qc",
+      "name": "Saint-Joachim, QC",
+      "region": "Montmorency, Québec",
+      "lat": 47.0558,
+      "lng": -70.8442,
+      "people": [
+        {
+          "id": "I229",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1727,
+          "branch": "albright"
+        },
+        {
+          "id": "I230",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1729,
+          "branch": "albright"
+        },
+        {
+          "id": "I225",
+          "roles": [
+            "Married"
+          ],
+          "year": 1799,
+          "branch": "albright"
+        },
+        {
+          "id": "I226",
+          "roles": [
+            "Married"
+          ],
+          "year": 1799,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-sainte-anne-de-beaupr-qc",
+      "name": "Sainte-Anne-de-Beaupré, QC",
+      "region": "Montmorency, Québec",
+      "lat": 47.0244,
+      "lng": -70.9286,
+      "people": [
+        {
+          "id": "I228",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1747,
+          "branch": "albright"
+        },
+        {
+          "id": "I227",
+          "roles": [
+            "Married",
+            "Died"
+          ],
+          "year": 1765,
+          "branch": "albright"
+        },
+        {
+          "id": "I225",
+          "roles": [
+            "Born"
+          ],
+          "year": 1769,
+          "branch": "albright"
+        },
+        {
+          "id": "I226",
+          "roles": [
+            "Born"
+          ],
+          "year": 1774,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-baltimore-md",
+      "name": "Baltimore, MD",
+      "region": "Province of Maryland",
+      "lat": 39.2904,
+      "lng": -76.6122,
+      "people": [
+        {
+          "id": "I109",
+          "roles": [
+            "Born"
+          ],
+          "year": 1693,
+          "branch": "parsons"
+        },
+        {
+          "id": "I107",
+          "roles": [
+            "Born"
+          ],
+          "year": 1714,
+          "branch": "parsons"
+        },
+        {
+          "id": "I110",
+          "roles": [
+            "Born",
+            "Lived"
+          ],
+          "year": null,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-bradford-county-pa",
+      "name": "Bradford County, PA",
+      "region": "Pennsylvania, USA",
+      "lat": 41.788,
+      "lng": -76.515,
+      "people": [
+        {
+          "id": "I215",
+          "roles": [
+            "Married"
+          ],
+          "year": 1818,
+          "branch": "albright"
+        },
+        {
+          "id": "I216",
+          "roles": [
+            "Married"
+          ],
+          "year": 1818,
+          "branch": "albright"
+        },
+        {
+          "id": "I220",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1818,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-brookville-il",
+      "name": "Brookville, IL",
+      "region": "Ogle County, Illinois",
+      "lat": 42.06,
+      "lng": -89.64,
+      "people": [
+        {
+          "id": "I243",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1817,
+          "branch": "albright"
+        },
+        {
+          "id": "I126",
+          "roles": [
+            "Died"
+          ],
+          "year": 1872,
+          "branch": "albright"
+        },
+        {
+          "id": "I124",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1873,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-buena-vista-county-ia",
+      "name": "Buena Vista County, IA",
+      "region": "Iowa, USA",
+      "lat": 42.74,
+      "lng": -95.15,
+      "people": [
+        {
+          "id": "I8",
+          "roles": [
+            "Died"
+          ],
+          "year": 1899,
+          "branch": "hanson"
+        },
+        {
+          "id": "I192",
+          "roles": [
+            "Married"
+          ],
+          "year": 1901,
+          "branch": "hanson"
+        },
+        {
+          "id": "I7",
+          "roles": [
+            "Married"
+          ],
+          "year": 1901,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-dauphin-county-pa",
+      "name": "Dauphin County, PA",
+      "region": "Pennsylvania, USA",
+      "lat": 40.42,
+      "lng": -76.78,
+      "people": [
+        {
+          "id": "I245",
+          "roles": [
+            "Born"
+          ],
+          "year": 1779,
+          "branch": "albright"
+        },
+        {
+          "id": "I124",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1809,
+          "branch": "albright"
+        },
+        {
+          "id": "I243",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1817,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-egersund-norway",
+      "name": "Egersund, Norway",
+      "region": "Eigersund, Rogaland, Norway",
+      "lat": 58.4513,
+      "lng": 5.9997,
+      "people": [
+        {
+          "id": "I196",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1824,
+          "branch": "hanson"
+        },
+        {
+          "id": "I195",
+          "roles": [
+            "Married"
+          ],
+          "year": 1846,
+          "branch": "hanson"
+        },
+        {
+          "id": "I193",
+          "roles": [
+            "Born"
+          ],
+          "year": 1854,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-frederick-county-md",
+      "name": "Frederick County, MD",
+      "region": "Maryland, USA",
+      "lat": 39.47,
+      "lng": -77.4,
+      "people": [
+        {
+          "id": "I139",
+          "roles": [
+            "Died"
+          ],
+          "year": 1760,
+          "branch": "albright"
+        },
+        {
+          "id": "I138",
+          "roles": [
+            "Died"
+          ],
+          "year": 1766,
+          "branch": "albright"
+        },
+        {
+          "id": "I130",
+          "roles": [
+            "Born"
+          ],
+          "year": 1767,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-grand-ledge-mi",
+      "name": "Grand Ledge, MI",
+      "region": "Eaton County, Michigan",
+      "lat": 42.7548,
+      "lng": -84.7469,
+      "people": [
+        {
+          "id": "I22",
+          "roles": [
+            "Married"
+          ],
+          "year": 1879,
+          "branch": "parsons"
+        },
+        {
+          "id": "I23",
+          "roles": [
+            "Married"
+          ],
+          "year": 1879,
+          "branch": "parsons"
+        },
+        {
+          "id": "I21",
+          "roles": [
+            "Born"
+          ],
+          "year": 1882,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-greencastle-pa",
+      "name": "Greencastle, PA",
+      "region": "Franklin County, Pennsylvania",
+      "lat": 39.7898,
+      "lng": -77.7272,
+      "people": [
+        {
+          "id": "I142",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1847,
+          "branch": "albright"
+        },
+        {
+          "id": "I141",
+          "roles": [
+            "Married"
+          ],
+          "year": 1865,
+          "branch": "albright"
+        },
+        {
+          "id": "I266",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1889,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-hovland-helleland-norway",
+      "name": "Hovland, Helleland, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 58.526,
+      "lng": 6.122,
+      "people": [
+        {
+          "id": "I198",
+          "roles": [
+            "Born"
+          ],
+          "year": 1821,
+          "branch": "hanson"
+        },
+        {
+          "id": "I197",
+          "roles": [
+            "Born"
+          ],
+          "year": 1828,
+          "branch": "hanson"
+        },
+        {
+          "id": "I194",
+          "roles": [
+            "Born"
+          ],
+          "year": 1853,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-hudson-ny",
+      "name": "Hudson, NY",
+      "region": "Columbia County, New York",
+      "lat": 42.2529,
+      "lng": -73.791,
+      "people": [
+        {
+          "id": "I219",
+          "roles": [
+            "Married"
+          ],
+          "year": 1791,
+          "branch": "albright"
+        },
+        {
+          "id": "I220",
+          "roles": [
+            "Married"
+          ],
+          "year": 1791,
+          "branch": "albright"
+        },
+        {
+          "id": "I214",
+          "roles": [
+            "Born"
+          ],
+          "year": 1792,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-montgomery-twp-pa",
+      "name": "Montgomery Twp, PA",
+      "region": "Franklin County, Pennsylvania",
+      "lat": 39.77,
+      "lng": -77.88,
+      "people": [
+        {
+          "id": "I145",
+          "roles": [
+            "Married"
+          ],
+          "year": 1810,
+          "branch": "albright"
+        },
+        {
+          "id": "I146",
+          "roles": [
+            "Married"
+          ],
+          "year": 1810,
+          "branch": "albright"
+        },
+        {
+          "id": "I141",
+          "roles": [
+            "Born"
+          ],
+          "year": 1841,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-oregon-il",
+      "name": "Oregon, IL",
+      "region": "Ogle County, Illinois",
+      "lat": 42.0148,
+      "lng": -89.3323,
+      "people": [
+        {
+          "id": "I1",
+          "roles": [
+            "Married"
+          ],
+          "year": 1952,
+          "branch": "hanson"
+        },
+        {
+          "id": "I2",
+          "roles": [
+            "Married"
+          ],
+          "year": 1952,
+          "branch": "albright"
+        },
+        {
+          "id": "I154",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 2008,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-pine-rock-twp-il",
+      "name": "Pine Rock Twp, IL",
+      "region": "Ogle County, Illinois",
+      "lat": 41.9834,
+      "lng": -89.2179,
+      "people": [
+        {
+          "id": "I223",
+          "roles": [
+            "Died"
+          ],
+          "year": 1870,
+          "branch": "albright"
+        },
+        {
+          "id": "I215",
+          "roles": [
+            "Died"
+          ],
+          "year": 1873,
+          "branch": "albright"
+        },
+        {
+          "id": "I216",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1874,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-rindge-nh",
+      "name": "Rindge, NH",
+      "region": "Cheshire County, New Hampshire",
+      "lat": 42.7537,
+      "lng": -72.0087,
+      "people": [
+        {
+          "id": "I263",
+          "roles": [
+            "Married",
+            "Died"
+          ],
+          "year": 1783,
+          "branch": "parsons"
+        },
+        {
+          "id": "I264",
+          "roles": [
+            "Married",
+            "Died"
+          ],
+          "year": 1783,
+          "branch": "parsons"
+        },
+        {
+          "id": "I261",
+          "roles": [
+            "Born"
+          ],
+          "year": 1786,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-risvoll-hjartdal-norway",
+      "name": "Risvoll, Hjartdal, Norway",
+      "region": "Telemark, Norway",
+      "lat": 59.605,
+      "lng": 8.659,
+      "people": [
+        {
+          "id": "I203",
+          "roles": [
+            "Born"
+          ],
+          "year": 1775,
+          "branch": "hanson"
+        },
+        {
+          "id": "I201",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1806,
+          "branch": "hanson"
+        },
+        {
+          "id": "I9",
+          "roles": [
+            "Born"
+          ],
+          "year": 1845,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-rochelle-il",
+      "name": "Rochelle, IL",
+      "region": "Ogle County, Illinois",
+      "lat": 41.9239,
+      "lng": -89.0687,
+      "people": [
+        {
+          "id": "I140",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1864,
+          "branch": "albright"
+        },
+        {
+          "id": "I209",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1925,
+          "branch": "albright"
+        },
+        {
+          "id": "I210",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1925,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-seattle-wa",
+      "name": "Seattle, WA",
+      "region": "King County, Washington",
+      "lat": 47.6062,
+      "lng": -122.3321,
+      "people": [
+        {
+          "id": "I63",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1846,
+          "branch": "parsons"
+        },
+        {
+          "id": "I176",
+          "roles": [
+            "Born"
+          ],
+          "year": 1921,
+          "branch": "parsons"
+        },
+        {
+          "id": "I64",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1931,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-sneie-motsdal-norway",
+      "name": "Sneie, Åmotsdal, Norway",
+      "region": "Seljord, Telemark, Norway",
+      "lat": 59.639,
+      "lng": 8.404,
+      "people": [
+        {
+          "id": "I208",
+          "roles": [
+            "Born"
+          ],
+          "year": 1766,
+          "branch": "hanson"
+        },
+        {
+          "id": "I205",
+          "roles": [
+            "Born"
+          ],
+          "year": 1800,
+          "branch": "hanson"
+        },
+        {
+          "id": "I8",
+          "roles": [
+            "Born"
+          ],
+          "year": 1843,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-stokka-vats-norway",
+      "name": "Stokka, Vats, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.485,
+      "lng": 5.735,
+      "people": [
+        {
+          "id": "I114",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1658,
+          "branch": "hanson"
+        },
+        {
+          "id": "I112",
+          "roles": [
+            "Born"
+          ],
+          "year": 1691,
+          "branch": "hanson"
+        },
+        {
+          "id": "I115",
+          "roles": [
+            "Died"
+          ],
+          "year": 1706,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-sunderland-ma",
+      "name": "Sunderland, MA",
+      "region": "Franklin County, Massachusetts",
+      "lat": 42.467,
+      "lng": -72.579,
+      "people": [
+        {
+          "id": "I221",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1754,
+          "branch": "albright"
+        },
+        {
+          "id": "I222",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1759,
+          "branch": "albright"
+        },
+        {
+          "id": "I215",
+          "roles": [
+            "Born"
+          ],
+          "year": 1784,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-washington-county-md",
+      "name": "Washington County, MD",
+      "region": "Maryland, USA",
+      "lat": 39.6,
+      "lng": -77.81,
+      "people": [
+        {
+          "id": "I137",
+          "roles": [
+            "Born"
+          ],
+          "year": 1738,
+          "branch": "albright"
+        },
+        {
+          "id": "I134",
+          "roles": [
+            "Born"
+          ],
+          "year": 1768,
+          "branch": "albright"
+        },
+        {
+          "id": "I136",
+          "roles": [
+            "Died"
+          ],
+          "year": 1799,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-abbott-s-creek-nc",
+      "name": "Abbott's Creek, NC",
+      "region": "Rowan County, North Carolina",
+      "lat": 35.85,
+      "lng": -80.18,
+      "people": [
+        {
+          "id": "I59",
+          "roles": [
+            "Born",
+            "Lived"
+          ],
+          "year": 1736,
+          "branch": "parsons"
+        },
+        {
+          "id": "I56",
+          "roles": [
+            "Born"
+          ],
+          "year": 1776,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-alleghany-county-nc",
+      "name": "Alleghany County, NC",
+      "region": "North Carolina, USA",
+      "lat": 36.49,
+      "lng": -81.13,
+      "people": [
+        {
+          "id": "I18",
+          "roles": [
+            "Married"
+          ],
+          "year": 1893,
+          "branch": "parsons"
+        },
+        {
+          "id": "I19",
+          "roles": [
+            "Married"
+          ],
+          "year": 1893,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-ashe-county-nc",
+      "name": "Ashe County, NC",
+      "region": "North Carolina, USA",
+      "lat": 36.43,
+      "lng": -81.49,
+      "people": [
+        {
+          "id": "I61",
+          "roles": [
+            "Married",
+            "Died"
+          ],
+          "year": 1848,
+          "branch": "parsons"
+        },
+        {
+          "id": "I62",
+          "roles": [
+            "Married"
+          ],
+          "year": 1848,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-bj-rdal-norway",
+      "name": "Bjørdal, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.442,
+      "lng": 5.812,
+      "people": [
+        {
+          "id": "I116",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1663,
+          "branch": "hanson"
+        },
+        {
+          "id": "I113",
+          "roles": [
+            "Born"
+          ],
+          "year": 1695,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-blair-county-pa",
+      "name": "Blair County, PA",
+      "region": "Pennsylvania, USA",
+      "lat": 40.48,
+      "lng": -78.35,
+      "people": [
+        {
+          "id": "I128",
+          "roles": [
+            "Born"
+          ],
+          "year": 1792,
+          "branch": "albright"
+        },
+        {
+          "id": "I129",
+          "roles": [
+            "Born"
+          ],
+          "year": 1796,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-boxford-ma",
+      "name": "Boxford, MA",
+      "region": "Essex County, Massachusetts",
+      "lat": 42.6612,
+      "lng": -70.9967,
+      "people": [
+        {
+          "id": "I263",
+          "roles": [
+            "Born"
+          ],
+          "year": 1756,
+          "branch": "parsons"
+        },
+        {
+          "id": "I264",
+          "roles": [
+            "Born"
+          ],
+          "year": 1763,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-cecil-county-md",
+      "name": "Cecil County, MD",
+      "region": "Province of Maryland",
+      "lat": 39.57,
+      "lng": -75.94,
+      "people": [
+        {
+          "id": "I108",
+          "roles": [
+            "Born"
+          ],
+          "year": 1695,
+          "branch": "parsons"
+        },
+        {
+          "id": "I106",
+          "roles": [
+            "Born"
+          ],
+          "year": 1718,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-chana-il",
+      "name": "Chana, IL",
+      "region": "Ogle County, Illinois",
+      "lat": 41.9834,
+      "lng": -89.2179,
+      "people": [
+        {
+          "id": "I215",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1784,
+          "branch": "albright"
+        },
+        {
+          "id": "I140",
+          "roles": [
+            "Born"
+          ],
+          "year": 1864,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-cloverland-wa",
+      "name": "Cloverland, WA",
+      "region": "Asotin County, Washington",
+      "lat": 46.2385,
+      "lng": -117.2463,
+      "people": [
+        {
+          "id": "I19",
+          "roles": [
+            "Died"
+          ],
+          "year": 1902,
+          "branch": "parsons"
+        },
+        {
+          "id": "I3",
+          "roles": [
+            "Born",
+            "Buried"
+          ],
+          "year": 1936,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-cortland-ny",
+      "name": "Cortland, NY",
+      "region": "Cortland County, New York",
+      "lat": 42.6012,
+      "lng": -76.1805,
+      "people": [
+        {
+          "id": "I30",
+          "roles": [
+            "Married"
+          ],
+          "year": 1821,
+          "branch": "parsons"
+        },
+        {
+          "id": "I31",
+          "roles": [
+            "Married"
+          ],
+          "year": 1821,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-danbury-ct",
+      "name": "Danbury, CT",
+      "region": "Fairfield County, Connecticut",
+      "lat": 41.3948,
+      "lng": -73.454,
+      "people": [
+        {
+          "id": "I255",
+          "roles": [
+            "Married",
+            "Buried"
+          ],
+          "year": 1785,
+          "branch": "parsons"
+        },
+        {
+          "id": "I256",
+          "roles": [
+            "Married",
+            "Died",
+            "Buried"
+          ],
+          "year": 1785,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-dansville-ingham-mi",
+      "name": "Dansville / Ingham, MI",
+      "region": "Ingham County, Michigan",
+      "lat": 42.5561,
+      "lng": -84.3036,
+      "people": [
+        {
+          "id": "I24",
+          "roles": [
+            "Married"
+          ],
+          "year": 1852,
+          "branch": "parsons"
+        },
+        {
+          "id": "I26",
+          "roles": [
+            "Married"
+          ],
+          "year": 1852,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-deerfield-ma",
+      "name": "Deerfield, MA",
+      "region": "Franklin County, Massachusetts",
+      "lat": 42.5448,
+      "lng": -72.6034,
+      "people": [
+        {
+          "id": "I222",
+          "roles": [
+            "Died"
+          ],
+          "year": 1784,
+          "branch": "albright"
+        },
+        {
+          "id": "I221",
+          "roles": [
+            "Died"
+          ],
+          "year": 1797,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-erland-skjold-norway",
+      "name": "Erland, Skjold, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.501,
+      "lng": 5.565,
+      "people": [
+        {
+          "id": "I85",
+          "roles": [
+            "Died"
+          ],
+          "year": 1822,
+          "branch": "hanson"
+        },
+        {
+          "id": "I84",
+          "roles": [
+            "Died"
+          ],
+          "year": 1831,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-greenville-il",
+      "name": "Greenville, IL",
+      "region": "Bond County, Illinois",
+      "lat": 38.8923,
+      "lng": -89.4131,
+      "people": [
+        {
+          "id": "I20",
+          "roles": [
+            "Married"
+          ],
+          "year": 1905,
+          "branch": "parsons"
+        },
+        {
+          "id": "I21",
+          "roles": [
+            "Married"
+          ],
+          "year": 1905,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-hagerstown-md",
+      "name": "Hagerstown, MD",
+      "region": "Washington County, Maryland",
+      "lat": 39.6418,
+      "lng": -77.72,
+      "people": [
+        {
+          "id": "I143",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1812,
+          "branch": "albright"
+        },
+        {
+          "id": "I144",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1821,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-hjelmeland-norway",
+      "name": "Hjelmeland, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.236,
+      "lng": 6.178,
+      "people": [
+        {
+          "id": "I52",
+          "roles": [
+            "Married"
+          ],
+          "year": 1814,
+          "branch": "hanson"
+        },
+        {
+          "id": "I88",
+          "roles": [
+            "Married"
+          ],
+          "year": 1814,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-martinsburg-pa",
+      "name": "Martinsburg, PA",
+      "region": "Blair County, Pennsylvania",
+      "lat": 40.3112,
+      "lng": -78.3272,
+      "people": [
+        {
+          "id": "I128",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1792,
+          "branch": "albright"
+        },
+        {
+          "id": "I129",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1796,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-musland-skjold-norway",
+      "name": "Musland, Skjold, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.532,
+      "lng": 5.629,
+      "people": [
+        {
+          "id": "I85",
+          "roles": [
+            "Born"
+          ],
+          "year": 1760,
+          "branch": "hanson"
+        },
+        {
+          "id": "I83",
+          "roles": [
+            "Born"
+          ],
+          "year": 1784,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-nachusa-il",
+      "name": "Nachusa, IL",
+      "region": "Lee County, Illinois",
+      "lat": 41.835,
+      "lng": -89.385,
+      "people": [
+        {
+          "id": "I141",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1841,
+          "branch": "albright"
+        },
+        {
+          "id": "I142",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1847,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-nathans-creek-nc",
+      "name": "Nathans Creek, NC",
+      "region": "Ashe County, North Carolina",
+      "lat": 36.44,
+      "lng": -81.39,
+      "people": [
+        {
+          "id": "I241",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1793,
+          "branch": "parsons"
+        },
+        {
+          "id": "I242",
+          "roles": [
+            "Died"
+          ],
+          "year": 1855,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-northampton-county-pa",
+      "name": "Northampton County, PA",
+      "region": "Pennsylvania, USA",
+      "lat": 40.75,
+      "lng": -75.31,
+      "people": [
+        {
+          "id": "I244",
+          "roles": [
+            "Married"
+          ],
+          "year": 1802,
+          "branch": "albright"
+        },
+        {
+          "id": "I245",
+          "roles": [
+            "Married"
+          ],
+          "year": 1802,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-northwood-ia",
+      "name": "Northwood, IA",
+      "region": "Worth County, Iowa",
+      "lat": 43.4438,
+      "lng": -93.2219,
+      "people": [
+        {
+          "id": "I2",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 2003,
+          "branch": "albright"
+        },
+        {
+          "id": "I1",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 2008,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-norway-ny",
+      "name": "Norway, NY",
+      "region": "Herkimer County, New York",
+      "lat": 43.2109,
+      "lng": -74.946,
+      "people": [
+        {
+          "id": "I27",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1823,
+          "branch": "parsons"
+        },
+        {
+          "id": "I25",
+          "roles": [
+            "Married"
+          ],
+          "year": 1843,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-oneida-twp-mi",
+      "name": "Oneida Twp, MI",
+      "region": "Eaton County, Michigan",
+      "lat": 42.72,
+      "lng": -84.76,
+      "people": [
+        {
+          "id": "I27",
+          "roles": [
+            "Died"
+          ],
+          "year": 1891,
+          "branch": "parsons"
+        },
+        {
+          "id": "I25",
+          "roles": [
+            "Died"
+          ],
+          "year": 1897,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-orleans-ne",
+      "name": "Orleans, NE",
+      "region": "Harlan County, Nebraska",
+      "lat": 40.1303,
+      "lng": -99.4543,
+      "people": [
+        {
+          "id": "I254",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1813,
+          "branch": "parsons"
+        },
+        {
+          "id": "I65",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1823,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-piney-creek-nc",
+      "name": "Piney Creek, NC",
+      "region": "Alleghany County, North Carolina",
+      "lat": 36.535,
+      "lng": -81.275,
+      "people": [
+        {
+          "id": "I231",
+          "roles": [
+            "Married"
+          ],
+          "year": 1865,
+          "branch": "parsons"
+        },
+        {
+          "id": "I232",
+          "roles": [
+            "Married"
+          ],
+          "year": 1865,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-pool-s-island-nl",
+      "name": "Pool's Island, NL",
+      "region": "Bonavista Bay, Newfoundland",
+      "lat": 49.1115,
+      "lng": -53.5835,
+      "people": [
+        {
+          "id": "I70",
+          "roles": [
+            "Born"
+          ],
+          "year": 1873,
+          "branch": "tulk"
+        },
+        {
+          "id": "I72",
+          "roles": [
+            "Died"
+          ],
+          "year": 1890,
+          "branch": "tulk"
+        }
+      ]
+    },
+    {
+      "id": "hm-preston-ct",
+      "name": "Preston, CT",
+      "region": "New London County, Connecticut",
+      "lat": 41.5279,
+      "lng": -71.9765,
+      "people": [
+        {
+          "id": "I35",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1737,
+          "branch": "parsons"
+        },
+        {
+          "id": "I34",
+          "roles": [
+            "Married"
+          ],
+          "year": 1761,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-reading-vt",
+      "name": "Reading, VT",
+      "region": "Windsor County, Vermont",
+      "lat": 43.4856,
+      "lng": -72.5426,
+      "people": [
+        {
+          "id": "I257",
+          "roles": [
+            "Born"
+          ],
+          "year": 1812,
+          "branch": "parsons"
+        },
+        {
+          "id": "I260",
+          "roles": [
+            "Died"
+          ],
+          "year": 1864,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-rock-run-il",
+      "name": "Rock Run, IL",
+      "region": "Stephenson County, Illinois",
+      "lat": 42.36,
+      "lng": -89.45,
+      "people": [
+        {
+          "id": "I8",
+          "roles": [
+            "Settled"
+          ],
+          "year": 1871,
+          "branch": "hanson"
+        },
+        {
+          "id": "I9",
+          "roles": [
+            "Settled"
+          ],
+          "year": 1871,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-rome-ny",
+      "name": "Rome, NY",
+      "region": "Oneida County, New York",
+      "lat": 43.2128,
+      "lng": -75.4557,
+      "people": [
+        {
+          "id": "I30",
+          "roles": [
+            "Born"
+          ],
+          "year": 1800,
+          "branch": "parsons"
+        },
+        {
+          "id": "I34",
+          "roles": [
+            "Died"
+          ],
+          "year": 1821,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-sauland-hjartdal-norway",
+      "name": "Sauland, Hjartdal, Norway",
+      "region": "Telemark, Norway",
+      "lat": 59.631,
+      "lng": 8.926,
+      "people": [
+        {
+          "id": "I8",
+          "roles": [
+            "Married"
+          ],
+          "year": 1871,
+          "branch": "hanson"
+        },
+        {
+          "id": "I9",
+          "roles": [
+            "Married"
+          ],
+          "year": 1871,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-seljord-norway",
+      "name": "Seljord, Norway",
+      "region": "Telemark, Norway",
+      "lat": 59.483,
+      "lng": 8.626,
+      "people": [
+        {
+          "id": "I207",
+          "roles": [
+            "Born"
+          ],
+          "year": 1763,
+          "branch": "hanson"
+        },
+        {
+          "id": "I208",
+          "roles": [
+            "Died"
+          ],
+          "year": 1841,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-skjold-norway",
+      "name": "Skjold, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.5126,
+      "lng": 5.5964,
+      "people": [
+        {
+          "id": "I86",
+          "roles": [
+            "Married"
+          ],
+          "year": 1751,
+          "branch": "hanson"
+        },
+        {
+          "id": "I87",
+          "roles": [
+            "Married"
+          ],
+          "year": 1751,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-slayton-mn",
+      "name": "Slayton, MN",
+      "region": "Murray County, Minnesota",
+      "lat": 43.9875,
+      "lng": -95.7547,
+      "people": [
+        {
+          "id": "I5",
+          "roles": [
+            "Married"
+          ],
+          "year": 1927,
+          "branch": "hanson"
+        },
+        {
+          "id": "I6",
+          "roles": [
+            "Married"
+          ],
+          "year": 1927,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-southampton-ny",
+      "name": "Southampton, NY",
+      "region": "Long Island, New York",
+      "lat": 40.8843,
+      "lng": -72.3895,
+      "people": [
+        {
+          "id": "I237",
+          "roles": [
+            "Married"
+          ],
+          "year": 1787,
+          "branch": "parsons"
+        },
+        {
+          "id": "I238",
+          "roles": [
+            "Married"
+          ],
+          "year": 1787,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-sparta-nc",
+      "name": "Sparta, NC",
+      "region": "Alleghany County, North Carolina",
+      "lat": 36.5054,
+      "lng": -81.1209,
+      "people": [
+        {
+          "id": "I241",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1793,
+          "branch": "parsons"
+        },
+        {
+          "id": "I242",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1793,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-sundf-r-tysv-r-norway",
+      "name": "Sundfør, Tysvær, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.354,
+      "lng": 5.583,
+      "people": [
+        {
+          "id": "I119",
+          "roles": [
+            "Born"
+          ],
+          "year": 1712,
+          "branch": "hanson"
+        },
+        {
+          "id": "I87",
+          "roles": [
+            "Born"
+          ],
+          "year": 1734,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-tosvoll-skjold-norway",
+      "name": "Tosvoll, Skjold, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.518,
+      "lng": 5.574,
+      "people": [
+        {
+          "id": "I118",
+          "roles": [
+            "Died"
+          ],
+          "year": 1753,
+          "branch": "hanson"
+        },
+        {
+          "id": "I119",
+          "roles": [
+            "Died"
+          ],
+          "year": 1768,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-windsor-vt",
+      "name": "Windsor, VT",
+      "region": "Windsor County, Vermont",
+      "lat": 43.4803,
+      "lng": -72.3851,
+      "people": [
+        {
+          "id": "I261",
+          "roles": [
+            "Married"
+          ],
+          "year": 1808,
+          "branch": "parsons"
+        },
+        {
+          "id": "I262",
+          "roles": [
+            "Married"
+          ],
+          "year": 1808,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-motsdal-seljord-norway",
+      "name": "Åmotsdal, Seljord, Norway",
+      "region": "Telemark, Norway",
+      "lat": 59.639,
+      "lng": 8.404,
+      "people": [
+        {
+          "id": "I205",
+          "roles": [
+            "Married"
+          ],
+          "year": 1821,
+          "branch": "hanson"
+        },
+        {
+          "id": "I206",
+          "roles": [
+            "Married"
+          ],
+          "year": 1821,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-rdal-hjelmeland-norway",
+      "name": "Årdal, Hjelmeland, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.152,
+      "lng": 6.191,
+      "people": [
+        {
+          "id": "I52",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1789,
+          "branch": "hanson"
+        },
+        {
+          "id": "I16",
+          "roles": [
+            "Born"
+          ],
+          "year": 1822,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-aursland-skjold-norway",
+      "name": "Aursland, Skjold, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.521,
+      "lng": 5.612,
+      "people": [
+        {
+          "id": "I51",
+          "roles": [
+            "Born"
+          ],
+          "year": null,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-brattest-tysv-r-norway",
+      "name": "Brattestø, Tysvær, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.342,
+      "lng": 5.561,
+      "people": [
+        {
+          "id": "I121",
+          "roles": [
+            "Born",
+            "Lived"
+          ],
+          "year": null,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-burlington-ia",
+      "name": "Burlington, IA",
+      "region": "Des Moines County, Iowa",
+      "lat": 40.8075,
+      "lng": -91.1129,
+      "people": [
+        {
+          "id": "I65",
+          "roles": [
+            "Died"
+          ],
+          "year": 1890,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-canaan-ct",
+      "name": "Canaan, CT",
+      "region": "Litchfield County, Connecticut",
+      "lat": 42.0273,
+      "lng": -73.3298,
+      "people": [
+        {
+          "id": "I45",
+          "roles": [
+            "Died"
+          ],
+          "year": 1807,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-carroll-county-md",
+      "name": "Carroll County, MD",
+      "region": "Maryland, USA",
+      "lat": 39.56,
+      "lng": -77.02,
+      "people": [
+        {
+          "id": "I131",
+          "roles": [
+            "Died"
+          ],
+          "year": 1864,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-catharine-ny",
+      "name": "Catharine, NY",
+      "region": "Schuyler County, New York",
+      "lat": 42.3098,
+      "lng": -76.783,
+      "people": [
+        {
+          "id": "I262",
+          "roles": [
+            "Died"
+          ],
+          "year": 1819,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-chatham-county-nc",
+      "name": "Chatham County, NC",
+      "region": "North Carolina, USA",
+      "lat": 35.7,
+      "lng": -79.25,
+      "people": [
+        {
+          "id": "I106",
+          "roles": [
+            "Died"
+          ],
+          "year": 1799,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-chicago-il",
+      "name": "Chicago, IL",
+      "region": "Cook County, Illinois",
+      "lat": 41.8781,
+      "lng": -87.6298,
+      "people": [
+        {
+          "id": "I169",
+          "roles": [
+            "Died"
+          ],
+          "year": 1954,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-clarkston-wa",
+      "name": "Clarkston, WA",
+      "region": "Asotin County, Washington",
+      "lat": 46.4163,
+      "lng": -117.0452,
+      "people": [
+        {
+          "id": "I18",
+          "roles": [
+            "Died"
+          ],
+          "year": 1957,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-claverack-ny",
+      "name": "Claverack, NY",
+      "region": "Columbia County, New York",
+      "lat": 42.2187,
+      "lng": -73.7335,
+      "people": [
+        {
+          "id": "I220",
+          "roles": [
+            "Born"
+          ],
+          "year": 1771,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-columbia-county-ny",
+      "name": "Columbia County, NY",
+      "region": "New York, USA",
+      "lat": 42.25,
+      "lng": -73.63,
+      "people": [
+        {
+          "id": "I219",
+          "roles": [
+            "Born"
+          ],
+          "year": 1769,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-crystal-run-ny",
+      "name": "Crystal Run, NY",
+      "region": "Orange County, New York",
+      "lat": 41.4545,
+      "lng": -74.3654,
+      "people": [
+        {
+          "id": "I65",
+          "roles": [
+            "Born"
+          ],
+          "year": 1823,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-dixon-il",
+      "name": "Dixon, IL",
+      "region": "Lee County, Illinois",
+      "lat": 41.8389,
+      "lng": -89.4796,
+      "people": [
+        {
+          "id": "I142",
+          "roles": [
+            "Died"
+          ],
+          "year": 1917,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-dunnville-on",
+      "name": "Dunnville, ON",
+      "region": "Haldimand, Ontario",
+      "lat": 42.9022,
+      "lng": -79.6169,
+      "people": [
+        {
+          "id": "I210",
+          "roles": [
+            "Born"
+          ],
+          "year": 1843,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-d-vik-rdal-norway",
+      "name": "Døvik, Årdal, Norway",
+      "region": "Hjelmeland, Rogaland, Norway",
+      "lat": 59.146,
+      "lng": 6.215,
+      "people": [
+        {
+          "id": "I88",
+          "roles": [
+            "Born",
+            "Lived"
+          ],
+          "year": null,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-eagle-point-il",
+      "name": "Eagle Point, IL",
+      "region": "Ogle County, Illinois",
+      "lat": 41.98,
+      "lng": -89.69,
+      "people": [
+        {
+          "id": "I167",
+          "roles": [
+            "Born"
+          ],
+          "year": 1889,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-earlville-il",
+      "name": "Earlville, IL",
+      "region": "LaSalle County, Illinois",
+      "lat": 41.5889,
+      "lng": -88.9226,
+      "people": [
+        {
+          "id": "I16",
+          "roles": [
+            "Died"
+          ],
+          "year": 1902,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-eaton-county-mi",
+      "name": "Eaton County, MI",
+      "region": "Michigan, USA",
+      "lat": 42.6,
+      "lng": -84.84,
+      "people": [
+        {
+          "id": "I23",
+          "roles": [
+            "Born"
+          ],
+          "year": 1858,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-egersund-damsgaard-norway",
+      "name": "Egersund (Damsgaard), Norway",
+      "region": "Eigersund, Rogaland, Norway",
+      "lat": 58.4513,
+      "lng": 5.9997,
+      "people": [
+        {
+          "id": "I192",
+          "roles": [
+            "Born"
+          ],
+          "year": 1876,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-fairfield-ct",
+      "name": "Fairfield, CT",
+      "region": "Fairfield County, Connecticut",
+      "lat": 41.1408,
+      "lng": -73.2613,
+      "people": [
+        {
+          "id": "I254",
+          "roles": [
+            "Born"
+          ],
+          "year": 1813,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-fishing-creek-pa",
+      "name": "Fishing Creek, PA",
+      "region": "Columbia County, Pennsylvania",
+      "lat": 41.1584,
+      "lng": -76.3324,
+      "people": [
+        {
+          "id": "I213",
+          "roles": [
+            "Born"
+          ],
+          "year": 1792,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-flatland-hjartdal-norway",
+      "name": "Flatland, Hjartdal, Norway",
+      "region": "Telemark, Norway",
+      "lat": 59.599,
+      "lng": 8.678,
+      "people": [
+        {
+          "id": "I204",
+          "roles": [
+            "Born"
+          ],
+          "year": 1779,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-fool-s-island-nl",
+      "name": "Fool's Island, NL",
+      "region": "Bonavista Bay, Newfoundland",
+      "lat": 49.086,
+      "lng": -53.581,
+      "people": [
+        {
+          "id": "I247",
+          "roles": [
+            "Born"
+          ],
+          "year": 1854,
+          "branch": "tulk"
+        }
+      ]
+    },
+    {
+      "id": "hm-fulton-il",
+      "name": "Fulton, IL",
+      "region": "Whiteside County, Illinois",
+      "lat": 41.8673,
+      "lng": -90.1596,
+      "people": [
+        {
+          "id": "I145",
+          "roles": [
+            "Died"
+          ],
+          "year": 1873,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-grassy-creek-nc",
+      "name": "Grassy Creek, NC",
+      "region": "Wilkes County, North Carolina",
+      "lat": 36.565,
+      "lng": -81.385,
+      "people": [
+        {
+          "id": "I242",
+          "roles": [
+            "Born"
+          ],
+          "year": 1793,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-haldimand-county-on",
+      "name": "Haldimand County, ON",
+      "region": "Ontario, Canada",
+      "lat": 42.93,
+      "lng": -79.85,
+      "people": [
+        {
+          "id": "I223",
+          "roles": [
+            "Born"
+          ],
+          "year": 1810,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-hardanger-norway",
+      "name": "Hardanger, Norway",
+      "region": "Hordaland, Norway",
+      "lat": 60.22,
+      "lng": 6.35,
+      "people": [
+        {
+          "id": "I17",
+          "roles": [
+            "Born"
+          ],
+          "year": 1842,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-harlan-county-ne",
+      "name": "Harlan County, NE",
+      "region": "Nebraska, USA",
+      "lat": 40.17,
+      "lng": -99.4,
+      "people": [
+        {
+          "id": "I254",
+          "roles": [
+            "Died"
+          ],
+          "year": 1890,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-hartford-ct",
+      "name": "Hartford, CT",
+      "region": "Hartford County, Connecticut",
+      "lat": 41.7658,
+      "lng": -72.6734,
+      "people": [
+        {
+          "id": "I255",
+          "roles": [
+            "Died"
+          ],
+          "year": 1856,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-haugen-skjold-norway",
+      "name": "Haugen, Skjold, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.508,
+      "lng": 5.605,
+      "people": [
+        {
+          "id": "I120",
+          "roles": [
+            "Born",
+            "Lived"
+          ],
+          "year": null,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-haverhill-ma",
+      "name": "Haverhill, MA",
+      "region": "Essex County, Massachusetts",
+      "lat": 42.7762,
+      "lng": -71.0773,
+      "people": [
+        {
+          "id": "I260",
+          "roles": [
+            "Born"
+          ],
+          "year": 1788,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-honesdale-pa",
+      "name": "Honesdale, PA",
+      "region": "Wayne County, Pennsylvania",
+      "lat": 41.5768,
+      "lng": -75.2585,
+      "people": [
+        {
+          "id": "I64",
+          "roles": [
+            "Born"
+          ],
+          "year": 1848,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-h-tveit-hjartdal-norway",
+      "name": "Håtveit, Hjartdal, Norway",
+      "region": "Telemark, Norway",
+      "lat": 59.612,
+      "lng": 8.641,
+      "people": [
+        {
+          "id": "I202",
+          "roles": [
+            "Born"
+          ],
+          "year": 1809,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-ingham-county-mi",
+      "name": "Ingham County, MI",
+      "region": "Michigan, USA",
+      "lat": 42.6,
+      "lng": -84.37,
+      "people": [
+        {
+          "id": "I22",
+          "roles": [
+            "Born"
+          ],
+          "year": 1855,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-leiden-netherlands",
+      "name": "Leiden, Netherlands",
+      "region": "South Holland, Netherlands",
+      "lat": 52.1601,
+      "lng": 4.497,
+      "people": [
+        {
+          "id": "I42",
+          "roles": [
+            "Born"
+          ],
+          "year": 1611,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-long-island-ny",
+      "name": "Long Island, NY",
+      "region": "New York, USA",
+      "lat": 40.7891,
+      "lng": -73.135,
+      "people": [
+        {
+          "id": "I237",
+          "roles": [
+            "Born"
+          ],
+          "year": 1760,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-louisville-ky-cave-hill",
+      "name": "Louisville, KY (Cave Hill)",
+      "region": "Jefferson County, Kentucky",
+      "lat": 38.2481,
+      "lng": -85.7163,
+      "people": [
+        {
+          "id": "I211",
+          "roles": [
+            "Buried"
+          ],
+          "year": 1814,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-low-hampton-ny",
+      "name": "Low Hampton, NY",
+      "region": "Washington County, New York",
+      "lat": 43.5242,
+      "lng": -73.2557,
+      "people": [
+        {
+          "id": "I25",
+          "roles": [
+            "Born"
+          ],
+          "year": 1813,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-lumsden-north-nl",
+      "name": "Lumsden North, NL",
+      "region": "Bonavista Bay, Newfoundland",
+      "lat": 49.301,
+      "lng": -53.611,
+      "people": [
+        {
+          "id": "I90",
+          "roles": [
+            "Died"
+          ],
+          "year": 1898,
+          "branch": "tulk"
+        }
+      ]
+    },
+    {
+      "id": "hm-lykens-pa",
+      "name": "Lykens, PA",
+      "region": "Dauphin County, Pennsylvania",
+      "lat": 40.569,
+      "lng": -76.7047,
+      "people": [
+        {
+          "id": "I244",
+          "roles": [
+            "Died"
+          ],
+          "year": 1855,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-manchester-vt",
+      "name": "Manchester, VT",
+      "region": "Bennington County, Vermont",
+      "lat": 43.1637,
+      "lng": -73.0723,
+      "people": [
+        {
+          "id": "I259",
+          "roles": [
+            "Born"
+          ],
+          "year": 1790,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-melhus-rogaland-norway",
+      "name": "Melhus, Rogaland, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 58.475,
+      "lng": 6.065,
+      "people": [
+        {
+          "id": "I195",
+          "roles": [
+            "Born"
+          ],
+          "year": 1822,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-moravia-ny",
+      "name": "Moravia, NY",
+      "region": "Cayuga County, New York",
+      "lat": 42.712,
+      "lng": -76.4227,
+      "people": [
+        {
+          "id": "I32",
+          "roles": [
+            "Died"
+          ],
+          "year": 1839,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-mount-morris-il",
+      "name": "Mount Morris, IL",
+      "region": "Ogle County, Illinois",
+      "lat": 42.0498,
+      "lng": -89.4323,
+      "people": [
+        {
+          "id": "I172",
+          "roles": [
+            "Born"
+          ],
+          "year": 1895,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-nazareth-pa",
+      "name": "Nazareth, PA",
+      "region": "Northampton County, Pennsylvania",
+      "lat": 40.7404,
+      "lng": -75.3096,
+      "people": [
+        {
+          "id": "I244",
+          "roles": [
+            "Born"
+          ],
+          "year": 1786,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-new-enterprise-pa",
+      "name": "New Enterprise, PA",
+      "region": "Bedford County, Pennsylvania",
+      "lat": 40.1684,
+      "lng": -78.3878,
+      "people": [
+        {
+          "id": "I133",
+          "roles": [
+            "Born"
+          ],
+          "year": 1794,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-northumberland-county-pa",
+      "name": "Northumberland County, PA",
+      "region": "Pennsylvania, USA",
+      "lat": 40.85,
+      "lng": -76.71,
+      "people": [
+        {
+          "id": "I218",
+          "roles": [
+            "Born"
+          ],
+          "year": 1764,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-peekskill-ny",
+      "name": "Peekskill, NY",
+      "region": "Westchester County, New York",
+      "lat": 41.2901,
+      "lng": -73.9204,
+      "people": [
+        {
+          "id": "I217",
+          "roles": [
+            "Born"
+          ],
+          "year": 1768,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-philadelphia-pa",
+      "name": "Philadelphia, PA",
+      "region": "Pennsylvania, USA",
+      "lat": 39.9526,
+      "lng": -75.1652,
+      "people": [
+        {
+          "id": "I136",
+          "roles": [
+            "Settled"
+          ],
+          "year": 1750,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-pillow-pa",
+      "name": "Pillow, PA",
+      "region": "Dauphin County, Pennsylvania",
+      "lat": 40.6384,
+      "lng": -76.7986,
+      "people": [
+        {
+          "id": "I245",
+          "roles": [
+            "Died"
+          ],
+          "year": 1830,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-poole-dorset-england",
+      "name": "Poole / Dorset, England",
+      "region": "Dorset, England",
+      "lat": 50.715,
+      "lng": -1.9872,
+      "people": [
+        {
+          "id": "I93",
+          "roles": [
+            "Born"
+          ],
+          "year": 1780,
+          "branch": "tulk"
+        }
+      ]
+    },
+    {
+      "id": "hm-portland-or",
+      "name": "Portland, OR",
+      "region": "Multnomah County, Oregon",
+      "lat": 45.5152,
+      "lng": -122.6784,
+      "people": [
+        {
+          "id": "I63",
+          "roles": [
+            "Died"
+          ],
+          "year": 1911,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-primkleiv-motsdal-norway",
+      "name": "Primkleiv, Åmotsdal, Norway",
+      "region": "Seljord, Telemark, Norway",
+      "lat": 59.628,
+      "lng": 8.431,
+      "people": [
+        {
+          "id": "I206",
+          "roles": [
+            "Born"
+          ],
+          "year": 1797,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-ringwood-england",
+      "name": "Ringwood, England",
+      "region": "Hampshire / Dorset, England",
+      "lat": 50.8468,
+      "lng": -1.7879,
+      "people": [
+        {
+          "id": "I74",
+          "roles": [
+            "Born"
+          ],
+          "year": 1789,
+          "branch": "tulk"
+        }
+      ]
+    },
+    {
+      "id": "hm-rockford-winnebago-co-il",
+      "name": "Rockford / Winnebago Co., IL",
+      "region": "Illinois, USA",
+      "lat": 42.2711,
+      "lng": -89.094,
+      "people": [
+        {
+          "id": "I140",
+          "roles": [
+            "Died"
+          ],
+          "year": 1950,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-saint-ferr-ol-les-neiges-qc",
+      "name": "Saint-Ferréol-les-Neiges, QC",
+      "region": "Québec, Canada",
+      "lat": 47.1167,
+      "lng": -70.85,
+      "people": [
+        {
+          "id": "I226",
+          "roles": [
+            "Died"
+          ],
+          "year": 1838,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-saint-fran-ois-de-la-rivi-re-du-sud-qc",
+      "name": "Saint-François-de-la-Rivière-du-Sud, QC",
+      "region": "Montmagny, Québec",
+      "lat": 46.89,
+      "lng": -70.71,
+      "people": [
+        {
+          "id": "I227",
+          "roles": [
+            "Born"
+          ],
+          "year": 1746,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-salvage-cape-freels-nl",
+      "name": "Salvage / Cape Freels, NL",
+      "region": "Bonavista Bay, Newfoundland",
+      "lat": 48.693,
+      "lng": -53.653,
+      "people": [
+        {
+          "id": "I94",
+          "roles": [
+            "Born"
+          ],
+          "year": 1792,
+          "branch": "tulk"
+        }
+      ]
+    },
+    {
+      "id": "hm-scrooby-england",
+      "name": "Scrooby, England",
+      "region": "Nottinghamshire, England",
+      "lat": 53.4061,
+      "lng": -1.0169,
+      "people": [
+        {
+          "id": "I48",
+          "roles": [
+            "Born"
+          ],
+          "year": 1566,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-sewickley-pa",
+      "name": "Sewickley, PA",
+      "region": "Allegheny County, Pennsylvania",
+      "lat": 40.5365,
+      "lng": -80.1845,
+      "people": [
+        {
+          "id": "I259",
+          "roles": [
+            "Died"
+          ],
+          "year": 1844,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-south-cayuga-on",
+      "name": "South Cayuga, ON",
+      "region": "Haldimand, Ontario",
+      "lat": 42.905,
+      "lng": -79.772,
+      "people": [
+        {
+          "id": "I225",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1860,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-south-kingstown-ri",
+      "name": "South Kingstown, RI",
+      "region": "Washington County, Rhode Island",
+      "lat": 41.4487,
+      "lng": -71.5256,
+      "people": [
+        {
+          "id": "I32",
+          "roles": [
+            "Born"
+          ],
+          "year": 1762,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-stople-sandeid-norway",
+      "name": "Stople, Sandeid, Norway",
+      "region": "Vindafjord, Rogaland, Norway",
+      "lat": 59.546,
+      "lng": 5.854,
+      "people": [
+        {
+          "id": "I118",
+          "roles": [
+            "Born"
+          ],
+          "year": 1685,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-tveit-skjold-norway",
+      "name": "Tveit, Skjold, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.506,
+      "lng": 5.581,
+      "people": [
+        {
+          "id": "I82",
+          "roles": [
+            "Born"
+          ],
+          "year": 1850,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-welsh-run-pa",
+      "name": "Welsh Run, PA",
+      "region": "Franklin County, Pennsylvania",
+      "lat": 39.754,
+      "lng": -77.835,
+      "people": [
+        {
+          "id": "I143",
+          "roles": [
+            "Born"
+          ],
+          "year": 1812,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-wheatfield-twp-mi",
+      "name": "Wheatfield Twp, MI",
+      "region": "Ingham County, Michigan",
+      "lat": 42.64,
+      "lng": -84.28,
+      "people": [
+        {
+          "id": "I30",
+          "roles": [
+            "Died"
+          ],
+          "year": 1881,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-wilson-creek-va",
+      "name": "Wilson Creek, VA",
+      "region": "Grayson County, Virginia",
+      "lat": 36.605,
+      "lng": -81.35,
+      "people": [
+        {
+          "id": "I56",
+          "roles": [
+            "Died"
+          ],
+          "year": 1865,
+          "branch": "parsons"
+        }
+      ]
+    }
+  ],
   "timeline": [
     {
       "year": "1471",
