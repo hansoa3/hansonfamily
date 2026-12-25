@@ -1,12 +1,12 @@
 // Auto-generated from tree.ged by scripts/build_site_data.py
 window.FAMILY_DATA = {
   "meta": {
-    "totalPeople": 208,
-    "totalFamilies": 84,
-    "totalSources": 48,
+    "totalPeople": 230,
+    "totalFamilies": 95,
+    "totalSources": 52,
     "totalArtifacts": 24,
     "totalGenerations": 13,
-    "totalFanSlots": 180,
+    "totalFanSlots": 204,
     "yearSpan": "1471 – 2017"
   },
   "branches": {
@@ -153,6 +153,8 @@ window.FAMILY_DATA = {
       "I126",
       "I127",
       "I124",
+      "I209",
+      "I210",
       "I141",
       "I142",
       "I53",
@@ -185,6 +187,10 @@ window.FAMILY_DATA = {
       "I129",
       "I132",
       "I133",
+      "I211",
+      "I212",
+      "I223",
+      "I224",
       "I143",
       "I144",
       "I55",
@@ -220,6 +226,12 @@ window.FAMILY_DATA = {
       "I131",
       "I134",
       "I135",
+      "I213",
+      "I214",
+      "I215",
+      "I216",
+      "I225",
+      "I226",
       "I145",
       "I146",
       "I57",
@@ -240,6 +252,16 @@ window.FAMILY_DATA = {
       "I87",
       "I136",
       "I137",
+      "I217",
+      "I218",
+      "I219",
+      "I220",
+      "I221",
+      "I222",
+      "I227",
+      "I228",
+      "I229",
+      "I230",
       "I102",
       "I103",
       "I106",
@@ -841,6 +863,198 @@ window.FAMILY_DATA = {
       "gen": 2,
       "idx": 2,
       "total": 4
+    },
+    {
+      "id": "I209",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 3,
+      "idx": 4,
+      "total": 8
+    },
+    {
+      "id": "I211",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 4,
+      "idx": 8,
+      "total": 16
+    },
+    {
+      "id": "I213",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 5,
+      "idx": 16,
+      "total": 32
+    },
+    {
+      "id": "I217",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 6,
+      "idx": 32,
+      "total": 64
+    },
+    {
+      "id": "I218",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 6,
+      "idx": 33,
+      "total": 64
+    },
+    {
+      "id": "I214",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 5,
+      "idx": 17,
+      "total": 32
+    },
+    {
+      "id": "I219",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 6,
+      "idx": 34,
+      "total": 64
+    },
+    {
+      "id": "I220",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 6,
+      "idx": 35,
+      "total": 64
+    },
+    {
+      "id": "I212",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 4,
+      "idx": 9,
+      "total": 16
+    },
+    {
+      "id": "I215",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 5,
+      "idx": 18,
+      "total": 32
+    },
+    {
+      "id": "I221",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 6,
+      "idx": 36,
+      "total": 64
+    },
+    {
+      "id": "I222",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 6,
+      "idx": 37,
+      "total": 64
+    },
+    {
+      "id": "I216",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 5,
+      "idx": 19,
+      "total": 32
+    },
+    {
+      "id": "I217",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 6,
+      "idx": 38,
+      "total": 64
+    },
+    {
+      "id": "I218",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 6,
+      "idx": 39,
+      "total": 64
+    },
+    {
+      "id": "I210",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 3,
+      "idx": 5,
+      "total": 8
+    },
+    {
+      "id": "I223",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 4,
+      "idx": 10,
+      "total": 16
+    },
+    {
+      "id": "I225",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 5,
+      "idx": 20,
+      "total": 32
+    },
+    {
+      "id": "I227",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 6,
+      "idx": 40,
+      "total": 64
+    },
+    {
+      "id": "I228",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 6,
+      "idx": 41,
+      "total": 64
+    },
+    {
+      "id": "I226",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 5,
+      "idx": 21,
+      "total": 32
+    },
+    {
+      "id": "I229",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 6,
+      "idx": 42,
+      "total": 64
+    },
+    {
+      "id": "I230",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 6,
+      "idx": 43,
+      "total": 64
+    },
+    {
+      "id": "I224",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 4,
+      "idx": 11,
+      "total": 16
     },
     {
       "id": "I125",
@@ -12639,19 +12853,22 @@ window.FAMILY_DATA = {
       "name": "John A. Horton",
       "nick": "",
       "sex": "M",
-      "birth": "",
-      "birthPlace": "Ogle, Illinois, USA",
-      "death": "",
-      "deathPlace": "",
-      "burial": "",
+      "birth": "Oct 1864",
+      "birthPlace": "Chana, Ogle, Illinois, USA",
+      "death": "24 Mar 1950",
+      "deathPlace": "Winnebago, Illinois, USA",
+      "burial": "Lawnridge Cemetery, Rochelle, Ogle, Illinois, USA",
       "occu": "",
       "immi": "",
       "immiPlace": "",
-      "resi": "Ogle, Illinois, USA",
+      "resi": "",
       "sources": [
+        "S49",
         "S39"
       ],
-      "famc": [],
+      "famc": [
+        "F85"
+      ],
       "fams": [
         "F65"
       ],
@@ -12659,7 +12876,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "albright",
       "gen": 2,
-      "note": "Married Florence Myers on 30 May 1891 in Ogle County, IL (Illinois, County Marriages, FamilySearch KFLF-5D9, FHL 1,420,756). Father of Eva Mae Horton (1891-1937) and Charles Mathias Horton (1895-1962).",
+      "note": "FamilySearch GQDY-K19; son of Charles Horton (1842-1925) and Eliza Jane DeLair (1843-1925). Enumerated age 5 in his father's household in Pine Rock Twp, Ogle Co., IL (1870 US Census M6HG-7MM) and 1880 US Census. Married (1) Florence Myers on 30 May 1891 in Ogle Co., IL (KFLF-5D9, FHL 1,420,756; children Eva Mae Albright and Charles Mathias Horton); later married (2) Nellie A. Wood (27 Nov 1901) and (3) Grace May Codney (2 Aug 1905). Lived in Rochelle and Rockford, IL until his death in 1950.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -12681,9 +12898,9 @@ window.FAMILY_DATA = {
       "events": [
         {
           "type": "Birth",
-          "date": "Date unknown",
-          "place": "Ogle, Illinois, USA",
-          "detail": "Born  in Ogle, Illinois, USA"
+          "date": "Oct 1864",
+          "place": "Chana, Ogle, Illinois, USA",
+          "detail": "Born Oct 1864 in Chana, Ogle, Illinois, USA"
         },
         {
           "type": "Marriage",
@@ -12691,6 +12908,18 @@ window.FAMILY_DATA = {
           "place": "Ogle, Illinois, USA",
           "detail": "Married Florence Myers in Ogle, Illinois, USA",
           "targetId": "I125"
+        },
+        {
+          "type": "Death",
+          "date": "24 Mar 1950",
+          "place": "Winnebago, Illinois, USA",
+          "detail": "Passed away 24 Mar 1950 in Winnebago, Illinois, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Lawnridge Cemetery, Rochelle, Ogle, Illinois, USA",
+          "detail": "Buried at Lawnridge Cemetery, Rochelle, Ogle, Illinois, USA"
         }
       ],
       "confidence": {
@@ -16738,6 +16967,1776 @@ window.FAMILY_DATA = {
         "label": "Strong",
         "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
       }
+    },
+    "I209": {
+      "id": "I209",
+      "name": "Charles Horton",
+      "nick": "",
+      "sex": "M",
+      "birth": "1842",
+      "birthPlace": "Pennsylvania, USA",
+      "death": "1925",
+      "deathPlace": "Rochelle, Ogle, Illinois, USA",
+      "burial": "Lawnridge Cemetery, Rochelle, Ogle, Illinois, USA",
+      "occu": "Farmer",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S49"
+      ],
+      "famc": [
+        "F86"
+      ],
+      "fams": [
+        "F85"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 3,
+      "note": "FamilySearch L1M7-KMV (35 attached sources); son of Civil War casualty Sylvester Horton (1814-1862) and Abigail Cooley (b. c.1817). Born in Pennsylvania (1850 Sheshequin Twp, Bradford Co., PA census) and moved to Ogle Co., IL by 1855. Married Eliza Jane DeLair on 25 Nov 1863 in Ogle Co., IL; farmed in Pine Rock Twp (1870 & 1880 US Censuses). Father of 8 children including John A. Horton (1864-1950) and Florence Mae Horton (1870-1962).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 3,
+          "label": "Great-grandfather",
+          "chain": [
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1842",
+          "place": "Pennsylvania, USA",
+          "detail": "Born 1842 in Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "25 Nov 1863",
+          "place": "Ogle, Illinois, USA",
+          "detail": "Married Eliza Jane DeLair in Ogle, Illinois, USA",
+          "targetId": "I210"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Farmer"
+        },
+        {
+          "type": "Death",
+          "date": "1925",
+          "place": "Rochelle, Ogle, Illinois, USA",
+          "detail": "Passed away 1925 in Rochelle, Ogle, Illinois, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Lawnridge Cemetery, Rochelle, Ogle, Illinois, USA",
+          "detail": "Buried at Lawnridge Cemetery, Rochelle, Ogle, Illinois, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I210": {
+      "id": "I210",
+      "name": "Eliza Jane DeLair",
+      "nick": "Eliza Jane Delare",
+      "sex": "F",
+      "birth": "20 Apr 1843",
+      "birthPlace": "Dunnville, Haldimand, Ontario, Canada",
+      "death": "4 Jan 1925",
+      "deathPlace": "Rochelle, Ogle, Illinois, USA",
+      "burial": "Lawnridge Cemetery, Rochelle, Ogle, Illinois, USA",
+      "occu": "",
+      "immi": "1854",
+      "immiPlace": "Ogle, Illinois, USA",
+      "resi": "",
+      "sources": [
+        "S51"
+      ],
+      "famc": [
+        "F92"
+      ],
+      "fams": [
+        "F85"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 3,
+      "note": "FamilySearch 9MS2-V3B (32 attached sources); daughter of Benjamin DeLair/Allaire (1810-bef.1870) and Margaret McDonald (c.1808-bef.1880). Immigrated from Ontario, Canada to Ogle Co., IL in 1854. Married Charles Horton on 25 Nov 1863 in Ogle Co., IL; named \"Eliza Jane Delare\" on son John A. Horton's 1891 marriage record (KFLF-581).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 3,
+          "label": "Great-grandmother",
+          "chain": [
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "20 Apr 1843",
+          "place": "Dunnville, Haldimand, Ontario, Canada",
+          "detail": "Born 20 Apr 1843 in Dunnville, Haldimand, Ontario, Canada"
+        },
+        {
+          "type": "Immigration",
+          "date": "1854",
+          "place": "Ogle, Illinois, USA",
+          "detail": "Arrived 1854 at Ogle, Illinois, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "25 Nov 1863",
+          "place": "Ogle, Illinois, USA",
+          "detail": "Married Charles Horton in Ogle, Illinois, USA",
+          "targetId": "I209"
+        },
+        {
+          "type": "Death",
+          "date": "4 Jan 1925",
+          "place": "Rochelle, Ogle, Illinois, USA",
+          "detail": "Passed away 4 Jan 1925 in Rochelle, Ogle, Illinois, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Lawnridge Cemetery, Rochelle, Ogle, Illinois, USA",
+          "detail": "Buried at Lawnridge Cemetery, Rochelle, Ogle, Illinois, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I211": {
+      "id": "I211",
+      "name": "Sylvester Horton",
+      "nick": "",
+      "sex": "M",
+      "birth": "28 Apr 1814",
+      "birthPlace": "Sheshequin Township, Bradford, Pennsylvania, USA",
+      "death": "16 May 1862",
+      "deathPlace": "Kentucky, USA",
+      "burial": "Cave Hill National Cemetery, Louisville, Jefferson, Kentucky, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S50"
+      ],
+      "famc": [
+        "F87"
+      ],
+      "fams": [
+        "F86"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 4,
+      "note": "FamilySearch KTS7-ZZ6 (9 primary sources); son of Isaac Snyder Horton and Hannah Elliott. Married his first cousin Abigail Cooley in 1839 in Sheshequin Twp, Bradford Co., PA; moved west to Ogle Co., IL by 1860. Died during the American Civil War on 16 May 1862 in Kentucky and rests at Cave Hill National Cemetery in Louisville.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I211",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "28 Apr 1814",
+          "place": "Sheshequin Township, Bradford, Pennsylvania, USA",
+          "detail": "Born 28 Apr 1814 in Sheshequin Township, Bradford, Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "1839",
+          "place": "Sheshequin Township, Bradford, Pennsylvania, USA",
+          "detail": "Married Abigail Cooley in Sheshequin Township, Bradford, Pennsylvania, USA",
+          "targetId": "I212"
+        },
+        {
+          "type": "Death",
+          "date": "16 May 1862",
+          "place": "Kentucky, USA",
+          "detail": "Passed away 16 May 1862 in Kentucky, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Cave Hill National Cemetery, Louisville, Jefferson, Kentucky, USA",
+          "detail": "Buried at Cave Hill National Cemetery, Louisville, Jefferson, Kentucky, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I212": {
+      "id": "I212",
+      "name": "Abigail Cooley",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1817",
+      "birthPlace": "Sheshequin Township, Bradford, Pennsylvania, USA",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S50"
+      ],
+      "famc": [
+        "F88"
+      ],
+      "fams": [
+        "F86"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 4,
+      "note": "FamilySearch KTS7-Z8B (7 sources); daughter of War of 1812 veteran Rufus Montague Cooley and Mary \"Polly\" Horton. Married her first cousin Sylvester Horton in 1839 in Sheshequin Twp, Bradford Co., PA (both descended from Elijah M. Horton Jr. & Pamela Milly Ogden). Note: estimated 1817 birth slightly precedes parents' 3 Sep 1818 marriage date on FamilySearch.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1817",
+          "place": "Sheshequin Township, Bradford, Pennsylvania, USA",
+          "detail": "Born abt 1817 in Sheshequin Township, Bradford, Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "1839",
+          "place": "Sheshequin Township, Bradford, Pennsylvania, USA",
+          "detail": "Married Sylvester Horton in Sheshequin Township, Bradford, Pennsylvania, USA",
+          "targetId": "I211"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I213": {
+      "id": "I213",
+      "name": "Isaac Snyder Horton",
+      "nick": "",
+      "sex": "M",
+      "birth": "20 Jan 1792",
+      "birthPlace": "Fishing Creek, Columbia, Pennsylvania, USA",
+      "death": "9 Jan 1874",
+      "deathPlace": "Sheshequin Township, Bradford, Pennsylvania, USA",
+      "burial": "Ghent Cemetery, Sheshequin, Bradford, Pennsylvania, USA",
+      "occu": "Farmer",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S50"
+      ],
+      "famc": [
+        "F89"
+      ],
+      "fams": [
+        "F87"
+      ],
+      "siblings": [
+        "I216"
+      ],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 5,
+      "note": "FamilySearch KVGD-QG6; son of Elijah M. Horton Jr. and Pamela Milly Ogden, and brother of Mary \"Polly\" (Horton) Cooley. Married Hannah Elliott on 13 Jun 1813 in Sheshequin Twp, Bradford Co., PA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I213",
+            "I211",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "20 Jan 1792",
+          "place": "Fishing Creek, Columbia, Pennsylvania, USA",
+          "detail": "Born 20 Jan 1792 in Fishing Creek, Columbia, Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "13 Jun 1813",
+          "place": "Sheshequin Township, Bradford, Pennsylvania, USA",
+          "detail": "Married Hannah Elliott in Sheshequin Township, Bradford, Pennsylvania, USA",
+          "targetId": "I214"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Farmer"
+        },
+        {
+          "type": "Death",
+          "date": "9 Jan 1874",
+          "place": "Sheshequin Township, Bradford, Pennsylvania, USA",
+          "detail": "Passed away 9 Jan 1874 in Sheshequin Township, Bradford, Pennsylvania, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Ghent Cemetery, Sheshequin, Bradford, Pennsylvania, USA",
+          "detail": "Buried at Ghent Cemetery, Sheshequin, Bradford, Pennsylvania, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I214": {
+      "id": "I214",
+      "name": "Hannah Elliott",
+      "nick": "",
+      "sex": "F",
+      "birth": "2 Aug 1792",
+      "birthPlace": "Hudson, Columbia, New York, USA",
+      "death": "7 Mar 1877",
+      "deathPlace": "Sheshequin Township, Bradford, Pennsylvania, USA",
+      "burial": "Ghent Cemetery, Sheshequin, Bradford, Pennsylvania, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S50"
+      ],
+      "famc": [
+        "F90"
+      ],
+      "fams": [
+        "F87"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 5,
+      "note": "FamilySearch KPH9-LP1; daughter of John Elliott and Elisabeth Schneider. Married Isaac Snyder Horton on 13 Jun 1813 in Sheshequin Twp, Bradford Co., PA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I214",
+            "I211",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "2 Aug 1792",
+          "place": "Hudson, Columbia, New York, USA",
+          "detail": "Born 2 Aug 1792 in Hudson, Columbia, New York, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "13 Jun 1813",
+          "place": "Sheshequin Township, Bradford, Pennsylvania, USA",
+          "detail": "Married Isaac Snyder Horton in Sheshequin Township, Bradford, Pennsylvania, USA",
+          "targetId": "I213"
+        },
+        {
+          "type": "Death",
+          "date": "7 Mar 1877",
+          "place": "Sheshequin Township, Bradford, Pennsylvania, USA",
+          "detail": "Passed away 7 Mar 1877 in Sheshequin Township, Bradford, Pennsylvania, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Ghent Cemetery, Sheshequin, Bradford, Pennsylvania, USA",
+          "detail": "Buried at Ghent Cemetery, Sheshequin, Bradford, Pennsylvania, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I215": {
+      "id": "I215",
+      "name": "Rufus Montague Cooley",
+      "nick": "",
+      "sex": "M",
+      "birth": "29 Jun 1784",
+      "birthPlace": "Sunderland, Franklin, Massachusetts, USA",
+      "death": "1 Sep 1873",
+      "deathPlace": "Pine Rock Township, Ogle, Illinois, USA",
+      "burial": "Cooley Cemetery, Chana, Ogle, Illinois, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S50"
+      ],
+      "famc": [
+        "F91"
+      ],
+      "fams": [
+        "F88"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 5,
+      "note": "FamilySearch L4M2-4RK (37 primary sources); son of Martin Cooley and Irena Montague of Sunderland, MA. Served in the War of 1812 (Pension Application Index); married (2) Mary \"Polly\" Horton on 3 Sep 1818 in Bradford Co., PA, later pioneering Pine Rock Twp, Ogle Co., IL where Cooley Cemetery bears his name.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I215",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "29 Jun 1784",
+          "place": "Sunderland, Franklin, Massachusetts, USA",
+          "detail": "Born 29 Jun 1784 in Sunderland, Franklin, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "3 Sep 1818",
+          "place": "Bradford, Pennsylvania, USA",
+          "detail": "Married Mary Horton in Bradford, Pennsylvania, USA",
+          "targetId": "I216"
+        },
+        {
+          "type": "Death",
+          "date": "1 Sep 1873",
+          "place": "Pine Rock Township, Ogle, Illinois, USA",
+          "detail": "Passed away 1 Sep 1873 in Pine Rock Township, Ogle, Illinois, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Cooley Cemetery, Chana, Ogle, Illinois, USA",
+          "detail": "Buried at Cooley Cemetery, Chana, Ogle, Illinois, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I216": {
+      "id": "I216",
+      "name": "Mary Horton",
+      "nick": "Polly",
+      "sex": "F",
+      "birth": "14 Oct 1796",
+      "birthPlace": "Sheshequin Township, Bradford, Pennsylvania, USA",
+      "death": "24 Aug 1874",
+      "deathPlace": "Pine Rock Township, Ogle, Illinois, USA",
+      "burial": "Cooley Cemetery, Pine Rock Township, Ogle, Illinois, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S50"
+      ],
+      "famc": [
+        "F89"
+      ],
+      "fams": [
+        "F88"
+      ],
+      "siblings": [
+        "I213"
+      ],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 5,
+      "note": "FamilySearch 9J44-CFL (16 sources); WikiTree Horton-3363; daughter of Elijah M. Horton Jr. and Pamela Milly Ogden, and sister of Isaac Snyder Horton. Married War of 1812 veteran Rufus Montague Cooley on 3 Sep 1818 in Bradford Co., PA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I216",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "14 Oct 1796",
+          "place": "Sheshequin Township, Bradford, Pennsylvania, USA",
+          "detail": "Born 14 Oct 1796 in Sheshequin Township, Bradford, Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "3 Sep 1818",
+          "place": "Bradford, Pennsylvania, USA",
+          "detail": "Married Rufus Montague Cooley in Bradford, Pennsylvania, USA",
+          "targetId": "I215"
+        },
+        {
+          "type": "Death",
+          "date": "24 Aug 1874",
+          "place": "Pine Rock Township, Ogle, Illinois, USA",
+          "detail": "Passed away 24 Aug 1874 in Pine Rock Township, Ogle, Illinois, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Cooley Cemetery, Pine Rock Township, Ogle, Illinois, USA",
+          "detail": "Buried at Cooley Cemetery, Pine Rock Township, Ogle, Illinois, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I217": {
+      "id": "I217",
+      "name": "Elijah M. Horton Jr.",
+      "nick": "",
+      "sex": "M",
+      "birth": "9 Jun 1768",
+      "birthPlace": "Peekskill, Westchester, New York, USA",
+      "death": "9 Aug 1835",
+      "deathPlace": "Sheshequin Township, Bradford, Pennsylvania, USA",
+      "burial": "Hornbrook Cemetery, Sheshequin Township, Bradford, Pennsylvania, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S50"
+      ],
+      "famc": [],
+      "fams": [
+        "F89"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 6,
+      "note": "FamilySearch 2CY7-LH9; pioneer of Sheshequin Twp, Bradford Co., PA (1820 & 1830 US Censuses). Double ancestor of Charles Horton through both son Isaac Snyder Horton and daughter Mary \"Polly\" (Horton) Cooley.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I217",
+            "I213",
+            "I211",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        },
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I217",
+            "I216",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandfather (2 paths to Virginia)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "9 Jun 1768",
+          "place": "Peekskill, Westchester, New York, USA",
+          "detail": "Born 9 Jun 1768 in Peekskill, Westchester, New York, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "1791",
+          "place": "Sheshequin Township, Bradford, Pennsylvania, USA",
+          "detail": "Married Pamela Milly Ogden in Sheshequin Township, Bradford, Pennsylvania, USA",
+          "targetId": "I218"
+        },
+        {
+          "type": "Death",
+          "date": "9 Aug 1835",
+          "place": "Sheshequin Township, Bradford, Pennsylvania, USA",
+          "detail": "Passed away 9 Aug 1835 in Sheshequin Township, Bradford, Pennsylvania, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Hornbrook Cemetery, Sheshequin Township, Bradford, Pennsylvania, USA",
+          "detail": "Buried at Hornbrook Cemetery, Sheshequin Township, Bradford, Pennsylvania, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I218": {
+      "id": "I218",
+      "name": "Pamela Milly Ogden",
+      "nick": "",
+      "sex": "F",
+      "birth": "1764",
+      "birthPlace": "Northumberland, Pennsylvania, USA",
+      "death": "11 Feb 1804",
+      "deathPlace": "Sheshequin Township, Bradford, Pennsylvania, USA",
+      "burial": "Hornbrook Cemetery, Sheshequin Township, Bradford, Pennsylvania, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S50"
+      ],
+      "famc": [],
+      "fams": [
+        "F89"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 6,
+      "note": "FamilySearch KVGD-QY8; first wife of Elijah M. Horton Jr. (m. 1791, Sheshequin, Bradford Co., PA); double ancestor of Charles Horton through both Isaac Snyder Horton and Mary \"Polly\" Horton.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 6,
+          "label": "4th great-grandmother",
+          "chain": [
+            "I218",
+            "I213",
+            "I211",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        },
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 6,
+          "label": "4th great-grandmother",
+          "chain": [
+            "I218",
+            "I216",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandmother (2 paths to Virginia)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1764",
+          "place": "Northumberland, Pennsylvania, USA",
+          "detail": "Born 1764 in Northumberland, Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "1791",
+          "place": "Sheshequin Township, Bradford, Pennsylvania, USA",
+          "detail": "Married Elijah M. Horton Jr. in Sheshequin Township, Bradford, Pennsylvania, USA",
+          "targetId": "I217"
+        },
+        {
+          "type": "Death",
+          "date": "11 Feb 1804",
+          "place": "Sheshequin Township, Bradford, Pennsylvania, USA",
+          "detail": "Passed away 11 Feb 1804 in Sheshequin Township, Bradford, Pennsylvania, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Hornbrook Cemetery, Sheshequin Township, Bradford, Pennsylvania, USA",
+          "detail": "Buried at Hornbrook Cemetery, Sheshequin Township, Bradford, Pennsylvania, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I219": {
+      "id": "I219",
+      "name": "John Elliott",
+      "nick": "",
+      "sex": "M",
+      "birth": "15 Dec 1769",
+      "birthPlace": "Columbia, New York, USA",
+      "death": "4 Jul 1857",
+      "deathPlace": "Sheshequin Township, Bradford, Pennsylvania, USA",
+      "burial": "Ghent Cemetery, Sheshequin Township, Bradford, Pennsylvania, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S50"
+      ],
+      "famc": [],
+      "fams": [
+        "F90"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 6,
+      "note": "FamilySearch L4NY-161; christened 5 May 1770 at the Reformed Church in Gallatinville, Columbia Co., NY; married Elisabeth Schneider in 1791 in Hudson, NY and settled in Sheshequin, Bradford Co., PA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I219",
+            "I214",
+            "I211",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "15 Dec 1769",
+          "place": "Columbia, New York, USA",
+          "detail": "Born 15 Dec 1769 in Columbia, New York, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "1791",
+          "place": "Hudson, Columbia, New York, USA",
+          "detail": "Married Elisabeth Schneider in Hudson, Columbia, New York, USA",
+          "targetId": "I220"
+        },
+        {
+          "type": "Death",
+          "date": "4 Jul 1857",
+          "place": "Sheshequin Township, Bradford, Pennsylvania, USA",
+          "detail": "Passed away 4 Jul 1857 in Sheshequin Township, Bradford, Pennsylvania, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Ghent Cemetery, Sheshequin Township, Bradford, Pennsylvania, USA",
+          "detail": "Buried at Ghent Cemetery, Sheshequin Township, Bradford, Pennsylvania, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I220": {
+      "id": "I220",
+      "name": "Elisabeth Schneider",
+      "nick": "Snyder",
+      "sex": "F",
+      "birth": "10 Oct 1771",
+      "birthPlace": "Claverack, Columbia, New York, USA",
+      "death": "14 Apr 1818",
+      "deathPlace": "Bradford, Pennsylvania, USA",
+      "burial": "Ghent Cemetery, Bradford, Pennsylvania, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S50"
+      ],
+      "famc": [],
+      "fams": [
+        "F90"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 6,
+      "note": "FamilySearch LHZB-XBJ; daughter of Willem Pieter Schneider (1801 Columbia Co., NY will) and Anna Barbara Klapper. Christened 22 Oct 1771 at Linlithgo Reformed Church; married John Elliott in 1791 in Hudson, NY.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 6,
+          "label": "4th great-grandmother",
+          "chain": [
+            "I220",
+            "I214",
+            "I211",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "10 Oct 1771",
+          "place": "Claverack, Columbia, New York, USA",
+          "detail": "Born 10 Oct 1771 in Claverack, Columbia, New York, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "1791",
+          "place": "Hudson, Columbia, New York, USA",
+          "detail": "Married John Elliott in Hudson, Columbia, New York, USA",
+          "targetId": "I219"
+        },
+        {
+          "type": "Death",
+          "date": "14 Apr 1818",
+          "place": "Bradford, Pennsylvania, USA",
+          "detail": "Passed away 14 Apr 1818 in Bradford, Pennsylvania, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Ghent Cemetery, Bradford, Pennsylvania, USA",
+          "detail": "Buried at Ghent Cemetery, Bradford, Pennsylvania, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I221": {
+      "id": "I221",
+      "name": "Martin Cooley",
+      "nick": "",
+      "sex": "M",
+      "birth": "14 Jan 1754",
+      "birthPlace": "Sunderland, Franklin, Massachusetts, USA",
+      "death": "15 Mar 1797",
+      "deathPlace": "Deerfield, Franklin, Massachusetts, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S50"
+      ],
+      "famc": [],
+      "fams": [
+        "F91"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 6,
+      "note": "FamilySearch L4M2-HM5 (40 Massachusetts vital record sources); son of Simon Cooley and Bethia Ashley. Married Irena Montague on 9 Oct 1777 in Sunderland, MA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I221",
+            "I215",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "14 Jan 1754",
+          "place": "Sunderland, Franklin, Massachusetts, USA",
+          "detail": "Born 14 Jan 1754 in Sunderland, Franklin, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "9 Oct 1777",
+          "place": "Sunderland, Franklin, Massachusetts, USA",
+          "detail": "Married Irena Montague in Sunderland, Franklin, Massachusetts, USA",
+          "targetId": "I222"
+        },
+        {
+          "type": "Death",
+          "date": "15 Mar 1797",
+          "place": "Deerfield, Franklin, Massachusetts, USA",
+          "detail": "Passed away 15 Mar 1797 in Deerfield, Franklin, Massachusetts, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I222": {
+      "id": "I222",
+      "name": "Irena Montague",
+      "nick": "",
+      "sex": "F",
+      "birth": "6 Mar 1759",
+      "birthPlace": "Sunderland, Franklin, Massachusetts, USA",
+      "death": "14 Jul 1784",
+      "deathPlace": "Deerfield, Franklin, Massachusetts, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S50"
+      ],
+      "famc": [],
+      "fams": [
+        "F91"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 6,
+      "note": "FamilySearch KNDC-KCR (27 Massachusetts vital record sources); daughter of Capt. Caleb Montague and Eunice Root. Married Martin Cooley on 9 Oct 1777 in Sunderland, MA; died 15 days after giving birth to Rufus Montague Cooley.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 6,
+          "label": "4th great-grandmother",
+          "chain": [
+            "I222",
+            "I215",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "6 Mar 1759",
+          "place": "Sunderland, Franklin, Massachusetts, USA",
+          "detail": "Born 6 Mar 1759 in Sunderland, Franklin, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "9 Oct 1777",
+          "place": "Sunderland, Franklin, Massachusetts, USA",
+          "detail": "Married Martin Cooley in Sunderland, Franklin, Massachusetts, USA",
+          "targetId": "I221"
+        },
+        {
+          "type": "Death",
+          "date": "14 Jul 1784",
+          "place": "Deerfield, Franklin, Massachusetts, USA",
+          "detail": "Passed away 14 Jul 1784 in Deerfield, Franklin, Massachusetts, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I223": {
+      "id": "I223",
+      "name": "Benjamin DeLair",
+      "nick": "Benjamin Allaire",
+      "sex": "M",
+      "birth": "1810",
+      "birthPlace": "Haldimand, Ontario, Canada",
+      "death": "bef 1870",
+      "deathPlace": "Pine Rock Township, Ogle, Illinois, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S51"
+      ],
+      "famc": [
+        "F93"
+      ],
+      "fams": [
+        "F92"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 4,
+      "note": "FamilySearch GDQQ-Q7H (10 primary sources: 1837 & 1852 Haldimand Co., Ontario deeds, 1851 South Cayuga Canadian Census, 1860 US Census & 1865 IL State Census in Pine Rock Twp, Ogle Co., IL). Anglicized his French-Canadian surname Allaire to DeLair/Delair after moving from Ontario to northern Illinois.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1810",
+          "place": "Haldimand, Ontario, Canada",
+          "detail": "Born 1810 in Haldimand, Ontario, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Margaret McDonald",
+          "targetId": "I224"
+        },
+        {
+          "type": "Death",
+          "date": "bef 1870",
+          "place": "Pine Rock Township, Ogle, Illinois, USA",
+          "detail": "Passed away bef 1870 in Pine Rock Township, Ogle, Illinois, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I224": {
+      "id": "I224",
+      "name": "Margaret McDonald",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1808",
+      "birthPlace": "Ontario, Canada",
+      "death": "bef 1880",
+      "deathPlace": "Illinois, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S51"
+      ],
+      "famc": [],
+      "fams": [
+        "F92"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 4,
+      "note": "FamilySearch GDQ3-YVR (7 primary sources); born in Upper Canada (Ontario), lived in Haldimand Co. (1852 deed) and emigrated to Ogle Co., IL. Enumerated age 63 (\"Margaret Delair, born Canada\") living in son-in-law Charles Horton's Pine Rock Twp household in the 1870 US Census (M6HG-6T5).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I224",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1808",
+          "place": "Ontario, Canada",
+          "detail": "Born abt 1808 in Ontario, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Benjamin DeLair",
+          "targetId": "I223"
+        },
+        {
+          "type": "Death",
+          "date": "bef 1880",
+          "place": "Illinois, USA",
+          "detail": "Passed away bef 1880 in Illinois, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I225": {
+      "id": "I225",
+      "name": "Louis Jean Baptiste Allaire",
+      "nick": "John B. Alair",
+      "sex": "M",
+      "birth": "29 Apr 1769",
+      "birthPlace": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "death": "22 Dec 1860",
+      "deathPlace": "South Cayuga, Haldimand, Ontario, Canada",
+      "burial": "South Cayuga Baptist Cemetery, Haldimand, Ontario, Canada",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S52"
+      ],
+      "famc": [
+        "F94"
+      ],
+      "fams": [
+        "F93"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 5,
+      "note": "FamilySearch L87X-NK5 (9 primary Quebec & Ontario sources); baptized 30 Apr 1769 at Sainte-Anne-de-Beaupré, Québec, married Marguerite Bolduc on 9 Jan 1799 in Saint-Joachim, Québec, and later lived in South Cayuga, Haldimand Co., Ontario (1851 Census & 1860 burial), the exact township where son Benjamin Allaire/DeLair settled.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "29 Apr 1769",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Born 29 Apr 1769 in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "9 Jan 1799",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Married Marguerite Bolduc in Saint-Joachim, Montmorency, Quebec, Canada",
+          "targetId": "I226"
+        },
+        {
+          "type": "Death",
+          "date": "22 Dec 1860",
+          "place": "South Cayuga, Haldimand, Ontario, Canada",
+          "detail": "Passed away 22 Dec 1860 in South Cayuga, Haldimand, Ontario, Canada"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "South Cayuga Baptist Cemetery, Haldimand, Ontario, Canada",
+          "detail": "Buried at South Cayuga Baptist Cemetery, Haldimand, Ontario, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I226": {
+      "id": "I226",
+      "name": "Marguerite Bolduc",
+      "nick": "",
+      "sex": "F",
+      "birth": "5 Aug 1774",
+      "birthPlace": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "death": "13 Nov 1838",
+      "deathPlace": "Saint-Ferréol-les-Neiges, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S52"
+      ],
+      "famc": [
+        "F95"
+      ],
+      "fams": [
+        "F93"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 5,
+      "note": "FamilySearch L87X-N2C (9 primary Quebec parish sources); daughter of Jean Baptiste Bolduc dit St-Germain and Marie Louise Poulin. Married Louis Jean Baptiste Allaire on 9 Jan 1799 in Saint-Joachim, Québec.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "5 Aug 1774",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Born 5 Aug 1774 in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "9 Jan 1799",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Married Louis Jean Baptiste Allaire in Saint-Joachim, Montmorency, Quebec, Canada",
+          "targetId": "I225"
+        },
+        {
+          "type": "Death",
+          "date": "13 Nov 1838",
+          "place": "Saint-Ferréol-les-Neiges, Quebec, Canada",
+          "detail": "Passed away 13 Nov 1838 in Saint-Ferréol-les-Neiges, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I227": {
+      "id": "I227",
+      "name": "Louis-Marie Allaire",
+      "nick": "",
+      "sex": "M",
+      "birth": "7 Sep 1746",
+      "birthPlace": "Saint-François-de-la-Rivière-du-Sud, Montmagny, Quebec, Canada",
+      "death": "20 Nov 1809",
+      "deathPlace": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S52"
+      ],
+      "famc": [],
+      "fams": [
+        "F94"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 6,
+      "note": "FamilySearch MWHL-BMC (34 primary Nouvelle-France / Quebec parish sources); son of Jean Baptiste Allaire and Marie Madeleine Fontaine. Married Marie Josette Simard on 25 Nov 1765 at Sainte-Anne-de-Beaupré, Québec.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "7 Sep 1746",
+          "place": "Saint-François-de-la-Rivière-du-Sud, Montmagny, Quebec, Canada",
+          "detail": "Born 7 Sep 1746 in Saint-François-de-la-Rivière-du-Sud, Montmagny, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "25 Nov 1765",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Married Marie Josette Simard in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "targetId": "I228"
+        },
+        {
+          "type": "Death",
+          "date": "20 Nov 1809",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Passed away 20 Nov 1809 in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I228": {
+      "id": "I228",
+      "name": "Marie Josette Simard",
+      "nick": "",
+      "sex": "F",
+      "birth": "2 Mar 1747",
+      "birthPlace": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "death": "23 Apr 1808",
+      "deathPlace": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S52"
+      ],
+      "famc": [],
+      "fams": [
+        "F94"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 6,
+      "note": "FamilySearch LW1B-1MT (35 primary Quebec parish sources); daughter of Jean Simard and Marie Angélique Mercier. Married Louis-Marie Allaire on 25 Nov 1765 at Sainte-Anne-de-Beaupré, Québec.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 6,
+          "label": "4th great-grandmother",
+          "chain": [
+            "I228",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "2 Mar 1747",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Born 2 Mar 1747 in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "25 Nov 1765",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Married Louis-Marie Allaire in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "targetId": "I227"
+        },
+        {
+          "type": "Death",
+          "date": "23 Apr 1808",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Passed away 23 Apr 1808 in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I229": {
+      "id": "I229",
+      "name": "Jean Baptiste Bolduc",
+      "nick": "Bolduc dit St-Germain",
+      "sex": "M",
+      "birth": "22 Dec 1727",
+      "birthPlace": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "death": "6 Nov 1793",
+      "deathPlace": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S52"
+      ],
+      "famc": [],
+      "fams": [
+        "F95"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 6,
+      "note": "FamilySearch LVVQ-N6C (25 primary Drouin / Quebec parish sources); son of Jean Baptiste Bolduc dit St-Germain and Marie Anne Fillion. Married (2) Marie Louise Poulin on 16 Jun 1761 in Saint-Joachim, Québec.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I229",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "22 Dec 1727",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Born 22 Dec 1727 in Saint-Joachim, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "16 Jun 1761",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Married Marie Louise Poulin in Saint-Joachim, Montmorency, Quebec, Canada",
+          "targetId": "I230"
+        },
+        {
+          "type": "Death",
+          "date": "6 Nov 1793",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Passed away 6 Nov 1793 in Saint-Joachim, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I230": {
+      "id": "I230",
+      "name": "Marie Louise Poulin",
+      "nick": "",
+      "sex": "F",
+      "birth": "9 Dec 1729",
+      "birthPlace": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "death": "13 Mar 1817",
+      "deathPlace": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S52"
+      ],
+      "famc": [],
+      "fams": [
+        "F95"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 6,
+      "note": "FamilySearch MJ87-NQN (13 primary Quebec parish sources); daughter of Claude Poulin and Marguerite Navers. Married Jean Baptiste Bolduc dit St-Germain on 16 Jun 1761 in Saint-Joachim, Québec.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 6,
+          "label": "4th great-grandmother",
+          "chain": [
+            "I230",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "9 Dec 1729",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Born 9 Dec 1729 in Saint-Joachim, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "16 Jun 1761",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Married Jean Baptiste Bolduc in Saint-Joachim, Montmorency, Quebec, Canada",
+          "targetId": "I229"
+        },
+        {
+          "type": "Death",
+          "date": "13 Mar 1817",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Passed away 13 Mar 1817 in Saint-Joachim, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     }
   },
   "families": [
@@ -17878,6 +19877,159 @@ window.FAMILY_DATA = {
       "place": "",
       "note": "",
       "sources": []
+    },
+    {
+      "id": "F85",
+      "husb": "I209",
+      "wife": "I210",
+      "chil": [
+        "I140"
+      ],
+      "marr": "25 Nov 1863",
+      "place": "Ogle, Illinois, USA",
+      "note": "",
+      "sources": [
+        "S49"
+      ]
+    },
+    {
+      "id": "F86",
+      "husb": "I211",
+      "wife": "I212",
+      "chil": [
+        "I209"
+      ],
+      "marr": "1839",
+      "place": "Sheshequin Township, Bradford, Pennsylvania, USA",
+      "note": "",
+      "sources": [
+        "S50"
+      ]
+    },
+    {
+      "id": "F87",
+      "husb": "I213",
+      "wife": "I214",
+      "chil": [
+        "I211"
+      ],
+      "marr": "13 Jun 1813",
+      "place": "Sheshequin Township, Bradford, Pennsylvania, USA",
+      "note": "",
+      "sources": [
+        "S50"
+      ]
+    },
+    {
+      "id": "F88",
+      "husb": "I215",
+      "wife": "I216",
+      "chil": [
+        "I212"
+      ],
+      "marr": "3 Sep 1818",
+      "place": "Bradford, Pennsylvania, USA",
+      "note": "",
+      "sources": [
+        "S50"
+      ]
+    },
+    {
+      "id": "F89",
+      "husb": "I217",
+      "wife": "I218",
+      "chil": [
+        "I213",
+        "I216"
+      ],
+      "marr": "1791",
+      "place": "Sheshequin Township, Bradford, Pennsylvania, USA",
+      "note": "",
+      "sources": [
+        "S50"
+      ]
+    },
+    {
+      "id": "F90",
+      "husb": "I219",
+      "wife": "I220",
+      "chil": [
+        "I214"
+      ],
+      "marr": "1791",
+      "place": "Hudson, Columbia, New York, USA",
+      "note": "",
+      "sources": [
+        "S50"
+      ]
+    },
+    {
+      "id": "F91",
+      "husb": "I221",
+      "wife": "I222",
+      "chil": [
+        "I215"
+      ],
+      "marr": "9 Oct 1777",
+      "place": "Sunderland, Franklin, Massachusetts, USA",
+      "note": "",
+      "sources": [
+        "S50"
+      ]
+    },
+    {
+      "id": "F92",
+      "husb": "I223",
+      "wife": "I224",
+      "chil": [
+        "I210"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F93",
+      "husb": "I225",
+      "wife": "I226",
+      "chil": [
+        "I223"
+      ],
+      "marr": "9 Jan 1799",
+      "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S52"
+      ]
+    },
+    {
+      "id": "F94",
+      "husb": "I227",
+      "wife": "I228",
+      "chil": [
+        "I225"
+      ],
+      "marr": "25 Nov 1765",
+      "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S52"
+      ]
+    },
+    {
+      "id": "F95",
+      "husb": "I229",
+      "wife": "I230",
+      "chil": [
+        "I226"
+      ],
+      "marr": "16 Jun 1761",
+      "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S52"
+      ]
     }
   ],
   "sources": {
@@ -18304,6 +20456,34 @@ window.FAMILY_DATA = {
       "id": "S48",
       "title": "Seljord & Åmotsdal Local Farm Histories (Bygdebok) & Sneie Crofter's Farm (Eva Bull Holte Museum) Heritage Records for Sigurd Olavsson Sneie (\"Brattstaulbjønn\"), Olav Sigurdsson Varen & Bergit Olavsdatter Sneie",
       "pub": "Visit Telemark / Seljord Local History / Norwegian Genealogical Compilations",
+      "note": "",
+      "recordIds": []
+    },
+    "S49": {
+      "id": "S49",
+      "title": "Ogle County, IL Marriage Register (30 May 1891: KFLF-5D9 / KFLF-58B / KFLF-581), 1870 US Census Pine Rock Twp (M6HG-6TP / M6HG-Q1B / M6HG-7MM), 1880-1940 US Censuses & Lawnridge Cemetery for John A. Horton (GQDY-K19) and Charles Horton (L1M7-KMV)",
+      "pub": "FamilySearch (FHL 1,420,756; NARA M593 Film 000545764) / GenealogyBank Obituaries",
+      "note": "",
+      "recordIds": []
+    },
+    "S50": {
+      "id": "S50",
+      "title": "Bradford County PA, Massachusetts Vital Records, War of 1812 Pension Index & Civil War Burial Records (Cave Hill National Cemetery) for Sylvester Horton (KTS7-ZZ6), Abigail Cooley (KTS7-Z8B), Isaac Snyder Horton (KVGD-QG6), Rufus Montague Cooley (L4M2-4RK), Mary Horton (9J44-CFL), Elijah M. Horton Jr. (2CY7-LH9), John Elliott (L4NY-161) & Martin Cooley (L4M2-HM5)",
+      "pub": "FamilySearch / US Censuses (1820-1870) / Massachusetts Town Clerk Vital Records / Kentucky Deaths & Burials (1862)",
+      "note": "",
+      "recordIds": []
+    },
+    "S51": {
+      "id": "S51",
+      "title": "Haldimand County, Ontario Deeds (1837, 1852), 1851 Canadian Census (South Cayuga), 1860-1880 Ogle Co. IL Censuses & Illinois Deaths (1925) for Eliza Jane DeLair (9MS2-V3B), Benjamin DeLair/Allaire (GDQQ-Q7H) & Margaret McDonald (GDQ3-YVR)",
+      "pub": "FamilySearch / Ontario Land Records / Illinois State Archives",
+      "note": "",
+      "recordIds": []
+    },
+    "S52": {
+      "id": "S52",
+      "title": "Quebec Catholic Parish Registers (Drouin Collection, Sainte-Anne-de-Beaupré & Saint-Joachim, 1727-1838) & 1851 South Cayuga Census for Louis Jean Baptiste Allaire (L87X-NK5), Marguerite Bolduc (L87X-N2C), Louis-Marie Allaire (MWHL-BMC), Marie Josette Simard (LW1B-1MT), Jean Baptiste Bolduc dit St-Germain (LVVQ-N6C) & Marie Louise Poulin (MJ87-NQN)",
+      "pub": "FamilySearch / Institut Généalogique Drouin / Québec Parish Registers (1621-1979)",
       "note": "",
       "recordIds": []
     }
@@ -20514,7 +22694,7 @@ window.FAMILY_DATA = {
         "label": "Flagged",
         "pct": 0,
         "count": 0,
-        "desc": "Zero contradictory, biologically impossible, or fabricated links found across all 84 families and 208 individuals."
+        "desc": "Zero contradictory, biologically impossible, or fabricated links found across all 95 families and 230 individuals."
       }
     ],
     "openNotes": [
