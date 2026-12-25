@@ -1,12 +1,12 @@
 // Auto-generated from tree.ged by scripts/build_site_data.py
 window.FAMILY_DATA = {
   "meta": {
-    "totalPeople": 230,
-    "totalFamilies": 95,
-    "totalSources": 52,
+    "totalPeople": 242,
+    "totalFamilies": 101,
+    "totalSources": 55,
     "totalArtifacts": 24,
     "totalGenerations": 13,
-    "totalFanSlots": 204,
+    "totalFanSlots": 216,
     "yearSpan": "1471 – 2017"
   },
   "branches": {
@@ -159,6 +159,8 @@ window.FAMILY_DATA = {
       "I142",
       "I53",
       "I54",
+      "I231",
+      "I232",
       "I63",
       "I64",
       "I22",
@@ -197,6 +199,10 @@ window.FAMILY_DATA = {
       "I56",
       "I61",
       "I62",
+      "I233",
+      "I234",
+      "I235",
+      "I236",
       "I65",
       "I24",
       "I26",
@@ -238,6 +244,12 @@ window.FAMILY_DATA = {
       "I58",
       "I59",
       "I60",
+      "I237",
+      "I238",
+      "I239",
+      "I240",
+      "I241",
+      "I242",
       "I30",
       "I31",
       "I28",
@@ -1303,6 +1315,102 @@ window.FAMILY_DATA = {
       "gen": 2,
       "idx": 1,
       "total": 4
+    },
+    {
+      "id": "I231",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 3,
+      "idx": 2,
+      "total": 8
+    },
+    {
+      "id": "I233",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 4,
+      "idx": 4,
+      "total": 16
+    },
+    {
+      "id": "I237",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 8,
+      "total": 32
+    },
+    {
+      "id": "I238",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 9,
+      "total": 32
+    },
+    {
+      "id": "I234",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 4,
+      "idx": 5,
+      "total": 16
+    },
+    {
+      "id": "I232",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 3,
+      "idx": 3,
+      "total": 8
+    },
+    {
+      "id": "I235",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 4,
+      "idx": 6,
+      "total": 16
+    },
+    {
+      "id": "I239",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 12,
+      "total": 32
+    },
+    {
+      "id": "I240",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 13,
+      "total": 32
+    },
+    {
+      "id": "I236",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 4,
+      "idx": 7,
+      "total": 16
+    },
+    {
+      "id": "I241",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 14,
+      "total": 32
+    },
+    {
+      "id": "I242",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 15,
+      "total": 32
     },
     {
       "id": "I13",
@@ -3335,8 +3443,8 @@ window.FAMILY_DATA = {
       "sex": "M",
       "birth": "20 Dec 1872",
       "birthPlace": "Mouth of Wilson, Grayson, Virginia, USA",
-      "death": "1957",
-      "deathPlace": "",
+      "death": "12 Dec 1957",
+      "deathPlace": "Clarkston, Asotin, Washington, USA",
       "burial": "Lake Cemetery, Asotin, Washington, USA",
       "occu": "",
       "immi": "",
@@ -3344,6 +3452,7 @@ window.FAMILY_DATA = {
       "resi": "",
       "sources": [
         "S19",
+        "S53",
         "S10"
       ],
       "famc": [
@@ -3356,7 +3465,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "parsons",
       "gen": 2,
-      "note": "Born in Grayson County, VA; migrated west to Asotin County, WA.",
+      "note": "FamilySearch LHFK-VP4 (28 sources); born in Mouth of Wilson, Grayson Co., VA; married Alice Edna Halsey on 20 Jul 1893 in Alleghany Co., NC; migrated west to Cloverland (\"Virginia Colony\"), Asotin Co., WA after the 1900 Census.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -3386,16 +3495,16 @@ window.FAMILY_DATA = {
         },
         {
           "type": "Marriage",
-          "date": "Date unrecorded",
-          "place": "",
-          "detail": "Married Alice Edna Halsey",
+          "date": "20 Jul 1893",
+          "place": "Alleghany, North Carolina, USA",
+          "detail": "Married Alice Edna Halsey in Alleghany, North Carolina, USA",
           "targetId": "I19"
         },
         {
           "type": "Death",
-          "date": "1957",
-          "place": "",
-          "detail": "Passed away 1957"
+          "date": "12 Dec 1957",
+          "place": "Clarkston, Asotin, Washington, USA",
+          "detail": "Passed away 12 Dec 1957 in Clarkston, Asotin, Washington, USA"
         },
         {
           "type": "Burial",
@@ -3415,19 +3524,22 @@ window.FAMILY_DATA = {
       "name": "Alice Edna Halsey",
       "nick": "",
       "sex": "F",
-      "birth": "1875",
-      "birthPlace": "",
-      "death": "1902",
-      "deathPlace": "",
+      "birth": "7 Oct 1875",
+      "birthPlace": "Mouth of Wilson, Grayson, Virginia, USA",
+      "death": "29 Jun 1902",
+      "deathPlace": "Cloverland, Asotin, Washington, USA",
       "burial": "Lake Cemetery, Asotin, Washington, USA",
       "occu": "",
       "immi": "",
       "immiPlace": "",
       "resi": "",
       "sources": [
+        "S53",
         "S10"
       ],
-      "famc": [],
+      "famc": [
+        "F96"
+      ],
       "fams": [
         "F10"
       ],
@@ -3435,7 +3547,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "parsons",
       "gen": 2,
-      "note": "FamilySearch ID LHFK-VKJ.",
+      "note": "FamilySearch LHFK-VKJ (22 sources); daughter of Robert McCoy Halsey (1844-1909) and Lucy Jane Young (1843-1924) of Mouth of Wilson, Grayson Co., VA. Married Charles Thomas Parsons on 20 Jul 1893 in Alleghany Co., NC; migrated west to Cloverland, Asotin Co., WA after 1900 and passed away young at age 26. Son John McCoy Parsons carried her father's middle name.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -3457,22 +3569,22 @@ window.FAMILY_DATA = {
       "events": [
         {
           "type": "Birth",
-          "date": "1875",
-          "place": "",
-          "detail": "Born 1875"
+          "date": "7 Oct 1875",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Born 7 Oct 1875 in Mouth of Wilson, Grayson, Virginia, USA"
         },
         {
           "type": "Marriage",
-          "date": "Date unrecorded",
-          "place": "",
-          "detail": "Married Charles Thomas Parsons",
+          "date": "20 Jul 1893",
+          "place": "Alleghany, North Carolina, USA",
+          "detail": "Married Charles Thomas Parsons in Alleghany, North Carolina, USA",
           "targetId": "I18"
         },
         {
           "type": "Death",
-          "date": "1902",
-          "place": "",
-          "detail": "Passed away 1902"
+          "date": "29 Jun 1902",
+          "place": "Cloverland, Asotin, Washington, USA",
+          "detail": "Passed away 29 Jun 1902 in Cloverland, Asotin, Washington, USA"
         },
         {
           "type": "Burial",
@@ -18737,6 +18849,956 @@ window.FAMILY_DATA = {
         "label": "Proven",
         "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
       }
+    },
+    "I231": {
+      "id": "I231",
+      "name": "Robert McCoy Halsey",
+      "nick": "",
+      "sex": "M",
+      "birth": "10 Jun 1844",
+      "birthPlace": "Grayson, Virginia, USA",
+      "death": "2 Mar 1909",
+      "deathPlace": "Grayson, Virginia, USA",
+      "burial": "Mouth of Wilson, Grayson, Virginia, USA",
+      "occu": "Farmer",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S53"
+      ],
+      "famc": [
+        "F97"
+      ],
+      "fams": [
+        "F96"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 3,
+      "note": "FamilySearch LCRC-S52 (69 primary sources: 1850-1900 Grayson Co. VA Censuses, VA/NC birth & marriage records); son of Robert \"Bobby\" Halsey and Mary Ann \"Polly\" Allen. Married Lucy Jane Young on 15 Oct 1865 in Piney Creek, Alleghany Co., NC. Grandson John McCoy Parsons carried his middle name.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 3,
+          "label": "Great-grandfather",
+          "chain": [
+            "I231",
+            "I19",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "10 Jun 1844",
+          "place": "Grayson, Virginia, USA",
+          "detail": "Born 10 Jun 1844 in Grayson, Virginia, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "15 Oct 1865",
+          "place": "Piney Creek, Alleghany, North Carolina, USA",
+          "detail": "Married Lucy Jane Young in Piney Creek, Alleghany, North Carolina, USA",
+          "targetId": "I232"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Farmer"
+        },
+        {
+          "type": "Death",
+          "date": "2 Mar 1909",
+          "place": "Grayson, Virginia, USA",
+          "detail": "Passed away 2 Mar 1909 in Grayson, Virginia, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Buried at Mouth of Wilson, Grayson, Virginia, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I232": {
+      "id": "I232",
+      "name": "Lucy Jane Young",
+      "nick": "",
+      "sex": "F",
+      "birth": "25 Dec 1843",
+      "birthPlace": "Mouth of Wilson, Grayson, Virginia, USA",
+      "death": "24 Jun 1924",
+      "deathPlace": "Mouth of Wilson, Grayson, Virginia, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S53"
+      ],
+      "famc": [
+        "F98"
+      ],
+      "fams": [
+        "F96"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 3,
+      "note": "FamilySearch LCRH-NFK (69 primary sources: 1850-1920 Grayson Co. VA Censuses, VA/NC/ID vital records); daughter of Jesse Young and Marion \"Mazy\" McMillan. Married Robert McCoy Halsey on 15 Oct 1865 in Piney Creek, Alleghany Co., NC.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 3,
+          "label": "Great-grandmother",
+          "chain": [
+            "I232",
+            "I19",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "25 Dec 1843",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Born 25 Dec 1843 in Mouth of Wilson, Grayson, Virginia, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "15 Oct 1865",
+          "place": "Piney Creek, Alleghany, North Carolina, USA",
+          "detail": "Married Robert McCoy Halsey in Piney Creek, Alleghany, North Carolina, USA",
+          "targetId": "I231"
+        },
+        {
+          "type": "Death",
+          "date": "24 Jun 1924",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Passed away 24 Jun 1924 in Mouth of Wilson, Grayson, Virginia, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I233": {
+      "id": "I233",
+      "name": "Robert Halsey",
+      "nick": "Bobby",
+      "sex": "M",
+      "birth": "1 Aug 1801",
+      "birthPlace": "Mouth of Wilson, Grayson, Virginia, USA",
+      "death": "20 Nov 1876",
+      "deathPlace": "Mouth of Wilson, Grayson, Virginia, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S54"
+      ],
+      "famc": [
+        "F99"
+      ],
+      "fams": [
+        "F97"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 4,
+      "note": "FamilySearch LDLV-7SW (9 sources: 1850-1870 Grayson Co. VA Censuses, NC marriages, Find a Grave); son of Long Island-born pioneer Moses Halsey and Margaret C. McMeans. Married Mary Ann \"Polly\" Allen on 26 Mar 1819 at Mouth of Wilson, Grayson Co., VA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I233",
+            "I231",
+            "I19",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1 Aug 1801",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Born 1 Aug 1801 in Mouth of Wilson, Grayson, Virginia, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "26 Mar 1819",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Married Mary Ann Allen in Mouth of Wilson, Grayson, Virginia, USA",
+          "targetId": "I234"
+        },
+        {
+          "type": "Death",
+          "date": "20 Nov 1876",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Passed away 20 Nov 1876 in Mouth of Wilson, Grayson, Virginia, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I234": {
+      "id": "I234",
+      "name": "Mary Ann Allen",
+      "nick": "Polly",
+      "sex": "F",
+      "birth": "6 Jun 1801",
+      "birthPlace": "North Carolina, USA",
+      "death": "14 Nov 1888",
+      "deathPlace": "Grayson, Virginia, USA",
+      "burial": "Mouth of Wilson, Grayson, Virginia, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S54"
+      ],
+      "famc": [],
+      "fams": [
+        "F97"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 4,
+      "note": "FamilySearch P9Z5-3T4 (8 sources: 1850, 1860, 1880 Grayson Co. VA Censuses, NC marriages, Find a Grave); married Robert \"Bobby\" Halsey on 26 Mar 1819 at Mouth of Wilson, Grayson Co., VA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I234",
+            "I231",
+            "I19",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "6 Jun 1801",
+          "place": "North Carolina, USA",
+          "detail": "Born 6 Jun 1801 in North Carolina, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "26 Mar 1819",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Married Robert Halsey in Mouth of Wilson, Grayson, Virginia, USA",
+          "targetId": "I233"
+        },
+        {
+          "type": "Death",
+          "date": "14 Nov 1888",
+          "place": "Grayson, Virginia, USA",
+          "detail": "Passed away 14 Nov 1888 in Grayson, Virginia, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Buried at Mouth of Wilson, Grayson, Virginia, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I235": {
+      "id": "I235",
+      "name": "Jesse Young",
+      "nick": "",
+      "sex": "M",
+      "birth": "8 Aug 1811",
+      "birthPlace": "Mouth of Wilson, Grayson, Virginia, USA",
+      "death": "10 Dec 1899",
+      "deathPlace": "Mouth of Wilson, Grayson, Virginia, USA",
+      "burial": "Jesse Young Cemetery, Mouth of Wilson, Grayson, Virginia, USA",
+      "occu": "Painter",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S55"
+      ],
+      "famc": [
+        "F100"
+      ],
+      "fams": [
+        "F98"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 4,
+      "note": "FamilySearch KG9P-9XJ (37 primary sources: 1850-1880 Grayson Co. VA Censuses, VA/NC vital records, Find a Grave); son of Joseph Young and Lucy Perkins. Married Marion \"Mazy\" McMillan on 20 Nov 1834 at Mouth of Wilson, Grayson Co., VA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I235",
+            "I232",
+            "I19",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "8 Aug 1811",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Born 8 Aug 1811 in Mouth of Wilson, Grayson, Virginia, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "20 Nov 1834",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Married Marion McMillan in Mouth of Wilson, Grayson, Virginia, USA",
+          "targetId": "I236"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Painter"
+        },
+        {
+          "type": "Death",
+          "date": "10 Dec 1899",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Passed away 10 Dec 1899 in Mouth of Wilson, Grayson, Virginia, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Jesse Young Cemetery, Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Buried at Jesse Young Cemetery, Mouth of Wilson, Grayson, Virginia, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I236": {
+      "id": "I236",
+      "name": "Marion McMillan",
+      "nick": "Mazy",
+      "sex": "F",
+      "birth": "29 Mar 1816",
+      "birthPlace": "Grayson, Virginia, USA",
+      "death": "24 Jul 1891",
+      "deathPlace": "Grayson, Virginia, USA",
+      "burial": "Jesse Young Cemetery, Mouth of Wilson, Grayson, Virginia, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S55"
+      ],
+      "famc": [
+        "F101"
+      ],
+      "fams": [
+        "F98"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 4,
+      "note": "FamilySearch KN68-5YH (36 primary sources); daughter of Col. Andrew M. McMillan and Jane \"Jennie\" Fields. Married Jesse Young on 20 Nov 1834 at Mouth of Wilson, Grayson Co., VA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I236",
+            "I232",
+            "I19",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "29 Mar 1816",
+          "place": "Grayson, Virginia, USA",
+          "detail": "Born 29 Mar 1816 in Grayson, Virginia, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "20 Nov 1834",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Married Jesse Young in Mouth of Wilson, Grayson, Virginia, USA",
+          "targetId": "I235"
+        },
+        {
+          "type": "Death",
+          "date": "24 Jul 1891",
+          "place": "Grayson, Virginia, USA",
+          "detail": "Passed away 24 Jul 1891 in Grayson, Virginia, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Jesse Young Cemetery, Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Buried at Jesse Young Cemetery, Mouth of Wilson, Grayson, Virginia, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I237": {
+      "id": "I237",
+      "name": "Moses Halsey",
+      "nick": "",
+      "sex": "M",
+      "birth": "23 Mar 1760",
+      "birthPlace": "Long Island, New York, USA",
+      "death": "abt 1856",
+      "deathPlace": "Mouth of Wilson, Grayson, Virginia, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S54"
+      ],
+      "famc": [],
+      "fams": [
+        "F99"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 5,
+      "note": "FamilySearch MTJ3-57B; born on Long Island, NY, married Margaret C. McMeans around 1787, and pioneered Mouth of Wilson, Grayson Co., VA. Note: Virginia death records give 1856 while family tradition gives 24 Mar 1857.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I237",
+            "I233",
+            "I231",
+            "I19",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "23 Mar 1760",
+          "place": "Long Island, New York, USA",
+          "detail": "Born 23 Mar 1760 in Long Island, New York, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1787",
+          "place": "Southampton, Suffolk, New York, USA",
+          "detail": "Married Margaret C. McMeans in Southampton, Suffolk, New York, USA",
+          "targetId": "I238"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1856",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Passed away abt 1856 in Mouth of Wilson, Grayson, Virginia, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I238": {
+      "id": "I238",
+      "name": "Margaret C. McMeans",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1765",
+      "birthPlace": "Virginia, USA",
+      "death": "abt 1840",
+      "deathPlace": "Mouth of Wilson, Grayson, Virginia, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S54"
+      ],
+      "famc": [],
+      "fams": [
+        "F99"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 5,
+      "note": "FamilySearch 4BML-BHR; wife of Mouth of Wilson pioneer Moses Halsey (named on his 1856 Virginia death records).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I238",
+            "I233",
+            "I231",
+            "I19",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1765",
+          "place": "Virginia, USA",
+          "detail": "Born abt 1765 in Virginia, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1787",
+          "place": "Southampton, Suffolk, New York, USA",
+          "detail": "Married Moses Halsey in Southampton, Suffolk, New York, USA",
+          "targetId": "I237"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1840",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Passed away abt 1840 in Mouth of Wilson, Grayson, Virginia, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I239": {
+      "id": "I239",
+      "name": "Joseph Young",
+      "nick": "",
+      "sex": "M",
+      "birth": "21 Sep 1771",
+      "birthPlace": "Virginia, USA",
+      "death": "22 Jan 1857",
+      "deathPlace": "Mouth of Wilson, Grayson, Virginia, USA",
+      "burial": "Youngs Chapel Baptist Church Cemetery, Mouth of Wilson, Grayson, Virginia, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S55"
+      ],
+      "famc": [],
+      "fams": [
+        "F100"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 5,
+      "note": "FamilySearch KG9P-9DS (16 primary sources: 1796 VA marriage records, 1857 VA death records, Youngs Chapel Cemetery); married Lucy Perkins on 20 Oct 1796 in Grayson Co., VA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I239",
+            "I235",
+            "I232",
+            "I19",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "21 Sep 1771",
+          "place": "Virginia, USA",
+          "detail": "Born 21 Sep 1771 in Virginia, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "20 Oct 1796",
+          "place": "Grayson, Virginia, USA",
+          "detail": "Married Lucy Perkins in Grayson, Virginia, USA",
+          "targetId": "I240"
+        },
+        {
+          "type": "Death",
+          "date": "22 Jan 1857",
+          "place": "Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Passed away 22 Jan 1857 in Mouth of Wilson, Grayson, Virginia, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Youngs Chapel Baptist Church Cemetery, Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Buried at Youngs Chapel Baptist Church Cemetery, Mouth of Wilson, Grayson, Virginia, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I240": {
+      "id": "I240",
+      "name": "Lucy Perkins",
+      "nick": "",
+      "sex": "F",
+      "birth": "2 Feb 1776",
+      "birthPlace": "North Carolina, USA",
+      "death": "28 Nov 1848",
+      "deathPlace": "Grayson, Virginia, USA",
+      "burial": "Youngs Chapel Baptist Church Cemetery, Mouth of Wilson, Grayson, Virginia, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S55"
+      ],
+      "famc": [],
+      "fams": [
+        "F100"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 5,
+      "note": "FamilySearch LHPV-HDY (11 primary sources); married Joseph Young on 20 Oct 1796 in Grayson Co., VA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I240",
+            "I235",
+            "I232",
+            "I19",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "2 Feb 1776",
+          "place": "North Carolina, USA",
+          "detail": "Born 2 Feb 1776 in North Carolina, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "20 Oct 1796",
+          "place": "Grayson, Virginia, USA",
+          "detail": "Married Joseph Young in Grayson, Virginia, USA",
+          "targetId": "I239"
+        },
+        {
+          "type": "Death",
+          "date": "28 Nov 1848",
+          "place": "Grayson, Virginia, USA",
+          "detail": "Passed away 28 Nov 1848 in Grayson, Virginia, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Youngs Chapel Baptist Church Cemetery, Mouth of Wilson, Grayson, Virginia, USA",
+          "detail": "Buried at Youngs Chapel Baptist Church Cemetery, Mouth of Wilson, Grayson, Virginia, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I241": {
+      "id": "I241",
+      "name": "Andrew M. McMillan",
+      "nick": "Col. Andrew McMillan",
+      "sex": "M",
+      "birth": "17 Mar 1793",
+      "birthPlace": "Nathans Creek, Ashe, North Carolina, USA",
+      "death": "17 Apr 1885",
+      "deathPlace": "Nathans Creek, Ashe, North Carolina, USA",
+      "burial": "Elk Creek Cemetery, Sparta, Alleghany, North Carolina, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S55"
+      ],
+      "famc": [],
+      "fams": [
+        "F101"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 5,
+      "note": "FamilySearch LCMP-NFT (18 primary sources: 1830-1870 Ashe Co. NC Censuses, 1878 NC Estate File as \"Col. Andrew McMillan\", Find a Grave); married Jane \"Jennie\" Fields.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I241",
+            "I236",
+            "I232",
+            "I19",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "17 Mar 1793",
+          "place": "Nathans Creek, Ashe, North Carolina, USA",
+          "detail": "Born 17 Mar 1793 in Nathans Creek, Ashe, North Carolina, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Jane Fields",
+          "targetId": "I242"
+        },
+        {
+          "type": "Death",
+          "date": "17 Apr 1885",
+          "place": "Nathans Creek, Ashe, North Carolina, USA",
+          "detail": "Passed away 17 Apr 1885 in Nathans Creek, Ashe, North Carolina, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Elk Creek Cemetery, Sparta, Alleghany, North Carolina, USA",
+          "detail": "Buried at Elk Creek Cemetery, Sparta, Alleghany, North Carolina, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I242": {
+      "id": "I242",
+      "name": "Jane Fields",
+      "nick": "Jennie",
+      "sex": "F",
+      "birth": "28 May 1793",
+      "birthPlace": "Grassy Creek, Wilkes, North Carolina, USA",
+      "death": "11 Nov 1855",
+      "deathPlace": "Nathans Creek, Ashe, North Carolina, USA",
+      "burial": "Elk Creek Cemetery, Sparta, Alleghany, North Carolina, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S55"
+      ],
+      "famc": [],
+      "fams": [
+        "F101"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 5,
+      "note": "FamilySearch KX5X-CDN (6 primary sources: 1850 Ashe Co. NC Census, children's VA marriage records, Find a Grave); first wife of Col. Andrew M. McMillan.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I242",
+            "I236",
+            "I232",
+            "I19",
+            "I12",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "28 May 1793",
+          "place": "Grassy Creek, Wilkes, North Carolina, USA",
+          "detail": "Born 28 May 1793 in Grassy Creek, Wilkes, North Carolina, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Andrew M. McMillan",
+          "targetId": "I241"
+        },
+        {
+          "type": "Death",
+          "date": "11 Nov 1855",
+          "place": "Nathans Creek, Ashe, North Carolina, USA",
+          "detail": "Passed away 11 Nov 1855 in Nathans Creek, Ashe, North Carolina, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Elk Creek Cemetery, Sparta, Alleghany, North Carolina, USA",
+          "detail": "Buried at Elk Creek Cemetery, Sparta, Alleghany, North Carolina, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     }
   },
   "families": [
@@ -18876,10 +19938,12 @@ window.FAMILY_DATA = {
         "I173",
         "I12"
       ],
-      "marr": "",
-      "place": "",
+      "marr": "20 Jul 1893",
+      "place": "Alleghany, North Carolina, USA",
       "note": "",
-      "sources": []
+      "sources": [
+        "S53"
+      ]
     },
     {
       "id": "F11",
@@ -20030,6 +21094,88 @@ window.FAMILY_DATA = {
       "sources": [
         "S52"
       ]
+    },
+    {
+      "id": "F96",
+      "husb": "I231",
+      "wife": "I232",
+      "chil": [
+        "I19"
+      ],
+      "marr": "15 Oct 1865",
+      "place": "Piney Creek, Alleghany, North Carolina, USA",
+      "note": "",
+      "sources": [
+        "S53"
+      ]
+    },
+    {
+      "id": "F97",
+      "husb": "I233",
+      "wife": "I234",
+      "chil": [
+        "I231"
+      ],
+      "marr": "26 Mar 1819",
+      "place": "Mouth of Wilson, Grayson, Virginia, USA",
+      "note": "",
+      "sources": [
+        "S54"
+      ]
+    },
+    {
+      "id": "F98",
+      "husb": "I235",
+      "wife": "I236",
+      "chil": [
+        "I232"
+      ],
+      "marr": "20 Nov 1834",
+      "place": "Mouth of Wilson, Grayson, Virginia, USA",
+      "note": "",
+      "sources": [
+        "S55"
+      ]
+    },
+    {
+      "id": "F99",
+      "husb": "I237",
+      "wife": "I238",
+      "chil": [
+        "I233"
+      ],
+      "marr": "abt 1787",
+      "place": "Southampton, Suffolk, New York, USA",
+      "note": "",
+      "sources": [
+        "S54"
+      ]
+    },
+    {
+      "id": "F100",
+      "husb": "I239",
+      "wife": "I240",
+      "chil": [
+        "I235"
+      ],
+      "marr": "20 Oct 1796",
+      "place": "Grayson, Virginia, USA",
+      "note": "",
+      "sources": [
+        "S55"
+      ]
+    },
+    {
+      "id": "F101",
+      "husb": "I241",
+      "wife": "I242",
+      "chil": [
+        "I236"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
     }
   ],
   "sources": {
@@ -20484,6 +21630,27 @@ window.FAMILY_DATA = {
       "id": "S52",
       "title": "Quebec Catholic Parish Registers (Drouin Collection, Sainte-Anne-de-Beaupré & Saint-Joachim, 1727-1838) & 1851 South Cayuga Census for Louis Jean Baptiste Allaire (L87X-NK5), Marguerite Bolduc (L87X-N2C), Louis-Marie Allaire (MWHL-BMC), Marie Josette Simard (LW1B-1MT), Jean Baptiste Bolduc dit St-Germain (LVVQ-N6C) & Marie Louise Poulin (MJ87-NQN)",
       "pub": "FamilySearch / Institut Généalogique Drouin / Québec Parish Registers (1621-1979)",
+      "note": "",
+      "recordIds": []
+    },
+    "S53": {
+      "id": "S53",
+      "title": "Virginia Births (1875), Alleghany Co. NC Marriage Records (1865, 1893), 1850-1940 US Censuses & WA/VA Vital Records for Alice Edna Halsey (LHFK-VKJ), Charles Thomas Parsons (LHFK-VP4), Robert McCoy Halsey (LCRC-S52) & Lucy Jane Young (LCRH-NFK)",
+      "pub": "FamilySearch / Virginia Bureau of Vital Statistics / North Carolina County Marriages",
+      "note": "",
+      "recordIds": []
+    },
+    "S54": {
+      "id": "S54",
+      "title": "Grayson County VA Censuses (1850-1880), Virginia Death Records (1856) & Find a Grave for Robert \"Bobby\" Halsey (LDLV-7SW), Mary Ann \"Polly\" Allen (P9Z5-3T4), Moses Halsey (MTJ3-57B) & Margaret C. McMeans (4BML-BHR)",
+      "pub": "FamilySearch / Virginia Vital Records (1853-1934)",
+      "note": "",
+      "recordIds": []
+    },
+    "S55": {
+      "id": "S55",
+      "title": "Grayson County VA & Ashe County NC Censuses (1830-1880), 1796 VA Marriage Records, 1878 NC Estate Files & Cemeteries for Jesse Young (KG9P-9XJ), Marion McMillan (KN68-5YH), Joseph Young (KG9P-9DS), Lucy Perkins (LHPV-HDY), Col. Andrew M. McMillan (LCMP-NFT) & Jane Fields (KX5X-CDN)",
+      "pub": "FamilySearch / Youngs Chapel & Jesse Young Cemeteries / NC Estate Files",
       "note": "",
       "recordIds": []
     }
@@ -22694,7 +23861,7 @@ window.FAMILY_DATA = {
         "label": "Flagged",
         "pct": 0,
         "count": 0,
-        "desc": "Zero contradictory, biologically impossible, or fabricated links found across all 95 families and 230 individuals."
+        "desc": "Zero contradictory, biologically impossible, or fabricated links found across all 101 families and 242 individuals."
       }
     ],
     "openNotes": [
