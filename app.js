@@ -422,7 +422,7 @@
           </div>`;
       } else {
         tc.innerHTML = `
-          <div class="glass-pill ctrl-pill dark-glass">
+          <div class="glass-pill ctrl-pill">
             <button class="ctrl-btn" data-map-mode="journeys">Journeys</button>
             <button class="ctrl-btn active" data-map-mode="heatmap">Heatmap</button>
             <span class="ctrl-sep"></span>
@@ -442,12 +442,11 @@
           </div>`;
         br.classList.remove("hidden");
         br.innerHTML = `
-          <div class="glass-pill ctrl-pill dark-glass">
-            <button class="ctrl-btn ${state.mapStyle === "dark" ? "active" : ""}" data-map-style="dark">Dark</button>
+          <div class="glass-pill ctrl-pill">
             <button class="ctrl-btn ${state.mapStyle === "minimal" ? "active" : ""}" data-map-style="minimal">Minimal</button>
             <button class="ctrl-btn ${state.mapStyle === "atlas" ? "active" : ""}" data-map-style="atlas">Atlas</button>
           </div>
-          <div class="glass-pill ctrl-pill dark-glass">
+          <div class="glass-pill ctrl-pill">
             <button class="ctrl-btn" id="mapZoomOut">−</button>
             <button class="ctrl-btn" id="mapZoomIn">+</button>
             <button class="ctrl-btn" id="mapFitBtn" title="Fit all locations">⊡</button>
@@ -463,12 +462,6 @@
           state.selectedHeatId = null;
           state.tourIndex = -1;
           document.getElementById("placeSheet").classList.add("hidden");
-          if (nextMode === "heatmap") {
-            state.mapStyle = "dark";
-          } else if (state.mapStyle === "dark") {
-            state.mapStyle = "minimal";
-          }
-          applyMapStyle();
           renderContextualChrome();
           renderMapFeatures();
           fitMapBounds();
@@ -2326,29 +2319,21 @@
     const active = getActiveHeatmapPlaces();
     if (!active.length) return;
     const z = leafletMap.getZoom();
-    const zoomScale = Math.max(0.72, Math.min(1.85, 0.55 + z * 0.14));
-    const isDark = state.mapStyle === "dark";
+    const zoomScale = Math.max(0.75, Math.min(1.85, 0.58 + z * 0.14));
 
-    // Additive thermal glow on dark canvas (or soft multiply/source-over on light maps)
-    ctx.globalCompositeOperation = isDark ? "lighter" : "source-over";
+    ctx.globalCompositeOperation = "multiply";
     active.forEach((loc) => {
       const pt = leafletMap.latLngToContainerPoint([loc.lat, loc.lng]);
       if (pt.x < -120 || pt.y < -120 || pt.x > size.x + 120 || pt.y > size.y + 120) return;
-      const weight = Math.min(1, Math.log1p(loc.count) / Math.log1p(22));
-      const r = (24 + weight * 48) * zoomScale;
-      const alphaCore = isDark ? (0.28 + weight * 0.42) : (0.24 + weight * 0.34);
+      const weight = Math.min(1, Math.log1p(loc.count) / Math.log1p(20));
+      const r = (24 + weight * 46) * zoomScale;
+      const alphaCore = 0.28 + weight * 0.44;
 
       const g = ctx.createRadialGradient(pt.x, pt.y, 0, pt.x, pt.y, r);
-      if (isDark) {
-        g.addColorStop(0, `rgba(255, 245, 200, ${Math.min(0.82, alphaCore * 1.15)})`);
-        g.addColorStop(0.24, `rgba(255, 190, 72, ${alphaCore})`);
-        g.addColorStop(0.58, `rgba(218, 92, 36, ${alphaCore * 0.55})`);
-        g.addColorStop(1, "rgba(180, 40, 20, 0)");
-      } else {
-        g.addColorStop(0, `rgba(220, 90, 32, ${alphaCore})`);
-        g.addColorStop(0.45, `rgba(232, 152, 46, ${alphaCore * 0.55})`);
-        g.addColorStop(1, "rgba(232, 152, 46, 0)");
-      }
+      g.addColorStop(0, `rgba(176, 68, 34, ${Math.min(0.76, alphaCore * 1.1)})`);
+      g.addColorStop(0.32, `rgba(214, 126, 44, ${alphaCore * 0.72})`);
+      g.addColorStop(0.68, `rgba(232, 178, 92, ${alphaCore * 0.34})`);
+      g.addColorStop(1, "rgba(232, 178, 92, 0)");
       ctx.fillStyle = g;
       ctx.beginPath();
       ctx.arc(pt.x, pt.y, r, 0, Math.PI * 2);
@@ -2412,7 +2397,7 @@
     const legendEl = document.getElementById("heatmapLegend");
     const isHeat = state.mapMode === "heatmap";
 
-    viewEl?.classList.toggle("is-heatmap", isHeat && state.mapStyle === "dark");
+    viewEl?.classList.remove("is-heatmap");
     tourZone?.classList.toggle("hidden", isHeat);
     legendEl?.classList.toggle("hidden", !isHeat);
 
