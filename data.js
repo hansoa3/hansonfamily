@@ -1,12 +1,12 @@
 // Auto-generated from tree.ged by scripts/build_site_data.py
 window.FAMILY_DATA = {
   "meta": {
-    "totalPeople": 191,
-    "totalFamilies": 75,
-    "totalSources": 42,
-    "totalArtifacts": 23,
+    "totalPeople": 194,
+    "totalFamilies": 76,
+    "totalSources": 44,
+    "totalArtifacts": 24,
     "totalGenerations": 13,
-    "totalFanSlots": 163,
+    "totalFanSlots": 166,
     "yearSpan": "1471 – 2017"
   },
   "branches": {
@@ -127,6 +127,7 @@ window.FAMILY_DATA = {
       "I14",
       "I15",
       "I7",
+      "I192",
       "I122",
       "I123",
       "I140",
@@ -147,6 +148,8 @@ window.FAMILY_DATA = {
       "I17",
       "I8",
       "I9",
+      "I193",
+      "I194",
       "I126",
       "I127",
       "I124",
@@ -519,6 +522,30 @@ window.FAMILY_DATA = {
       "quad": 0,
       "gen": 3,
       "idx": 5,
+      "total": 8
+    },
+    {
+      "id": "I192",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 2,
+      "idx": 3,
+      "total": 4
+    },
+    {
+      "id": "I193",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 3,
+      "idx": 6,
+      "total": 8
+    },
+    {
+      "id": "I194",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 3,
+      "idx": 7,
       "total": 8
     },
     {
@@ -2058,11 +2085,11 @@ window.FAMILY_DATA = {
     },
     "I7": {
       "id": "I7",
-      "name": "Ole Fonley",
+      "name": "Ole S. Fonley",
       "nick": "",
       "sex": "M",
-      "birth": "",
-      "birthPlace": "Linn Grove, Buena Vista, Iowa, USA",
+      "birth": "1872",
+      "birthPlace": "Illinois, USA",
       "death": "",
       "deathPlace": "",
       "burial": "",
@@ -2071,6 +2098,7 @@ window.FAMILY_DATA = {
       "immiPlace": "",
       "resi": "Linn Grove, Buena Vista, Iowa, USA",
       "sources": [
+        "S43",
         "S3"
       ],
       "famc": [
@@ -2083,7 +2111,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "hanson",
       "gen": 2,
-      "note": "",
+      "note": "Son of Norwegian pioneers Halvor Sigurdsen Fonnli and Anne Olsdatter Risvoll. Married Mathilda \"Tilla\" Larson on 24 Oct 1901 in Buena Vista Co., IA. After Mathilda died young (~1908), Ole moved into Linn Grove with his widowed mother Anna to raise his only daughter Agnes Laurine Fonley together.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -2105,9 +2133,16 @@ window.FAMILY_DATA = {
       "events": [
         {
           "type": "Birth",
-          "date": "Date unknown",
-          "place": "Linn Grove, Buena Vista, Iowa, USA",
-          "detail": "Born  in Linn Grove, Buena Vista, Iowa, USA"
+          "date": "1872",
+          "place": "Illinois, USA",
+          "detail": "Born 1872 in Illinois, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "24 Oct 1901",
+          "place": "Buena Vista, Iowa, USA",
+          "detail": "Married Mathilda Larson in Buena Vista, Iowa, USA",
+          "targetId": "I192"
         }
       ],
       "confidence": {
@@ -2579,7 +2614,8 @@ window.FAMILY_DATA = {
       "portrait": "",
       "artifactIds": [
         "art-vp-sherman",
-        "rec-damon-suggs"
+        "rec-damon-suggs",
+        "rec-damon-sketches-1900"
       ],
       "events": [
         {
@@ -3152,7 +3188,8 @@ window.FAMILY_DATA = {
       "portrait": "",
       "artifactIds": [
         "art-damon-book",
-        "rec-damon-suggs"
+        "rec-damon-suggs",
+        "rec-damon-sketches-1900"
       ],
       "events": [
         {
@@ -5780,19 +5817,20 @@ window.FAMILY_DATA = {
     "I53": {
       "id": "I53",
       "name": "John Welborn Parsons",
-      "nick": "",
+      "nick": "Black John",
       "sex": "M",
       "birth": "9 Jun 1818",
       "birthPlace": "Grayson, Virginia, USA",
       "death": "31 Jul 1900",
       "deathPlace": "Mouth of Wilson, Grayson, Virginia, USA",
       "burial": "Robert Parsons Family Cemetery, Mouth of Wilson, Grayson, Virginia, USA",
-      "occu": "Farmer; miller; Virginia House of Delegates",
+      "occu": "Farmer; miller; Virginia House of Delegates (1865-1867)",
       "immi": "",
       "immiPlace": "",
       "resi": "",
       "sources": [
-        "S19"
+        "S19",
+        "S44"
       ],
       "famc": [
         "F29"
@@ -5804,7 +5842,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "parsons",
       "gen": 3,
-      "note": "",
+      "note": "Widely known across Grayson County as \"Black John\" or \"Black Johnny\" — local tradition says because he tanned extraordinarily dark in the sun. As a boy he played hooky constantly and never learned to read in school; his first wife Catherine Cox taught him to read after they married. A famously prolific patriarch, he fathered 20 to 35+ children across at least six wives and partners (including Catherine Cox, Rosamund Anderson, Narcissus Canzada Davis, Nancy Elizabeth Spencer, Elizabeth E. Franklin, and Nancy Elizabeth DeBoard) and represented Grayson County in the Virginia House of Delegates during the 1865-1866 and 1866-1867 sessions.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -5845,7 +5883,7 @@ window.FAMILY_DATA = {
           "type": "Vocation",
           "date": "",
           "place": "",
-          "detail": "Farmer; miller; Virginia House of Delegates"
+          "detail": "Farmer; miller; Virginia House of Delegates (1865-1867)"
         },
         {
           "type": "Death",
@@ -6144,7 +6182,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "parsons",
       "gen": 5,
-      "note": "",
+      "note": "Research note on Revolutionary War lore: Frequently conflated in older Virginia family trees with Capt. William Parsons (1760-1829, Hardy/Tucker Co., WV), who served in the 3rd Continental Light Dragoons under Lt. Col. William Washington (George Washington's cavalry cousin) at Eutaw Springs. That Capt. William Parsons married Catherine Stoker and is a different man. Verified Revolutionary War patriot service in this branch belongs to James Sherman (1762-1839) and DAR Patriot James W. Welborn Sr. (#A122093).",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -6276,7 +6314,8 @@ window.FAMILY_DATA = {
       "immiPlace": "",
       "resi": "Abbott's Creek, Rowan, North Carolina, USA",
       "sources": [
-        "S32"
+        "S32",
+        "S44"
       ],
       "famc": [],
       "fams": [
@@ -6286,7 +6325,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "parsons",
       "gen": 5,
-      "note": "Parentage actively debated on WikiTree between William Welborn (1712-1773) & Ann Crabtree (MD->NC) vs. Samuel Wellborn & Mary Chapley; left unlinked pending primary proof.",
+      "note": "DAR Patriot Ancestor #A122093 (North Carolina): furnished supplies and provisions to the North Carolina Militia during the Revolutionary War. Later migrated to Barren Co., KY. Parentage actively debated on WikiTree between William Welborn (1712-1773) & Ann Crabtree (MD->NC) vs. Samuel Wellborn & Mary Chapley; left unlinked pending primary proof.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -6603,7 +6642,8 @@ window.FAMILY_DATA = {
       "portrait": "",
       "artifactIds": [
         "art-damon-book",
-        "rec-damon-suggs"
+        "rec-damon-suggs",
+        "rec-damon-sketches-1900"
       ],
       "events": [
         {
@@ -6686,7 +6726,8 @@ window.FAMILY_DATA = {
       "portrait": "",
       "artifactIds": [
         "art-damon-book",
-        "rec-damon-suggs"
+        "rec-damon-suggs",
+        "rec-damon-sketches-1900"
       ],
       "events": [
         {
@@ -6749,7 +6790,8 @@ window.FAMILY_DATA = {
       "relationSummary": "2nd great-grandmother to Graeson",
       "portrait": "",
       "artifactIds": [
-        "art-damon-book"
+        "art-damon-book",
+        "rec-damon-sketches-1900"
       ],
       "events": [
         {
@@ -15352,6 +15394,217 @@ window.FAMILY_DATA = {
         "label": "Proven",
         "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
       }
+    },
+    "I192": {
+      "id": "I192",
+      "name": "Mathilda Larson",
+      "nick": "Tilla",
+      "sex": "F",
+      "birth": "29 Oct 1875",
+      "birthPlace": "Norway",
+      "death": "abt 1908",
+      "deathPlace": "Linn Grove, Buena Vista, Iowa, USA",
+      "burial": "Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S43"
+      ],
+      "famc": [
+        "F76"
+      ],
+      "fams": [
+        "F3"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 2,
+      "note": "Daughter of Lauritz Larson and Abigel Pederson; married Ole S. Fonley on 24 Oct 1901 in Buena Vista Co., IA. Listed as \"Tilla Fonley\" in the 1905 Iowa State Census right before daughter Agnes Laurine Fonley was born in 1906. Passed away young around 1908, after which Ole and his mother Anna raised Agnes together in Linn Grove.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 2,
+          "label": "Grandmother",
+          "chain": [
+            "I192",
+            "I6",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "Grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "29 Oct 1875",
+          "place": "Norway",
+          "detail": "Born 29 Oct 1875 in Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "24 Oct 1901",
+          "place": "Buena Vista, Iowa, USA",
+          "detail": "Married Ole S. Fonley in Buena Vista, Iowa, USA",
+          "targetId": "I7"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1908",
+          "place": "Linn Grove, Buena Vista, Iowa, USA",
+          "detail": "Passed away abt 1908 in Linn Grove, Buena Vista, Iowa, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA",
+          "detail": "Buried at Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I193": {
+      "id": "I193",
+      "name": "Lauritz Larson",
+      "nick": "",
+      "sex": "M",
+      "birth": "",
+      "birthPlace": "Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "Norway",
+      "sources": [
+        "S43"
+      ],
+      "famc": [],
+      "fams": [
+        "F76"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 3,
+      "note": "Father of Mathilda \"Tilla\" Larson (1875-c.1908); named in Buena Vista County, Iowa marriage records (24 Oct 1901). Granddaughter Agnes Laurine Fonley carried an echo of his name in her middle name.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 3,
+          "label": "Great-grandfather",
+          "chain": [
+            "I193",
+            "I192",
+            "I6",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "Date unknown",
+          "place": "Norway",
+          "detail": "Born  in Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Abigel Pederson",
+          "targetId": "I194"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I194": {
+      "id": "I194",
+      "name": "Abigel Pederson",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "Norway",
+      "sources": [
+        "S43"
+      ],
+      "famc": [],
+      "fams": [
+        "F76"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 3,
+      "note": "Mother of Mathilda \"Tilla\" Larson (1875-c.1908); named in Buena Vista County, Iowa marriage records (24 Oct 1901).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 3,
+          "label": "Great-grandmother",
+          "chain": [
+            "I194",
+            "I192",
+            "I6",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "Date unknown",
+          "place": "Norway",
+          "detail": "Born  in Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Lauritz Larson",
+          "targetId": "I193"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     }
   },
   "families": [
@@ -15391,14 +15644,16 @@ window.FAMILY_DATA = {
     {
       "id": "F3",
       "husb": "I7",
-      "wife": null,
+      "wife": "I192",
       "chil": [
         "I6"
       ],
-      "marr": "",
-      "place": "",
+      "marr": "24 Oct 1901",
+      "place": "Buena Vista, Iowa, USA",
       "note": "",
-      "sources": []
+      "sources": [
+        "S43"
+      ]
     },
     {
       "id": "F4",
@@ -16370,6 +16625,18 @@ window.FAMILY_DATA = {
       "sources": [
         "S41"
       ]
+    },
+    {
+      "id": "F76",
+      "husb": "I193",
+      "wife": "I194",
+      "chil": [
+        "I192"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
     }
   ],
   "sources": {
@@ -16459,7 +16726,8 @@ window.FAMILY_DATA = {
       "note": "",
       "recordIds": [
         "art-damon-book",
-        "rec-damon-suggs"
+        "rec-damon-suggs",
+        "rec-damon-sketches-1900"
       ]
     },
     "S12": {
@@ -16567,7 +16835,8 @@ window.FAMILY_DATA = {
       "note": "",
       "recordIds": [
         "art-damon-book",
-        "rec-damon-suggs"
+        "rec-damon-suggs",
+        "rec-damon-sketches-1900"
       ]
     },
     "S23": {
@@ -16752,6 +17021,22 @@ window.FAMILY_DATA = {
       "pub": "FamilySearch / WikiTree / Legacy.com / Meyer Bros Chapels / Christy-Smith",
       "note": "",
       "recordIds": []
+    },
+    "S43": {
+      "id": "S43",
+      "title": "Buena Vista County, IA Marriage Record (24 Oct 1901: Ole S. Fonley & Mathilda Larson), 1905 & 1925 Iowa State Censuses, and Barnes Township Cemetery",
+      "pub": "FamilySearch / IAGenWeb Buena Vista County / Genealogy Trails",
+      "note": "",
+      "recordIds": []
+    },
+    "S44": {
+      "id": "S44",
+      "title": "DAR Patriot Index #A122093 (James Welborn Sr.), Virginia House of Delegates Roster (1865-1867: John Welborn Parsons), and Wesley Center Online (Rev. C. M. Damon, Sketches and Incidents, 1900)",
+      "pub": "Daughters of the American Revolution / Grayson County VA History / Northwest Nazarene University Wesley Center Online",
+      "note": "",
+      "recordIds": [
+        "rec-damon-sketches-1900"
+      ]
     }
   },
   "artifacts": [
@@ -16917,16 +17202,16 @@ window.FAMILY_DATA = {
       "summary": "Surveyed by the Virginia Department of Historic Resources as one of the oldest surviving brick homes in Grayson County, this two-story hall-chamber house was built in the 1820s by Robert Parsons (1764–1846) along Wilson Creek.",
       "callouts": [
         {
-          "title": "Virginia House of Delegates",
-          "detail": "Robert's youngest son, John Welborn Parsons (1818–1900), farmed, milled, and represented Grayson County in the Virginia House of Delegates."
+          "title": "'Black John' Parsons — Delegate & Patriarch of 25–35 Children",
+          "detail": "Robert's youngest son John Welborn 'Black John' Parsons (1818–1900) skipped school so often his first wife Catherine Cox taught him to read — yet became a prosperous miller, served in the Virginia House of Delegates (1865–1867), and fathered 20–35+ children across six wives and partners."
+        },
+        {
+          "title": "DAR Patriot James Welborn Sr. (#A122093)",
+          "detail": "Robert's father-in-law James W. Welborn Sr. (1736–1811) is a verified DAR Revolutionary War Patriot for furnishing provisions to the North Carolina Militia."
         },
         {
           "title": "Why Grandpa Was Named Graeson",
-          "detail": "Charles Thomas Parsons (b. 1872, Mouth of Wilson) migrated west to Washington's 'Virginia Colony' — and grandson Graeson Herbert Parsons carried the county's echo in his name."
-        },
-        {
-          "title": "The 1799 Teague Will",
-          "detail": "Robert's wife Anna Welborn descends from Moses Teague Sr. (1718–1799), whose 1799 Rowan/Chatham NC will explicitly names daughter Isabella Welborn."
+          "detail": "Charles Thomas Parsons (b. 1872, Mouth of Wilson) migrated west to Washington's 'Virginia Colony' — and grandson Graeson Herbert Parsons carried Grayson County's echo in his name."
         }
       ],
       "links": [
@@ -17774,6 +18059,60 @@ window.FAMILY_DATA = {
         {
           "label": "Read Full 1906 Text & Damon's Intro (UNC DocSouth)",
           "url": "https://docsouth.unc.edu/neh/suggs/suggs.html"
+        }
+      ]
+    },
+    {
+      "id": "rec-damon-sketches-1900",
+      "kind": "record",
+      "refCode": "FREE METHODIST PUB. · S22 / S44 · 1900",
+      "sourceIds": [
+        "S22",
+        "S11",
+        "S44"
+      ],
+      "title": "Sketches and Incidents (1900) — Rev. Charles Milton Damon's Autobiography",
+      "subtitle": "366-page memoir by your 3rd great-grandfather: frontier camp meetings, 'The Nazarites,' meeting Frances Dunning & four treatises",
+      "category": "Primary Record / Book",
+      "era": "Published 1900",
+      "location": "Chicago, IL · Free Methodist Publishing House",
+      "branch": "parsons",
+      "image": "media/artifacts/damon-college.jpg",
+      "imageCaption": "Central Christian College of Kansas (founded 1884 as Orleans Seminary by Rev. C. M. Damon). His 366-page autobiography Sketches and Incidents (Chicago, 1900; originally printed with his frontispiece portrait and facsimile signature) is archived via Google Books, Open Library, and The Wesley Center Online.",
+      "personIds": [
+        "I63",
+        "I64",
+        "I65",
+        "I20",
+        "I13"
+      ],
+      "summary": "Written in 1900 by your 3rd great-grandfather Rev. Charles Milton Damon (1846–1911), Sketches and Incidents, or Reminiscences of Interest in the Life of the Author is a rare first-person 366-page window into 19th-century frontier life, radical abolitionist Methodism, and your own family's origin story. Digitized in The Wesley Center Online's Holiness Classics Library and cataloged on Open Library / Google Books (Bm7UAAAAMAAJ), it preserves his own voice across New York, Illinois, Kansas, and Nebraska.",
+      "callouts": [
+        {
+          "title": "Chapter 2: Meeting Mrs. Jane Dunning & Finding His Wife",
+          "detail": "In Chapter 2, Damon recounts his early ministry travels and his encounter with celebrated NYC mission leader Mrs. Jane Dunning (your 4th great-grandmother), directly leading to meeting and marrying her daughter Frances Ellen Dunning."
+        },
+        {
+          "title": "'The Nazarites' & Frontier Camp Meetings",
+          "detail": "Includes vivid firsthand accounts of the Rushford, Harpursville, and Marengo camp meetings alongside Free Methodist founder B. T. Roberts — detailing the early Holiness reformers ('Nazarites') expelled from the mainstream church for opposing slavery, pew rentals, and secret societies."
+        },
+        {
+          "title": "Four Closing Treatises & Reflections on Family",
+          "detail": "Closes with his essays 'Voice of Warning,' 'The Ministration of the Spirit,' 'National Religion,' and 'On Holiness,' plus warm reflections on raising children and a frontispiece portrait with his facsimile signature."
+        }
+      ],
+      "links": [
+        {
+          "label": "Sketches and Incidents (1900) — Google Books (Bm7UAAAAMAAJ)",
+          "url": "https://books.google.com/books/about/Sketches_and_Incidents_Or_Reminiscences.html?id=Bm7UAAAAMAAJ"
+        },
+        {
+          "label": "Holiness Classics Library — The Wesley Center Online (NNU)",
+          "url": "https://wesley.nnu.edu/holiness_tradition/"
+        },
+        {
+          "label": "Open Library / Internet Archive Catalog Entry",
+          "url": "https://openlibrary.org/search?q=Sketches+and+Incidents+C.+M.+Damon"
         }
       ]
     }
