@@ -1,12 +1,12 @@
 // Auto-generated from tree.ged by scripts/build_site_data.py
 window.FAMILY_DATA = {
   "meta": {
-    "totalPeople": 242,
-    "totalFamilies": 101,
-    "totalSources": 55,
+    "totalPeople": 245,
+    "totalFamilies": 102,
+    "totalSources": 56,
     "totalArtifacts": 24,
     "totalGenerations": 13,
-    "totalFanSlots": 216,
+    "totalFanSlots": 219,
     "yearSpan": "1471 – 2017"
   },
   "branches": {
@@ -153,6 +153,7 @@ window.FAMILY_DATA = {
       "I126",
       "I127",
       "I124",
+      "I243",
       "I209",
       "I210",
       "I141",
@@ -189,6 +190,8 @@ window.FAMILY_DATA = {
       "I129",
       "I132",
       "I133",
+      "I244",
+      "I245",
       "I211",
       "I212",
       "I223",
@@ -858,6 +861,30 @@ window.FAMILY_DATA = {
       "quad": 1,
       "gen": 3,
       "idx": 2,
+      "total": 8
+    },
+    {
+      "id": "I244",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 4,
+      "idx": 4,
+      "total": 16
+    },
+    {
+      "id": "I245",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 4,
+      "idx": 5,
+      "total": 16
+    },
+    {
+      "id": "I243",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 3,
+      "idx": 3,
       "total": 8
     },
     {
@@ -11748,19 +11775,22 @@ window.FAMILY_DATA = {
       "name": "David Beck",
       "nick": "",
       "sex": "M",
-      "birth": "",
-      "birthPlace": "Ogle, Illinois, USA",
-      "death": "",
-      "deathPlace": "",
-      "burial": "",
-      "occu": "",
+      "birth": "25 Jan 1809",
+      "birthPlace": "Dauphin, Pennsylvania, USA",
+      "death": "5 Jun 1873",
+      "deathPlace": "Brookville, Ogle, Illinois, USA",
+      "burial": "Brookville United Methodist Cemetery, Brookville, Ogle, Illinois, USA",
+      "occu": "Gunsmith",
       "immi": "",
       "immiPlace": "",
-      "resi": "Ogle, Illinois, USA",
+      "resi": "",
       "sources": [
+        "S56",
         "S34"
       ],
-      "famc": [],
+      "famc": [
+        "F102"
+      ],
       "fams": [
         "F64"
       ],
@@ -11768,7 +11798,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "albright",
       "gen": 3,
-      "note": "",
+      "note": "FamilySearch LHD1-8YD (25 primary sources); christened 19 Feb 1809 at Summer Hill St. Paul's Church, Schuylkill Co., PA (parents Johann/John Beck & Susanna). Worked as a gunsmith in Mifflin Twp, Dauphin Co., PA (1850 US Census M4HZ-SBX) before moving his large family to Buffalo Twp (1860 Census MXHJ-HTZ) and Eagle Point / Brookville, Ogle Co., IL (1870 Census M6HL-HPR). Married Susanna Fagley in 1836 in Dauphin Co., PA.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -11791,15 +11821,40 @@ window.FAMILY_DATA = {
       "events": [
         {
           "type": "Birth",
-          "date": "Date unknown",
-          "place": "Ogle, Illinois, USA",
-          "detail": "Born  in Ogle, Illinois, USA"
+          "date": "25 Jan 1809",
+          "place": "Dauphin, Pennsylvania, USA",
+          "detail": "Born 25 Jan 1809 in Dauphin, Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "1836",
+          "place": "Dauphin, Pennsylvania, USA",
+          "detail": "Married Susanna Fagley in Dauphin, Pennsylvania, USA",
+          "targetId": "I243"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Gunsmith"
+        },
+        {
+          "type": "Death",
+          "date": "5 Jun 1873",
+          "place": "Brookville, Ogle, Illinois, USA",
+          "detail": "Passed away 5 Jun 1873 in Brookville, Ogle, Illinois, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Brookville United Methodist Cemetery, Brookville, Ogle, Illinois, USA",
+          "detail": "Buried at Brookville United Methodist Cemetery, Brookville, Ogle, Illinois, USA"
         }
       ],
       "confidence": {
-        "grade": "B",
-        "label": "Strong",
-        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
       }
     },
     "I125": {
@@ -19799,6 +19854,230 @@ window.FAMILY_DATA = {
         "label": "Proven",
         "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
       }
+    },
+    "I243": {
+      "id": "I243",
+      "name": "Susanna Fagley",
+      "nick": "Susan Fegly",
+      "sex": "F",
+      "birth": "20 Oct 1817",
+      "birthPlace": "Dauphin, Pennsylvania, USA",
+      "death": "10 Apr 1895",
+      "deathPlace": "Polo, Ogle, Illinois, USA",
+      "burial": "Brookville United Methodist Cemetery, Brookville, Ogle, Illinois, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S56"
+      ],
+      "famc": [],
+      "fams": [
+        "F64"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 3,
+      "note": "FamilySearch LHD1-DDG (20 primary sources: 1850 Mifflin Twp PA & 1860/1870 Ogle Co. IL Censuses, plus 13 Illinois marriage/death records of her children confirming her maiden name Fagley/Fegly). Married gunsmith David Beck in 1836 in Dauphin Co., PA. (Unverified crowd-tree parent links to Jacob Fegley/Elizabeth Kohler were intentionally excluded pending primary proof.)",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 3,
+          "label": "Great-grandmother",
+          "chain": [
+            "I243",
+            "I123",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "Great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "20 Oct 1817",
+          "place": "Dauphin, Pennsylvania, USA",
+          "detail": "Born 20 Oct 1817 in Dauphin, Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "1836",
+          "place": "Dauphin, Pennsylvania, USA",
+          "detail": "Married David Beck in Dauphin, Pennsylvania, USA",
+          "targetId": "I124"
+        },
+        {
+          "type": "Death",
+          "date": "10 Apr 1895",
+          "place": "Polo, Ogle, Illinois, USA",
+          "detail": "Passed away 10 Apr 1895 in Polo, Ogle, Illinois, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Brookville United Methodist Cemetery, Brookville, Ogle, Illinois, USA",
+          "detail": "Buried at Brookville United Methodist Cemetery, Brookville, Ogle, Illinois, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I244": {
+      "id": "I244",
+      "name": "Johan Henry Beck",
+      "nick": "",
+      "sex": "M",
+      "birth": "11 Feb 1786",
+      "birthPlace": "Nazareth, Northampton, Pennsylvania, USA",
+      "death": "20 Jun 1855",
+      "deathPlace": "Lykens, Dauphin, Pennsylvania, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S56"
+      ],
+      "famc": [],
+      "fams": [
+        "F102"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 4,
+      "note": "FamilySearch LD58-NJL (10 sources: 1806/1809 PA baptisms, 1820 Census, 1842-1852 Dauphin Co. deeds & court records, Find a Grave). Father of gunsmith David Beck (1809-1873). (Note: FamilySearch also lists a conflated Germantown duplicate G41C-ZDY which was rejected during audit.)",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I244",
+            "I124",
+            "I123",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "11 Feb 1786",
+          "place": "Nazareth, Northampton, Pennsylvania, USA",
+          "detail": "Born 11 Feb 1786 in Nazareth, Northampton, Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1802",
+          "place": "Northampton, Pennsylvania, USA",
+          "detail": "Married Susanna Grunzweig in Northampton, Pennsylvania, USA",
+          "targetId": "I245"
+        },
+        {
+          "type": "Death",
+          "date": "20 Jun 1855",
+          "place": "Lykens, Dauphin, Pennsylvania, USA",
+          "detail": "Passed away 20 Jun 1855 in Lykens, Dauphin, Pennsylvania, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I245": {
+      "id": "I245",
+      "name": "Susanna Grunzweig",
+      "nick": "Greenwicht",
+      "sex": "F",
+      "birth": "abt 1779",
+      "birthPlace": "Dauphin, Pennsylvania, USA",
+      "death": "abt 1830",
+      "deathPlace": "Pillow, Dauphin, Pennsylvania, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S56"
+      ],
+      "famc": [],
+      "fams": [
+        "F102"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 4,
+      "note": "FamilySearch LHCQ-1Q6 (13 sources: 1806-1811 PA baptisms naming mother Susanna Beck, plus 1842-1852 Dauphin Co. deeds & court records). Wife of Johan Henry Beck and mother of gunsmith David Beck (1809-1873).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I245",
+            "I124",
+            "I123",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1779",
+          "place": "Dauphin, Pennsylvania, USA",
+          "detail": "Born abt 1779 in Dauphin, Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1802",
+          "place": "Northampton, Pennsylvania, USA",
+          "detail": "Married Johan Henry Beck in Northampton, Pennsylvania, USA",
+          "targetId": "I244"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1830",
+          "place": "Pillow, Dauphin, Pennsylvania, USA",
+          "detail": "Passed away abt 1830 in Pillow, Dauphin, Pennsylvania, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     }
   },
   "families": [
@@ -20672,14 +20951,16 @@ window.FAMILY_DATA = {
     {
       "id": "F64",
       "husb": "I124",
-      "wife": null,
+      "wife": "I243",
       "chil": [
         "I123"
       ],
-      "marr": "",
-      "place": "",
+      "marr": "1836",
+      "place": "Dauphin, Pennsylvania, USA",
       "note": "",
-      "sources": []
+      "sources": [
+        "S56"
+      ]
     },
     {
       "id": "F65",
@@ -21176,6 +21457,20 @@ window.FAMILY_DATA = {
       "place": "",
       "note": "",
       "sources": []
+    },
+    {
+      "id": "F102",
+      "husb": "I244",
+      "wife": "I245",
+      "chil": [
+        "I124"
+      ],
+      "marr": "abt 1802",
+      "place": "Northampton, Pennsylvania, USA",
+      "note": "",
+      "sources": [
+        "S56"
+      ]
     }
   ],
   "sources": {
@@ -21651,6 +21946,13 @@ window.FAMILY_DATA = {
       "id": "S55",
       "title": "Grayson County VA & Ashe County NC Censuses (1830-1880), 1796 VA Marriage Records, 1878 NC Estate Files & Cemeteries for Jesse Young (KG9P-9XJ), Marion McMillan (KN68-5YH), Joseph Young (KG9P-9DS), Lucy Perkins (LHPV-HDY), Col. Andrew M. McMillan (LCMP-NFT) & Jane Fields (KX5X-CDN)",
       "pub": "FamilySearch / Youngs Chapel & Jesse Young Cemeteries / NC Estate Files",
+      "note": "",
+      "recordIds": []
+    },
+    "S56": {
+      "id": "S56",
+      "title": "Pennsylvania Baptisms (1809 Summer Hill St. Paul's Church), 1850 Dauphin Co. PA & 1860/1870 Ogle Co. IL Censuses (MXHJ-HTK/HTZ), Dauphin Co. Deeds (1842-1852) & Brookville Cemetery for David Beck (LHD1-8YD), Susanna Fagley (LHD1-DDG), Johan Henry Beck (LD58-NJL) & Susanna Grunzweig (LHCQ-1Q6)",
+      "pub": "FamilySearch / Historical Society of Pennsylvania / Illinois Vital Records",
       "note": "",
       "recordIds": []
     }
@@ -23861,7 +24163,7 @@ window.FAMILY_DATA = {
         "label": "Flagged",
         "pct": 0,
         "count": 0,
-        "desc": "Zero contradictory, biologically impossible, or fabricated links found across all 101 families and 242 individuals."
+        "desc": "Zero contradictory, biologically impossible, or fabricated links found across all 102 families and 245 individuals."
       }
     ],
     "openNotes": [
