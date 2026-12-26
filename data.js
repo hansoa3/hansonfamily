@@ -1,12 +1,12 @@
 // Auto-generated from tree.ged by scripts/build_site_data.py
 window.FAMILY_DATA = {
   "meta": {
-    "totalPeople": 278,
-    "totalFamilies": 119,
-    "totalSources": 62,
+    "totalPeople": 338,
+    "totalFamilies": 149,
+    "totalSources": 63,
     "totalArtifacts": 24,
     "totalGenerations": 13,
-    "totalFanSlots": 254,
+    "totalFanSlots": 324,
     "yearSpan": "1471 – 2017"
   },
   "branches": {
@@ -334,7 +334,15 @@ window.FAMILY_DATA = {
       "I110",
       "I111",
       "I34",
-      "I35"
+      "I35",
+      "I279",
+      "I280",
+      "I281",
+      "I282",
+      "I283",
+      "I284",
+      "I285",
+      "I286"
     ],
     "8": [
       "I114",
@@ -346,25 +354,77 @@ window.FAMILY_DATA = {
       "I36",
       "I37",
       "I44",
-      "I45"
+      "I45",
+      "I287",
+      "I288",
+      "I289",
+      "I290",
+      "I291",
+      "I292",
+      "I293",
+      "I294",
+      "I295",
+      "I296",
+      "I297",
+      "I298",
+      "I299",
+      "I300",
+      "I301",
+      "I302"
     ],
     "9": [
       "I38",
       "I39",
       "I46",
-      "I47"
+      "I47",
+      "I303",
+      "I304",
+      "I307",
+      "I308",
+      "I313",
+      "I314",
+      "I315",
+      "I316",
+      "I325",
+      "I326",
+      "I327",
+      "I328",
+      "I329",
+      "I330",
+      "I331",
+      "I332",
+      "I333",
+      "I334"
     ],
     "10": [
       "I40",
-      "I41"
+      "I41",
+      "I305",
+      "I306",
+      "I309",
+      "I310",
+      "I317",
+      "I318",
+      "I323",
+      "I324",
+      "I335",
+      "I336"
     ],
     "11": [
       "I42",
-      "I43"
+      "I43",
+      "I311",
+      "I312",
+      "I319",
+      "I320",
+      "I337",
+      "I338"
     ],
     "12": [
       "I48",
-      "I49"
+      "I49",
+      "I321",
+      "I322"
     ]
   },
   "fanSlots": [
@@ -1201,12 +1261,348 @@ window.FAMILY_DATA = {
       "total": 64
     },
     {
+      "id": "I279",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 7,
+      "idx": 80,
+      "total": 128
+    },
+    {
+      "id": "I287",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 160,
+      "total": 256
+    },
+    {
+      "id": "I303",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 320,
+      "total": 512
+    },
+    {
+      "id": "I335",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 10,
+      "idx": 640,
+      "total": 1024
+    },
+    {
+      "id": "I337",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 11,
+      "idx": 1280,
+      "total": 2048
+    },
+    {
+      "id": "I338",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 11,
+      "idx": 1281,
+      "total": 2048
+    },
+    {
+      "id": "I336",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 10,
+      "idx": 641,
+      "total": 1024
+    },
+    {
+      "id": "I304",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 321,
+      "total": 512
+    },
+    {
+      "id": "I305",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 10,
+      "idx": 642,
+      "total": 1024
+    },
+    {
+      "id": "I306",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 10,
+      "idx": 643,
+      "total": 1024
+    },
+    {
+      "id": "I288",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 161,
+      "total": 256
+    },
+    {
+      "id": "I280",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 7,
+      "idx": 81,
+      "total": 128
+    },
+    {
+      "id": "I289",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 162,
+      "total": 256
+    },
+    {
+      "id": "I313",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 324,
+      "total": 512
+    },
+    {
+      "id": "I314",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 325,
+      "total": 512
+    },
+    {
+      "id": "I290",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 163,
+      "total": 256
+    },
+    {
+      "id": "I315",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 326,
+      "total": 512
+    },
+    {
+      "id": "I317",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 10,
+      "idx": 652,
+      "total": 1024
+    },
+    {
+      "id": "I318",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 10,
+      "idx": 653,
+      "total": 1024
+    },
+    {
+      "id": "I319",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 11,
+      "idx": 1306,
+      "total": 2048
+    },
+    {
+      "id": "I321",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 12,
+      "idx": 2612,
+      "total": 4096
+    },
+    {
+      "id": "I322",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 12,
+      "idx": 2613,
+      "total": 4096
+    },
+    {
+      "id": "I320",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 11,
+      "idx": 1307,
+      "total": 2048
+    },
+    {
+      "id": "I316",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 327,
+      "total": 512
+    },
+    {
       "id": "I228",
       "branch": "albright",
       "quad": 1,
       "gen": 6,
       "idx": 41,
       "total": 64
+    },
+    {
+      "id": "I281",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 7,
+      "idx": 82,
+      "total": 128
+    },
+    {
+      "id": "I291",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 164,
+      "total": 256
+    },
+    {
+      "id": "I305",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 328,
+      "total": 512
+    },
+    {
+      "id": "I306",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 329,
+      "total": 512
+    },
+    {
+      "id": "I292",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 165,
+      "total": 256
+    },
+    {
+      "id": "I307",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 330,
+      "total": 512
+    },
+    {
+      "id": "I308",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 331,
+      "total": 512
+    },
+    {
+      "id": "I309",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 10,
+      "idx": 662,
+      "total": 1024
+    },
+    {
+      "id": "I311",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 11,
+      "idx": 1324,
+      "total": 2048
+    },
+    {
+      "id": "I312",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 11,
+      "idx": 1325,
+      "total": 2048
+    },
+    {
+      "id": "I310",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 10,
+      "idx": 663,
+      "total": 1024
+    },
+    {
+      "id": "I282",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 7,
+      "idx": 83,
+      "total": 128
+    },
+    {
+      "id": "I293",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 166,
+      "total": 256
+    },
+    {
+      "id": "I325",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 332,
+      "total": 512
+    },
+    {
+      "id": "I326",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 333,
+      "total": 512
+    },
+    {
+      "id": "I323",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 10,
+      "idx": 666,
+      "total": 1024
+    },
+    {
+      "id": "I324",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 10,
+      "idx": 667,
+      "total": 1024
+    },
+    {
+      "id": "I294",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 167,
+      "total": 256
     },
     {
       "id": "I226",
@@ -1225,12 +1621,236 @@ window.FAMILY_DATA = {
       "total": 64
     },
     {
+      "id": "I283",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 7,
+      "idx": 84,
+      "total": 128
+    },
+    {
+      "id": "I295",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 168,
+      "total": 256
+    },
+    {
+      "id": "I327",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 336,
+      "total": 512
+    },
+    {
+      "id": "I328",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 337,
+      "total": 512
+    },
+    {
+      "id": "I296",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 169,
+      "total": 256
+    },
+    {
+      "id": "I307",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 338,
+      "total": 512
+    },
+    {
+      "id": "I308",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 339,
+      "total": 512
+    },
+    {
+      "id": "I309",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 10,
+      "idx": 678,
+      "total": 1024
+    },
+    {
+      "id": "I311",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 11,
+      "idx": 1356,
+      "total": 2048
+    },
+    {
+      "id": "I312",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 11,
+      "idx": 1357,
+      "total": 2048
+    },
+    {
+      "id": "I310",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 10,
+      "idx": 679,
+      "total": 1024
+    },
+    {
+      "id": "I284",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 7,
+      "idx": 85,
+      "total": 128
+    },
+    {
+      "id": "I297",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 170,
+      "total": 256
+    },
+    {
+      "id": "I329",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 340,
+      "total": 512
+    },
+    {
+      "id": "I330",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 341,
+      "total": 512
+    },
+    {
+      "id": "I298",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 171,
+      "total": 256
+    },
+    {
+      "id": "I331",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 342,
+      "total": 512
+    },
+    {
+      "id": "I332",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 343,
+      "total": 512
+    },
+    {
       "id": "I230",
       "branch": "albright",
       "quad": 1,
       "gen": 6,
       "idx": 43,
       "total": 64
+    },
+    {
+      "id": "I285",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 7,
+      "idx": 86,
+      "total": 128
+    },
+    {
+      "id": "I299",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 172,
+      "total": 256
+    },
+    {
+      "id": "I323",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 344,
+      "total": 512
+    },
+    {
+      "id": "I324",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 345,
+      "total": 512
+    },
+    {
+      "id": "I300",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 173,
+      "total": 256
+    },
+    {
+      "id": "I333",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 346,
+      "total": 512
+    },
+    {
+      "id": "I334",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 347,
+      "total": 512
+    },
+    {
+      "id": "I286",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 7,
+      "idx": 87,
+      "total": 128
+    },
+    {
+      "id": "I301",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 174,
+      "total": 256
+    },
+    {
+      "id": "I302",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 175,
+      "total": 256
     },
     {
       "id": "I224",
@@ -19059,7 +19679,9 @@ window.FAMILY_DATA = {
       "sources": [
         "S52"
       ],
-      "famc": [],
+      "famc": [
+        "F120"
+      ],
       "fams": [
         "F94"
       ],
@@ -19134,7 +19756,9 @@ window.FAMILY_DATA = {
       "sources": [
         "S52"
       ],
-      "famc": [],
+      "famc": [
+        "F121"
+      ],
       "fams": [
         "F94"
       ],
@@ -19209,7 +19833,9 @@ window.FAMILY_DATA = {
       "sources": [
         "S52"
       ],
-      "famc": [],
+      "famc": [
+        "F122"
+      ],
       "fams": [
         "F95"
       ],
@@ -19284,7 +19910,9 @@ window.FAMILY_DATA = {
       "sources": [
         "S52"
       ],
-      "famc": [],
+      "famc": [
+        "F123"
+      ],
       "fams": [
         "F95"
       ],
@@ -23004,6 +23632,4932 @@ window.FAMILY_DATA = {
         "label": "Proven",
         "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
       }
+    },
+    "I279": {
+      "id": "I279",
+      "name": "Jean-Baptiste Allaire",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1712",
+      "birthPlace": "Côte-de-Beaupré, Montmorency, Quebec, Canada",
+      "death": "bef 1765",
+      "deathPlace": "Saint-François-de-la-Rivière-du-Sud, Montmagny, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F124"
+      ],
+      "fams": [
+        "F120"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 7,
+      "note": "Son of Jean Allaire and Marie-Anne Mercier. Married Marie-Madeleine Fontaine on 3 Nov 1738 at Saint-François-de-la-Rivière-du-Sud, Québec.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I279",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1712",
+          "place": "Côte-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Born abt 1712 in Côte-de-Beaupré, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "3 Nov 1738",
+          "place": "Saint-François-de-la-Rivière-du-Sud, Montmagny, Quebec, Canada",
+          "detail": "Married Marie-Madeleine Fontaine in Saint-François-de-la-Rivière-du-Sud, Montmagny, Quebec, Canada",
+          "targetId": "I280"
+        },
+        {
+          "type": "Death",
+          "date": "bef 1765",
+          "place": "Saint-François-de-la-Rivière-du-Sud, Montmagny, Quebec, Canada",
+          "detail": "Passed away bef 1765 in Saint-François-de-la-Rivière-du-Sud, Montmagny, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I280": {
+      "id": "I280",
+      "name": "Marie-Madeleine Fontaine",
+      "nick": "",
+      "sex": "F",
+      "birth": "20 Mar 1718",
+      "birthPlace": "Montmagny, Quebec, Canada",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F125"
+      ],
+      "fams": [
+        "F120"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 7,
+      "note": "Daughter of Étienne Fontaine and Marie-Madeleine Fournier; descendant of 1617 Québec founder Louis Hébert.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I280",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "20 Mar 1718",
+          "place": "Montmagny, Quebec, Canada",
+          "detail": "Born 20 Mar 1718 in Montmagny, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "3 Nov 1738",
+          "place": "Saint-François-de-la-Rivière-du-Sud, Montmagny, Quebec, Canada",
+          "detail": "Married Jean-Baptiste Allaire in Saint-François-de-la-Rivière-du-Sud, Montmagny, Quebec, Canada",
+          "targetId": "I279"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I281": {
+      "id": "I281",
+      "name": "Jean Simard",
+      "nick": "Simard dit Lombrette",
+      "sex": "M",
+      "birth": "15 Dec 1715",
+      "birthPlace": "Baie-Saint-Paul, Charlevoix, Quebec, Canada",
+      "death": "19 Nov 1768",
+      "deathPlace": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F126"
+      ],
+      "fams": [
+        "F121"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 7,
+      "note": "Posthumous son of Jean Simard (1686-Aug 1715) and Geneviève Gravel. Married Marie-Angélique Mercier on 25 Feb 1737 at Sainte-Anne-de-Beaupré.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I281",
+            "I228",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "15 Dec 1715",
+          "place": "Baie-Saint-Paul, Charlevoix, Quebec, Canada",
+          "detail": "Born 15 Dec 1715 in Baie-Saint-Paul, Charlevoix, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "25 Feb 1737",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Married Marie-Angélique Mercier in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "targetId": "I282"
+        },
+        {
+          "type": "Death",
+          "date": "19 Nov 1768",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Passed away 19 Nov 1768 in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I282": {
+      "id": "I282",
+      "name": "Marie-Angélique Mercier",
+      "nick": "",
+      "sex": "F",
+      "birth": "17 Jan 1714",
+      "birthPlace": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "death": "1786",
+      "deathPlace": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F127"
+      ],
+      "fams": [
+        "F121"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 7,
+      "note": "Daughter of Charles Mercier and Anne Berthelot. Married Jean Simard on 25 Feb 1737 at Sainte-Anne-de-Beaupré.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I282",
+            "I228",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "17 Jan 1714",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Born 17 Jan 1714 in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "25 Feb 1737",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Married Jean Simard in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "targetId": "I281"
+        },
+        {
+          "type": "Death",
+          "date": "1786",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Passed away 1786 in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I283": {
+      "id": "I283",
+      "name": "Jean Bolduc",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1702",
+      "birthPlace": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "death": "bef 1760",
+      "deathPlace": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F128"
+      ],
+      "fams": [
+        "F122"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 7,
+      "note": "Son of René Bolduc and Marie-Anne Gravel. Married Marie-Anne Fillion on 8 Oct 1725.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I283",
+            "I229",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1702",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Born abt 1702 in Saint-Joachim, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "8 Oct 1725",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Married Marie-Anne Fillion in Saint-Joachim, Montmorency, Quebec, Canada",
+          "targetId": "I284"
+        },
+        {
+          "type": "Death",
+          "date": "bef 1760",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Passed away bef 1760 in Saint-Joachim, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I284": {
+      "id": "I284",
+      "name": "Marie-Anne Fillion",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1700",
+      "birthPlace": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "death": "1760",
+      "deathPlace": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F129"
+      ],
+      "fams": [
+        "F122"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 7,
+      "note": "Daughter of Jean Fillion and Françoise Sénard. Married Jean Bolduc on 8 Oct 1725.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I284",
+            "I229",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1700",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Born abt 1700 in Saint-Joachim, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "8 Oct 1725",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Married Jean Bolduc in Saint-Joachim, Montmorency, Quebec, Canada",
+          "targetId": "I283"
+        },
+        {
+          "type": "Death",
+          "date": "1760",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Passed away 1760 in Saint-Joachim, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I285": {
+      "id": "I285",
+      "name": "Claude Poulin",
+      "nick": "",
+      "sex": "M",
+      "birth": "",
+      "birthPlace": "",
+      "death": "bef 1756",
+      "deathPlace": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F130"
+      ],
+      "fams": [
+        "F123"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 7,
+      "note": "Son of Ignace Poulin and Marguerite Paré. Married Marguerite Navers on 20 Jun 1713 at Château-Richer.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I285",
+            "I230",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "20 Jun 1713",
+          "place": "Château-Richer, Montmorency, Quebec, Canada",
+          "detail": "Married Marguerite Navers in Château-Richer, Montmorency, Quebec, Canada",
+          "targetId": "I286"
+        },
+        {
+          "type": "Death",
+          "date": "bef 1756",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Passed away bef 1756 in Saint-Joachim, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I286": {
+      "id": "I286",
+      "name": "Marguerite Navers",
+      "nick": "Navert",
+      "sex": "F",
+      "birth": "19 Aug 1695",
+      "birthPlace": "Château-Richer, Montmorency, Quebec, Canada",
+      "death": "28 Jan 1777",
+      "deathPlace": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F131"
+      ],
+      "fams": [
+        "F123"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 7,
+      "note": "Daughter of Jean-Baptiste Navers and Marie-Françoise Sauvin. Married Claude Poulin on 20 Jun 1713 at Château-Richer.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I286",
+            "I230",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "19 Aug 1695",
+          "place": "Château-Richer, Montmorency, Quebec, Canada",
+          "detail": "Born 19 Aug 1695 in Château-Richer, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "20 Jun 1713",
+          "place": "Château-Richer, Montmorency, Quebec, Canada",
+          "detail": "Married Claude Poulin in Château-Richer, Montmorency, Quebec, Canada",
+          "targetId": "I285"
+        },
+        {
+          "type": "Death",
+          "date": "28 Jan 1777",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Passed away 28 Jan 1777 in Saint-Joachim, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I287": {
+      "id": "I287",
+      "name": "Jean Allaire",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1688",
+      "birthPlace": "Côte-de-Beaupré, Montmorency, Quebec, Canada",
+      "death": "bef 1747",
+      "deathPlace": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F132"
+      ],
+      "fams": [
+        "F124"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "Son of Jean Allaire (1664-1705) and Françoise Simard. Married Marie-Anne Mercier on 26 Feb 1710 (contract notary Louis Chambalon).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I287",
+            "I279",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1688",
+          "place": "Côte-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Born abt 1688 in Côte-de-Beaupré, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "26 Feb 1710",
+          "place": "Côte-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Married Marie-Anne Mercier in Côte-de-Beaupré, Montmorency, Quebec, Canada",
+          "targetId": "I288"
+        },
+        {
+          "type": "Death",
+          "date": "bef 1747",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Passed away bef 1747 in Saint-Joachim, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I288": {
+      "id": "I288",
+      "name": "Marie-Anne Mercier",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1692",
+      "birthPlace": "Côte-de-Beaupré, Montmorency, Quebec, Canada",
+      "death": "27 Nov 1760",
+      "deathPlace": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F124"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "Daughter of Jean Mercier and Barbe Montmeunier. Married Jean Allaire on 26 Feb 1710.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I288",
+            "I279",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1692",
+          "place": "Côte-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Born abt 1692 in Côte-de-Beaupré, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "26 Feb 1710",
+          "place": "Côte-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Married Jean Allaire in Côte-de-Beaupré, Montmorency, Quebec, Canada",
+          "targetId": "I287"
+        },
+        {
+          "type": "Death",
+          "date": "27 Nov 1760",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Passed away 27 Nov 1760 in Saint-Joachim, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I289": {
+      "id": "I289",
+      "name": "Étienne Fontaine",
+      "nick": "",
+      "sex": "M",
+      "birth": "1686",
+      "birthPlace": "Île d'Orléans, Montmorency, Quebec, Canada",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F137"
+      ],
+      "fams": [
+        "F125"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "Son of Étienne Fontaine (1659-1739) and Marie Conille. Married (2) Marie-Madeleine Fournier on 8 Sep 1715 at Montmagny.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I289",
+            "I280",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1686",
+          "place": "Île d'Orléans, Montmorency, Quebec, Canada",
+          "detail": "Born 1686 in Île d'Orléans, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "8 Sep 1715",
+          "place": "Montmagny, Quebec, Canada",
+          "detail": "Married Marie-Madeleine Fournier in Montmagny, Quebec, Canada",
+          "targetId": "I290"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I290": {
+      "id": "I290",
+      "name": "Marie-Madeleine Fournier",
+      "nick": "",
+      "sex": "F",
+      "birth": "10 Feb 1694",
+      "birthPlace": "Montmagny, Quebec, Canada",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F138"
+      ],
+      "fams": [
+        "F125"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "Daughter of Simon Fournier and Catherine Rousseau; great-great-granddaughter of 1617 Québec founder Louis Hébert.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I290",
+            "I280",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "10 Feb 1694",
+          "place": "Montmagny, Quebec, Canada",
+          "detail": "Born 10 Feb 1694 in Montmagny, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "8 Sep 1715",
+          "place": "Montmagny, Quebec, Canada",
+          "detail": "Married Étienne Fontaine in Montmagny, Quebec, Canada",
+          "targetId": "I289"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I291": {
+      "id": "I291",
+      "name": "Jean Simard",
+      "nick": "Simard dit Lombrette",
+      "sex": "M",
+      "birth": "27 May 1686",
+      "birthPlace": "Baie-Saint-Paul, Charlevoix, Quebec, Canada",
+      "death": "Aug 1715",
+      "deathPlace": "Baie-Saint-Paul, Charlevoix, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F133"
+      ],
+      "fams": [
+        "F126"
+      ],
+      "siblings": [
+        "I304"
+      ],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "Son of Noël Simard dit Lombrette and Marie-Madeleine Racine. Died shortly after his father in Aug 1715, before his son Jean was born in Dec 1715.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I291",
+            "I281",
+            "I228",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "27 May 1686",
+          "place": "Baie-Saint-Paul, Charlevoix, Quebec, Canada",
+          "detail": "Born 27 May 1686 in Baie-Saint-Paul, Charlevoix, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "12 Nov 1714",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Married Geneviève Gravel in Saint-Joachim, Montmorency, Quebec, Canada",
+          "targetId": "I292"
+        },
+        {
+          "type": "Death",
+          "date": "Aug 1715",
+          "place": "Baie-Saint-Paul, Charlevoix, Quebec, Canada",
+          "detail": "Passed away Aug 1715 in Baie-Saint-Paul, Charlevoix, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I292": {
+      "id": "I292",
+      "name": "Geneviève Gravel",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1689",
+      "birthPlace": "Château-Richer, Montmorency, Quebec, Canada",
+      "death": "1778",
+      "deathPlace": "Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F134"
+      ],
+      "fams": [
+        "F126"
+      ],
+      "siblings": [
+        "I296"
+      ],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "Daughter of Jean Gravel and Marie Cloutier; sister of Marie-Anne Gravel (@I296@). Married Jean Simard on 12 Nov 1714 at Saint-Joachim.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I292",
+            "I281",
+            "I228",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1689",
+          "place": "Château-Richer, Montmorency, Quebec, Canada",
+          "detail": "Born abt 1689 in Château-Richer, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "12 Nov 1714",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Married Jean Simard in Saint-Joachim, Montmorency, Quebec, Canada",
+          "targetId": "I291"
+        },
+        {
+          "type": "Death",
+          "date": "1778",
+          "place": "Quebec, Canada",
+          "detail": "Passed away 1778 in Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I293": {
+      "id": "I293",
+      "name": "Charles Mercier",
+      "nick": "",
+      "sex": "M",
+      "birth": "1 Sep 1658",
+      "birthPlace": "Québec, Quebec, Canada",
+      "death": "3 Dec 1731",
+      "deathPlace": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F143"
+      ],
+      "fams": [
+        "F127"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "Son of Julien Mercier and Marie Poulin. Married Anne Berthelot on 8 Nov 1691 at Sainte-Anne-de-Beaupré.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I293",
+            "I282",
+            "I228",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1 Sep 1658",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Born 1 Sep 1658 in Québec, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "8 Nov 1691",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Married Anne Berthelot in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "targetId": "I294"
+        },
+        {
+          "type": "Death",
+          "date": "3 Dec 1731",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Passed away 3 Dec 1731 in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I294": {
+      "id": "I294",
+      "name": "Anne Berthelot",
+      "nick": "",
+      "sex": "F",
+      "birth": "9 Sep 1673",
+      "birthPlace": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "death": "17 Apr 1743",
+      "deathPlace": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F127"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "Daughter of André Berthelot and Marie Gasnier (Gagné). Married Charles Mercier on 8 Nov 1691 at Sainte-Anne-de-Beaupré.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I294",
+            "I282",
+            "I228",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "9 Sep 1673",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Born 9 Sep 1673 in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "8 Nov 1691",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Married Charles Mercier in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "targetId": "I293"
+        },
+        {
+          "type": "Death",
+          "date": "17 Apr 1743",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Passed away 17 Apr 1743 in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I295": {
+      "id": "I295",
+      "name": "René Bolduc",
+      "nick": "",
+      "sex": "M",
+      "birth": "1674",
+      "birthPlace": "Charlesbourg, Québec, Quebec, Canada",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F144"
+      ],
+      "fams": [
+        "F128"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "Son of King's Attorney Louis Bolduc and Fille du Roi Élisabeth Hubert. Marriage contract with Marie-Anne Gravel signed 8 Feb 1700 before notary Étienne Jacob.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I295",
+            "I283",
+            "I229",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1674",
+          "place": "Charlesbourg, Québec, Quebec, Canada",
+          "detail": "Born 1674 in Charlesbourg, Québec, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "8 Feb 1700",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Married Marie-Anne Gravel in Québec, Quebec, Canada",
+          "targetId": "I296"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I296": {
+      "id": "I296",
+      "name": "Marie-Anne Gravel",
+      "nick": "",
+      "sex": "F",
+      "birth": "1685",
+      "birthPlace": "Château-Richer, Montmorency, Quebec, Canada",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F134"
+      ],
+      "fams": [
+        "F128"
+      ],
+      "siblings": [
+        "I292"
+      ],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "Daughter of Jean Gravel and Marie Cloutier; sister of Geneviève Gravel (@I292@), creating a 4th-cousin convergence through Zacharie Cloutier!",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I296",
+            "I283",
+            "I229",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1685",
+          "place": "Château-Richer, Montmorency, Quebec, Canada",
+          "detail": "Born 1685 in Château-Richer, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "8 Feb 1700",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Married René Bolduc in Québec, Quebec, Canada",
+          "targetId": "I295"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I297": {
+      "id": "I297",
+      "name": "Jean Fillion",
+      "nick": "",
+      "sex": "M",
+      "birth": "Oct 1667",
+      "birthPlace": "Québec, Quebec, Canada",
+      "death": "1731",
+      "deathPlace": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F145"
+      ],
+      "fams": [
+        "F129"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "Son of Parisian coppersmith Antoine Fillion and Anne d'Anneville. Married Françoise Sénard on 6 Jun 1695 at Notre-Dame de Québec.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I297",
+            "I284",
+            "I229",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "Oct 1667",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Born Oct 1667 in Québec, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "6 Jun 1695",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Married Françoise Sénard in Québec, Quebec, Canada",
+          "targetId": "I298"
+        },
+        {
+          "type": "Death",
+          "date": "1731",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Passed away 1731 in Saint-Joachim, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I298": {
+      "id": "I298",
+      "name": "Françoise Sénard",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "Jan 1745",
+      "deathPlace": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F146"
+      ],
+      "fams": [
+        "F129"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "Daughter of master baker René Sénard and Françoise Philippeaux. Married Jean Fillion on 6 Jun 1695 at Notre-Dame de Québec.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I298",
+            "I284",
+            "I229",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "6 Jun 1695",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Married Jean Fillion in Québec, Quebec, Canada",
+          "targetId": "I297"
+        },
+        {
+          "type": "Death",
+          "date": "Jan 1745",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Passed away Jan 1745 in Saint-Joachim, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I299": {
+      "id": "I299",
+      "name": "Ignace Poulin",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1656",
+      "birthPlace": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F142"
+      ],
+      "fams": [
+        "F130"
+      ],
+      "siblings": [
+        "I326"
+      ],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "Son of Claude Poulin and Jeanne Mercier; brother of Marie Poulin (@I326@), creating a pedigree convergence between the Allaire/Simard and Bolduc/Poulin lines!",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I299",
+            "I285",
+            "I230",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1656",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Born abt 1656 in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "23 Aug 1683",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Married Marguerite Paré in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "targetId": "I300"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I300": {
+      "id": "I300",
+      "name": "Marguerite Paré",
+      "nick": "",
+      "sex": "F",
+      "birth": "2 Mar 1664",
+      "birthPlace": "Château-Richer, Montmorency, Quebec, Canada",
+      "death": "abt 1724",
+      "deathPlace": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F147"
+      ],
+      "fams": [
+        "F130"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "Daughter of master carpenter Robert Paré and Françoise Lehoux. Married Ignace Poulin on 23 Aug 1683 at Sainte-Anne-de-Beaupré.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I300",
+            "I285",
+            "I230",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "2 Mar 1664",
+          "place": "Château-Richer, Montmorency, Quebec, Canada",
+          "detail": "Born 2 Mar 1664 in Château-Richer, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "23 Aug 1683",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Married Ignace Poulin in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "targetId": "I299"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1724",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Passed away abt 1724 in Saint-Joachim, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I301": {
+      "id": "I301",
+      "name": "Jean-Baptiste Navers",
+      "nick": "",
+      "sex": "M",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F131"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "Son of Dominique Navers and Catherine Mendose. Married Marie-Françoise Sauvin.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I301",
+            "I286",
+            "I230",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Marie-Françoise Sauvin",
+          "targetId": "I302"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I302": {
+      "id": "I302",
+      "name": "Marie-Françoise Sauvin",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F131"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "Daughter of François Sauvin and Marie Baril. Married Jean-Baptiste Navers.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I302",
+            "I286",
+            "I230",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Jean-Baptiste Navers",
+          "targetId": "I301"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I303": {
+      "id": "I303",
+      "name": "Jean Allaire",
+      "nick": "",
+      "sex": "M",
+      "birth": "1664",
+      "birthPlace": "Côte-de-Beaupré, Montmorency, Quebec, Canada",
+      "death": "1705",
+      "deathPlace": "Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F148"
+      ],
+      "fams": [
+        "F132"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Son of Jean Allaire (1632-1673) and Perrine Therrien. Married Françoise Simard on 28 Apr 1688 at Baie-Saint-Paul.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I303",
+            "I287",
+            "I279",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1664",
+          "place": "Côte-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Born 1664 in Côte-de-Beaupré, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "28 Apr 1688",
+          "place": "Baie-Saint-Paul, Charlevoix, Quebec, Canada",
+          "detail": "Married Françoise Simard in Baie-Saint-Paul, Charlevoix, Quebec, Canada",
+          "targetId": "I304"
+        },
+        {
+          "type": "Death",
+          "date": "1705",
+          "place": "Quebec, Canada",
+          "detail": "Passed away 1705 in Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I304": {
+      "id": "I304",
+      "name": "Françoise Simard",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F133"
+      ],
+      "fams": [
+        "F132"
+      ],
+      "siblings": [
+        "I291"
+      ],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Daughter of Noël Simard dit Lombrette and Marie-Madeleine Racine; sister of Jean Simard (@I291@), making Louis-Marie Allaire and Marie Josette Simard 2nd cousins!",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I304",
+            "I287",
+            "I279",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "28 Apr 1688",
+          "place": "Baie-Saint-Paul, Charlevoix, Quebec, Canada",
+          "detail": "Married Jean Allaire in Baie-Saint-Paul, Charlevoix, Quebec, Canada",
+          "targetId": "I303"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I305": {
+      "id": "I305",
+      "name": "Noël Simard",
+      "nick": "Simard dit Lombrette",
+      "sex": "M",
+      "birth": "1637",
+      "birthPlace": "Puymoyen, Charente, France",
+      "death": "24 Jul 1715",
+      "deathPlace": "Baie-Saint-Paul, Charlevoix, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F133"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 10,
+      "note": "Early pioneer of Côte-de-Beaupré and Baie-Saint-Paul, New France. Appears twice in the Québec ancestry (via both Françoise Simard and Jean Simard).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 10,
+          "label": "8th great-grandfather",
+          "chain": [
+            "I305",
+            "I304",
+            "I287",
+            "I279",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        },
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I305",
+            "I291",
+            "I281",
+            "I228",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandfather (2 paths to Virginia)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1637",
+          "place": "Puymoyen, Charente, France",
+          "detail": "Born 1637 in Puymoyen, Charente, France"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Marie-Madeleine Racine",
+          "targetId": "I306"
+        },
+        {
+          "type": "Death",
+          "date": "24 Jul 1715",
+          "place": "Baie-Saint-Paul, Charlevoix, Quebec, Canada",
+          "detail": "Passed away 24 Jul 1715 in Baie-Saint-Paul, Charlevoix, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I306": {
+      "id": "I306",
+      "name": "Marie-Madeleine Racine",
+      "nick": "",
+      "sex": "F",
+      "birth": "1646",
+      "birthPlace": "Quebec, Canada",
+      "death": "1726",
+      "deathPlace": "Baie-Saint-Paul, Charlevoix, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F133"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 10,
+      "note": "Daughter of Étienne Racine and Marguerite Guillemet. Married Noël Simard dit Lombrette.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 10,
+          "label": "8th great-grandmother",
+          "chain": [
+            "I306",
+            "I304",
+            "I287",
+            "I279",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        },
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I306",
+            "I291",
+            "I281",
+            "I228",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandmother (2 paths to Virginia)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1646",
+          "place": "Quebec, Canada",
+          "detail": "Born 1646 in Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Noël Simard",
+          "targetId": "I305"
+        },
+        {
+          "type": "Death",
+          "date": "1726",
+          "place": "Baie-Saint-Paul, Charlevoix, Quebec, Canada",
+          "detail": "Passed away 1726 in Baie-Saint-Paul, Charlevoix, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I307": {
+      "id": "I307",
+      "name": "Jean Gravel",
+      "nick": "",
+      "sex": "M",
+      "birth": "13 Feb 1654",
+      "birthPlace": "Québec, Quebec, Canada",
+      "death": "21 Aug 1699",
+      "deathPlace": "Château-Richer, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F134"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Son of Joseph Massé Gravel and Marguerite Tavernier. Married Marie Cloutier on 26 Apr 1684 at Château-Richer. Appears twice via daughters Geneviève and Marie-Anne Gravel.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I307",
+            "I292",
+            "I281",
+            "I228",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        },
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I307",
+            "I296",
+            "I283",
+            "I229",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandfather (2 paths to Virginia)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "13 Feb 1654",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Born 13 Feb 1654 in Québec, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "26 Apr 1684",
+          "place": "Château-Richer, Montmorency, Quebec, Canada",
+          "detail": "Married Marie Cloutier in Château-Richer, Montmorency, Quebec, Canada",
+          "targetId": "I308"
+        },
+        {
+          "type": "Death",
+          "date": "21 Aug 1699",
+          "place": "Château-Richer, Montmorency, Quebec, Canada",
+          "detail": "Passed away 21 Aug 1699 in Château-Richer, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I308": {
+      "id": "I308",
+      "name": "Marie Cloutier",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1659",
+      "birthPlace": "Château-Richer, Montmorency, Quebec, Canada",
+      "death": "Nov 1704",
+      "deathPlace": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F135"
+      ],
+      "fams": [
+        "F134"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Daughter of Zacharie Cloutier Jr. and Madeleine Émard; granddaughter of 1634 Perche pioneer Zacharie Cloutier.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I308",
+            "I292",
+            "I281",
+            "I228",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        },
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I308",
+            "I296",
+            "I283",
+            "I229",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandmother (2 paths to Virginia)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1659",
+          "place": "Château-Richer, Montmorency, Quebec, Canada",
+          "detail": "Born abt 1659 in Château-Richer, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "26 Apr 1684",
+          "place": "Château-Richer, Montmorency, Quebec, Canada",
+          "detail": "Married Jean Gravel in Château-Richer, Montmorency, Quebec, Canada",
+          "targetId": "I307"
+        },
+        {
+          "type": "Death",
+          "date": "Nov 1704",
+          "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+          "detail": "Passed away Nov 1704 in Saint-Joachim, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I309": {
+      "id": "I309",
+      "name": "Zacharie Cloutier Jr.",
+      "nick": "",
+      "sex": "M",
+      "birth": "1617",
+      "birthPlace": "Mortagne-au-Perche, Orne, France",
+      "death": "1708",
+      "deathPlace": "Château-Richer, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F136"
+      ],
+      "fams": [
+        "F135"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 10,
+      "note": "Traveled from Perche, France to Québec with his father in 1634. Married Madeleine Émard on 14 Apr 1648 at La Rochelle, France.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 10,
+          "label": "8th great-grandfather",
+          "chain": [
+            "I309",
+            "I308",
+            "I292",
+            "I281",
+            "I228",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        },
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 10,
+          "label": "8th great-grandfather",
+          "chain": [
+            "I309",
+            "I308",
+            "I296",
+            "I283",
+            "I229",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandfather (2 paths to Virginia)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1617",
+          "place": "Mortagne-au-Perche, Orne, France",
+          "detail": "Born 1617 in Mortagne-au-Perche, Orne, France"
+        },
+        {
+          "type": "Marriage",
+          "date": "14 Apr 1648",
+          "place": "La Rochelle, Charente-Maritime, France",
+          "detail": "Married Madeleine Émard in La Rochelle, Charente-Maritime, France",
+          "targetId": "I310"
+        },
+        {
+          "type": "Death",
+          "date": "1708",
+          "place": "Château-Richer, Montmorency, Quebec, Canada",
+          "detail": "Passed away 1708 in Château-Richer, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I310": {
+      "id": "I310",
+      "name": "Madeleine Émard",
+      "nick": "Aymard",
+      "sex": "F",
+      "birth": "1626",
+      "birthPlace": "France",
+      "death": "1708",
+      "deathPlace": "Château-Richer, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F135"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 10,
+      "note": "Married Zacharie Cloutier Jr. on 14 Apr 1648 at La Rochelle, France.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 10,
+          "label": "8th great-grandmother",
+          "chain": [
+            "I310",
+            "I308",
+            "I292",
+            "I281",
+            "I228",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        },
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 10,
+          "label": "8th great-grandmother",
+          "chain": [
+            "I310",
+            "I308",
+            "I296",
+            "I283",
+            "I229",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandmother (2 paths to Virginia)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1626",
+          "place": "France",
+          "detail": "Born 1626 in France"
+        },
+        {
+          "type": "Marriage",
+          "date": "14 Apr 1648",
+          "place": "La Rochelle, Charente-Maritime, France",
+          "detail": "Married Zacharie Cloutier Jr. in La Rochelle, Charente-Maritime, France",
+          "targetId": "I309"
+        },
+        {
+          "type": "Death",
+          "date": "1708",
+          "place": "Château-Richer, Montmorency, Quebec, Canada",
+          "detail": "Passed away 1708 in Château-Richer, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I311": {
+      "id": "I311",
+      "name": "Zacharie Cloutier",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1590",
+      "birthPlace": "Mortagne-au-Perche, Orne, France",
+      "death": "1677",
+      "deathPlace": "Château-Richer, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "Master Carpenter",
+      "immi": "4 Jun 1634",
+      "immiPlace": "Québec, Quebec, Canada",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F136"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 11,
+      "note": "Legendary 1634 Perche founding pioneer of New France (Château-Richer / Beauport), considered the French-Canadian equivalent of a Mayflower ancestor.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 11,
+          "label": "9th great-grandfather",
+          "chain": [
+            "I311",
+            "I309",
+            "I308",
+            "I292",
+            "I281",
+            "I228",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        },
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 11,
+          "label": "9th great-grandfather",
+          "chain": [
+            "I311",
+            "I309",
+            "I308",
+            "I296",
+            "I283",
+            "I229",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "9th great-grandfather (2 paths to Virginia)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1590",
+          "place": "Mortagne-au-Perche, Orne, France",
+          "detail": "Born abt 1590 in Mortagne-au-Perche, Orne, France"
+        },
+        {
+          "type": "Immigration",
+          "date": "4 Jun 1634",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Arrived 4 Jun 1634 at Québec, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Xainte Dupont",
+          "targetId": "I312"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Master Carpenter"
+        },
+        {
+          "type": "Death",
+          "date": "1677",
+          "place": "Château-Richer, Montmorency, Quebec, Canada",
+          "detail": "Passed away 1677 in Château-Richer, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I312": {
+      "id": "I312",
+      "name": "Xainte Dupont",
+      "nick": "Sainte Dupont",
+      "sex": "F",
+      "birth": "abt 1595",
+      "birthPlace": "France",
+      "death": "1680",
+      "deathPlace": "Château-Richer, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "1635",
+      "immiPlace": "Québec, Quebec, Canada",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F136"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 11,
+      "note": "Joined husband Zacharie Cloutier in New France in 1635; matriarch of one of Québec's largest founding families.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 11,
+          "label": "9th great-grandmother",
+          "chain": [
+            "I312",
+            "I309",
+            "I308",
+            "I292",
+            "I281",
+            "I228",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        },
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 11,
+          "label": "9th great-grandmother",
+          "chain": [
+            "I312",
+            "I309",
+            "I308",
+            "I296",
+            "I283",
+            "I229",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "9th great-grandmother (2 paths to Virginia)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1595",
+          "place": "France",
+          "detail": "Born abt 1595 in France"
+        },
+        {
+          "type": "Immigration",
+          "date": "1635",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Arrived 1635 at Québec, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Zacharie Cloutier",
+          "targetId": "I311"
+        },
+        {
+          "type": "Death",
+          "date": "1680",
+          "place": "Château-Richer, Montmorency, Quebec, Canada",
+          "detail": "Passed away 1680 in Château-Richer, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I313": {
+      "id": "I313",
+      "name": "Étienne Fontaine",
+      "nick": "",
+      "sex": "M",
+      "birth": "1659",
+      "birthPlace": "France",
+      "death": "1739",
+      "deathPlace": "Île d'Orléans, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F137"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Pioneer of Île d'Orléans, Québec. Married Marie Conille.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I313",
+            "I289",
+            "I280",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1659",
+          "place": "France",
+          "detail": "Born 1659 in France"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Marie Conille",
+          "targetId": "I314"
+        },
+        {
+          "type": "Death",
+          "date": "1739",
+          "place": "Île d'Orléans, Montmorency, Quebec, Canada",
+          "detail": "Passed away 1739 in Île d'Orléans, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I314": {
+      "id": "I314",
+      "name": "Marie Conille",
+      "nick": "",
+      "sex": "F",
+      "birth": "1665",
+      "birthPlace": "France",
+      "death": "1737",
+      "deathPlace": "Île d'Orléans, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F137"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Married Étienne Fontaine.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I314",
+            "I289",
+            "I280",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1665",
+          "place": "France",
+          "detail": "Born 1665 in France"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Étienne Fontaine",
+          "targetId": "I313"
+        },
+        {
+          "type": "Death",
+          "date": "1737",
+          "place": "Île d'Orléans, Montmorency, Quebec, Canada",
+          "detail": "Passed away 1737 in Île d'Orléans, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I315": {
+      "id": "I315",
+      "name": "Simon Fournier",
+      "nick": "",
+      "sex": "M",
+      "birth": "27 Apr 1667",
+      "birthPlace": "Québec, Quebec, Canada",
+      "death": "Dec 1749",
+      "deathPlace": "Montmagny, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F139"
+      ],
+      "fams": [
+        "F138"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Son of Guillaume Fournier and Françoise Hébert. Married Catherine Rousseau on 12 Nov 1691 at Saint-Pierre, Île d'Orléans.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I315",
+            "I290",
+            "I280",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "27 Apr 1667",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Born 27 Apr 1667 in Québec, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "12 Nov 1691",
+          "place": "Saint-Pierre, Île d'Orléans, Quebec, Canada",
+          "detail": "Married Catherine Rousseau in Saint-Pierre, Île d'Orléans, Quebec, Canada",
+          "targetId": "I316"
+        },
+        {
+          "type": "Death",
+          "date": "Dec 1749",
+          "place": "Montmagny, Quebec, Canada",
+          "detail": "Passed away Dec 1749 in Montmagny, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I316": {
+      "id": "I316",
+      "name": "Catherine Rousseau",
+      "nick": "",
+      "sex": "F",
+      "birth": "19 Jul 1668",
+      "birthPlace": "Île d'Orléans, Montmorency, Quebec, Canada",
+      "death": "7 Dec 1749",
+      "deathPlace": "Montmagny, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F138"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Daughter of Thomas Rousseau and Marie-Madeleine Olivier. Married Simon Fournier on 12 Nov 1691.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I316",
+            "I290",
+            "I280",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "19 Jul 1668",
+          "place": "Île d'Orléans, Montmorency, Quebec, Canada",
+          "detail": "Born 19 Jul 1668 in Île d'Orléans, Montmorency, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "12 Nov 1691",
+          "place": "Saint-Pierre, Île d'Orléans, Quebec, Canada",
+          "detail": "Married Simon Fournier in Saint-Pierre, Île d'Orléans, Quebec, Canada",
+          "targetId": "I315"
+        },
+        {
+          "type": "Death",
+          "date": "7 Dec 1749",
+          "place": "Montmagny, Quebec, Canada",
+          "detail": "Passed away 7 Dec 1749 in Montmagny, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I317": {
+      "id": "I317",
+      "name": "Guillaume Fournier",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1620",
+      "birthPlace": "Coulmer, Orne, France",
+      "death": "1699",
+      "deathPlace": "Montmagny, Quebec, Canada",
+      "burial": "",
+      "occu": "Co-Seigneur of St. Charles & Pioneer of Montmagny",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F139"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 10,
+      "note": "Married Françoise Hébert on 20 Nov 1651 at Notre-Dame de Québec; prominent landowner through the Hébert estate.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 10,
+          "label": "8th great-grandfather",
+          "chain": [
+            "I317",
+            "I315",
+            "I290",
+            "I280",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1620",
+          "place": "Coulmer, Orne, France",
+          "detail": "Born abt 1620 in Coulmer, Orne, France"
+        },
+        {
+          "type": "Marriage",
+          "date": "20 Nov 1651",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Married Françoise Hébert in Québec, Quebec, Canada",
+          "targetId": "I318"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Co-Seigneur of St. Charles & Pioneer of Montmagny"
+        },
+        {
+          "type": "Death",
+          "date": "1699",
+          "place": "Montmagny, Quebec, Canada",
+          "detail": "Passed away 1699 in Montmagny, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I318": {
+      "id": "I318",
+      "name": "Françoise Hébert",
+      "nick": "",
+      "sex": "F",
+      "birth": "1638",
+      "birthPlace": "Québec, Quebec, Canada",
+      "death": "1716",
+      "deathPlace": "Montmagny, Quebec, Canada",
+      "burial": "",
+      "occu": "Midwife",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F140"
+      ],
+      "fams": [
+        "F139"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 10,
+      "note": "Daughter of Guillaume Hébert and Hélène Desportes; granddaughter of 1617 Québec founder Louis Hébert.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 10,
+          "label": "8th great-grandmother",
+          "chain": [
+            "I318",
+            "I315",
+            "I290",
+            "I280",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1638",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Born 1638 in Québec, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "20 Nov 1651",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Married Guillaume Fournier in Québec, Quebec, Canada",
+          "targetId": "I317"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Midwife"
+        },
+        {
+          "type": "Death",
+          "date": "1716",
+          "place": "Montmagny, Quebec, Canada",
+          "detail": "Passed away 1716 in Montmagny, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I319": {
+      "id": "I319",
+      "name": "Guillaume Hébert",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1614",
+      "birthPlace": "Paris, France",
+      "death": "1639",
+      "deathPlace": "Québec, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F141"
+      ],
+      "fams": [
+        "F140"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 11,
+      "note": "Son of Louis Hébert and Marie Rollet. Married Hélène Desportes on 1 Oct 1634 in Québec.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 11,
+          "label": "9th great-grandfather",
+          "chain": [
+            "I319",
+            "I318",
+            "I315",
+            "I290",
+            "I280",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "9th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1614",
+          "place": "Paris, France",
+          "detail": "Born abt 1614 in Paris, France"
+        },
+        {
+          "type": "Marriage",
+          "date": "1 Oct 1634",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Married Hélène Desportes in Québec, Quebec, Canada",
+          "targetId": "I320"
+        },
+        {
+          "type": "Death",
+          "date": "1639",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Passed away 1639 in Québec, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I320": {
+      "id": "I320",
+      "name": "Hélène Desportes",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1620",
+      "birthPlace": "Québec, Quebec, Canada",
+      "death": "1675",
+      "deathPlace": "Québec, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F140"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 11,
+      "note": "Daughter of Pierre Desportes and Françoise Langlois. Historically celebrated as the first European child born in New France (Québec).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 11,
+          "label": "9th great-grandmother",
+          "chain": [
+            "I320",
+            "I318",
+            "I315",
+            "I290",
+            "I280",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "9th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1620",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Born abt 1620 in Québec, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "1 Oct 1634",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Married Guillaume Hébert in Québec, Quebec, Canada",
+          "targetId": "I319"
+        },
+        {
+          "type": "Death",
+          "date": "1675",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Passed away 1675 in Québec, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I321": {
+      "id": "I321",
+      "name": "Louis Hébert",
+      "nick": "",
+      "sex": "M",
+      "birth": "1575",
+      "birthPlace": "Paris, France",
+      "death": "25 Jan 1627",
+      "deathPlace": "Québec, Quebec, Canada",
+      "burial": "",
+      "occu": "Royal Apothecary & First Permanent European Farmer in Québec",
+      "immi": "1617",
+      "immiPlace": "Québec, Quebec, Canada",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F141"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 12,
+      "note": "Arrived in Québec in 1617 with Samuel de Champlain — 3 years BEFORE the 1620 Mayflower! Honored by a statue in Québec City as the first permanent European settler and farmer of Canada.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 12,
+          "label": "10th great-grandfather",
+          "chain": [
+            "I321",
+            "I319",
+            "I318",
+            "I315",
+            "I290",
+            "I280",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "10th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1575",
+          "place": "Paris, France",
+          "detail": "Born 1575 in Paris, France"
+        },
+        {
+          "type": "Immigration",
+          "date": "1617",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Arrived 1617 at Québec, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Marie Rollet",
+          "targetId": "I322"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Royal Apothecary & First Permanent European Farmer in Québec"
+        },
+        {
+          "type": "Death",
+          "date": "25 Jan 1627",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Passed away 25 Jan 1627 in Québec, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I322": {
+      "id": "I322",
+      "name": "Marie Rollet",
+      "nick": "",
+      "sex": "F",
+      "birth": "1580",
+      "birthPlace": "Paris, France",
+      "death": "27 May 1649",
+      "deathPlace": "Québec, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "1617",
+      "immiPlace": "Québec, Quebec, Canada",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F141"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 12,
+      "note": "Wife of Louis Hébert; arrived in Québec in 1617 and helped teach and care for the earliest colonial and Indigenous families of New France.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 12,
+          "label": "10th great-grandmother",
+          "chain": [
+            "I322",
+            "I319",
+            "I318",
+            "I315",
+            "I290",
+            "I280",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "10th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1580",
+          "place": "Paris, France",
+          "detail": "Born 1580 in Paris, France"
+        },
+        {
+          "type": "Immigration",
+          "date": "1617",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Arrived 1617 at Québec, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Louis Hébert",
+          "targetId": "I321"
+        },
+        {
+          "type": "Death",
+          "date": "27 May 1649",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Passed away 27 May 1649 in Québec, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I323": {
+      "id": "I323",
+      "name": "Claude Poulin",
+      "nick": "",
+      "sex": "M",
+      "birth": "1616",
+      "birthPlace": "Rouen, Normandy, France",
+      "death": "1687",
+      "deathPlace": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "Carpenter",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F142"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 10,
+      "note": "Early settler of Côte-de-Beaupré, arriving around 1636. Married Jeanne Mercier on 8 Aug 1639 at Notre-Dame de Québec. Appears twice in the Québec ancestry (via both Ignace and Marie Poulin).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 10,
+          "label": "8th great-grandfather",
+          "chain": [
+            "I323",
+            "I326",
+            "I293",
+            "I282",
+            "I228",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        },
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I323",
+            "I299",
+            "I285",
+            "I230",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandfather (2 paths to Virginia)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1616",
+          "place": "Rouen, Normandy, France",
+          "detail": "Born 1616 in Rouen, Normandy, France"
+        },
+        {
+          "type": "Marriage",
+          "date": "8 Aug 1639",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Married Jeanne Mercier in Québec, Quebec, Canada",
+          "targetId": "I324"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Carpenter"
+        },
+        {
+          "type": "Death",
+          "date": "1687",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Passed away 1687 in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I324": {
+      "id": "I324",
+      "name": "Jeanne Mercier",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1621",
+      "birthPlace": "Les Sables-d'Olonne, Vendée, France",
+      "death": "1687",
+      "deathPlace": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F142"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 10,
+      "note": "Married Claude Poulin on 8 Aug 1639 at Notre-Dame de Québec.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 10,
+          "label": "8th great-grandmother",
+          "chain": [
+            "I324",
+            "I326",
+            "I293",
+            "I282",
+            "I228",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        },
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I324",
+            "I299",
+            "I285",
+            "I230",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandmother (2 paths to Virginia)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1621",
+          "place": "Les Sables-d'Olonne, Vendée, France",
+          "detail": "Born abt 1621 in Les Sables-d'Olonne, Vendée, France"
+        },
+        {
+          "type": "Marriage",
+          "date": "8 Aug 1639",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Married Claude Poulin in Québec, Quebec, Canada",
+          "targetId": "I323"
+        },
+        {
+          "type": "Death",
+          "date": "1687",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Passed away 1687 in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I325": {
+      "id": "I325",
+      "name": "Julien Mercier",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1621",
+      "birthPlace": "France",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F143"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Son of François Mercier and Roberte Cornilleau. Married Marie Poulin on 18 Jan 1654 at Notre-Dame de Québec (contract 7 Oct 1652).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I325",
+            "I293",
+            "I282",
+            "I228",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1621",
+          "place": "France",
+          "detail": "Born abt 1621 in France"
+        },
+        {
+          "type": "Marriage",
+          "date": "18 Jan 1654",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Married Marie Poulin in Québec, Quebec, Canada",
+          "targetId": "I326"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I326": {
+      "id": "I326",
+      "name": "Marie Poulin",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "1716",
+      "deathPlace": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F142"
+      ],
+      "fams": [
+        "F143"
+      ],
+      "siblings": [
+        "I299"
+      ],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Daughter of Claude Poulin and Jeanne Mercier; sister of Ignace Poulin (@I299@). Married Julien Mercier on 18 Jan 1654.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I326",
+            "I293",
+            "I282",
+            "I228",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "18 Jan 1654",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Married Julien Mercier in Québec, Quebec, Canada",
+          "targetId": "I325"
+        },
+        {
+          "type": "Death",
+          "date": "1716",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Passed away 1716 in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I327": {
+      "id": "I327",
+      "name": "Louis Bolduc",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1648",
+      "birthPlace": "Paris, France",
+      "death": "abt 1701",
+      "deathPlace": "Québec, Quebec, Canada",
+      "burial": "",
+      "occu": "Carignan-Salières Soldier & King's Attorney (Procureur du Roi)",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F144"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Son of Pierre Bolduc (master apothecary-grocer on Rue Saint-Jacques, Paris) and Gillette Pijart. Arrived with the Carignan-Salières Regiment and later served as King's Attorney for the Provost Court of Québec.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I327",
+            "I295",
+            "I283",
+            "I229",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1648",
+          "place": "Paris, France",
+          "detail": "Born abt 1648 in Paris, France"
+        },
+        {
+          "type": "Marriage",
+          "date": "20 Aug 1668",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Married Élisabeth Hubert in Québec, Quebec, Canada",
+          "targetId": "I328"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Carignan-Salières Soldier & King's Attorney (Procureur du Roi)"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1701",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Passed away abt 1701 in Québec, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I328": {
+      "id": "I328",
+      "name": "Élisabeth Hubert",
+      "nick": "Isabelle Hubert",
+      "sex": "F",
+      "birth": "abt 1651",
+      "birthPlace": "Paris, France",
+      "death": "bef 1701",
+      "deathPlace": "Québec, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "Sep 1667",
+      "immiPlace": "Québec, Quebec, Canada",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F144"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Fille du Roi (King's Daughter); arrived Sep 1667 aboard Le Saint-Louis de Dieppe. Daughter of Claude Hubert (prosecutor in the Parliament of Paris) and Isabelle Fontaine. Marriage contract (8 Aug 1668) witnessed by Governor de Courcelle and Intendant Jean Talon!",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I328",
+            "I295",
+            "I283",
+            "I229",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1651",
+          "place": "Paris, France",
+          "detail": "Born abt 1651 in Paris, France"
+        },
+        {
+          "type": "Immigration",
+          "date": "Sep 1667",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Arrived Sep 1667 at Québec, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "20 Aug 1668",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Married Louis Bolduc in Québec, Quebec, Canada",
+          "targetId": "I327"
+        },
+        {
+          "type": "Death",
+          "date": "bef 1701",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Passed away bef 1701 in Québec, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I329": {
+      "id": "I329",
+      "name": "Antoine Fillion",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1637",
+      "birthPlace": "Paris, France",
+      "death": "bef Nov 1669",
+      "deathPlace": "Québec, Quebec, Canada",
+      "burial": "",
+      "occu": "Master Coppersmith (Chaudronnier)",
+      "immi": "1665",
+      "immiPlace": "Québec, Quebec, Canada",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F145"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Son of André Fillion and Gabrielle Sanlerque. Married Anne d'Anneville on 16 Aug 1664 at Saint-Germain-l'Auxerrois, Paris.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I329",
+            "I297",
+            "I284",
+            "I229",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1637",
+          "place": "Paris, France",
+          "detail": "Born abt 1637 in Paris, France"
+        },
+        {
+          "type": "Immigration",
+          "date": "1665",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Arrived 1665 at Québec, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "16 Aug 1664",
+          "place": "Paris, France",
+          "detail": "Married Anne d'Anneville in Paris, France",
+          "targetId": "I330"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Master Coppersmith (Chaudronnier)"
+        },
+        {
+          "type": "Death",
+          "date": "bef Nov 1669",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Passed away bef Nov 1669 in Québec, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I330": {
+      "id": "I330",
+      "name": "Anne d'Anneville",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1647",
+      "birthPlace": "Paris, France",
+      "death": "26 Jun 1711",
+      "deathPlace": "Québec, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "1665",
+      "immiPlace": "Québec, Quebec, Canada",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F145"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Daughter of Brice d'Anneville and Marguerite Le Roy. Migrated to New France in 1665 with her mother and younger sister Gabrielle (a Fille du Roi).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I330",
+            "I297",
+            "I284",
+            "I229",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1647",
+          "place": "Paris, France",
+          "detail": "Born abt 1647 in Paris, France"
+        },
+        {
+          "type": "Immigration",
+          "date": "1665",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Arrived 1665 at Québec, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "16 Aug 1664",
+          "place": "Paris, France",
+          "detail": "Married Antoine Fillion in Paris, France",
+          "targetId": "I329"
+        },
+        {
+          "type": "Death",
+          "date": "26 Jun 1711",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Passed away 26 Jun 1711 in Québec, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I331": {
+      "id": "I331",
+      "name": "René Sénard",
+      "nick": "",
+      "sex": "M",
+      "birth": "1650",
+      "birthPlace": "Nantes, Loire-Atlantique, France",
+      "death": "1691",
+      "deathPlace": "Québec, Quebec, Canada",
+      "burial": "",
+      "occu": "Master Baker",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F146"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Originally from St-Jacques-de-Pirmil, Nantes, France. Married Françoise Philippeaux.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I331",
+            "I298",
+            "I284",
+            "I229",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1650",
+          "place": "Nantes, Loire-Atlantique, France",
+          "detail": "Born 1650 in Nantes, Loire-Atlantique, France"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Françoise Philippeaux",
+          "targetId": "I332"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Master Baker"
+        },
+        {
+          "type": "Death",
+          "date": "1691",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Passed away 1691 in Québec, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I332": {
+      "id": "I332",
+      "name": "Françoise Philippeaux",
+      "nick": "",
+      "sex": "F",
+      "birth": "1663",
+      "birthPlace": "Québec, Quebec, Canada",
+      "death": "1697",
+      "deathPlace": "Québec, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F146"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Daughter of Charles Philippeaux and Catherine Bouttet. Married René Sénard.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I332",
+            "I298",
+            "I284",
+            "I229",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1663",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Born 1663 in Québec, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married René Sénard",
+          "targetId": "I331"
+        },
+        {
+          "type": "Death",
+          "date": "1697",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Passed away 1697 in Québec, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I333": {
+      "id": "I333",
+      "name": "Robert Paré",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1626",
+      "birthPlace": "Saint-Laurent-Rochefort, Loire, France",
+      "death": "1684",
+      "deathPlace": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "Master Carpenter (Maître Charpentier)",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F147"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Built some of the earliest structures in Sainte-Anne-de-Beaupré. Married Françoise Lehoux on 20 Oct 1653.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I333",
+            "I300",
+            "I285",
+            "I230",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1626",
+          "place": "Saint-Laurent-Rochefort, Loire, France",
+          "detail": "Born abt 1626 in Saint-Laurent-Rochefort, Loire, France"
+        },
+        {
+          "type": "Marriage",
+          "date": "20 Oct 1653",
+          "place": "Île d'Orléans, Montmorency, Quebec, Canada",
+          "detail": "Married Françoise Lehoux in Île d'Orléans, Montmorency, Quebec, Canada",
+          "targetId": "I334"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Master Carpenter (Maître Charpentier)"
+        },
+        {
+          "type": "Death",
+          "date": "1684",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Passed away 1684 in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I334": {
+      "id": "I334",
+      "name": "Françoise Lehoux",
+      "nick": "",
+      "sex": "F",
+      "birth": "1628",
+      "birthPlace": "La Ventrouze, Orne, France",
+      "death": "1685",
+      "deathPlace": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "1651",
+      "immiPlace": "Québec, Quebec, Canada",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F147"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Migrated from Perche, France in 1651. Married Robert Paré on 20 Oct 1653 at the Huron Chapel on Île d'Orléans.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I334",
+            "I300",
+            "I285",
+            "I230",
+            "I226",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1628",
+          "place": "La Ventrouze, Orne, France",
+          "detail": "Born 1628 in La Ventrouze, Orne, France"
+        },
+        {
+          "type": "Immigration",
+          "date": "1651",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Arrived 1651 at Québec, Quebec, Canada"
+        },
+        {
+          "type": "Marriage",
+          "date": "20 Oct 1653",
+          "place": "Île d'Orléans, Montmorency, Quebec, Canada",
+          "detail": "Married Robert Paré in Île d'Orléans, Montmorency, Quebec, Canada",
+          "targetId": "I333"
+        },
+        {
+          "type": "Death",
+          "date": "1685",
+          "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+          "detail": "Passed away 1685 in Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I335": {
+      "id": "I335",
+      "name": "Jean Allaire",
+      "nick": "",
+      "sex": "M",
+      "birth": "1632",
+      "birthPlace": "Saint-Philbert-du-Pont-Charrault, Vendée, France",
+      "death": "1673",
+      "deathPlace": "Québec, Quebec, Canada",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [
+        "F149"
+      ],
+      "fams": [
+        "F148"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 10,
+      "note": "Pioneer immigrant ancestor of the Allaire / Dallaire / DeLair line in New France. Son of Sébastien Allaire and Perrine Fleurisson.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 10,
+          "label": "8th great-grandfather",
+          "chain": [
+            "I335",
+            "I303",
+            "I287",
+            "I279",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1632",
+          "place": "Saint-Philbert-du-Pont-Charrault, Vendée, France",
+          "detail": "Born 1632 in Saint-Philbert-du-Pont-Charrault, Vendée, France"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Perrine Therrien",
+          "targetId": "I336"
+        },
+        {
+          "type": "Death",
+          "date": "1673",
+          "place": "Québec, Quebec, Canada",
+          "detail": "Passed away 1673 in Québec, Quebec, Canada"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I336": {
+      "id": "I336",
+      "name": "Perrine Therrien",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F148"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 10,
+      "note": "Wife of pioneer immigrant Jean Allaire (1632-1673).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 10,
+          "label": "8th great-grandmother",
+          "chain": [
+            "I336",
+            "I303",
+            "I287",
+            "I279",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Jean Allaire",
+          "targetId": "I335"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I337": {
+      "id": "I337",
+      "name": "Sébastien Allaire",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1600",
+      "birthPlace": "Saint-Philbert-du-Pont-Charrault, Vendée, France",
+      "death": "1662",
+      "deathPlace": "Saint-Philbert-du-Pont-Charrault, Vendée, France",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F149"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 11,
+      "note": "Poitou, France patriarch of the Allaire / DeLair lineage.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 11,
+          "label": "9th great-grandfather",
+          "chain": [
+            "I337",
+            "I335",
+            "I303",
+            "I287",
+            "I279",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "9th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1600",
+          "place": "Saint-Philbert-du-Pont-Charrault, Vendée, France",
+          "detail": "Born abt 1600 in Saint-Philbert-du-Pont-Charrault, Vendée, France"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Perrine Fleurisson",
+          "targetId": "I338"
+        },
+        {
+          "type": "Death",
+          "date": "1662",
+          "place": "Saint-Philbert-du-Pont-Charrault, Vendée, France",
+          "detail": "Passed away 1662 in Saint-Philbert-du-Pont-Charrault, Vendée, France"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I338": {
+      "id": "I338",
+      "name": "Perrine Fleurisson",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1600",
+      "birthPlace": "Saint-Philbert-du-Pont-Charrault, Vendée, France",
+      "death": "abt 1669",
+      "deathPlace": "France",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S63"
+      ],
+      "famc": [],
+      "fams": [
+        "F149"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 11,
+      "note": "Married Sébastien Allaire in Poitou, France.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 11,
+          "label": "9th great-grandmother",
+          "chain": [
+            "I338",
+            "I335",
+            "I303",
+            "I287",
+            "I279",
+            "I227",
+            "I225",
+            "I223",
+            "I210",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "9th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1600",
+          "place": "Saint-Philbert-du-Pont-Charrault, Vendée, France",
+          "detail": "Born abt 1600 in Saint-Philbert-du-Pont-Charrault, Vendée, France"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Sébastien Allaire",
+          "targetId": "I337"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1669",
+          "place": "France",
+          "detail": "Passed away abt 1669 in France"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     }
   },
   "families": [
@@ -24626,6 +30180,413 @@ window.FAMILY_DATA = {
       "place": "",
       "note": "",
       "sources": []
+    },
+    {
+      "id": "F120",
+      "husb": "I279",
+      "wife": "I280",
+      "chil": [
+        "I227"
+      ],
+      "marr": "3 Nov 1738",
+      "place": "Saint-François-de-la-Rivière-du-Sud, Montmagny, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F121",
+      "husb": "I281",
+      "wife": "I282",
+      "chil": [
+        "I228"
+      ],
+      "marr": "25 Feb 1737",
+      "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F122",
+      "husb": "I283",
+      "wife": "I284",
+      "chil": [
+        "I229"
+      ],
+      "marr": "8 Oct 1725",
+      "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F123",
+      "husb": "I285",
+      "wife": "I286",
+      "chil": [
+        "I230"
+      ],
+      "marr": "20 Jun 1713",
+      "place": "Château-Richer, Montmorency, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F124",
+      "husb": "I287",
+      "wife": "I288",
+      "chil": [
+        "I279"
+      ],
+      "marr": "26 Feb 1710",
+      "place": "Côte-de-Beaupré, Montmorency, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F125",
+      "husb": "I289",
+      "wife": "I290",
+      "chil": [
+        "I280"
+      ],
+      "marr": "8 Sep 1715",
+      "place": "Montmagny, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F126",
+      "husb": "I291",
+      "wife": "I292",
+      "chil": [
+        "I281"
+      ],
+      "marr": "12 Nov 1714",
+      "place": "Saint-Joachim, Montmorency, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F127",
+      "husb": "I293",
+      "wife": "I294",
+      "chil": [
+        "I282"
+      ],
+      "marr": "8 Nov 1691",
+      "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F128",
+      "husb": "I295",
+      "wife": "I296",
+      "chil": [
+        "I283"
+      ],
+      "marr": "8 Feb 1700",
+      "place": "Québec, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F129",
+      "husb": "I297",
+      "wife": "I298",
+      "chil": [
+        "I284"
+      ],
+      "marr": "6 Jun 1695",
+      "place": "Québec, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F130",
+      "husb": "I299",
+      "wife": "I300",
+      "chil": [
+        "I285"
+      ],
+      "marr": "23 Aug 1683",
+      "place": "Sainte-Anne-de-Beaupré, Montmorency, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F131",
+      "husb": "I301",
+      "wife": "I302",
+      "chil": [
+        "I286"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F132",
+      "husb": "I303",
+      "wife": "I304",
+      "chil": [
+        "I287"
+      ],
+      "marr": "28 Apr 1688",
+      "place": "Baie-Saint-Paul, Charlevoix, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F133",
+      "husb": "I305",
+      "wife": "I306",
+      "chil": [
+        "I291",
+        "I304"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F134",
+      "husb": "I307",
+      "wife": "I308",
+      "chil": [
+        "I292",
+        "I296"
+      ],
+      "marr": "26 Apr 1684",
+      "place": "Château-Richer, Montmorency, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F135",
+      "husb": "I309",
+      "wife": "I310",
+      "chil": [
+        "I308"
+      ],
+      "marr": "14 Apr 1648",
+      "place": "La Rochelle, Charente-Maritime, France",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F136",
+      "husb": "I311",
+      "wife": "I312",
+      "chil": [
+        "I309"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F137",
+      "husb": "I313",
+      "wife": "I314",
+      "chil": [
+        "I289"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F138",
+      "husb": "I315",
+      "wife": "I316",
+      "chil": [
+        "I290"
+      ],
+      "marr": "12 Nov 1691",
+      "place": "Saint-Pierre, Île d'Orléans, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F139",
+      "husb": "I317",
+      "wife": "I318",
+      "chil": [
+        "I315"
+      ],
+      "marr": "20 Nov 1651",
+      "place": "Québec, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F140",
+      "husb": "I319",
+      "wife": "I320",
+      "chil": [
+        "I318"
+      ],
+      "marr": "1 Oct 1634",
+      "place": "Québec, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F141",
+      "husb": "I321",
+      "wife": "I322",
+      "chil": [
+        "I319"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F142",
+      "husb": "I323",
+      "wife": "I324",
+      "chil": [
+        "I299",
+        "I326"
+      ],
+      "marr": "8 Aug 1639",
+      "place": "Québec, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F143",
+      "husb": "I325",
+      "wife": "I326",
+      "chil": [
+        "I293"
+      ],
+      "marr": "18 Jan 1654",
+      "place": "Québec, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F144",
+      "husb": "I327",
+      "wife": "I328",
+      "chil": [
+        "I295"
+      ],
+      "marr": "20 Aug 1668",
+      "place": "Québec, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F145",
+      "husb": "I329",
+      "wife": "I330",
+      "chil": [
+        "I297"
+      ],
+      "marr": "16 Aug 1664",
+      "place": "Paris, France",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F146",
+      "husb": "I331",
+      "wife": "I332",
+      "chil": [
+        "I298"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F147",
+      "husb": "I333",
+      "wife": "I334",
+      "chil": [
+        "I300"
+      ],
+      "marr": "20 Oct 1653",
+      "place": "Île d'Orléans, Montmorency, Quebec, Canada",
+      "note": "",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "F148",
+      "husb": "I335",
+      "wife": "I336",
+      "chil": [
+        "I303"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F149",
+      "husb": "I337",
+      "wife": "I338",
+      "chil": [
+        "I335"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
     }
   ],
   "sources": {
@@ -25150,6 +31111,13 @@ window.FAMILY_DATA = {
       "id": "S62",
       "title": "Kvam Parish Register (1238Q, 1832-1843) & Ryfylke Bailiff Passport Protocol (1857): Digitalarkivet pd00000040330715 (Agathe b. 2 Aug 1842), pv00000008772102 (22 May 1842 marriage) & pe00000000238478 (15 Apr 1857 Stakland, Skjold passport to Nord-Amerika)",
       "pub": "The National Archives of Norway (Digitalarkivet, digitalarkivet.no)",
+      "note": "",
+      "recordIds": []
+    },
+    "S63": {
+      "id": "S63",
+      "title": "PRDH (Programme de recherche en démographie historique), Drouin Collection, NosOrigines, Dictionary of Canadian Biography & WikiTree New France Project — 1617-1768 Québec founding pioneers (Louis Hébert & Marie Rollet, Zacharie Cloutier & Xainte Dupont, Louis Bolduc & Fille du Roi Élisabeth Hubert, Claude Poulin & Jeanne Mercier, Noël Simard dit Lombrette, Jean Allaire)",
+      "pub": "PRDH / Université de Montréal / Institut Généalogique Drouin / Dictionary of Canadian Biography",
       "note": "",
       "recordIds": []
     }
@@ -26812,6 +32780,244 @@ window.FAMILY_DATA = {
   ],
   "heatmapPlaces": [
     {
+      "id": "hm-qu-bec-city-qc",
+      "name": "Québec City, QC",
+      "region": "New France / Québec, Canada",
+      "lat": 46.8139,
+      "lng": -71.208,
+      "people": [
+        {
+          "id": "I321",
+          "roles": [
+            "Settled",
+            "Died"
+          ],
+          "year": 1617,
+          "branch": "albright"
+        },
+        {
+          "id": "I322",
+          "roles": [
+            "Settled",
+            "Died"
+          ],
+          "year": 1617,
+          "branch": "albright"
+        },
+        {
+          "id": "I320",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1620,
+          "branch": "albright"
+        },
+        {
+          "id": "I311",
+          "roles": [
+            "Settled"
+          ],
+          "year": 1634,
+          "branch": "albright"
+        },
+        {
+          "id": "I319",
+          "roles": [
+            "Married",
+            "Died"
+          ],
+          "year": 1634,
+          "branch": "albright"
+        },
+        {
+          "id": "I312",
+          "roles": [
+            "Settled"
+          ],
+          "year": 1635,
+          "branch": "albright"
+        },
+        {
+          "id": "I318",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1638,
+          "branch": "albright"
+        },
+        {
+          "id": "I323",
+          "roles": [
+            "Married"
+          ],
+          "year": 1639,
+          "branch": "albright"
+        },
+        {
+          "id": "I324",
+          "roles": [
+            "Married"
+          ],
+          "year": 1639,
+          "branch": "albright"
+        },
+        {
+          "id": "I317",
+          "roles": [
+            "Married"
+          ],
+          "year": 1651,
+          "branch": "albright"
+        },
+        {
+          "id": "I334",
+          "roles": [
+            "Settled"
+          ],
+          "year": 1651,
+          "branch": "albright"
+        },
+        {
+          "id": "I307",
+          "roles": [
+            "Born"
+          ],
+          "year": 1654,
+          "branch": "albright"
+        },
+        {
+          "id": "I325",
+          "roles": [
+            "Married"
+          ],
+          "year": 1654,
+          "branch": "albright"
+        },
+        {
+          "id": "I326",
+          "roles": [
+            "Married"
+          ],
+          "year": 1654,
+          "branch": "albright"
+        },
+        {
+          "id": "I293",
+          "roles": [
+            "Born"
+          ],
+          "year": 1658,
+          "branch": "albright"
+        },
+        {
+          "id": "I332",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1663,
+          "branch": "albright"
+        },
+        {
+          "id": "I329",
+          "roles": [
+            "Settled",
+            "Died"
+          ],
+          "year": 1665,
+          "branch": "albright"
+        },
+        {
+          "id": "I330",
+          "roles": [
+            "Settled",
+            "Died"
+          ],
+          "year": 1665,
+          "branch": "albright"
+        },
+        {
+          "id": "I297",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1667,
+          "branch": "albright"
+        },
+        {
+          "id": "I315",
+          "roles": [
+            "Born"
+          ],
+          "year": 1667,
+          "branch": "albright"
+        },
+        {
+          "id": "I328",
+          "roles": [
+            "Settled",
+            "Married",
+            "Died"
+          ],
+          "year": 1667,
+          "branch": "albright"
+        },
+        {
+          "id": "I327",
+          "roles": [
+            "Married",
+            "Died"
+          ],
+          "year": 1668,
+          "branch": "albright"
+        },
+        {
+          "id": "I335",
+          "roles": [
+            "Died"
+          ],
+          "year": 1673,
+          "branch": "albright"
+        },
+        {
+          "id": "I331",
+          "roles": [
+            "Died"
+          ],
+          "year": 1691,
+          "branch": "albright"
+        },
+        {
+          "id": "I298",
+          "roles": [
+            "Married"
+          ],
+          "year": 1695,
+          "branch": "albright"
+        },
+        {
+          "id": "I295",
+          "roles": [
+            "Married"
+          ],
+          "year": 1700,
+          "branch": "albright"
+        },
+        {
+          "id": "I296",
+          "roles": [
+            "Married"
+          ],
+          "year": 1700,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
       "id": "hm-pinchard-s-island-nl",
       "name": "Pinchard's Island, NL",
       "region": "Bonavista Bay, Newfoundland",
@@ -27128,6 +33334,290 @@ window.FAMILY_DATA = {
           ],
           "year": 1900,
           "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-saint-joachim-qc",
+      "name": "Saint-Joachim, QC",
+      "region": "Montmorency, Québec",
+      "lat": 47.0558,
+      "lng": -70.8442,
+      "people": [
+        {
+          "id": "I284",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1700,
+          "branch": "albright"
+        },
+        {
+          "id": "I283",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1702,
+          "branch": "albright"
+        },
+        {
+          "id": "I308",
+          "roles": [
+            "Died"
+          ],
+          "year": 1704,
+          "branch": "albright"
+        },
+        {
+          "id": "I291",
+          "roles": [
+            "Married"
+          ],
+          "year": 1714,
+          "branch": "albright"
+        },
+        {
+          "id": "I292",
+          "roles": [
+            "Married"
+          ],
+          "year": 1714,
+          "branch": "albright"
+        },
+        {
+          "id": "I300",
+          "roles": [
+            "Died"
+          ],
+          "year": 1724,
+          "branch": "albright"
+        },
+        {
+          "id": "I229",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1727,
+          "branch": "albright"
+        },
+        {
+          "id": "I230",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1729,
+          "branch": "albright"
+        },
+        {
+          "id": "I297",
+          "roles": [
+            "Died"
+          ],
+          "year": 1731,
+          "branch": "albright"
+        },
+        {
+          "id": "I298",
+          "roles": [
+            "Died"
+          ],
+          "year": 1745,
+          "branch": "albright"
+        },
+        {
+          "id": "I287",
+          "roles": [
+            "Died"
+          ],
+          "year": 1747,
+          "branch": "albright"
+        },
+        {
+          "id": "I285",
+          "roles": [
+            "Died"
+          ],
+          "year": 1756,
+          "branch": "albright"
+        },
+        {
+          "id": "I288",
+          "roles": [
+            "Died"
+          ],
+          "year": 1760,
+          "branch": "albright"
+        },
+        {
+          "id": "I286",
+          "roles": [
+            "Died"
+          ],
+          "year": 1777,
+          "branch": "albright"
+        },
+        {
+          "id": "I225",
+          "roles": [
+            "Married"
+          ],
+          "year": 1799,
+          "branch": "albright"
+        },
+        {
+          "id": "I226",
+          "roles": [
+            "Married"
+          ],
+          "year": 1799,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-sainte-anne-de-beaupr-qc",
+      "name": "Sainte-Anne-de-Beaupré, QC",
+      "region": "Montmorency, Québec",
+      "lat": 47.0244,
+      "lng": -70.9286,
+      "people": [
+        {
+          "id": "I299",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1656,
+          "branch": "albright"
+        },
+        {
+          "id": "I294",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1673,
+          "branch": "albright"
+        },
+        {
+          "id": "I300",
+          "roles": [
+            "Married"
+          ],
+          "year": 1683,
+          "branch": "albright"
+        },
+        {
+          "id": "I333",
+          "roles": [
+            "Died"
+          ],
+          "year": 1684,
+          "branch": "albright"
+        },
+        {
+          "id": "I334",
+          "roles": [
+            "Died"
+          ],
+          "year": 1685,
+          "branch": "albright"
+        },
+        {
+          "id": "I323",
+          "roles": [
+            "Died"
+          ],
+          "year": 1687,
+          "branch": "albright"
+        },
+        {
+          "id": "I324",
+          "roles": [
+            "Died"
+          ],
+          "year": 1687,
+          "branch": "albright"
+        },
+        {
+          "id": "I293",
+          "roles": [
+            "Married",
+            "Died"
+          ],
+          "year": 1691,
+          "branch": "albright"
+        },
+        {
+          "id": "I282",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1714,
+          "branch": "albright"
+        },
+        {
+          "id": "I326",
+          "roles": [
+            "Died"
+          ],
+          "year": 1716,
+          "branch": "albright"
+        },
+        {
+          "id": "I281",
+          "roles": [
+            "Married",
+            "Died"
+          ],
+          "year": 1737,
+          "branch": "albright"
+        },
+        {
+          "id": "I228",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1747,
+          "branch": "albright"
+        },
+        {
+          "id": "I227",
+          "roles": [
+            "Married",
+            "Died"
+          ],
+          "year": 1765,
+          "branch": "albright"
+        },
+        {
+          "id": "I225",
+          "roles": [
+            "Born"
+          ],
+          "year": 1769,
+          "branch": "albright"
+        },
+        {
+          "id": "I226",
+          "roles": [
+            "Born"
+          ],
+          "year": 1774,
+          "branch": "albright"
         }
       ]
     },
@@ -27594,6 +34084,106 @@ window.FAMILY_DATA = {
             "Died"
           ],
           "year": 1962,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-ch-teau-richer-qc",
+      "name": "Château-Richer, QC",
+      "region": "Côte-de-Beaupré, Québec, Canada",
+      "lat": 46.9686,
+      "lng": -71.0211,
+      "people": [
+        {
+          "id": "I308",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1659,
+          "branch": "albright"
+        },
+        {
+          "id": "I300",
+          "roles": [
+            "Born"
+          ],
+          "year": 1664,
+          "branch": "albright"
+        },
+        {
+          "id": "I311",
+          "roles": [
+            "Died"
+          ],
+          "year": 1677,
+          "branch": "albright"
+        },
+        {
+          "id": "I312",
+          "roles": [
+            "Died"
+          ],
+          "year": 1680,
+          "branch": "albright"
+        },
+        {
+          "id": "I307",
+          "roles": [
+            "Married",
+            "Died"
+          ],
+          "year": 1684,
+          "branch": "albright"
+        },
+        {
+          "id": "I296",
+          "roles": [
+            "Born"
+          ],
+          "year": 1685,
+          "branch": "albright"
+        },
+        {
+          "id": "I292",
+          "roles": [
+            "Born"
+          ],
+          "year": 1689,
+          "branch": "albright"
+        },
+        {
+          "id": "I286",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1695,
+          "branch": "albright"
+        },
+        {
+          "id": "I309",
+          "roles": [
+            "Died"
+          ],
+          "year": 1708,
+          "branch": "albright"
+        },
+        {
+          "id": "I310",
+          "roles": [
+            "Died"
+          ],
+          "year": 1708,
+          "branch": "albright"
+        },
+        {
+          "id": "I285",
+          "roles": [
+            "Married"
+          ],
+          "year": 1713,
           "branch": "albright"
         }
       ]
@@ -28271,6 +34861,205 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-montmagny-qc",
+      "name": "Montmagny, QC",
+      "region": "Côte-du-Sud, Québec, Canada",
+      "lat": 46.9822,
+      "lng": -70.5564,
+      "people": [
+        {
+          "id": "I290",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1694,
+          "branch": "albright"
+        },
+        {
+          "id": "I317",
+          "roles": [
+            "Died"
+          ],
+          "year": 1699,
+          "branch": "albright"
+        },
+        {
+          "id": "I289",
+          "roles": [
+            "Married"
+          ],
+          "year": 1715,
+          "branch": "albright"
+        },
+        {
+          "id": "I318",
+          "roles": [
+            "Died"
+          ],
+          "year": 1716,
+          "branch": "albright"
+        },
+        {
+          "id": "I280",
+          "roles": [
+            "Born"
+          ],
+          "year": 1718,
+          "branch": "albright"
+        },
+        {
+          "id": "I315",
+          "roles": [
+            "Died"
+          ],
+          "year": 1749,
+          "branch": "albright"
+        },
+        {
+          "id": "I316",
+          "roles": [
+            "Died"
+          ],
+          "year": 1749,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-paris-france",
+      "name": "Paris, France",
+      "region": "Île-de-France, France",
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "people": [
+        {
+          "id": "I321",
+          "roles": [
+            "Born"
+          ],
+          "year": 1575,
+          "branch": "albright"
+        },
+        {
+          "id": "I322",
+          "roles": [
+            "Born"
+          ],
+          "year": 1580,
+          "branch": "albright"
+        },
+        {
+          "id": "I319",
+          "roles": [
+            "Born"
+          ],
+          "year": 1614,
+          "branch": "albright"
+        },
+        {
+          "id": "I329",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1637,
+          "branch": "albright"
+        },
+        {
+          "id": "I330",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1647,
+          "branch": "albright"
+        },
+        {
+          "id": "I327",
+          "roles": [
+            "Born"
+          ],
+          "year": 1648,
+          "branch": "albright"
+        },
+        {
+          "id": "I328",
+          "roles": [
+            "Born"
+          ],
+          "year": 1651,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-le-d-orl-ans-qc",
+      "name": "Île d'Orléans, QC",
+      "region": "Québec, Canada",
+      "lat": 46.9167,
+      "lng": -70.9667,
+      "people": [
+        {
+          "id": "I333",
+          "roles": [
+            "Married"
+          ],
+          "year": 1653,
+          "branch": "albright"
+        },
+        {
+          "id": "I334",
+          "roles": [
+            "Married"
+          ],
+          "year": 1653,
+          "branch": "albright"
+        },
+        {
+          "id": "I316",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1668,
+          "branch": "albright"
+        },
+        {
+          "id": "I289",
+          "roles": [
+            "Born"
+          ],
+          "year": 1686,
+          "branch": "albright"
+        },
+        {
+          "id": "I315",
+          "roles": [
+            "Married"
+          ],
+          "year": 1691,
+          "branch": "albright"
+        },
+        {
+          "id": "I314",
+          "roles": [
+            "Died"
+          ],
+          "year": 1737,
+          "branch": "albright"
+        },
+        {
+          "id": "I313",
+          "roles": [
+            "Died"
+          ],
+          "year": 1739,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
       "id": "hm-asotin-wa",
       "name": "Asotin, WA",
       "region": "Asotin County, Washington",
@@ -28324,6 +35113,64 @@ window.FAMILY_DATA = {
           ],
           "year": 1938,
           "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-baie-saint-paul-qc",
+      "name": "Baie-Saint-Paul, QC",
+      "region": "Charlevoix, Québec, Canada",
+      "lat": 47.4414,
+      "lng": -70.5042,
+      "people": [
+        {
+          "id": "I291",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1686,
+          "branch": "albright"
+        },
+        {
+          "id": "I303",
+          "roles": [
+            "Married"
+          ],
+          "year": 1688,
+          "branch": "albright"
+        },
+        {
+          "id": "I304",
+          "roles": [
+            "Married"
+          ],
+          "year": 1688,
+          "branch": "albright"
+        },
+        {
+          "id": "I281",
+          "roles": [
+            "Born"
+          ],
+          "year": 1715,
+          "branch": "albright"
+        },
+        {
+          "id": "I305",
+          "roles": [
+            "Died"
+          ],
+          "year": 1715,
+          "branch": "albright"
+        },
+        {
+          "id": "I306",
+          "roles": [
+            "Died"
+          ],
+          "year": 1726,
+          "branch": "albright"
         }
       ]
     },
@@ -28580,6 +35427,49 @@ window.FAMILY_DATA = {
             "Died"
           ],
           "year": 1834,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-c-te-de-beaupr-qc",
+      "name": "Côte-de-Beaupré, QC",
+      "region": "Montmorency, Québec, Canada",
+      "lat": 47.015,
+      "lng": -70.95,
+      "people": [
+        {
+          "id": "I303",
+          "roles": [
+            "Born"
+          ],
+          "year": 1664,
+          "branch": "albright"
+        },
+        {
+          "id": "I287",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1688,
+          "branch": "albright"
+        },
+        {
+          "id": "I288",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1692,
+          "branch": "albright"
+        },
+        {
+          "id": "I279",
+          "roles": [
+            "Born"
+          ],
+          "year": 1712,
           "branch": "albright"
         }
       ]
@@ -28874,95 +35764,6 @@ window.FAMILY_DATA = {
           ],
           "year": 1870,
           "branch": "parsons"
-        }
-      ]
-    },
-    {
-      "id": "hm-saint-joachim-qc",
-      "name": "Saint-Joachim, QC",
-      "region": "Montmorency, Québec",
-      "lat": 47.0558,
-      "lng": -70.8442,
-      "people": [
-        {
-          "id": "I229",
-          "roles": [
-            "Born",
-            "Married",
-            "Died"
-          ],
-          "year": 1727,
-          "branch": "albright"
-        },
-        {
-          "id": "I230",
-          "roles": [
-            "Born",
-            "Married",
-            "Died"
-          ],
-          "year": 1729,
-          "branch": "albright"
-        },
-        {
-          "id": "I225",
-          "roles": [
-            "Married"
-          ],
-          "year": 1799,
-          "branch": "albright"
-        },
-        {
-          "id": "I226",
-          "roles": [
-            "Married"
-          ],
-          "year": 1799,
-          "branch": "albright"
-        }
-      ]
-    },
-    {
-      "id": "hm-sainte-anne-de-beaupr-qc",
-      "name": "Sainte-Anne-de-Beaupré, QC",
-      "region": "Montmorency, Québec",
-      "lat": 47.0244,
-      "lng": -70.9286,
-      "people": [
-        {
-          "id": "I228",
-          "roles": [
-            "Born",
-            "Married",
-            "Died"
-          ],
-          "year": 1747,
-          "branch": "albright"
-        },
-        {
-          "id": "I227",
-          "roles": [
-            "Married",
-            "Died"
-          ],
-          "year": 1765,
-          "branch": "albright"
-        },
-        {
-          "id": "I225",
-          "roles": [
-            "Born"
-          ],
-          "year": 1769,
-          "branch": "albright"
-        },
-        {
-          "id": "I226",
-          "roles": [
-            "Born"
-          ],
-          "year": 1774,
-          "branch": "albright"
         }
       ]
     },
@@ -29618,6 +36419,74 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-saint-fran-ois-de-la-rivi-re-du-sud-qc",
+      "name": "Saint-François-de-la-Rivière-du-Sud, QC",
+      "region": "Montmagny, Québec",
+      "lat": 46.89,
+      "lng": -70.71,
+      "people": [
+        {
+          "id": "I279",
+          "roles": [
+            "Married",
+            "Died"
+          ],
+          "year": 1738,
+          "branch": "albright"
+        },
+        {
+          "id": "I280",
+          "roles": [
+            "Married"
+          ],
+          "year": 1738,
+          "branch": "albright"
+        },
+        {
+          "id": "I227",
+          "roles": [
+            "Born"
+          ],
+          "year": 1746,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-saint-philbert-du-pont-charrault-france",
+      "name": "Saint-Philbert-du-Pont-Charrault, France",
+      "region": "Poitou / Vendée, France",
+      "lat": 46.666,
+      "lng": -1.012,
+      "people": [
+        {
+          "id": "I337",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1600,
+          "branch": "albright"
+        },
+        {
+          "id": "I338",
+          "roles": [
+            "Born"
+          ],
+          "year": 1600,
+          "branch": "albright"
+        },
+        {
+          "id": "I335",
+          "roles": [
+            "Born"
+          ],
+          "year": 1632,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
       "id": "hm-seattle-wa",
       "name": "Seattle, WA",
       "region": "King County, Washington",
@@ -30244,6 +37113,31 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-la-rochelle-france",
+      "name": "La Rochelle, France",
+      "region": "Charente-Maritime, France",
+      "lat": 46.1603,
+      "lng": -1.1511,
+      "people": [
+        {
+          "id": "I309",
+          "roles": [
+            "Married"
+          ],
+          "year": 1648,
+          "branch": "albright"
+        },
+        {
+          "id": "I310",
+          "roles": [
+            "Married"
+          ],
+          "year": 1648,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
       "id": "hm-martinsburg-pa",
       "name": "Martinsburg, PA",
       "region": "Blair County, Pennsylvania",
@@ -30264,6 +37158,31 @@ window.FAMILY_DATA = {
             "Buried"
           ],
           "year": 1796,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-mortagne-au-perche-france",
+      "name": "Mortagne-au-Perche, France",
+      "region": "Perche / Normandy, France",
+      "lat": 48.521,
+      "lng": 0.5476,
+      "people": [
+        {
+          "id": "I311",
+          "roles": [
+            "Born"
+          ],
+          "year": 1590,
+          "branch": "albright"
+        },
+        {
+          "id": "I309",
+          "roles": [
+            "Born"
+          ],
+          "year": 1617,
           "branch": "albright"
         }
       ]
@@ -31012,6 +37931,23 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-charlesbourg-qc",
+      "name": "Charlesbourg, QC",
+      "region": "Québec City, Canada",
+      "lat": 46.8636,
+      "lng": -71.2692,
+      "people": [
+        {
+          "id": "I295",
+          "roles": [
+            "Born"
+          ],
+          "year": 1674,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
       "id": "hm-chatham-county-nc",
       "name": "Chatham County, NC",
       "region": "North Carolina, USA",
@@ -31092,6 +38028,23 @@ window.FAMILY_DATA = {
             "Born"
           ],
           "year": 1769,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-coulmer-france",
+      "name": "Coulmer, France",
+      "region": "Perche / Orne, France",
+      "lat": 48.7745,
+      "lng": 0.36,
+      "people": [
+        {
+          "id": "I317",
+          "roles": [
+            "Born"
+          ],
+          "year": 1620,
           "branch": "albright"
         }
       ]
@@ -31473,6 +38426,23 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-la-ventrouze-france",
+      "name": "La Ventrouze, France",
+      "region": "Perche / Orne, France",
+      "lat": 48.6104,
+      "lng": 0.6976,
+      "people": [
+        {
+          "id": "I334",
+          "roles": [
+            "Born"
+          ],
+          "year": 1628,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
       "id": "hm-leiden-netherlands",
       "name": "Leiden, Netherlands",
       "region": "South Holland, Netherlands",
@@ -31486,6 +38456,23 @@ window.FAMILY_DATA = {
           ],
           "year": 1611,
           "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-les-sables-d-olonne-france",
+      "name": "Les Sables-d'Olonne, France",
+      "region": "Poitou / Vendée, France",
+      "lat": 46.4972,
+      "lng": -1.7833,
+      "people": [
+        {
+          "id": "I324",
+          "roles": [
+            "Born"
+          ],
+          "year": 1621,
+          "branch": "albright"
         }
       ]
     },
@@ -31677,6 +38664,23 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-nantes-france",
+      "name": "Nantes, France",
+      "region": "Loire-Atlantique, France",
+      "lat": 47.2184,
+      "lng": -1.5536,
+      "people": [
+        {
+          "id": "I331",
+          "roles": [
+            "Born"
+          ],
+          "year": 1650,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
       "id": "hm-nazareth-pa",
       "name": "Nazareth, PA",
       "region": "Northampton County, Pennsylvania",
@@ -31830,6 +38834,23 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-puymoyen-france",
+      "name": "Puymoyen, France",
+      "region": "Charente, France",
+      "lat": 45.6036,
+      "lng": 0.1819,
+      "people": [
+        {
+          "id": "I305",
+          "roles": [
+            "Born"
+          ],
+          "year": 1637,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
       "id": "hm-ringwood-england",
       "name": "Ringwood, England",
       "region": "Hampshire / Dorset, England",
@@ -31864,6 +38885,23 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-rouen-france",
+      "name": "Rouen, France",
+      "region": "Normandy, France",
+      "lat": 49.4432,
+      "lng": 1.0999,
+      "people": [
+        {
+          "id": "I323",
+          "roles": [
+            "Born"
+          ],
+          "year": 1616,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
       "id": "hm-saint-ferr-ol-les-neiges-qc",
       "name": "Saint-Ferréol-les-Neiges, QC",
       "region": "Québec, Canada",
@@ -31881,18 +38919,18 @@ window.FAMILY_DATA = {
       ]
     },
     {
-      "id": "hm-saint-fran-ois-de-la-rivi-re-du-sud-qc",
-      "name": "Saint-François-de-la-Rivière-du-Sud, QC",
-      "region": "Montmagny, Québec",
-      "lat": 46.89,
-      "lng": -70.71,
+      "id": "hm-saint-laurent-rochefort-france",
+      "name": "Saint-Laurent-Rochefort, France",
+      "region": "Forez / Loire, France",
+      "lat": 45.774,
+      "lng": 3.924,
       "people": [
         {
-          "id": "I227",
+          "id": "I333",
           "roles": [
             "Born"
           ],
-          "year": 1746,
+          "year": 1626,
           "branch": "albright"
         }
       ]
