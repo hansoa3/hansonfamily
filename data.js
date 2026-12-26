@@ -1,12 +1,12 @@
 // Auto-generated from tree.ged by scripts/build_site_data.py
 window.FAMILY_DATA = {
   "meta": {
-    "totalPeople": 266,
-    "totalFamilies": 112,
-    "totalSources": 59,
+    "totalPeople": 274,
+    "totalFamilies": 116,
+    "totalSources": 61,
     "totalArtifacts": 24,
     "totalGenerations": 13,
-    "totalFanSlots": 240,
+    "totalFanSlots": 250,
     "yearSpan": "1471 – 2017"
   },
   "branches": {
@@ -178,6 +178,8 @@ window.FAMILY_DATA = {
     "4": [
       "I82",
       "I83",
+      "I267",
+      "I268",
       "I52",
       "I88",
       "I205",
@@ -236,6 +238,10 @@ window.FAMILY_DATA = {
     "5": [
       "I84",
       "I85",
+      "I269",
+      "I270",
+      "I271",
+      "I272",
       "I207",
       "I208",
       "I203",
@@ -284,6 +290,8 @@ window.FAMILY_DATA = {
     "6": [
       "I86",
       "I87",
+      "I273",
+      "I274",
       "I136",
       "I137",
       "I217",
@@ -387,6 +395,86 @@ window.FAMILY_DATA = {
       "gen": 3,
       "idx": 0,
       "total": 8
+    },
+    {
+      "id": "I267",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 4,
+      "idx": 0,
+      "total": 16
+    },
+    {
+      "id": "I269",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 5,
+      "idx": 0,
+      "total": 32
+    },
+    {
+      "id": "I273",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 6,
+      "idx": 0,
+      "total": 64
+    },
+    {
+      "id": "I116",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 7,
+      "idx": 0,
+      "total": 128
+    },
+    {
+      "id": "I117",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 7,
+      "idx": 1,
+      "total": 128
+    },
+    {
+      "id": "I274",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 6,
+      "idx": 1,
+      "total": 64
+    },
+    {
+      "id": "I270",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 5,
+      "idx": 1,
+      "total": 32
+    },
+    {
+      "id": "I268",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 4,
+      "idx": 1,
+      "total": 16
+    },
+    {
+      "id": "I271",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 5,
+      "idx": 2,
+      "total": 32
+    },
+    {
+      "id": "I272",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 5,
+      "idx": 3,
+      "total": 32
     },
     {
       "id": "I51",
@@ -6268,22 +6356,25 @@ window.FAMILY_DATA = {
     "I50": {
       "id": "I50",
       "name": "John Hanson Osteinstad",
-      "nick": "",
+      "nick": "Johannes Hanssen Mehuus",
       "sex": "M",
-      "birth": "",
-      "birthPlace": "Rogaland, Norway",
-      "death": "",
-      "deathPlace": "",
+      "birth": "24 Dec 1826",
+      "birthPlace": "Mehus, Skjold, Rogaland, Norway",
+      "death": "7 Feb 1907",
+      "deathPlace": "Illinois, USA",
       "burial": "",
       "occu": "",
       "immi": "abt 1854",
       "immiPlace": "Illinois, USA",
-      "resi": "Rogaland, Norway",
+      "resi": "Østenstad, Skjold, Rogaland, Norway",
       "sources": [
+        "S60",
         "S26",
         "S18"
       ],
-      "famc": [],
+      "famc": [
+        "F113"
+      ],
       "fams": [
         "F26"
       ],
@@ -6291,7 +6382,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "hanson",
       "gen": 3,
-      "note": "Also spelled Ostenstad / Oysteinstad; emigrated from western Norway ~1854; married Eli Serena Eriksdatter Aursland on 18 Dec 1858 near Baker, IL.",
+      "note": "Direct paternal Hanson ancestor! Baptized Johannes Hanssen Mehuus on 14 Jan 1827 in Skjold parish (born 24 Dec 1826, Digitalarkivet pd00000036130916, p. 53 #5; The Ikdal Family History gives Dec 24, 1827 - Feb 7, 1907). Son of Hans Roaldsen Østenstad (1799-1866) and Anna Holgersdatter Mehuus (1804-1865), who married in Jul 1827. Emigrated from Norway ~1854 and married his 3rd cousin Eli Serena Eriksdatter Aursland (both descendants of Bard Sjursen Bjordal, 1663-1736) on 18 Dec 1858 near Baker, IL.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -6318,9 +6409,9 @@ window.FAMILY_DATA = {
       "events": [
         {
           "type": "Birth",
-          "date": "Date unknown",
-          "place": "Rogaland, Norway",
-          "detail": "Born  in Rogaland, Norway"
+          "date": "24 Dec 1826",
+          "place": "Mehus, Skjold, Rogaland, Norway",
+          "detail": "Born 24 Dec 1826 in Mehus, Skjold, Rogaland, Norway"
         },
         {
           "type": "Immigration",
@@ -6334,6 +6425,12 @@ window.FAMILY_DATA = {
           "place": "Baker, LaSalle, Illinois, USA",
           "detail": "Married Eli Serena Eriksdatter Aursland in Baker, LaSalle, Illinois, USA",
           "targetId": "I51"
+        },
+        {
+          "type": "Death",
+          "date": "7 Feb 1907",
+          "place": "Illinois, USA",
+          "detail": "Passed away 7 Feb 1907 in Illinois, USA"
         }
       ],
       "confidence": {
@@ -11204,7 +11301,9 @@ window.FAMILY_DATA = {
       "fams": [
         "F58"
       ],
-      "siblings": [],
+      "siblings": [
+        "I273"
+      ],
       "isCollateral": false,
       "branch": "hanson",
       "gen": 7,
@@ -11453,6 +11552,22 @@ window.FAMILY_DATA = {
         {
           "anchor": "Jim",
           "anchorId": "I1",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I116",
+            "I273",
+            "I269",
+            "I267",
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        },
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
           "dist": 8,
           "label": "6th great-grandfather",
           "chain": [
@@ -11468,7 +11583,7 @@ window.FAMILY_DATA = {
           ]
         }
       ],
-      "relationSummary": "6th great-grandfather to Jim",
+      "relationSummary": "5th great-grandfather (2 paths to Jim)",
       "portrait": "",
       "artifactIds": [],
       "events": [
@@ -11530,6 +11645,22 @@ window.FAMILY_DATA = {
         {
           "anchor": "Jim",
           "anchorId": "I1",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I117",
+            "I273",
+            "I269",
+            "I267",
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        },
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
           "dist": 8,
           "label": "6th great-grandmother",
           "chain": [
@@ -11545,7 +11676,7 @@ window.FAMILY_DATA = {
           ]
         }
       ],
-      "relationSummary": "6th great-grandmother to Jim",
+      "relationSummary": "5th great-grandmother (2 paths to Jim)",
       "portrait": "",
       "artifactIds": [],
       "events": [
@@ -21932,6 +22063,624 @@ window.FAMILY_DATA = {
         "label": "Proven",
         "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
       }
+    },
+    "I267": {
+      "id": "I267",
+      "name": "Hans Roaldsen Østenstad",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1799",
+      "birthPlace": "Østenstad, Skjold, Rogaland, Norway",
+      "death": "Dec 1866",
+      "deathPlace": "Østenstad, Skjold, Rogaland, Norway",
+      "burial": "Skjold, Rogaland, Norway",
+      "occu": "Freehold farmer (Gaardbruger og Selveier)",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S60"
+      ],
+      "famc": [
+        "F114"
+      ],
+      "fams": [
+        "F113"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 4,
+      "note": "WikiTree Roaldson-2; enumerated age 1 at Østenstad in the 1801 Census (pf01058366000312) and age 67 as freehold farmer in the 1865 Census (pf01038221002920). Married Anna Holgersdatter Mehuus on 21/31 Jul 1827 in Skjold Church (pv00000009802987 & pv00000009866974). Buried 14 Dec 1866 (pg00000005678573).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I267",
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1799",
+          "place": "Østenstad, Skjold, Rogaland, Norway",
+          "detail": "Born abt 1799 in Østenstad, Skjold, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "21 Jul 1827",
+          "place": "Skjold, Rogaland, Norway",
+          "detail": "Married Anna Holgersdatter Mehuus in Skjold, Rogaland, Norway",
+          "targetId": "I268"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Freehold farmer (Gaardbruger og Selveier)"
+        },
+        {
+          "type": "Death",
+          "date": "Dec 1866",
+          "place": "Østenstad, Skjold, Rogaland, Norway",
+          "detail": "Passed away Dec 1866 in Østenstad, Skjold, Rogaland, Norway"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Skjold, Rogaland, Norway",
+          "detail": "Buried at Skjold, Rogaland, Norway"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I268": {
+      "id": "I268",
+      "name": "Anna Holgersdatter Mehuus",
+      "nick": "",
+      "sex": "F",
+      "birth": "1804",
+      "birthPlace": "Meland, Skjold, Rogaland, Norway",
+      "death": "aft 1865",
+      "deathPlace": "Østenstad, Skjold, Rogaland, Norway",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S60"
+      ],
+      "famc": [
+        "F115"
+      ],
+      "fams": [
+        "F113"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 4,
+      "note": "WikiTree Holgersdatter-15; baptized 12 Aug 1804 in Skjold (Digitalarkivet pd00000013814410, p. 105), daughter of Holger Olssøn Meland and Marta Oddsdatter. Married Hans Roaldsen Østenstad in Jul 1827; alive age 62 at Østenstad in the 1865 Census (pf01038221002920).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I268",
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1804",
+          "place": "Meland, Skjold, Rogaland, Norway",
+          "detail": "Born 1804 in Meland, Skjold, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "21 Jul 1827",
+          "place": "Skjold, Rogaland, Norway",
+          "detail": "Married Hans Roaldsen Østenstad in Skjold, Rogaland, Norway",
+          "targetId": "I267"
+        },
+        {
+          "type": "Death",
+          "date": "aft 1865",
+          "place": "Østenstad, Skjold, Rogaland, Norway",
+          "detail": "Passed away aft 1865 in Østenstad, Skjold, Rogaland, Norway"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I269": {
+      "id": "I269",
+      "name": "Roald Sjursen Østenstad",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1758",
+      "birthPlace": "Ytre Bjordal, Skjold, Rogaland, Norway",
+      "death": "Jul 1813",
+      "deathPlace": "Østenstad, Skjold, Rogaland, Norway",
+      "burial": "Skjold, Rogaland, Norway",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S61",
+        "S60"
+      ],
+      "famc": [
+        "F116"
+      ],
+      "fams": [
+        "F114"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 5,
+      "note": "WikiTree Sjurson-69; son of Sjur Bårdson Bjordal (1699-1764) and Berta Roaldsdotter. Enumerated age 44 at Østenstad in the 1801 Norwegian Census (pf01058366000312). His 1813 burial record (Digitalarkivet pg00000002447772, p. 170) confirms birthplace Bjordal and residence Østenstad. Married Anna Johanna Johannesdatter Kronborg in 1788.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I269",
+            "I267",
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1758",
+          "place": "Ytre Bjordal, Skjold, Rogaland, Norway",
+          "detail": "Born abt 1758 in Ytre Bjordal, Skjold, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "1788",
+          "place": "Skjold, Rogaland, Norway",
+          "detail": "Married Anna Johanna Johannesdatter Kronborg in Skjold, Rogaland, Norway",
+          "targetId": "I270"
+        },
+        {
+          "type": "Death",
+          "date": "Jul 1813",
+          "place": "Østenstad, Skjold, Rogaland, Norway",
+          "detail": "Passed away Jul 1813 in Østenstad, Skjold, Rogaland, Norway"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Skjold, Rogaland, Norway",
+          "detail": "Buried at Skjold, Rogaland, Norway"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I270": {
+      "id": "I270",
+      "name": "Anna Johanna Johannesdatter Kronborg",
+      "nick": "Ane Kronborg",
+      "sex": "F",
+      "birth": "abt 1765",
+      "birthPlace": "Stavanger, Rogaland, Norway",
+      "death": "1844",
+      "deathPlace": "Skjoldastraumen, Skjold, Rogaland, Norway",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S61",
+        "S60"
+      ],
+      "famc": [],
+      "fams": [
+        "F114"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 5,
+      "note": "WikiTree Kronborg-30; daughter of Johannes Kronborg and Dorothea Siursdatter of Stavanger. Recorded age 36 (\"Ane Kronborg\") at Østenstad in the 1801 Norwegian Census (pf01058366000312). Married Roald Sjursen Østenstad in 1788.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I270",
+            "I267",
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1765",
+          "place": "Stavanger, Rogaland, Norway",
+          "detail": "Born abt 1765 in Stavanger, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "1788",
+          "place": "Skjold, Rogaland, Norway",
+          "detail": "Married Roald Sjursen Østenstad in Skjold, Rogaland, Norway",
+          "targetId": "I269"
+        },
+        {
+          "type": "Death",
+          "date": "1844",
+          "place": "Skjoldastraumen, Skjold, Rogaland, Norway",
+          "detail": "Passed away 1844 in Skjoldastraumen, Skjold, Rogaland, Norway"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I271": {
+      "id": "I271",
+      "name": "Holger Olssøn Meland",
+      "nick": "",
+      "sex": "M",
+      "birth": "1777",
+      "birthPlace": "Aukland, Tysvær, Rogaland, Norway",
+      "death": "1865",
+      "deathPlace": "Skjold, Rogaland, Norway",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S61",
+        "S60"
+      ],
+      "famc": [],
+      "fams": [
+        "F115"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 5,
+      "note": "WikiTree Olson-4951; named as father on Anna Holgersdatter's 12 Aug 1804 Skjold baptism (Digitalarkivet pd00000013814410).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I271",
+            "I268",
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1777",
+          "place": "Aukland, Tysvær, Rogaland, Norway",
+          "detail": "Born 1777 in Aukland, Tysvær, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Marta Oddsdatter Skigelstrand",
+          "targetId": "I272"
+        },
+        {
+          "type": "Death",
+          "date": "1865",
+          "place": "Skjold, Rogaland, Norway",
+          "detail": "Passed away 1865 in Skjold, Rogaland, Norway"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I272": {
+      "id": "I272",
+      "name": "Marta Oddsdatter Skigelstrand",
+      "nick": "",
+      "sex": "F",
+      "birth": "1774",
+      "birthPlace": "Skigelstrand, Vikedal, Rogaland, Norway",
+      "death": "1848",
+      "deathPlace": "Skjold, Rogaland, Norway",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S61",
+        "S60"
+      ],
+      "famc": [],
+      "fams": [
+        "F115"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 5,
+      "note": "WikiTree Oddsdatter-11; named as mother \"Martha\" on Anna Holgersdatter's 12 Aug 1804 Skjold baptism (Digitalarkivet pd00000013814410).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I272",
+            "I268",
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1774",
+          "place": "Skigelstrand, Vikedal, Rogaland, Norway",
+          "detail": "Born 1774 in Skigelstrand, Vikedal, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Holger Olssøn Meland",
+          "targetId": "I271"
+        },
+        {
+          "type": "Death",
+          "date": "1848",
+          "place": "Skjold, Rogaland, Norway",
+          "detail": "Passed away 1848 in Skjold, Rogaland, Norway"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I273": {
+      "id": "I273",
+      "name": "Sjur Bårdson Bjordal",
+      "nick": "",
+      "sex": "M",
+      "birth": "1699",
+      "birthPlace": "Ytre Bjordal, Skjold, Rogaland, Norway",
+      "death": "1764",
+      "deathPlace": "Ytre Bjordal, Skjold, Rogaland, Norway",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S61"
+      ],
+      "famc": [
+        "F60"
+      ],
+      "fams": [
+        "F116"
+      ],
+      "siblings": [
+        "I113"
+      ],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 6,
+      "note": "WikiTree Bårdson-27; son of Bard Sjursen Bjordal (1663-1736) and brother of Siri Bårdsdatter Bjordal (c.1695-1765)! This links John Hanson Osteinstad and Eli Serena Eriksdatter Aursland as 3rd cousins who both left Skjold, Norway and married in an Illinois log cabin in 1858.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I273",
+            "I269",
+            "I267",
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1699",
+          "place": "Ytre Bjordal, Skjold, Rogaland, Norway",
+          "detail": "Born 1699 in Ytre Bjordal, Skjold, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Berta Roaldsdotter",
+          "targetId": "I274"
+        },
+        {
+          "type": "Death",
+          "date": "1764",
+          "place": "Ytre Bjordal, Skjold, Rogaland, Norway",
+          "detail": "Passed away 1764 in Ytre Bjordal, Skjold, Rogaland, Norway"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
+    },
+    "I274": {
+      "id": "I274",
+      "name": "Berta Roaldsdotter",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "1764",
+      "deathPlace": "Ytre Bjordal, Skjold, Rogaland, Norway",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S61"
+      ],
+      "famc": [],
+      "fams": [
+        "F116"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 6,
+      "note": "WikiTree Roaldsdotter-6; wife of Sjur Bårdson Bjordal (1699-1764) and mother of Roald Sjursen Østenstad (1758-1813).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 6,
+          "label": "4th great-grandmother",
+          "chain": [
+            "I274",
+            "I269",
+            "I267",
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Sjur Bårdson Bjordal",
+          "targetId": "I273"
+        },
+        {
+          "type": "Death",
+          "date": "1764",
+          "place": "Ytre Bjordal, Skjold, Rogaland, Norway",
+          "detail": "Passed away 1764 in Ytre Bjordal, Skjold, Rogaland, Norway"
+        }
+      ],
+      "confidence": {
+        "grade": "B",
+        "label": "Strong",
+        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+      }
     }
   },
   "families": [
@@ -22756,7 +23505,8 @@ window.FAMILY_DATA = {
       "husb": "I116",
       "wife": "I117",
       "chil": [
-        "I113"
+        "I113",
+        "I273"
       ],
       "marr": "",
       "place": "",
@@ -23463,6 +24213,58 @@ window.FAMILY_DATA = {
       "place": "",
       "note": "",
       "sources": []
+    },
+    {
+      "id": "F113",
+      "husb": "I267",
+      "wife": "I268",
+      "chil": [
+        "I50"
+      ],
+      "marr": "21 Jul 1827",
+      "place": "Skjold, Rogaland, Norway",
+      "note": "",
+      "sources": [
+        "S60"
+      ]
+    },
+    {
+      "id": "F114",
+      "husb": "I269",
+      "wife": "I270",
+      "chil": [
+        "I267"
+      ],
+      "marr": "1788",
+      "place": "Skjold, Rogaland, Norway",
+      "note": "",
+      "sources": [
+        "S61"
+      ]
+    },
+    {
+      "id": "F115",
+      "husb": "I271",
+      "wife": "I272",
+      "chil": [
+        "I268"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F116",
+      "husb": "I273",
+      "wife": "I274",
+      "chil": [
+        "I269"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
     }
   ],
   "sources": {
@@ -23966,6 +24768,20 @@ window.FAMILY_DATA = {
       "id": "S59",
       "title": "Newfoundland Vital Statistics & Greenspond Parish Registers (1830-1956) for Martin Tulk (GMTJ-FHH), Beatrice Ann Norris (LT6S-QVQ), George Norris (LBBZ-7W7), Leah Knee (LLW5-R4C), Levi Norris (LBRT-2K4, QK9T-YQ3C) & Eleanor Blackmore (LVLF-F41)",
       "pub": "FamilySearch / Newfoundland Vital Statistics (1753-1949)",
+      "note": "",
+      "recordIds": []
+    },
+    "S60": {
+      "id": "S60",
+      "title": "Skjold Parish Registers (1154P, 1786-1882) & 1801/1865 Norwegian National Censuses for Østenstad: Digitalarkivet pd00000036130916, pv00000009802987, pv00000009866974, pf01058366000312, pf01038221002920, pd00000013814410, pg00000002447772, pg00000005678573",
+      "pub": "The National Archives of Norway (Digitalarkivet, digitalarkivet.no)",
+      "note": "",
+      "recordIds": []
+    },
+    "S61": {
+      "id": "S61",
+      "title": "Skjold / Tysvær / Vikebygd Gards- og ættesoge (Farm Books) & WikiTree Profiles (Roaldson-2, Holgersdatter-15, Sjurson-69, Kronborg-30, Olson-4951, Oddsdatter-11, Bårdson-27, Roaldsdotter-6)",
+      "pub": "Vagshaug.no / Cronberg-Ipsen.dk / WikiTree / Rogaland Farm Books",
       "note": "",
       "recordIds": []
     }
@@ -26696,6 +27512,99 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-skjold-norway",
+      "name": "Skjold, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.5126,
+      "lng": 5.5964,
+      "people": [
+        {
+          "id": "I273",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1699,
+          "branch": "hanson"
+        },
+        {
+          "id": "I86",
+          "roles": [
+            "Married"
+          ],
+          "year": 1751,
+          "branch": "hanson"
+        },
+        {
+          "id": "I87",
+          "roles": [
+            "Married"
+          ],
+          "year": 1751,
+          "branch": "hanson"
+        },
+        {
+          "id": "I269",
+          "roles": [
+            "Born",
+            "Married",
+            "Buried"
+          ],
+          "year": 1758,
+          "branch": "hanson"
+        },
+        {
+          "id": "I274",
+          "roles": [
+            "Died"
+          ],
+          "year": 1764,
+          "branch": "hanson"
+        },
+        {
+          "id": "I270",
+          "roles": [
+            "Married"
+          ],
+          "year": 1788,
+          "branch": "hanson"
+        },
+        {
+          "id": "I267",
+          "roles": [
+            "Married",
+            "Buried"
+          ],
+          "year": 1827,
+          "branch": "hanson"
+        },
+        {
+          "id": "I268",
+          "roles": [
+            "Married"
+          ],
+          "year": 1827,
+          "branch": "hanson"
+        },
+        {
+          "id": "I272",
+          "roles": [
+            "Died"
+          ],
+          "year": 1848,
+          "branch": "hanson"
+        },
+        {
+          "id": "I271",
+          "roles": [
+            "Died"
+          ],
+          "year": 1865,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
       "id": "hm-plymouth-ma",
       "name": "Plymouth, MA",
       "region": "Plymouth Colony, Massachusetts",
@@ -27474,48 +28383,6 @@ window.FAMILY_DATA = {
       ]
     },
     {
-      "id": "hm-rogaland-norway",
-      "name": "Rogaland, Norway",
-      "region": "Western Norway",
-      "lat": 59.32,
-      "lng": 5.75,
-      "people": [
-        {
-          "id": "I115",
-          "roles": [
-            "Born"
-          ],
-          "year": 1659,
-          "branch": "hanson"
-        },
-        {
-          "id": "I117",
-          "roles": [
-            "Born"
-          ],
-          "year": 1670,
-          "branch": "hanson"
-        },
-        {
-          "id": "I82",
-          "roles": [
-            "Died"
-          ],
-          "year": 1850,
-          "branch": "hanson"
-        },
-        {
-          "id": "I50",
-          "roles": [
-            "Born",
-            "Lived"
-          ],
-          "year": null,
-          "branch": "hanson"
-        }
-      ]
-    },
-    {
       "id": "hm-rowan-county-nc",
       "name": "Rowan County, NC",
       "region": "North Carolina, USA",
@@ -27687,6 +28554,48 @@ window.FAMILY_DATA = {
           ],
           "year": 1774,
           "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-stenstad-skjold-norway",
+      "name": "Østenstad, Skjold, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.467,
+      "lng": 5.568,
+      "people": [
+        {
+          "id": "I267",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1799,
+          "branch": "hanson"
+        },
+        {
+          "id": "I269",
+          "roles": [
+            "Died"
+          ],
+          "year": 1813,
+          "branch": "hanson"
+        },
+        {
+          "id": "I50",
+          "roles": [
+            "Lived"
+          ],
+          "year": 1826,
+          "branch": "hanson"
+        },
+        {
+          "id": "I268",
+          "roles": [
+            "Died"
+          ],
+          "year": 1865,
+          "branch": "hanson"
         }
       ]
     },
@@ -28263,6 +29172,39 @@ window.FAMILY_DATA = {
           ],
           "year": 1925,
           "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-rogaland-norway",
+      "name": "Rogaland, Norway",
+      "region": "Western Norway",
+      "lat": 59.32,
+      "lng": 5.75,
+      "people": [
+        {
+          "id": "I115",
+          "roles": [
+            "Born"
+          ],
+          "year": 1659,
+          "branch": "hanson"
+        },
+        {
+          "id": "I117",
+          "roles": [
+            "Born"
+          ],
+          "year": 1670,
+          "branch": "hanson"
+        },
+        {
+          "id": "I82",
+          "roles": [
+            "Died"
+          ],
+          "year": 1850,
+          "branch": "hanson"
         }
       ]
     },
@@ -29298,31 +30240,6 @@ window.FAMILY_DATA = {
       ]
     },
     {
-      "id": "hm-skjold-norway",
-      "name": "Skjold, Norway",
-      "region": "Rogaland, Norway",
-      "lat": 59.5126,
-      "lng": 5.5964,
-      "people": [
-        {
-          "id": "I86",
-          "roles": [
-            "Married"
-          ],
-          "year": 1751,
-          "branch": "hanson"
-        },
-        {
-          "id": "I87",
-          "roles": [
-            "Married"
-          ],
-          "year": 1751,
-          "branch": "hanson"
-        }
-      ]
-    },
-    {
       "id": "hm-slayton-mn",
       "name": "Slayton, MN",
       "region": "Murray County, Minnesota",
@@ -29519,6 +30436,23 @@ window.FAMILY_DATA = {
             "Born"
           ],
           "year": 1822,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-aukland-tysv-r-norway",
+      "name": "Aukland, Tysvær, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.375,
+      "lng": 5.525,
+      "people": [
+        {
+          "id": "I271",
+          "roles": [
+            "Born"
+          ],
+          "year": 1777,
           "branch": "hanson"
         }
       ]
@@ -30224,6 +31158,40 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-mehus-skjold-norway",
+      "name": "Mehus, Skjold, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.459,
+      "lng": 5.582,
+      "people": [
+        {
+          "id": "I50",
+          "roles": [
+            "Born"
+          ],
+          "year": 1826,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-meland-skjold-norway",
+      "name": "Meland, Skjold, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.475,
+      "lng": 5.595,
+      "people": [
+        {
+          "id": "I268",
+          "roles": [
+            "Born"
+          ],
+          "year": 1804,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
       "id": "hm-melhus-rogaland-norway",
       "name": "Melhus, Rogaland, Norway",
       "region": "Rogaland, Norway",
@@ -30547,6 +31515,40 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-skigelstrand-vikedal-norway",
+      "name": "Skigelstrand, Vikedal, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.493,
+      "lng": 5.915,
+      "people": [
+        {
+          "id": "I272",
+          "roles": [
+            "Born"
+          ],
+          "year": 1774,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-skjoldastraumen-norway",
+      "name": "Skjoldastraumen, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.454,
+      "lng": 5.597,
+      "people": [
+        {
+          "id": "I270",
+          "roles": [
+            "Died"
+          ],
+          "year": 1844,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
       "id": "hm-south-cayuga-on",
       "name": "South Cayuga, ON",
       "region": "Haldimand, Ontario",
@@ -30578,6 +31580,23 @@ window.FAMILY_DATA = {
           ],
           "year": 1762,
           "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-stavanger-norway",
+      "name": "Stavanger, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 58.97,
+      "lng": 5.7331,
+      "people": [
+        {
+          "id": "I270",
+          "roles": [
+            "Born"
+          ],
+          "year": 1765,
+          "branch": "hanson"
         }
       ]
     },
@@ -31297,7 +32316,7 @@ window.FAMILY_DATA = {
         "label": "Flagged",
         "pct": 0,
         "count": 0,
-        "desc": "Zero contradictory, biologically impossible, or fabricated links found across all 112 families and 266 individuals."
+        "desc": "Zero contradictory, biologically impossible, or fabricated links found across all 116 families and 274 individuals."
       }
     ],
     "openNotes": [
