@@ -32602,13 +32602,43 @@ window.FAMILY_DATA = {
           "desc": "BOTH sides of Virginia's ancestry lived here: Brumbach patented 'Ill Will' near Hagerstown, while Peter Myers & Susan Teach rest at Broadfording Bible Brethren Cemetery."
         },
         {
+          "name": "Paris & Perche, France",
+          "region": "Île-de-France, Normandy & Poitou",
+          "lat": 48.8566,
+          "lng": 2.3522,
+          "year": "1575–1668",
+          "image": "media/artifacts/ship-emigrant.jpg",
+          "people": [
+            "I321",
+            "I322",
+            "I311",
+            "I312",
+            "I327",
+            "I328",
+            "I329",
+            "I330",
+            "I323",
+            "I324",
+            "I335",
+            "I337"
+          ],
+          "desc": "French origins of your New France founders: Parisian royal apothecary Louis Hébert (1617), Perche carpenter Zacharie Cloutier (1634), King's Attorney Louis Bolduc & Fille du Roi Élisabeth Hubert, Poitou patriarch Jean Allaire, and Normandy carpenter Claude Poulin."
+        },
+        {
           "name": "Sainte-Anne-de-Beaupré, Québec",
           "region": "Nouvelle-France → Ontario",
           "lat": 47.0244,
           "lng": -70.9286,
-          "year": "1727–1854",
+          "year": "1617–1854",
           "image": "media/places/bonavista.jpg",
           "people": [
+            "I321",
+            "I320",
+            "I311",
+            "I327",
+            "I328",
+            "I305",
+            "I295",
             "I229",
             "I230",
             "I227",
@@ -32618,7 +32648,7 @@ window.FAMILY_DATA = {
             "I223",
             "I210"
           ],
-          "desc": "Surprise French-Canadian roots on Virginia's Horton side! Jean Baptiste Bolduc (1727) and Louis-Marie Allaire (1746) lived along the St. Lawrence before Benjamin Allaire ('DeLair') moved via South Cayuga, Ontario to Ogle County, IL in 1854."
+          "desc": "Three years BEFORE the 1620 Mayflower, Louis Hébert & Marie Rollet founded Québec (1617), followed by Zacharie Cloutier (1634), Noël Simard, and Fille du Roi Élisabeth Hubert (1668). Their descendant Benjamin Allaire ('DeLair') moved via South Cayuga, Ontario to Ogle County, IL in 1854."
         },
         {
           "name": "Sheshequin & Dauphin Co., PA",
@@ -39172,6 +39202,20 @@ window.FAMILY_DATA = {
       "text": "Carpenters in Hjartdal, Norway built the notched-pine storehouse Risvolloftet (Riksantikvaren ID 86724) — still standing beside Anne Olsdatter Risvoll's childhood farm four centuries later."
     },
     {
+      "year": "1617",
+      "title": "Louis Hébert & Marie Rollet Found Québec (3 Years Before the Mayflower)",
+      "branch": "albright",
+      "people": [
+        "I321",
+        "I322",
+        "I319",
+        "I320"
+      ],
+      "image": "media/places/bonavista.jpg",
+      "context": "First permanent European settlers in Canada",
+      "text": "Parisian royal apothecary Louis Hébert sailed with Samuel de Champlain in 1617 — three years BEFORE the 1620 Mayflower! His son Guillaume married Hélène Desportes, celebrated as the first European child born in New France."
+    },
+    {
       "year": "1620",
       "title": "Elder William, Mary & Love Brewster Sail on the Mayflower",
       "branch": "parsons",
@@ -39184,6 +39228,32 @@ window.FAMILY_DATA = {
       "image": "media/artifacts/mayflower.jpg",
       "context": "Founding of Plymouth Colony",
       "text": "Your double 12th great-grandfather Elder William Brewster signed the Mayflower Compact and led Plymouth Colony's congregation alongside wife Mary and nine-year-old son Love."
+    },
+    {
+      "year": "1634",
+      "title": "Zacharie Cloutier Arrives from Perche, France",
+      "branch": "albright",
+      "people": [
+        "I311",
+        "I312",
+        "I309"
+      ],
+      "image": "media/places/bonavista.jpg",
+      "context": "The Perche migration to New France",
+      "text": "Master carpenter Zacharie Cloutier (c. 1590–1677) landed at Québec on June 4, 1634 — becoming one of French Canada's most celebrated founding pioneers, ancestor to millions of Québec descendants."
+    },
+    {
+      "year": "1668",
+      "title": "King's Attorney Louis Bolduc Marries Fille du Roi Élisabeth Hubert",
+      "branch": "albright",
+      "people": [
+        "I327",
+        "I328",
+        "I295"
+      ],
+      "image": "media/artifacts/ship-emigrant.jpg",
+      "context": "New France's golden era",
+      "text": "Carignan-Salières soldier and King's Attorney Louis Bolduc wed King's Daughter Élisabeth Hubert on August 20, 1668 at Notre-Dame de Québec — their marriage contract witnessed by Governor de Courcelle and Intendant Jean Talon."
     },
     {
       "year": "1658",
@@ -39594,7 +39664,11 @@ window.FAMILY_DATA = {
         },
         {
           "type": "p",
-          "text": "And tracing John A. Horton and Maggie Beck uncovered three more remarkable threads converging in Ogle County: Maggie's father David Beck (1809–1873) was a Pennsylvania Dutch gunsmith from Dauphin County; John's grandfather Sylvester Horton (1814–1862) fell in the Civil War and rests at Cave Hill National Cemetery in Louisville, Kentucky (his wife Abigail Cooley was the daughter of War of 1812 veteran Rufus Montague Cooley); and John's mother Eliza Jane DeLair (1843–1925) carried the anglicized French-Canadian surname Allaire — tracing straight back to 1720s Nouvelle-France parishes at Sainte-Anne-de-Beaupré and Saint-Joachim, Québec!"
+          "text": "And tracing John A. Horton and Maggie Beck uncovered three more remarkable threads converging in Ogle County: Maggie's father David Beck (1809–1873) was a Pennsylvania Dutch gunsmith from Dauphin County; John's grandfather Sylvester Horton (1814–1862) fell in the Civil War and rests at Cave Hill National Cemetery in Louisville, Kentucky (his wife Abigail Cooley was the daughter of War of 1812 veteran Rufus Montague Cooley); and John's mother Eliza Jane DeLair (1843–1925) carried the anglicized French-Canadian surname Allaire — unlocking a breathtaking 15-generation heritage in Nouvelle-France!"
+        },
+        {
+          "type": "p",
+          "text": "Three years BEFORE the 1620 Mayflower, royal apothecary Louis Hébert (1575–1627) and Marie Rollet arrived in Québec (1617) as the colony's first permanent European settlers; their son Guillaume wed Hélène Desportes, celebrated as the first European child born in New France. Alongside them in the Allaire–Bolduc–Simard–Poulin line stand 1634 Perche pioneer Zacharie Cloutier (c. 1590–1677), King's Attorney Louis Bolduc, and Fille du Roi Élisabeth Hubert — whose 1668 marriage contract was witnessed by Governor de Courcelle and Intendant Jean Talon. Even better: the Québec line weaves a triple pedigree collapse through Noël Simard dit Lombrette, Jean Gravel & Marie Cloutier, and 1639 Québec settlers Claude Poulin & Jeanne Mercier!"
         }
       ],
       "featuredPeople": [
@@ -39613,7 +39687,13 @@ window.FAMILY_DATA = {
         "I210",
         "I211",
         "I215",
-        "I227"
+        "I227",
+        "I321",
+        "I320",
+        "I311",
+        "I327",
+        "I328",
+        "I305"
       ]
     },
     {
@@ -39745,6 +39825,17 @@ window.FAMILY_DATA = {
       "actionLabel": "Open coverlet in dark lightbox",
       "actionType": "artifact",
       "targetId": "art-sherman-coverlets"
+    },
+    {
+      "id": "disc-quebec",
+      "kicker": "1617–1668 · Founding of Québec",
+      "title": "Before the Mayflower: Québec's 1617 Founder & a King's Daughter",
+      "branch": "albright",
+      "image": "media/places/bonavista.jpg",
+      "text": "Grandma Virginia's great-grandmother Eliza Jane DeLair ('Allaire') connects your family to THREE legends of New France: royal apothecary Louis Hébert & Marie Rollet (1617 — arriving THREE YEARS before the Mayflower, with daughter-in-law Hélène Desportes, first European child born in Québec), 1634 Perche pioneer Zacharie Cloutier, and King's Attorney Louis Bolduc & Fille du Roi Élisabeth Hubert — whose 1668 marriage contract was signed by Governor de Courcelle and Intendant Jean Talon. Plus a triple pedigree collapse through Simard, Gravel/Cloutier, and Poulin!",
+      "actionLabel": "Trace Louis Hébert in the Tree →",
+      "actionType": "person",
+      "targetId": "I321"
     },
     {
       "id": "disc-college",

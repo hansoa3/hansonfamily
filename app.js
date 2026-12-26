@@ -3056,9 +3056,9 @@
     book.innerHTML = `
       <header class="book-cover-head">
         <div class="hero-kicker">Start Here · Highlights of the Archive</div>
-        <h1>Six Remarkable Discoveries</h1>
+        <h1>Seven Remarkable Discoveries</h1>
         <p style="font-family:var(--serif);font-style:italic;font-size:17px;color:var(--ink-3);margin:0">
-          Six standout stories uncovered across four centuries of primary records, standing buildings, and museum collections
+          Seven standout stories uncovered across four centuries of primary records, standing buildings, and museum collections
         </p>
       </header>
       ${list
@@ -3117,6 +3117,7 @@
           }
           <div class="disc-actions-row">
             ${art ? `<button class="btn-dark" data-open-lightbox="${art.id}">Inspect Full Plate in Lightbox ↗</button>` : ""}
+            ${!art && d.actionType === "person" && people[d.targetId] ? `<button class="btn-dark" data-jump-tree-person="${d.targetId}">${esc(d.actionLabel || "Open in Family Tree →")}</button>` : ""}
             ${conn ? `<button class="btn-glass" data-open-connect="${conn.pair}">${esc(conn.label)}</button>` : ""}
             ${links
               .slice(0, 1)
