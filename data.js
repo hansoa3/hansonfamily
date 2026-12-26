@@ -1,12 +1,12 @@
 // Auto-generated from tree.ged by scripts/build_site_data.py
 window.FAMILY_DATA = {
   "meta": {
-    "totalPeople": 274,
-    "totalFamilies": 116,
-    "totalSources": 61,
+    "totalPeople": 278,
+    "totalFamilies": 119,
+    "totalSources": 62,
     "totalArtifacts": 24,
     "totalGenerations": 13,
-    "totalFanSlots": 250,
+    "totalFanSlots": 254,
     "yearSpan": "1471 – 2017"
   },
   "branches": {
@@ -182,6 +182,8 @@ window.FAMILY_DATA = {
       "I268",
       "I52",
       "I88",
+      "I275",
+      "I276",
       "I205",
       "I206",
       "I201",
@@ -242,6 +244,8 @@ window.FAMILY_DATA = {
       "I270",
       "I271",
       "I272",
+      "I277",
+      "I278",
       "I207",
       "I208",
       "I203",
@@ -651,6 +655,38 @@ window.FAMILY_DATA = {
       "gen": 3,
       "idx": 3,
       "total": 8
+    },
+    {
+      "id": "I275",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 4,
+      "idx": 6,
+      "total": 16
+    },
+    {
+      "id": "I277",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 5,
+      "idx": 12,
+      "total": 32
+    },
+    {
+      "id": "I276",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 4,
+      "idx": 7,
+      "total": 16
+    },
+    {
+      "id": "I278",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 5,
+      "idx": 14,
+      "total": 32
     },
     {
       "id": "I6",
@@ -3669,21 +3705,24 @@ window.FAMILY_DATA = {
     "I17": {
       "id": "I17",
       "name": "Augusta Agatha Stockland",
-      "nick": "",
+      "nick": "Agathe Pedersdatter",
       "sex": "F",
       "birth": "2 Aug 1842",
-      "birthPlace": "Hardanger, Hordaland, Norway",
+      "birthPlace": "Frøstad, Kvam, Hardanger, Hordaland, Norway",
       "death": "Oct 1932",
       "deathPlace": "Illinois, USA",
       "burial": "",
       "occu": "",
-      "immi": "",
-      "immiPlace": "",
+      "immi": "1857",
+      "immiPlace": "LaSalle, Illinois, USA",
       "resi": "",
       "sources": [
+        "S62",
         "S27"
       ],
-      "famc": [],
+      "famc": [
+        "F117"
+      ],
       "fams": [
         "F9"
       ],
@@ -3691,7 +3730,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "hanson",
       "gen": 3,
-      "note": "Recorded as Augusta Stockland Bergeson (2 Aug 1842 - Oct 1932); Earlville Leader obituary notes she was born in Hardanger, Norway, moved as a child with her parents to Skjold, Rogaland (where she was confirmed), emigrated to Illinois, and married Civil War veteran Ole Bergeson in Earlville, IL in 1863.",
+      "note": "Baptized Agathe on 14 Aug 1842 in Kvam, Hardanger (born 2 Aug 1842, Digitalarkivet pd00000040330715, p. 43 #37), daughter of Peder Olsen Frøstad and Guro Sjursdatter Bergstø. Moved as a child to Stakland (Stokland/Stockland) in Skjold, Rogaland; her father obtained a passport to North America on 15 Apr 1857 (pe00000000238478). Married Civil War veteran Ole Bergeson in Earlville, IL in 1863.",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -3717,8 +3756,14 @@ window.FAMILY_DATA = {
         {
           "type": "Birth",
           "date": "2 Aug 1842",
-          "place": "Hardanger, Hordaland, Norway",
-          "detail": "Born 2 Aug 1842 in Hardanger, Hordaland, Norway"
+          "place": "Frøstad, Kvam, Hardanger, Hordaland, Norway",
+          "detail": "Born 2 Aug 1842 in Frøstad, Kvam, Hardanger, Hordaland, Norway"
+        },
+        {
+          "type": "Immigration",
+          "date": "1857",
+          "place": "LaSalle, Illinois, USA",
+          "detail": "Arrived 1857 at LaSalle, Illinois, USA"
         },
         {
           "type": "Marriage",
@@ -3735,9 +3780,9 @@ window.FAMILY_DATA = {
         }
       ],
       "confidence": {
-        "grade": "B",
-        "label": "Strong",
-        "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
       }
     },
     "I18": {
@@ -22681,6 +22726,284 @@ window.FAMILY_DATA = {
         "label": "Strong",
         "detail": "Supported by reputable published family histories, regional bygdebøker (farm books), obituaries, or corroborated archival compilations with zero conflicting evidence."
       }
+    },
+    "I275": {
+      "id": "I275",
+      "name": "Peder Olsen Frøstad",
+      "nick": "Peder Olsen Stakland",
+      "sex": "M",
+      "birth": "abt 1817",
+      "birthPlace": "Frøstad, Kvam, Hardanger, Hordaland, Norway",
+      "death": "1903",
+      "deathPlace": "LaSalle, Illinois, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "1857",
+      "immiPlace": "LaSalle, Illinois, USA",
+      "resi": "",
+      "sources": [
+        "S62"
+      ],
+      "famc": [
+        "F118"
+      ],
+      "fams": [
+        "F117"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 4,
+      "note": "Son of Ole Olsen; married Guro Sjursdatter Bergstø on 22 May 1842 in Kvam, Hardanger (Digitalarkivet pv00000008772102, p. 94 #17). Moved to Stakland (Stokland/Stockland), Skjold, Rogaland, from which his daughter Augusta took the American surname Stockland. Obtained his Ryfylke bailiff passport for North America on 15 Apr 1857 (age 39, Digitalarkivet pe00000000238478).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 4,
+          "label": "2nd great-grandfather",
+          "chain": [
+            "I275",
+            "I17",
+            "I15",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1817",
+          "place": "Frøstad, Kvam, Hardanger, Hordaland, Norway",
+          "detail": "Born abt 1817 in Frøstad, Kvam, Hardanger, Hordaland, Norway"
+        },
+        {
+          "type": "Immigration",
+          "date": "1857",
+          "place": "LaSalle, Illinois, USA",
+          "detail": "Arrived 1857 at LaSalle, Illinois, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "22 May 1842",
+          "place": "Kvam, Hardanger, Hordaland, Norway",
+          "detail": "Married Guro Sjursdatter Bergstø in Kvam, Hardanger, Hordaland, Norway",
+          "targetId": "I276"
+        },
+        {
+          "type": "Death",
+          "date": "1903",
+          "place": "LaSalle, Illinois, USA",
+          "detail": "Passed away 1903 in LaSalle, Illinois, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I276": {
+      "id": "I276",
+      "name": "Guro Sjursdatter Bergstø",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1811",
+      "birthPlace": "Bergstø, Kvam, Hardanger, Hordaland, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "1857",
+      "immiPlace": "LaSalle, Illinois, USA",
+      "resi": "",
+      "sources": [
+        "S62"
+      ],
+      "famc": [
+        "F119"
+      ],
+      "fams": [
+        "F117"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 4,
+      "note": "Daughter of Sjur Kittelsen; married Peder Olsen Frøstad on 22 May 1842 in Kvam, Hardanger (Digitalarkivet pv00000008772102, p. 94 #17). Named as mother on daughter Agathe's 14 Aug 1842 Kvam baptism (pd00000040330715).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 4,
+          "label": "2nd great-grandmother",
+          "chain": [
+            "I276",
+            "I17",
+            "I15",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "2nd great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1811",
+          "place": "Bergstø, Kvam, Hardanger, Hordaland, Norway",
+          "detail": "Born abt 1811 in Bergstø, Kvam, Hardanger, Hordaland, Norway"
+        },
+        {
+          "type": "Immigration",
+          "date": "1857",
+          "place": "LaSalle, Illinois, USA",
+          "detail": "Arrived 1857 at LaSalle, Illinois, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "22 May 1842",
+          "place": "Kvam, Hardanger, Hordaland, Norway",
+          "detail": "Married Peder Olsen Frøstad in Kvam, Hardanger, Hordaland, Norway",
+          "targetId": "I275"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I277": {
+      "id": "I277",
+      "name": "Ole Olsen",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1790",
+      "birthPlace": "Kvam, Hardanger, Hordaland, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S62"
+      ],
+      "famc": [],
+      "fams": [
+        "F118"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 5,
+      "note": "Named as groom's father (brudgommens far) on Peder Olsen Frøstad's 22 May 1842 marriage in Kvam, Hardanger (Digitalarkivet pv00000008772102, p. 94 #17).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I277",
+            "I275",
+            "I17",
+            "I15",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1790",
+          "place": "Kvam, Hardanger, Hordaland, Norway",
+          "detail": "Born abt 1790 in Kvam, Hardanger, Hordaland, Norway"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I278": {
+      "id": "I278",
+      "name": "Sjur Kittelsen",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1785",
+      "birthPlace": "Kvam, Hardanger, Hordaland, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S62"
+      ],
+      "famc": [],
+      "fams": [
+        "F119"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 5,
+      "note": "Named as bride's father (bruras far) on Guro Sjursdatter Bergstø's 22 May 1842 marriage in Kvam, Hardanger (Digitalarkivet pv00000008772102, p. 94 #17).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I278",
+            "I276",
+            "I17",
+            "I15",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1785",
+          "place": "Kvam, Hardanger, Hordaland, Norway",
+          "detail": "Born abt 1785 in Kvam, Hardanger, Hordaland, Norway"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     }
   },
   "families": [
@@ -24265,6 +24588,44 @@ window.FAMILY_DATA = {
       "place": "",
       "note": "",
       "sources": []
+    },
+    {
+      "id": "F117",
+      "husb": "I275",
+      "wife": "I276",
+      "chil": [
+        "I17"
+      ],
+      "marr": "22 May 1842",
+      "place": "Kvam, Hardanger, Hordaland, Norway",
+      "note": "",
+      "sources": [
+        "S62"
+      ]
+    },
+    {
+      "id": "F118",
+      "husb": "I277",
+      "wife": null,
+      "chil": [
+        "I275"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F119",
+      "husb": "I278",
+      "wife": null,
+      "chil": [
+        "I276"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
     }
   ],
   "sources": {
@@ -24782,6 +25143,13 @@ window.FAMILY_DATA = {
       "id": "S61",
       "title": "Skjold / Tysvær / Vikebygd Gards- og ættesoge (Farm Books) & WikiTree Profiles (Roaldson-2, Holgersdatter-15, Sjurson-69, Kronborg-30, Olson-4951, Oddsdatter-11, Bårdson-27, Roaldsdotter-6)",
       "pub": "Vagshaug.no / Cronberg-Ipsen.dk / WikiTree / Rogaland Farm Books",
+      "note": "",
+      "recordIds": []
+    },
+    "S62": {
+      "id": "S62",
+      "title": "Kvam Parish Register (1238Q, 1832-1843) & Ryfylke Bailiff Passport Protocol (1857): Digitalarkivet pd00000040330715 (Agathe b. 2 Aug 1842), pv00000008772102 (22 May 1842 marriage) & pe00000000238478 (15 Apr 1857 Stakland, Skjold passport to Nord-Amerika)",
+      "pub": "The National Archives of Norway (Digitalarkivet, digitalarkivet.no)",
       "note": "",
       "recordIds": []
     }
@@ -28301,6 +28669,47 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-kvam-hardanger-norway",
+      "name": "Kvam, Hardanger, Norway",
+      "region": "Hordaland, Norway",
+      "lat": 60.368,
+      "lng": 6.144,
+      "people": [
+        {
+          "id": "I278",
+          "roles": [
+            "Born"
+          ],
+          "year": 1785,
+          "branch": "hanson"
+        },
+        {
+          "id": "I277",
+          "roles": [
+            "Born"
+          ],
+          "year": 1790,
+          "branch": "hanson"
+        },
+        {
+          "id": "I275",
+          "roles": [
+            "Married"
+          ],
+          "year": 1842,
+          "branch": "hanson"
+        },
+        {
+          "id": "I276",
+          "roles": [
+            "Married"
+          ],
+          "year": 1842,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
       "id": "hm-lebanon-ct",
       "name": "Lebanon, CT",
       "region": "New London County, Connecticut",
@@ -29735,6 +30144,31 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-fr-stad-kvam-norway",
+      "name": "Frøstad, Kvam, Norway",
+      "region": "Hardanger, Hordaland, Norway",
+      "lat": 60.352,
+      "lng": 6.135,
+      "people": [
+        {
+          "id": "I275",
+          "roles": [
+            "Born"
+          ],
+          "year": 1817,
+          "branch": "hanson"
+        },
+        {
+          "id": "I17",
+          "roles": [
+            "Born"
+          ],
+          "year": 1842,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
       "id": "hm-greenville-il",
       "name": "Greenville, IL",
       "region": "Bond County, Illinois",
@@ -30475,6 +30909,23 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-bergst-kvam-norway",
+      "name": "Bergstø, Kvam, Norway",
+      "region": "Hardanger, Hordaland, Norway",
+      "lat": 60.365,
+      "lng": 6.165,
+      "people": [
+        {
+          "id": "I276",
+          "roles": [
+            "Born"
+          ],
+          "year": 1811,
+          "branch": "hanson"
+        }
+      ]
+    },
+    {
       "id": "hm-brattest-tysv-r-norway",
       "name": "Brattestø, Tysvær, Norway",
       "region": "Rogaland, Norway",
@@ -30898,23 +31349,6 @@ window.FAMILY_DATA = {
           ],
           "year": 1810,
           "branch": "albright"
-        }
-      ]
-    },
-    {
-      "id": "hm-hardanger-norway",
-      "name": "Hardanger, Norway",
-      "region": "Hordaland, Norway",
-      "lat": 60.22,
-      "lng": 6.35,
-      "people": [
-        {
-          "id": "I17",
-          "roles": [
-            "Born"
-          ],
-          "year": 1842,
-          "branch": "hanson"
         }
       ]
     },
@@ -32316,7 +32750,7 @@ window.FAMILY_DATA = {
         "label": "Flagged",
         "pct": 0,
         "count": 0,
-        "desc": "Zero contradictory, biologically impossible, or fabricated links found across all 116 families and 274 individuals."
+        "desc": "Zero contradictory, biologically impossible, or fabricated links found across all 119 families and 278 individuals."
       }
     ],
     "openNotes": [
