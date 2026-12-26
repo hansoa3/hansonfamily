@@ -151,10 +151,29 @@
   // =========================================================================
   // ROUTING & CONTEXTUAL CHROME
   // =========================================================================
+  // Subtle GoatCounter SPA hash-view tracker (skips initial load to avoid double-counting)
+  let _lastTrackedView = null;
+  function trackView(view) {
+    if (_lastTrackedView === null) {
+      _lastTrackedView = view;
+      return;
+    }
+    if (view === _lastTrackedView) return;
+    _lastTrackedView = view;
+    if (window.goatcounter && typeof window.goatcounter.count === "function") {
+      const label = view.charAt(0).toUpperCase() + view.slice(1);
+      window.goatcounter.count({
+        path: `${location.pathname}#${view}`,
+        title: `Hanson · Parsons Archive — ${label}`,
+      });
+    }
+  }
+
   function navigate(view, opts = {}) {
     const valid = ["home", "discoveries", "tree", "map", "artifacts", "timeline", "chronicle"];
     if (!valid.includes(view)) view = "home";
     state.view = view;
+    trackView(view);
     stopTourPlayback();
     hideTooltip();
 
