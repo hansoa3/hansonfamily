@@ -1,12 +1,12 @@
 // Auto-generated from tree.ged by scripts/build_site_data.py
 window.FAMILY_DATA = {
   "meta": {
-    "totalPeople": 338,
-    "totalFamilies": 149,
-    "totalSources": 63,
+    "totalPeople": 379,
+    "totalFamilies": 171,
+    "totalSources": 65,
     "totalArtifacts": 24,
     "totalGenerations": 13,
-    "totalFanSlots": 324,
+    "totalFanSlots": 370,
     "yearSpan": "1471 – 2017"
   },
   "branches": {
@@ -318,7 +318,11 @@ window.FAMILY_DATA = {
       "I33",
       "I97",
       "I100",
-      "I101"
+      "I101",
+      "I344",
+      "I345",
+      "I358",
+      "I359"
     ],
     "7": [
       "I112",
@@ -342,7 +346,19 @@ window.FAMILY_DATA = {
       "I283",
       "I284",
       "I285",
-      "I286"
+      "I286",
+      "I346",
+      "I347",
+      "I348",
+      "I349",
+      "I356",
+      "I357",
+      "I360",
+      "I361",
+      "I372",
+      "I373",
+      "I378",
+      "I379"
     ],
     "8": [
       "I114",
@@ -370,7 +386,15 @@ window.FAMILY_DATA = {
       "I299",
       "I300",
       "I301",
-      "I302"
+      "I302",
+      "I339",
+      "I340",
+      "I350",
+      "I351",
+      "I362",
+      "I363",
+      "I374",
+      "I375"
     ],
     "9": [
       "I38",
@@ -394,7 +418,16 @@ window.FAMILY_DATA = {
       "I331",
       "I332",
       "I333",
-      "I334"
+      "I334",
+      "I341",
+      "I342",
+      "I343",
+      "I352",
+      "I353",
+      "I364",
+      "I365",
+      "I376",
+      "I377"
     ],
     "10": [
       "I40",
@@ -408,7 +441,13 @@ window.FAMILY_DATA = {
       "I323",
       "I324",
       "I335",
-      "I336"
+      "I336",
+      "I354",
+      "I355",
+      "I366",
+      "I367",
+      "I368",
+      "I369"
     ],
     "11": [
       "I42",
@@ -418,7 +457,9 @@ window.FAMILY_DATA = {
       "I319",
       "I320",
       "I337",
-      "I338"
+      "I338",
+      "I370",
+      "I371"
     ],
     "12": [
       "I48",
@@ -493,6 +534,46 @@ window.FAMILY_DATA = {
       "total": 128
     },
     {
+      "id": "I339",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 8,
+      "idx": 0,
+      "total": 256
+    },
+    {
+      "id": "I341",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 9,
+      "idx": 0,
+      "total": 512
+    },
+    {
+      "id": "I342",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 9,
+      "idx": 1,
+      "total": 512
+    },
+    {
+      "id": "I340",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 8,
+      "idx": 1,
+      "total": 256
+    },
+    {
+      "id": "I343",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 9,
+      "idx": 2,
+      "total": 512
+    },
+    {
       "id": "I117",
       "branch": "hanson",
       "quad": 0,
@@ -515,6 +596,38 @@ window.FAMILY_DATA = {
       "gen": 5,
       "idx": 1,
       "total": 32
+    },
+    {
+      "id": "I344",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 6,
+      "idx": 2,
+      "total": 64
+    },
+    {
+      "id": "I346",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 7,
+      "idx": 4,
+      "total": 128
+    },
+    {
+      "id": "I347",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 7,
+      "idx": 5,
+      "total": 128
+    },
+    {
+      "id": "I345",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 6,
+      "idx": 3,
+      "total": 64
     },
     {
       "id": "I268",
@@ -619,6 +732,46 @@ window.FAMILY_DATA = {
       "gen": 8,
       "idx": 50,
       "total": 256
+    },
+    {
+      "id": "I339",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 9,
+      "idx": 100,
+      "total": 512
+    },
+    {
+      "id": "I341",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 10,
+      "idx": 200,
+      "total": 1024
+    },
+    {
+      "id": "I342",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 10,
+      "idx": 201,
+      "total": 1024
+    },
+    {
+      "id": "I340",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 9,
+      "idx": 101,
+      "total": 512
+    },
+    {
+      "id": "I343",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 10,
+      "idx": 202,
+      "total": 1024
     },
     {
       "id": "I117",
@@ -1197,12 +1350,92 @@ window.FAMILY_DATA = {
       "total": 64
     },
     {
+      "id": "I348",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 7,
+      "idx": 72,
+      "total": 128
+    },
+    {
+      "id": "I350",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 144,
+      "total": 256
+    },
+    {
+      "id": "I352",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 288,
+      "total": 512
+    },
+    {
+      "id": "I354",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 10,
+      "idx": 576,
+      "total": 1024
+    },
+    {
+      "id": "I355",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 10,
+      "idx": 577,
+      "total": 1024
+    },
+    {
+      "id": "I353",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 9,
+      "idx": 289,
+      "total": 512
+    },
+    {
+      "id": "I351",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 145,
+      "total": 256
+    },
+    {
+      "id": "I349",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 7,
+      "idx": 73,
+      "total": 128
+    },
+    {
       "id": "I222",
       "branch": "albright",
       "quad": 1,
       "gen": 6,
       "idx": 37,
       "total": 64
+    },
+    {
+      "id": "I356",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 7,
+      "idx": 74,
+      "total": 128
+    },
+    {
+      "id": "I357",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 7,
+      "idx": 75,
+      "total": 128
     },
     {
       "id": "I216",
@@ -2261,6 +2494,118 @@ window.FAMILY_DATA = {
       "total": 32
     },
     {
+      "id": "I358",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 6,
+      "idx": 32,
+      "total": 64
+    },
+    {
+      "id": "I360",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 7,
+      "idx": 64,
+      "total": 128
+    },
+    {
+      "id": "I362",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 8,
+      "idx": 128,
+      "total": 256
+    },
+    {
+      "id": "I364",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 9,
+      "idx": 256,
+      "total": 512
+    },
+    {
+      "id": "I368",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 10,
+      "idx": 512,
+      "total": 1024
+    },
+    {
+      "id": "I370",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 11,
+      "idx": 1024,
+      "total": 2048
+    },
+    {
+      "id": "I371",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 11,
+      "idx": 1025,
+      "total": 2048
+    },
+    {
+      "id": "I369",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 10,
+      "idx": 513,
+      "total": 1024
+    },
+    {
+      "id": "I365",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 9,
+      "idx": 257,
+      "total": 512
+    },
+    {
+      "id": "I366",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 10,
+      "idx": 514,
+      "total": 1024
+    },
+    {
+      "id": "I367",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 10,
+      "idx": 515,
+      "total": 1024
+    },
+    {
+      "id": "I363",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 8,
+      "idx": 129,
+      "total": 256
+    },
+    {
+      "id": "I361",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 7,
+      "idx": 65,
+      "total": 128
+    },
+    {
+      "id": "I359",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 6,
+      "idx": 33,
+      "total": 64
+    },
+    {
       "id": "I260",
       "branch": "parsons",
       "quad": 2,
@@ -2293,12 +2638,76 @@ window.FAMILY_DATA = {
       "total": 64
     },
     {
+      "id": "I372",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 7,
+      "idx": 72,
+      "total": 128
+    },
+    {
+      "id": "I374",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 8,
+      "idx": 144,
+      "total": 256
+    },
+    {
+      "id": "I376",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 9,
+      "idx": 288,
+      "total": 512
+    },
+    {
+      "id": "I375",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 8,
+      "idx": 145,
+      "total": 256
+    },
+    {
+      "id": "I377",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 9,
+      "idx": 290,
+      "total": 512
+    },
+    {
+      "id": "I373",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 7,
+      "idx": 73,
+      "total": 128
+    },
+    {
       "id": "I264",
       "branch": "parsons",
       "quad": 2,
       "gen": 6,
       "idx": 37,
       "total": 64
+    },
+    {
+      "id": "I378",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 7,
+      "idx": 74,
+      "total": 128
+    },
+    {
+      "id": "I379",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 7,
+      "idx": 75,
+      "total": 128
     },
     {
       "id": "I262",
@@ -12202,7 +12611,9 @@ window.FAMILY_DATA = {
       "sources": [
         "S33"
       ],
-      "famc": [],
+      "famc": [
+        "F150"
+      ],
       "fams": [
         "F60"
       ],
@@ -19223,7 +19634,9 @@ window.FAMILY_DATA = {
       "sources": [
         "S50"
       ],
-      "famc": [],
+      "famc": [
+        "F155"
+      ],
       "fams": [
         "F91"
       ],
@@ -19298,7 +19711,9 @@ window.FAMILY_DATA = {
       "sources": [
         "S50"
       ],
-      "famc": [],
+      "famc": [
+        "F159"
+      ],
       "fams": [
         "F91"
       ],
@@ -20945,7 +21360,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "albright",
       "gen": 3,
-      "note": "FamilySearch LHD1-DDG (20 primary sources: 1850 Mifflin Twp PA & 1860/1870 Ogle Co. IL Censuses, plus 13 Illinois marriage/death records of her children confirming her maiden name Fagley/Fegly). Married gunsmith David Beck in 1836 in Dauphin Co., PA. (Unverified crowd-tree parent links to Jacob Fegley/Elizabeth Kohler were intentionally excluded pending primary proof.)",
+      "note": "FamilySearch LHD1-DDG (20 primary sources: 1850 Mifflin Twp PA & 1860/1870 Ogle Co. IL Censuses, plus 13 Illinois marriage/death records of her children confirming her maiden name Fagley/Fegly). Married gunsmith David Beck in 1836 in Dauphin Co., PA. (Exhaustive Dec 2026 audit of FamilySearch LHD1-DDG, LC88-K81, LC88-K6N, PA Births 1681005, Dauphin Co. Will Books 1F-1G 1845-1869, and Orphans' Court Index 1785-1937 confirmed zero primary proof connecting Susanna to Jacob Fegley/Elizabeth Kohler — who lived near another contemporary Susannah Fegley b. 1816 m. Martin Row — so parentage remains honestly documented as an open brick wall.)",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -22148,7 +22563,9 @@ window.FAMILY_DATA = {
       "sources": [
         "S57"
       ],
-      "famc": [],
+      "famc": [
+        "F160"
+      ],
       "fams": [
         "F105"
       ],
@@ -22452,7 +22869,9 @@ window.FAMILY_DATA = {
       "sources": [
         "S57"
       ],
-      "famc": [],
+      "famc": [
+        "F167"
+      ],
       "fams": [
         "F107"
       ],
@@ -22527,7 +22946,9 @@ window.FAMILY_DATA = {
       "sources": [
         "S57"
       ],
-      "famc": [],
+      "famc": [
+        "F171"
+      ],
       "fams": [
         "F107"
       ],
@@ -23000,7 +23421,9 @@ window.FAMILY_DATA = {
         "S61",
         "S60"
       ],
-      "famc": [],
+      "famc": [
+        "F153"
+      ],
       "fams": [
         "F114"
       ],
@@ -28558,6 +28981,3067 @@ window.FAMILY_DATA = {
         "label": "Proven",
         "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
       }
+    },
+    "I339": {
+      "id": "I339",
+      "name": "Sjur Gunnarson Romsaland",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1634",
+      "birthPlace": "Romsaland, Skjold, Rogaland, Norway",
+      "death": "abt 1708",
+      "deathPlace": "Romsaland, Skjold, Rogaland, Norway",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S64"
+      ],
+      "famc": [
+        "F151"
+      ],
+      "fams": [
+        "F150"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 8,
+      "note": "Son of Gunnar Rasmusson Romsaland and Ragnilla Torbjørnsdotter; father of double Hanson/Aursland ancestor Bard Sjursen Bjordal (@I116@).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I339",
+            "I116",
+            "I273",
+            "I269",
+            "I267",
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        },
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I339",
+            "I116",
+            "I113",
+            "I86",
+            "I84",
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandfather (2 paths to Jim)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1634",
+          "place": "Romsaland, Skjold, Rogaland, Norway",
+          "detail": "Born abt 1634 in Romsaland, Skjold, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1662",
+          "place": "Skjold, Rogaland, Norway",
+          "detail": "Married Siri Bårdsdotter Aukland in Skjold, Rogaland, Norway",
+          "targetId": "I340"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1708",
+          "place": "Romsaland, Skjold, Rogaland, Norway",
+          "detail": "Passed away abt 1708 in Romsaland, Skjold, Rogaland, Norway"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I340": {
+      "id": "I340",
+      "name": "Siri Bårdsdotter Aukland",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1634",
+      "birthPlace": "Aukland, Skjold, Rogaland, Norway",
+      "death": "abt 1670",
+      "deathPlace": "Brattestø, Skjold, Rogaland, Norway",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S64"
+      ],
+      "famc": [
+        "F152"
+      ],
+      "fams": [
+        "F150"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 8,
+      "note": "Daughter of Bård Osmundson Aukland; first wife of Sjur Gunnarson Romsaland and mother of Bard Sjursen Bjordal (@I116@).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I340",
+            "I116",
+            "I273",
+            "I269",
+            "I267",
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        },
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I340",
+            "I116",
+            "I113",
+            "I86",
+            "I84",
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandmother (2 paths to Jim)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1634",
+          "place": "Aukland, Skjold, Rogaland, Norway",
+          "detail": "Born abt 1634 in Aukland, Skjold, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1662",
+          "place": "Skjold, Rogaland, Norway",
+          "detail": "Married Sjur Gunnarson Romsaland in Skjold, Rogaland, Norway",
+          "targetId": "I339"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1670",
+          "place": "Brattestø, Skjold, Rogaland, Norway",
+          "detail": "Passed away abt 1670 in Brattestø, Skjold, Rogaland, Norway"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I341": {
+      "id": "I341",
+      "name": "Gunnar Rasmusson Romsaland",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1600",
+      "birthPlace": "Romsaland, Skjold, Rogaland, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S64"
+      ],
+      "famc": [],
+      "fams": [
+        "F151"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 9,
+      "note": "Early 1600s farmer at Romsaland, Skjold, Rogaland; double ancestor of Jim Hanson via Bard Sjursen Bjordal.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I341",
+            "I339",
+            "I116",
+            "I273",
+            "I269",
+            "I267",
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        },
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 10,
+          "label": "8th great-grandfather",
+          "chain": [
+            "I341",
+            "I339",
+            "I116",
+            "I113",
+            "I86",
+            "I84",
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandfather (2 paths to Jim)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1600",
+          "place": "Romsaland, Skjold, Rogaland, Norway",
+          "detail": "Born abt 1600 in Romsaland, Skjold, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Ragnilla Torbjørnsdotter",
+          "targetId": "I342"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I342": {
+      "id": "I342",
+      "name": "Ragnilla Torbjørnsdotter",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1605",
+      "birthPlace": "Skjold, Rogaland, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S64"
+      ],
+      "famc": [],
+      "fams": [
+        "F151"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 9,
+      "note": "Wife of Gunnar Rasmusson Romsaland.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I342",
+            "I339",
+            "I116",
+            "I273",
+            "I269",
+            "I267",
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        },
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 10,
+          "label": "8th great-grandmother",
+          "chain": [
+            "I342",
+            "I339",
+            "I116",
+            "I113",
+            "I86",
+            "I84",
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandmother (2 paths to Jim)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1605",
+          "place": "Skjold, Rogaland, Norway",
+          "detail": "Born abt 1605 in Skjold, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Gunnar Rasmusson Romsaland",
+          "targetId": "I341"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I343": {
+      "id": "I343",
+      "name": "Bård Osmundson Aukland",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1600",
+      "birthPlace": "Aukland, Skjold, Rogaland, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S64"
+      ],
+      "famc": [],
+      "fams": [
+        "F152"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 9,
+      "note": "Early 1600s farmer at Aukland, Skjold, Rogaland; father of Siri Bårdsdotter Aukland.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I343",
+            "I340",
+            "I116",
+            "I273",
+            "I269",
+            "I267",
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        },
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 10,
+          "label": "8th great-grandfather",
+          "chain": [
+            "I343",
+            "I340",
+            "I116",
+            "I113",
+            "I86",
+            "I84",
+            "I83",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandfather (2 paths to Jim)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1600",
+          "place": "Aukland, Skjold, Rogaland, Norway",
+          "detail": "Born abt 1600 in Aukland, Skjold, Rogaland, Norway"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I344": {
+      "id": "I344",
+      "name": "Johannes Cronborg",
+      "nick": "Johannes Kronborg",
+      "sex": "M",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S64"
+      ],
+      "famc": [
+        "F154"
+      ],
+      "fams": [
+        "F153"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 6,
+      "note": "Baptized 19 Sep 1741 in Stavanger Domkirken / Frue sogn; son of Søren Christian Cronberg and Maren Olsdatter Schøning. Father of Anna Johanna Johannesdatter Kronborg (bapt. 6 Jun 1765, Domkirken, Stavanger).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I344",
+            "I270",
+            "I267",
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Dorothea Siursdatter",
+          "targetId": "I345"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I345": {
+      "id": "I345",
+      "name": "Dorothea Siursdatter",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1742",
+      "birthPlace": "Stavanger, Rogaland, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S64"
+      ],
+      "famc": [],
+      "fams": [
+        "F153"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 6,
+      "note": "Wife of Johannes Cronborg and mother of Anna Johanna Johannesdatter Kronborg.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 6,
+          "label": "4th great-grandmother",
+          "chain": [
+            "I345",
+            "I270",
+            "I267",
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1742",
+          "place": "Stavanger, Rogaland, Norway",
+          "detail": "Born abt 1742 in Stavanger, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Johannes Cronborg",
+          "targetId": "I344"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I346": {
+      "id": "I346",
+      "name": "Søren Christian Cronberg",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1710",
+      "birthPlace": "Stavanger, Rogaland, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S64"
+      ],
+      "famc": [],
+      "fams": [
+        "F154"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 7,
+      "note": "Stavanger Cronberg/Kronborg family; father of Johannes Cronborg (bapt. 1741).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I346",
+            "I344",
+            "I270",
+            "I267",
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1710",
+          "place": "Stavanger, Rogaland, Norway",
+          "detail": "Born abt 1710 in Stavanger, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Maren Olsdatter Schøning",
+          "targetId": "I347"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I347": {
+      "id": "I347",
+      "name": "Maren Olsdatter Schøning",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1715",
+      "birthPlace": "Stavanger, Rogaland, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S64"
+      ],
+      "famc": [],
+      "fams": [
+        "F154"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 7,
+      "note": "Wife of Søren Christian Cronberg in Stavanger, Rogaland.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I347",
+            "I344",
+            "I270",
+            "I267",
+            "I50",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1715",
+          "place": "Stavanger, Rogaland, Norway",
+          "detail": "Born abt 1715 in Stavanger, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Søren Christian Cronberg",
+          "targetId": "I346"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I348": {
+      "id": "I348",
+      "name": "Simon Cooley",
+      "nick": "",
+      "sex": "M",
+      "birth": "3 Sep 1720",
+      "birthPlace": "Sunderland, Franklin, Massachusetts, USA",
+      "death": "1805",
+      "deathPlace": "Sunderland, Franklin, Massachusetts, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [
+        "F156"
+      ],
+      "fams": [
+        "F155"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 7,
+      "note": "Son of Ensign Simon Cooley (1687-1746) and Elizabeth Gunn. Married Bethia Ashley on 26 Oct 1752 in Sunderland, MA; father of Revolutionary War soldier Martin Cooley.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I348",
+            "I221",
+            "I215",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "3 Sep 1720",
+          "place": "Sunderland, Franklin, Massachusetts, USA",
+          "detail": "Born 3 Sep 1720 in Sunderland, Franklin, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "26 Oct 1752",
+          "place": "Sunderland, Franklin, Massachusetts, USA",
+          "detail": "Married Bethia Ashley in Sunderland, Franklin, Massachusetts, USA",
+          "targetId": "I349"
+        },
+        {
+          "type": "Death",
+          "date": "1805",
+          "place": "Sunderland, Franklin, Massachusetts, USA",
+          "detail": "Passed away 1805 in Sunderland, Franklin, Massachusetts, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I349": {
+      "id": "I349",
+      "name": "Bethia Ashley",
+      "nick": "",
+      "sex": "F",
+      "birth": "1733",
+      "birthPlace": "Sunderland, Franklin, Massachusetts, USA",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F155"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 7,
+      "note": "Married Simon Cooley on 26 Oct 1752 in Sunderland, MA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I349",
+            "I221",
+            "I215",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1733",
+          "place": "Sunderland, Franklin, Massachusetts, USA",
+          "detail": "Born 1733 in Sunderland, Franklin, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "26 Oct 1752",
+          "place": "Sunderland, Franklin, Massachusetts, USA",
+          "detail": "Married Simon Cooley in Sunderland, Franklin, Massachusetts, USA",
+          "targetId": "I348"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I350": {
+      "id": "I350",
+      "name": "Simon Cooley",
+      "nick": "",
+      "sex": "M",
+      "birth": "6 Mar 1687",
+      "birthPlace": "Springfield, Hampden, Massachusetts, USA",
+      "death": "1746",
+      "deathPlace": "Sunderland, Franklin, Massachusetts, USA",
+      "burial": "",
+      "occu": "Tavern Keeper & Original Proprietor of Sunderland",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [
+        "F157"
+      ],
+      "fams": [
+        "F156"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "Son of Daniel Cooley and Elizabeth Wolcott. One of the first 40 settlers of Sunderland, MA; buried in Riverside Cemetery as Ensign Simon Cooley.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I350",
+            "I348",
+            "I221",
+            "I215",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "6 Mar 1687",
+          "place": "Springfield, Hampden, Massachusetts, USA",
+          "detail": "Born 6 Mar 1687 in Springfield, Hampden, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Elizabeth Gunn",
+          "targetId": "I351"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Tavern Keeper & Original Proprietor of Sunderland"
+        },
+        {
+          "type": "Death",
+          "date": "1746",
+          "place": "Sunderland, Franklin, Massachusetts, USA",
+          "detail": "Passed away 1746 in Sunderland, Franklin, Massachusetts, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I351": {
+      "id": "I351",
+      "name": "Elizabeth Gunn",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F156"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "First wife of Ensign Simon Cooley (1687-1746) of Sunderland, MA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I351",
+            "I348",
+            "I221",
+            "I215",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Simon Cooley",
+          "targetId": "I350"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I352": {
+      "id": "I352",
+      "name": "Daniel Cooley",
+      "nick": "",
+      "sex": "M",
+      "birth": "1651",
+      "birthPlace": "Springfield, Hampden, Massachusetts, USA",
+      "death": "1727",
+      "deathPlace": "Springfield, Hampden, Massachusetts, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [
+        "F158"
+      ],
+      "fams": [
+        "F157"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Son of Springfield founder Ensign Benjamin Cooley. Married Elizabeth Wolcott.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I352",
+            "I350",
+            "I348",
+            "I221",
+            "I215",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1651",
+          "place": "Springfield, Hampden, Massachusetts, USA",
+          "detail": "Born 1651 in Springfield, Hampden, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Elizabeth Wolcott",
+          "targetId": "I353"
+        },
+        {
+          "type": "Death",
+          "date": "1727",
+          "place": "Springfield, Hampden, Massachusetts, USA",
+          "detail": "Passed away 1727 in Springfield, Hampden, Massachusetts, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I353": {
+      "id": "I353",
+      "name": "Elizabeth Wolcott",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F157"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 9,
+      "note": "Wife of Daniel Cooley (1651-1727) of Springfield, MA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I353",
+            "I350",
+            "I348",
+            "I221",
+            "I215",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Daniel Cooley",
+          "targetId": "I352"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I354": {
+      "id": "I354",
+      "name": "Benjamin Cooley",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1615",
+      "birthPlace": "England",
+      "death": "1684",
+      "deathPlace": "Springfield, Hampden, Massachusetts, USA",
+      "burial": "",
+      "occu": "Weaver & Ensign",
+      "immi": "bef 1643",
+      "immiPlace": "Springfield, Hampden, Massachusetts, USA",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F158"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 10,
+      "note": "Great Migration Puritan immigrant and early co-founder of Springfield, Massachusetts (arrived by 1643); patriarch of the American Cooley family.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 10,
+          "label": "8th great-grandfather",
+          "chain": [
+            "I354",
+            "I352",
+            "I350",
+            "I348",
+            "I221",
+            "I215",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1615",
+          "place": "England",
+          "detail": "Born abt 1615 in England"
+        },
+        {
+          "type": "Immigration",
+          "date": "bef 1643",
+          "place": "Springfield, Hampden, Massachusetts, USA",
+          "detail": "Arrived bef 1643 at Springfield, Hampden, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Sarah Cooley",
+          "targetId": "I355"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Weaver & Ensign"
+        },
+        {
+          "type": "Death",
+          "date": "1684",
+          "place": "Springfield, Hampden, Massachusetts, USA",
+          "detail": "Passed away 1684 in Springfield, Hampden, Massachusetts, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I355": {
+      "id": "I355",
+      "name": "Sarah Cooley",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F158"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 10,
+      "note": "Wife of Springfield founder Ensign Benjamin Cooley (c. 1615-1684).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 10,
+          "label": "8th great-grandmother",
+          "chain": [
+            "I355",
+            "I352",
+            "I350",
+            "I348",
+            "I221",
+            "I215",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Benjamin Cooley",
+          "targetId": "I354"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I356": {
+      "id": "I356",
+      "name": "John Montague",
+      "nick": "",
+      "sex": "M",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F159"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 7,
+      "note": "Deacon of Sunderland, MA; husband of Eunice Sikes and father of Irena Montague (1759-1784).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I356",
+            "I222",
+            "I215",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Eunice Sikes",
+          "targetId": "I357"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I357": {
+      "id": "I357",
+      "name": "Eunice Sikes",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F159"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 7,
+      "note": "Wife of Deacon John Montague of Sunderland, MA and mother of Irena Montague (1759-1784).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I357",
+            "I222",
+            "I215",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married John Montague",
+          "targetId": "I356"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I358": {
+      "id": "I358",
+      "name": "Dimmick Damon Sr.",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1760",
+      "birthPlace": "Scituate, Plymouth, Massachusetts, USA",
+      "death": "1835",
+      "deathPlace": "Vermont, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [
+        "F161"
+      ],
+      "fams": [
+        "F160"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 6,
+      "note": "Son of Daniel Damon III (1742-1807) and Hannah Bowker. Married Ruth Goodenow.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I358",
+            "I259",
+            "I257",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1760",
+          "place": "Scituate, Plymouth, Massachusetts, USA",
+          "detail": "Born abt 1760 in Scituate, Plymouth, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Ruth Goodenow",
+          "targetId": "I359"
+        },
+        {
+          "type": "Death",
+          "date": "1835",
+          "place": "Vermont, USA",
+          "detail": "Passed away 1835 in Vermont, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I359": {
+      "id": "I359",
+      "name": "Ruth Goodenow",
+      "nick": "",
+      "sex": "F",
+      "birth": "1768",
+      "birthPlace": "Massachusetts, USA",
+      "death": "1834",
+      "deathPlace": "Vermont, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F160"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 6,
+      "note": "Wife of Dimmick Damon Sr. (c. 1760-1835).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 6,
+          "label": "4th great-grandmother",
+          "chain": [
+            "I359",
+            "I259",
+            "I257",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1768",
+          "place": "Massachusetts, USA",
+          "detail": "Born 1768 in Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Dimmick Damon Sr.",
+          "targetId": "I358"
+        },
+        {
+          "type": "Death",
+          "date": "1834",
+          "place": "Vermont, USA",
+          "detail": "Passed away 1834 in Vermont, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I360": {
+      "id": "I360",
+      "name": "Daniel Damon III",
+      "nick": "",
+      "sex": "M",
+      "birth": "",
+      "birthPlace": "",
+      "death": "1807",
+      "deathPlace": "Springfield, Windsor, Vermont, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [
+        "F162"
+      ],
+      "fams": [
+        "F161"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 7,
+      "note": "Son of Daniel Damon II and Judith Litchfield. Married Hannah Bowker on 28 May 1761 in Scituate before moving to Springfield, VT.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I360",
+            "I358",
+            "I259",
+            "I257",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "28 May 1761",
+          "place": "Scituate, Plymouth, Massachusetts, USA",
+          "detail": "Married Hannah Bowker in Scituate, Plymouth, Massachusetts, USA",
+          "targetId": "I361"
+        },
+        {
+          "type": "Death",
+          "date": "1807",
+          "place": "Springfield, Windsor, Vermont, USA",
+          "detail": "Passed away 1807 in Springfield, Windsor, Vermont, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I361": {
+      "id": "I361",
+      "name": "Hannah Bowker",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F161"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 7,
+      "note": "Married Daniel Damon III on 28 May 1761 in Scituate, MA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I361",
+            "I358",
+            "I259",
+            "I257",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "28 May 1761",
+          "place": "Scituate, Plymouth, Massachusetts, USA",
+          "detail": "Married Daniel Damon III in Scituate, Plymouth, Massachusetts, USA",
+          "targetId": "I360"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I362": {
+      "id": "I362",
+      "name": "Daniel Damon II",
+      "nick": "",
+      "sex": "M",
+      "birth": "23 Apr 1716",
+      "birthPlace": "Scituate, Plymouth, Massachusetts, USA",
+      "death": "27 Feb 1788",
+      "deathPlace": "Scituate, Plymouth, Massachusetts, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [
+        "F163"
+      ],
+      "fams": [
+        "F162"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 8,
+      "note": "Son of Daniel Damon (1688-1733) and Bathsheba Sylvester. Married Judith Litchfield on 8 Dec 1741 at First Parish Church of Scituate.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I362",
+            "I360",
+            "I358",
+            "I259",
+            "I257",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "23 Apr 1716",
+          "place": "Scituate, Plymouth, Massachusetts, USA",
+          "detail": "Born 23 Apr 1716 in Scituate, Plymouth, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "8 Dec 1741",
+          "place": "Scituate, Plymouth, Massachusetts, USA",
+          "detail": "Married Judith Litchfield in Scituate, Plymouth, Massachusetts, USA",
+          "targetId": "I363"
+        },
+        {
+          "type": "Death",
+          "date": "27 Feb 1788",
+          "place": "Scituate, Plymouth, Massachusetts, USA",
+          "detail": "Passed away 27 Feb 1788 in Scituate, Plymouth, Massachusetts, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I363": {
+      "id": "I363",
+      "name": "Judith Litchfield",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F162"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 8,
+      "note": "Married Daniel Damon II on 8 Dec 1741 at First Parish Church of Scituate, MA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I363",
+            "I360",
+            "I358",
+            "I259",
+            "I257",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "8 Dec 1741",
+          "place": "Scituate, Plymouth, Massachusetts, USA",
+          "detail": "Married Daniel Damon II in Scituate, Plymouth, Massachusetts, USA",
+          "targetId": "I362"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I364": {
+      "id": "I364",
+      "name": "Daniel Damon",
+      "nick": "",
+      "sex": "M",
+      "birth": "Mar 1688",
+      "birthPlace": "Scituate, Plymouth, Massachusetts, USA",
+      "death": "11 Dec 1733",
+      "deathPlace": "Scituate, Plymouth, Massachusetts, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [
+        "F165"
+      ],
+      "fams": [
+        "F163"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 9,
+      "note": "Son of Lt. Zachariah Damon and Martha Woodworth. Married Bathsheba Sylvester on 3 Jan 1712 at Second Church of Scituate.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I364",
+            "I362",
+            "I360",
+            "I358",
+            "I259",
+            "I257",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "Mar 1688",
+          "place": "Scituate, Plymouth, Massachusetts, USA",
+          "detail": "Born Mar 1688 in Scituate, Plymouth, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "3 Jan 1712",
+          "place": "Scituate, Plymouth, Massachusetts, USA",
+          "detail": "Married Bathsheba Sylvester in Scituate, Plymouth, Massachusetts, USA",
+          "targetId": "I365"
+        },
+        {
+          "type": "Death",
+          "date": "11 Dec 1733",
+          "place": "Scituate, Plymouth, Massachusetts, USA",
+          "detail": "Passed away 11 Dec 1733 in Scituate, Plymouth, Massachusetts, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I365": {
+      "id": "I365",
+      "name": "Bathsheba Sylvester",
+      "nick": "",
+      "sex": "F",
+      "birth": "11 Oct 1692",
+      "birthPlace": "Scituate, Plymouth, Massachusetts, USA",
+      "death": "24 Dec 1720",
+      "deathPlace": "Scituate, Plymouth, Massachusetts, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [
+        "F164"
+      ],
+      "fams": [
+        "F163"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 9,
+      "note": "Daughter of Israel Sylvester and Martha Bryant. Married Daniel Damon on 3 Jan 1712 in Scituate.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I365",
+            "I362",
+            "I360",
+            "I358",
+            "I259",
+            "I257",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "11 Oct 1692",
+          "place": "Scituate, Plymouth, Massachusetts, USA",
+          "detail": "Born 11 Oct 1692 in Scituate, Plymouth, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "3 Jan 1712",
+          "place": "Scituate, Plymouth, Massachusetts, USA",
+          "detail": "Married Daniel Damon in Scituate, Plymouth, Massachusetts, USA",
+          "targetId": "I364"
+        },
+        {
+          "type": "Death",
+          "date": "24 Dec 1720",
+          "place": "Scituate, Plymouth, Massachusetts, USA",
+          "detail": "Passed away 24 Dec 1720 in Scituate, Plymouth, Massachusetts, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I366": {
+      "id": "I366",
+      "name": "Israel Sylvester",
+      "nick": "",
+      "sex": "M",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F164"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 10,
+      "note": "Father of Bathsheba Sylvester (1692-1720) of Scituate, MA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 10,
+          "label": "8th great-grandfather",
+          "chain": [
+            "I366",
+            "I365",
+            "I362",
+            "I360",
+            "I358",
+            "I259",
+            "I257",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Martha Bryant",
+          "targetId": "I367"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I367": {
+      "id": "I367",
+      "name": "Martha Bryant",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F164"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 10,
+      "note": "Wife of Israel Sylvester and mother of Bathsheba Sylvester of Scituate, MA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 10,
+          "label": "8th great-grandmother",
+          "chain": [
+            "I367",
+            "I365",
+            "I362",
+            "I360",
+            "I358",
+            "I259",
+            "I257",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Israel Sylvester",
+          "targetId": "I366"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I368": {
+      "id": "I368",
+      "name": "Zachariah Damon",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1654",
+      "birthPlace": "Scituate, Plymouth, Massachusetts, USA",
+      "death": "1730",
+      "deathPlace": "Scituate, Plymouth, Massachusetts, USA",
+      "burial": "",
+      "occu": "King Philip's War Soldier & Conihasset Partner",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [
+        "F166"
+      ],
+      "fams": [
+        "F165"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 10,
+      "note": "Son of 1633 Scituate pioneer John Damon and Katherine Merritt. Served in King Philip's War; married Martha Woodworth.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 10,
+          "label": "8th great-grandfather",
+          "chain": [
+            "I368",
+            "I364",
+            "I362",
+            "I360",
+            "I358",
+            "I259",
+            "I257",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1654",
+          "place": "Scituate, Plymouth, Massachusetts, USA",
+          "detail": "Born abt 1654 in Scituate, Plymouth, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Martha Woodworth",
+          "targetId": "I369"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "King Philip's War Soldier & Conihasset Partner"
+        },
+        {
+          "type": "Death",
+          "date": "1730",
+          "place": "Scituate, Plymouth, Massachusetts, USA",
+          "detail": "Passed away 1730 in Scituate, Plymouth, Massachusetts, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I369": {
+      "id": "I369",
+      "name": "Martha Woodworth",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F165"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 10,
+      "note": "Wife of Lt. Zachariah Damon (c. 1654-1730) of Scituate, MA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 10,
+          "label": "8th great-grandmother",
+          "chain": [
+            "I369",
+            "I364",
+            "I362",
+            "I360",
+            "I358",
+            "I259",
+            "I257",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Zachariah Damon",
+          "targetId": "I368"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I370": {
+      "id": "I370",
+      "name": "John Damon",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1621",
+      "birthPlace": "England",
+      "death": "bef 1676",
+      "deathPlace": "Scituate, Plymouth, Massachusetts, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "abt 1633",
+      "immiPlace": "Scituate, Plymouth, Massachusetts, USA",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F166"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 11,
+      "note": "Great Migration immigrant to Plymouth Colony; arrived in Scituate around 1632-1633 with sister Hannah under the care of their uncle William Gilson. Married Katherine Merritt in Jun 1644.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 11,
+          "label": "9th great-grandfather",
+          "chain": [
+            "I370",
+            "I368",
+            "I364",
+            "I362",
+            "I360",
+            "I358",
+            "I259",
+            "I257",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "9th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1621",
+          "place": "England",
+          "detail": "Born abt 1621 in England"
+        },
+        {
+          "type": "Immigration",
+          "date": "abt 1633",
+          "place": "Scituate, Plymouth, Massachusetts, USA",
+          "detail": "Arrived abt 1633 at Scituate, Plymouth, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Jun 1644",
+          "place": "Scituate, Plymouth, Massachusetts, USA",
+          "detail": "Married Katherine Merritt in Scituate, Plymouth, Massachusetts, USA",
+          "targetId": "I371"
+        },
+        {
+          "type": "Death",
+          "date": "bef 1676",
+          "place": "Scituate, Plymouth, Massachusetts, USA",
+          "detail": "Passed away bef 1676 in Scituate, Plymouth, Massachusetts, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I371": {
+      "id": "I371",
+      "name": "Katherine Merritt",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F166"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 11,
+      "note": "Married 1633 Scituate pioneer John Damon in June 1644 in Scituate, Plymouth Colony.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 11,
+          "label": "9th great-grandmother",
+          "chain": [
+            "I371",
+            "I368",
+            "I364",
+            "I362",
+            "I360",
+            "I358",
+            "I259",
+            "I257",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "9th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Jun 1644",
+          "place": "Scituate, Plymouth, Massachusetts, USA",
+          "detail": "Married John Damon in Scituate, Plymouth, Massachusetts, USA",
+          "targetId": "I370"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I372": {
+      "id": "I372",
+      "name": "Richard Kimball",
+      "nick": "",
+      "sex": "M",
+      "birth": "18 Jun 1710",
+      "birthPlace": "Boxford, Essex, Massachusetts, USA",
+      "death": "19 Dec 1785",
+      "deathPlace": "Rindge, Cheshire, New Hampshire, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [
+        "F168"
+      ],
+      "fams": [
+        "F167"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 7,
+      "note": "Son of Richard Kimball (1673-1753) and Hannah Dorman. Married (2) Edinburgh native Elizabeth Seeton on 23 Jan 1751; moved to Rindge, NH.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I372",
+            "I263",
+            "I261",
+            "I258",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "18 Jun 1710",
+          "place": "Boxford, Essex, Massachusetts, USA",
+          "detail": "Born 18 Jun 1710 in Boxford, Essex, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "23 Jan 1751",
+          "place": "Boxford, Essex, Massachusetts, USA",
+          "detail": "Married Elizabeth Seeton in Boxford, Essex, Massachusetts, USA",
+          "targetId": "I373"
+        },
+        {
+          "type": "Death",
+          "date": "19 Dec 1785",
+          "place": "Rindge, Cheshire, New Hampshire, USA",
+          "detail": "Passed away 19 Dec 1785 in Rindge, Cheshire, New Hampshire, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I373": {
+      "id": "I373",
+      "name": "Elizabeth Seeton",
+      "nick": "Seton",
+      "sex": "F",
+      "birth": "abt 1725",
+      "birthPlace": "Edinburgh, Midlothian, Scotland",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F167"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 7,
+      "note": "Native of Edinburgh, Scotland who lived in Lunenburg, MA and married Richard Kimball on 23 Jan 1751; mother of Andrew Kimball (1756/7-1821/2).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I373",
+            "I263",
+            "I261",
+            "I258",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1725",
+          "place": "Edinburgh, Midlothian, Scotland",
+          "detail": "Born abt 1725 in Edinburgh, Midlothian, Scotland"
+        },
+        {
+          "type": "Marriage",
+          "date": "23 Jan 1751",
+          "place": "Boxford, Essex, Massachusetts, USA",
+          "detail": "Married Richard Kimball in Boxford, Essex, Massachusetts, USA",
+          "targetId": "I372"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I374": {
+      "id": "I374",
+      "name": "Richard Kimball",
+      "nick": "",
+      "sex": "M",
+      "birth": "28 Sep 1673",
+      "birthPlace": "Boxford, Essex, Massachusetts, USA",
+      "death": "22 Apr 1753",
+      "deathPlace": "Boxford, Essex, Massachusetts, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [
+        "F169"
+      ],
+      "fams": [
+        "F168"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 8,
+      "note": "Eldest son and executor of Cpl. John Kimball (will proved 1721). Married Hannah Dorman on 22 Feb 1699 in Topsfield, MA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I374",
+            "I372",
+            "I263",
+            "I261",
+            "I258",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "28 Sep 1673",
+          "place": "Boxford, Essex, Massachusetts, USA",
+          "detail": "Born 28 Sep 1673 in Boxford, Essex, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "22 Feb 1699",
+          "place": "Topsfield, Essex, Massachusetts, USA",
+          "detail": "Married Hannah Dorman in Topsfield, Essex, Massachusetts, USA",
+          "targetId": "I375"
+        },
+        {
+          "type": "Death",
+          "date": "22 Apr 1753",
+          "place": "Boxford, Essex, Massachusetts, USA",
+          "detail": "Passed away 22 Apr 1753 in Boxford, Essex, Massachusetts, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I375": {
+      "id": "I375",
+      "name": "Hannah Dorman",
+      "nick": "",
+      "sex": "F",
+      "birth": "30 Jul 1682",
+      "birthPlace": "Topsfield, Essex, Massachusetts, USA",
+      "death": "Mar 1748",
+      "deathPlace": "Boxford, Essex, Massachusetts, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [
+        "F170"
+      ],
+      "fams": [
+        "F168"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 8,
+      "note": "Daughter of Lt. Ephraim Dorman of Topsfield, MA. Married Richard Kimball on 22 Feb 1699.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I375",
+            "I372",
+            "I263",
+            "I261",
+            "I258",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "30 Jul 1682",
+          "place": "Topsfield, Essex, Massachusetts, USA",
+          "detail": "Born 30 Jul 1682 in Topsfield, Essex, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "22 Feb 1699",
+          "place": "Topsfield, Essex, Massachusetts, USA",
+          "detail": "Married Richard Kimball in Topsfield, Essex, Massachusetts, USA",
+          "targetId": "I374"
+        },
+        {
+          "type": "Death",
+          "date": "Mar 1748",
+          "place": "Boxford, Essex, Massachusetts, USA",
+          "detail": "Passed away Mar 1748 in Boxford, Essex, Massachusetts, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I376": {
+      "id": "I376",
+      "name": "John Kimball",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1650",
+      "birthPlace": "Ipswich, Essex, Massachusetts, USA",
+      "death": "1721",
+      "deathPlace": "Boxford, Essex, Massachusetts, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F169"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 9,
+      "note": "Corporal John Kimball of Boxford & Ipswich (descendant of 1634 ship Elizabeth immigrant Richard Kimball of Ipswich); will written 1718, proved 1721 naming eldest son Richard.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I376",
+            "I374",
+            "I372",
+            "I263",
+            "I261",
+            "I258",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1650",
+          "place": "Ipswich, Essex, Massachusetts, USA",
+          "detail": "Born abt 1650 in Ipswich, Essex, Massachusetts, USA"
+        },
+        {
+          "type": "Death",
+          "date": "1721",
+          "place": "Boxford, Essex, Massachusetts, USA",
+          "detail": "Passed away 1721 in Boxford, Essex, Massachusetts, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I377": {
+      "id": "I377",
+      "name": "Ephraim Dorman",
+      "nick": "",
+      "sex": "M",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F170"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 9,
+      "note": "Lieutenant of Topsfield, Essex Co., MA; father of Hannah Dorman (1682-1748).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I377",
+            "I375",
+            "I372",
+            "I263",
+            "I261",
+            "I258",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I378": {
+      "id": "I378",
+      "name": "Nathan Cutter",
+      "nick": "",
+      "sex": "M",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F171"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 7,
+      "note": "Father of Rachel Cutter (1763-1786) of Rindge, NH.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I378",
+            "I264",
+            "I261",
+            "I258",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Hannah Cutter",
+          "targetId": "I379"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I379": {
+      "id": "I379",
+      "name": "Hannah Cutter",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S65"
+      ],
+      "famc": [],
+      "fams": [
+        "F171"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 7,
+      "note": "Mother of Rachel Cutter (1763-1786) of Rindge, NH.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I379",
+            "I264",
+            "I261",
+            "I258",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Nathan Cutter",
+          "targetId": "I378"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     }
   },
   "families": [
@@ -30587,6 +34071,286 @@ window.FAMILY_DATA = {
       "place": "",
       "note": "",
       "sources": []
+    },
+    {
+      "id": "F150",
+      "husb": "I339",
+      "wife": "I340",
+      "chil": [
+        "I116"
+      ],
+      "marr": "abt 1662",
+      "place": "Skjold, Rogaland, Norway",
+      "note": "",
+      "sources": [
+        "S64"
+      ]
+    },
+    {
+      "id": "F151",
+      "husb": "I341",
+      "wife": "I342",
+      "chil": [
+        "I339"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F152",
+      "husb": "I343",
+      "wife": null,
+      "chil": [
+        "I340"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F153",
+      "husb": "I344",
+      "wife": "I345",
+      "chil": [
+        "I270"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F154",
+      "husb": "I346",
+      "wife": "I347",
+      "chil": [
+        "I344"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F155",
+      "husb": "I348",
+      "wife": "I349",
+      "chil": [
+        "I221"
+      ],
+      "marr": "26 Oct 1752",
+      "place": "Sunderland, Franklin, Massachusetts, USA",
+      "note": "",
+      "sources": [
+        "S65"
+      ]
+    },
+    {
+      "id": "F156",
+      "husb": "I350",
+      "wife": "I351",
+      "chil": [
+        "I348"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F157",
+      "husb": "I352",
+      "wife": "I353",
+      "chil": [
+        "I350"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F158",
+      "husb": "I354",
+      "wife": "I355",
+      "chil": [
+        "I352"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F159",
+      "husb": "I356",
+      "wife": "I357",
+      "chil": [
+        "I222"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F160",
+      "husb": "I358",
+      "wife": "I359",
+      "chil": [
+        "I259"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F161",
+      "husb": "I360",
+      "wife": "I361",
+      "chil": [
+        "I358"
+      ],
+      "marr": "28 May 1761",
+      "place": "Scituate, Plymouth, Massachusetts, USA",
+      "note": "",
+      "sources": [
+        "S65"
+      ]
+    },
+    {
+      "id": "F162",
+      "husb": "I362",
+      "wife": "I363",
+      "chil": [
+        "I360"
+      ],
+      "marr": "8 Dec 1741",
+      "place": "Scituate, Plymouth, Massachusetts, USA",
+      "note": "",
+      "sources": [
+        "S65"
+      ]
+    },
+    {
+      "id": "F163",
+      "husb": "I364",
+      "wife": "I365",
+      "chil": [
+        "I362"
+      ],
+      "marr": "3 Jan 1712",
+      "place": "Scituate, Plymouth, Massachusetts, USA",
+      "note": "",
+      "sources": [
+        "S65"
+      ]
+    },
+    {
+      "id": "F164",
+      "husb": "I366",
+      "wife": "I367",
+      "chil": [
+        "I365"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F165",
+      "husb": "I368",
+      "wife": "I369",
+      "chil": [
+        "I364"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F166",
+      "husb": "I370",
+      "wife": "I371",
+      "chil": [
+        "I368"
+      ],
+      "marr": "Jun 1644",
+      "place": "Scituate, Plymouth, Massachusetts, USA",
+      "note": "",
+      "sources": [
+        "S65"
+      ]
+    },
+    {
+      "id": "F167",
+      "husb": "I372",
+      "wife": "I373",
+      "chil": [
+        "I263"
+      ],
+      "marr": "23 Jan 1751",
+      "place": "Boxford, Essex, Massachusetts, USA",
+      "note": "",
+      "sources": [
+        "S65"
+      ]
+    },
+    {
+      "id": "F168",
+      "husb": "I374",
+      "wife": "I375",
+      "chil": [
+        "I372"
+      ],
+      "marr": "22 Feb 1699",
+      "place": "Topsfield, Essex, Massachusetts, USA",
+      "note": "",
+      "sources": [
+        "S65"
+      ]
+    },
+    {
+      "id": "F169",
+      "husb": "I376",
+      "wife": null,
+      "chil": [
+        "I374"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F170",
+      "husb": "I377",
+      "wife": null,
+      "chil": [
+        "I375"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F171",
+      "husb": "I378",
+      "wife": "I379",
+      "chil": [
+        "I264"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
     }
   ],
   "sources": {
@@ -31118,6 +34882,20 @@ window.FAMILY_DATA = {
       "id": "S63",
       "title": "PRDH (Programme de recherche en démographie historique), Drouin Collection, NosOrigines, Dictionary of Canadian Biography & WikiTree New France Project — 1617-1768 Québec founding pioneers (Louis Hébert & Marie Rollet, Zacharie Cloutier & Xainte Dupont, Louis Bolduc & Fille du Roi Élisabeth Hubert, Claude Poulin & Jeanne Mercier, Noël Simard dit Lombrette, Jean Allaire)",
       "pub": "PRDH / Université de Montréal / Institut Généalogique Drouin / Dictionary of Canadian Biography",
+      "note": "",
+      "recordIds": []
+    },
+    "S64": {
+      "id": "S64",
+      "title": "Skjold Bygdebok (Romsaland & Aukland, 1600-1708) & Stavanger Domkirken / Frue Sogn Parish Registers (Cronberg / Kronborg, 1741-1765)",
+      "pub": "Digitalarkivet / Skjold Gard og Ætt / WikiTree Norway Project",
+      "note": "",
+      "recordIds": []
+    },
+    "S65": {
+      "id": "S65",
+      "title": "New England Great Migration & Colonial Vital Records (Scituate, Springfield, Sunderland, Boxford, Topsfield, Ipswich MA; Rindge NH; Springfield VT) — Cooley, Montague, Damon & Kimball Genealogies (1633-1835)",
+      "pub": "Massachusetts Vital Records / The Cooley Genealogy / History of the Kimball Family / WikiTree",
       "note": "",
       "recordIds": []
     }
@@ -33219,6 +36997,168 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-plymouth-ma",
+      "name": "Plymouth, MA",
+      "region": "Plymouth Colony, Massachusetts",
+      "lat": 41.9584,
+      "lng": -70.6673,
+      "people": [
+        {
+          "id": "I49",
+          "roles": [
+            "Died"
+          ],
+          "year": 1627,
+          "branch": "parsons"
+        },
+        {
+          "id": "I370",
+          "roles": [
+            "Settled",
+            "Married",
+            "Died"
+          ],
+          "year": 1633,
+          "branch": "parsons"
+        },
+        {
+          "id": "I42",
+          "roles": [
+            "Married"
+          ],
+          "year": 1634,
+          "branch": "parsons"
+        },
+        {
+          "id": "I43",
+          "roles": [
+            "Married"
+          ],
+          "year": 1634,
+          "branch": "parsons"
+        },
+        {
+          "id": "I371",
+          "roles": [
+            "Married"
+          ],
+          "year": 1644,
+          "branch": "parsons"
+        },
+        {
+          "id": "I48",
+          "roles": [
+            "Died"
+          ],
+          "year": 1644,
+          "branch": "parsons"
+        },
+        {
+          "id": "I368",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1654,
+          "branch": "parsons"
+        },
+        {
+          "id": "I47",
+          "roles": [
+            "Born"
+          ],
+          "year": 1684,
+          "branch": "parsons"
+        },
+        {
+          "id": "I364",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1688,
+          "branch": "parsons"
+        },
+        {
+          "id": "I365",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1692,
+          "branch": "parsons"
+        },
+        {
+          "id": "I362",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1716,
+          "branch": "parsons"
+        },
+        {
+          "id": "I36",
+          "roles": [
+            "Married"
+          ],
+          "year": 1735,
+          "branch": "parsons"
+        },
+        {
+          "id": "I37",
+          "roles": [
+            "Married"
+          ],
+          "year": 1735,
+          "branch": "parsons"
+        },
+        {
+          "id": "I34",
+          "roles": [
+            "Born"
+          ],
+          "year": 1741,
+          "branch": "parsons"
+        },
+        {
+          "id": "I363",
+          "roles": [
+            "Married"
+          ],
+          "year": 1741,
+          "branch": "parsons"
+        },
+        {
+          "id": "I358",
+          "roles": [
+            "Born"
+          ],
+          "year": 1760,
+          "branch": "parsons"
+        },
+        {
+          "id": "I360",
+          "roles": [
+            "Married"
+          ],
+          "year": 1761,
+          "branch": "parsons"
+        },
+        {
+          "id": "I361",
+          "roles": [
+            "Married"
+          ],
+          "year": 1761,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
       "id": "hm-mouth-of-wilson-va",
       "name": "Mouth of Wilson, VA",
       "region": "Grayson County, Virginia",
@@ -33648,6 +37588,143 @@ window.FAMILY_DATA = {
           ],
           "year": 1774,
           "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-skjold-norway",
+      "name": "Skjold, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.5126,
+      "lng": 5.5964,
+      "people": [
+        {
+          "id": "I341",
+          "roles": [
+            "Born"
+          ],
+          "year": 1600,
+          "branch": "hanson"
+        },
+        {
+          "id": "I343",
+          "roles": [
+            "Born"
+          ],
+          "year": 1600,
+          "branch": "hanson"
+        },
+        {
+          "id": "I342",
+          "roles": [
+            "Born"
+          ],
+          "year": 1605,
+          "branch": "hanson"
+        },
+        {
+          "id": "I339",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1634,
+          "branch": "hanson"
+        },
+        {
+          "id": "I340",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1634,
+          "branch": "hanson"
+        },
+        {
+          "id": "I273",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1699,
+          "branch": "hanson"
+        },
+        {
+          "id": "I86",
+          "roles": [
+            "Married"
+          ],
+          "year": 1751,
+          "branch": "hanson"
+        },
+        {
+          "id": "I87",
+          "roles": [
+            "Married"
+          ],
+          "year": 1751,
+          "branch": "hanson"
+        },
+        {
+          "id": "I269",
+          "roles": [
+            "Born",
+            "Married",
+            "Buried"
+          ],
+          "year": 1758,
+          "branch": "hanson"
+        },
+        {
+          "id": "I274",
+          "roles": [
+            "Died"
+          ],
+          "year": 1764,
+          "branch": "hanson"
+        },
+        {
+          "id": "I270",
+          "roles": [
+            "Married"
+          ],
+          "year": 1788,
+          "branch": "hanson"
+        },
+        {
+          "id": "I267",
+          "roles": [
+            "Married",
+            "Buried"
+          ],
+          "year": 1827,
+          "branch": "hanson"
+        },
+        {
+          "id": "I268",
+          "roles": [
+            "Married"
+          ],
+          "year": 1827,
+          "branch": "hanson"
+        },
+        {
+          "id": "I272",
+          "roles": [
+            "Died"
+          ],
+          "year": 1848,
+          "branch": "hanson"
+        },
+        {
+          "id": "I271",
+          "roles": [
+            "Died"
+          ],
+          "year": 1865,
+          "branch": "hanson"
         }
       ]
     },
@@ -34500,172 +38577,6 @@ window.FAMILY_DATA = {
       ]
     },
     {
-      "id": "hm-skjold-norway",
-      "name": "Skjold, Norway",
-      "region": "Rogaland, Norway",
-      "lat": 59.5126,
-      "lng": 5.5964,
-      "people": [
-        {
-          "id": "I273",
-          "roles": [
-            "Born",
-            "Died"
-          ],
-          "year": 1699,
-          "branch": "hanson"
-        },
-        {
-          "id": "I86",
-          "roles": [
-            "Married"
-          ],
-          "year": 1751,
-          "branch": "hanson"
-        },
-        {
-          "id": "I87",
-          "roles": [
-            "Married"
-          ],
-          "year": 1751,
-          "branch": "hanson"
-        },
-        {
-          "id": "I269",
-          "roles": [
-            "Born",
-            "Married",
-            "Buried"
-          ],
-          "year": 1758,
-          "branch": "hanson"
-        },
-        {
-          "id": "I274",
-          "roles": [
-            "Died"
-          ],
-          "year": 1764,
-          "branch": "hanson"
-        },
-        {
-          "id": "I270",
-          "roles": [
-            "Married"
-          ],
-          "year": 1788,
-          "branch": "hanson"
-        },
-        {
-          "id": "I267",
-          "roles": [
-            "Married",
-            "Buried"
-          ],
-          "year": 1827,
-          "branch": "hanson"
-        },
-        {
-          "id": "I268",
-          "roles": [
-            "Married"
-          ],
-          "year": 1827,
-          "branch": "hanson"
-        },
-        {
-          "id": "I272",
-          "roles": [
-            "Died"
-          ],
-          "year": 1848,
-          "branch": "hanson"
-        },
-        {
-          "id": "I271",
-          "roles": [
-            "Died"
-          ],
-          "year": 1865,
-          "branch": "hanson"
-        }
-      ]
-    },
-    {
-      "id": "hm-plymouth-ma",
-      "name": "Plymouth, MA",
-      "region": "Plymouth Colony, Massachusetts",
-      "lat": 41.9584,
-      "lng": -70.6673,
-      "people": [
-        {
-          "id": "I49",
-          "roles": [
-            "Died"
-          ],
-          "year": 1627,
-          "branch": "parsons"
-        },
-        {
-          "id": "I42",
-          "roles": [
-            "Married"
-          ],
-          "year": 1634,
-          "branch": "parsons"
-        },
-        {
-          "id": "I43",
-          "roles": [
-            "Married"
-          ],
-          "year": 1634,
-          "branch": "parsons"
-        },
-        {
-          "id": "I48",
-          "roles": [
-            "Died"
-          ],
-          "year": 1644,
-          "branch": "parsons"
-        },
-        {
-          "id": "I47",
-          "roles": [
-            "Born"
-          ],
-          "year": 1684,
-          "branch": "parsons"
-        },
-        {
-          "id": "I36",
-          "roles": [
-            "Married"
-          ],
-          "year": 1735,
-          "branch": "parsons"
-        },
-        {
-          "id": "I37",
-          "roles": [
-            "Married"
-          ],
-          "year": 1735,
-          "branch": "parsons"
-        },
-        {
-          "id": "I34",
-          "roles": [
-            "Born"
-          ],
-          "year": 1741,
-          "branch": "parsons"
-        }
-      ]
-    },
-    {
       "id": "hm-pound-cove-nl",
       "name": "Pound Cove, NL",
       "region": "Bonavista Bay, Newfoundland",
@@ -34819,6 +38730,73 @@ window.FAMILY_DATA = {
           ],
           "year": 1857,
           "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-boxford-ma",
+      "name": "Boxford, MA",
+      "region": "Essex County, Massachusetts",
+      "lat": 42.6612,
+      "lng": -70.9967,
+      "people": [
+        {
+          "id": "I374",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1673,
+          "branch": "parsons"
+        },
+        {
+          "id": "I372",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1710,
+          "branch": "parsons"
+        },
+        {
+          "id": "I376",
+          "roles": [
+            "Died"
+          ],
+          "year": 1721,
+          "branch": "parsons"
+        },
+        {
+          "id": "I375",
+          "roles": [
+            "Died"
+          ],
+          "year": 1748,
+          "branch": "parsons"
+        },
+        {
+          "id": "I373",
+          "roles": [
+            "Married"
+          ],
+          "year": 1751,
+          "branch": "parsons"
+        },
+        {
+          "id": "I263",
+          "roles": [
+            "Born"
+          ],
+          "year": 1756,
+          "branch": "parsons"
+        },
+        {
+          "id": "I264",
+          "roles": [
+            "Born"
+          ],
+          "year": 1763,
+          "branch": "parsons"
         }
       ]
     },
@@ -35258,6 +39236,68 @@ window.FAMILY_DATA = {
           ],
           "year": 1875,
           "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-sunderland-ma",
+      "name": "Sunderland, MA",
+      "region": "Franklin County, Massachusetts",
+      "lat": 42.467,
+      "lng": -72.579,
+      "people": [
+        {
+          "id": "I348",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1720,
+          "branch": "albright"
+        },
+        {
+          "id": "I349",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1733,
+          "branch": "albright"
+        },
+        {
+          "id": "I350",
+          "roles": [
+            "Died"
+          ],
+          "year": 1746,
+          "branch": "albright"
+        },
+        {
+          "id": "I221",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1754,
+          "branch": "albright"
+        },
+        {
+          "id": "I222",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1759,
+          "branch": "albright"
+        },
+        {
+          "id": "I215",
+          "roles": [
+            "Born"
+          ],
+          "year": 1784,
+          "branch": "albright"
         }
       ]
     },
@@ -35712,6 +39752,49 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-rindge-nh",
+      "name": "Rindge, NH",
+      "region": "Cheshire County, New Hampshire",
+      "lat": 42.7537,
+      "lng": -72.0087,
+      "people": [
+        {
+          "id": "I263",
+          "roles": [
+            "Married",
+            "Died"
+          ],
+          "year": 1783,
+          "branch": "parsons"
+        },
+        {
+          "id": "I264",
+          "roles": [
+            "Married",
+            "Died"
+          ],
+          "year": 1783,
+          "branch": "parsons"
+        },
+        {
+          "id": "I372",
+          "roles": [
+            "Died"
+          ],
+          "year": 1785,
+          "branch": "parsons"
+        },
+        {
+          "id": "I261",
+          "roles": [
+            "Born"
+          ],
+          "year": 1786,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
       "id": "hm-rowan-county-nc",
       "name": "Rowan County, NC",
       "region": "North Carolina, USA",
@@ -35794,6 +39877,47 @@ window.FAMILY_DATA = {
           ],
           "year": 1870,
           "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-stavanger-norway",
+      "name": "Stavanger, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 58.97,
+      "lng": 5.7331,
+      "people": [
+        {
+          "id": "I346",
+          "roles": [
+            "Born"
+          ],
+          "year": 1710,
+          "branch": "hanson"
+        },
+        {
+          "id": "I347",
+          "roles": [
+            "Born"
+          ],
+          "year": 1715,
+          "branch": "hanson"
+        },
+        {
+          "id": "I345",
+          "roles": [
+            "Born"
+          ],
+          "year": 1742,
+          "branch": "hanson"
+        },
+        {
+          "id": "I270",
+          "roles": [
+            "Born"
+          ],
+          "year": 1765,
+          "branch": "hanson"
         }
       ]
     },
@@ -36312,41 +40436,6 @@ window.FAMILY_DATA = {
       ]
     },
     {
-      "id": "hm-rindge-nh",
-      "name": "Rindge, NH",
-      "region": "Cheshire County, New Hampshire",
-      "lat": 42.7537,
-      "lng": -72.0087,
-      "people": [
-        {
-          "id": "I263",
-          "roles": [
-            "Married",
-            "Died"
-          ],
-          "year": 1783,
-          "branch": "parsons"
-        },
-        {
-          "id": "I264",
-          "roles": [
-            "Married",
-            "Died"
-          ],
-          "year": 1783,
-          "branch": "parsons"
-        },
-        {
-          "id": "I261",
-          "roles": [
-            "Born"
-          ],
-          "year": 1786,
-          "branch": "parsons"
-        }
-      ]
-    },
-    {
       "id": "hm-risvoll-hjartdal-norway",
       "name": "Risvoll, Hjartdal, Norway",
       "region": "Telemark, Norway",
@@ -36584,6 +40673,41 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-springfield-ma",
+      "name": "Springfield, MA",
+      "region": "Hampden County, Massachusetts",
+      "lat": 42.1015,
+      "lng": -72.5898,
+      "people": [
+        {
+          "id": "I354",
+          "roles": [
+            "Settled",
+            "Died"
+          ],
+          "year": 1643,
+          "branch": "albright"
+        },
+        {
+          "id": "I352",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1651,
+          "branch": "albright"
+        },
+        {
+          "id": "I350",
+          "roles": [
+            "Born"
+          ],
+          "year": 1687,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
       "id": "hm-stokka-vats-norway",
       "name": "Stokka, Vats, Norway",
       "region": "Rogaland, Norway",
@@ -36618,41 +40742,6 @@ window.FAMILY_DATA = {
       ]
     },
     {
-      "id": "hm-sunderland-ma",
-      "name": "Sunderland, MA",
-      "region": "Franklin County, Massachusetts",
-      "lat": 42.467,
-      "lng": -72.579,
-      "people": [
-        {
-          "id": "I221",
-          "roles": [
-            "Born",
-            "Married"
-          ],
-          "year": 1754,
-          "branch": "albright"
-        },
-        {
-          "id": "I222",
-          "roles": [
-            "Born",
-            "Married"
-          ],
-          "year": 1759,
-          "branch": "albright"
-        },
-        {
-          "id": "I215",
-          "roles": [
-            "Born"
-          ],
-          "year": 1784,
-          "branch": "albright"
-        }
-      ]
-    },
-    {
       "id": "hm-washington-county-md",
       "name": "Washington County, MD",
       "region": "Maryland, USA",
@@ -36682,6 +40771,39 @@ window.FAMILY_DATA = {
           ],
           "year": 1799,
           "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-windsor-vt",
+      "name": "Windsor, VT",
+      "region": "Windsor County, Vermont",
+      "lat": 43.4803,
+      "lng": -72.3851,
+      "people": [
+        {
+          "id": "I360",
+          "roles": [
+            "Died"
+          ],
+          "year": 1807,
+          "branch": "parsons"
+        },
+        {
+          "id": "I261",
+          "roles": [
+            "Married"
+          ],
+          "year": 1808,
+          "branch": "parsons"
+        },
+        {
+          "id": "I262",
+          "roles": [
+            "Married"
+          ],
+          "year": 1808,
+          "branch": "parsons"
         }
       ]
     },
@@ -36810,31 +40932,6 @@ window.FAMILY_DATA = {
           ],
           "year": 1796,
           "branch": "albright"
-        }
-      ]
-    },
-    {
-      "id": "hm-boxford-ma",
-      "name": "Boxford, MA",
-      "region": "Essex County, Massachusetts",
-      "lat": 42.6612,
-      "lng": -70.9967,
-      "people": [
-        {
-          "id": "I263",
-          "roles": [
-            "Born"
-          ],
-          "year": 1756,
-          "branch": "parsons"
-        },
-        {
-          "id": "I264",
-          "roles": [
-            "Born"
-          ],
-          "year": 1763,
-          "branch": "parsons"
         }
       ]
     },
@@ -37723,6 +41820,32 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-topsfield-ma",
+      "name": "Topsfield, MA",
+      "region": "Essex County, Massachusetts",
+      "lat": 42.6376,
+      "lng": -70.9495,
+      "people": [
+        {
+          "id": "I375",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1682,
+          "branch": "parsons"
+        },
+        {
+          "id": "I374",
+          "roles": [
+            "Married"
+          ],
+          "year": 1699,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
       "id": "hm-tosvoll-skjold-norway",
       "name": "Tosvoll, Skjold, Norway",
       "region": "Rogaland, Norway",
@@ -37744,31 +41867,6 @@ window.FAMILY_DATA = {
           ],
           "year": 1768,
           "branch": "hanson"
-        }
-      ]
-    },
-    {
-      "id": "hm-windsor-vt",
-      "name": "Windsor, VT",
-      "region": "Windsor County, Vermont",
-      "lat": 43.4803,
-      "lng": -72.3851,
-      "people": [
-        {
-          "id": "I261",
-          "roles": [
-            "Married"
-          ],
-          "year": 1808,
-          "branch": "parsons"
-        },
-        {
-          "id": "I262",
-          "roles": [
-            "Married"
-          ],
-          "year": 1808,
-          "branch": "parsons"
         }
       ]
     },
@@ -38200,6 +42298,23 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-edinburgh-scotland",
+      "name": "Edinburgh, Scotland",
+      "region": "Midlothian, Scotland",
+      "lat": 55.9533,
+      "lng": -3.1883,
+      "people": [
+        {
+          "id": "I373",
+          "roles": [
+            "Born"
+          ],
+          "year": 1725,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
       "id": "hm-egersund-damsgaard-norway",
       "name": "Egersund (Damsgaard), Norway",
       "region": "Eigersund, Rogaland, Norway",
@@ -38451,6 +42566,23 @@ window.FAMILY_DATA = {
             "Born"
           ],
           "year": 1855,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-ipswich-ma",
+      "name": "Ipswich, MA",
+      "region": "Essex County, Massachusetts",
+      "lat": 42.6792,
+      "lng": -70.8412,
+      "people": [
+        {
+          "id": "I376",
+          "roles": [
+            "Born"
+          ],
+          "year": 1650,
           "branch": "parsons"
         }
       ]
@@ -39082,23 +43214,6 @@ window.FAMILY_DATA = {
           ],
           "year": 1762,
           "branch": "parsons"
-        }
-      ]
-    },
-    {
-      "id": "hm-stavanger-norway",
-      "name": "Stavanger, Norway",
-      "region": "Rogaland, Norway",
-      "lat": 58.97,
-      "lng": 5.7331,
-      "people": [
-        {
-          "id": "I270",
-          "roles": [
-            "Born"
-          ],
-          "year": 1765,
-          "branch": "hanson"
         }
       ]
     },
