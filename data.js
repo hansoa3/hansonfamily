@@ -4484,7 +4484,7 @@ window.FAMILY_DATA = {
       "death": "26 Oct 1915",
       "deathPlace": "Linn Grove, Buena Vista, Iowa, USA",
       "burial": "Barnes Township Cemetery, Linn Grove, Buena Vista, Iowa, USA",
-      "occu": "Farmer; livestock buyer and shipper",
+      "occu": "Farmer, livestock buyer & shipper, Linn Grove School Board director",
       "immi": "",
       "immiPlace": "",
       "resi": "",
@@ -4503,7 +4503,7 @@ window.FAMILY_DATA = {
       "isCollateral": false,
       "branch": "hanson",
       "gen": 2,
-      "note": "Born in the Storesund log cabin near Baker, IL; oldest child of Eli Serena Eriksdatter Aursland's second marriage (to John Hanson Osteinstad).",
+      "note": "Born April 1, 1859 in the Storesund log cabin near Baker/Leland, LaSalle Co., IL; oldest child of Eli Serena Eriksdatter Aursland's second marriage (to John Hanson Osteinstad). Married neighbor Rachel Bergeson in Feb 1889; farmed near Linn Grove (1889-1891), in Humboldt County near Pioneer (1891-1900), and back near Linn Grove before building a house in town due to poor health, buying and shipping livestock and serving on the Linn Grove school board. In the summer of 1915, Hans and Rachel traveled to California on a sightseeing trip with three or four other Linn Grove couples (The Ikdal Family History, pp. 195-196). Just months later, on Tuesday morning Oct 26, 1915, he was suddenly stricken with heart trouble on the street in Linn Grove and died 17 minutes after being brought home, survived by Rachel and children Amy, Pearl, Jennie, and 10-year-old Hiram (son Fremont predeceased him 18 Jul 1913).",
       "mayflower": false,
       "nlConvergence": false,
       "paths": [
@@ -4544,7 +4544,7 @@ window.FAMILY_DATA = {
           "type": "Vocation",
           "date": "",
           "place": "",
-          "detail": "Farmer; livestock buyer and shipper"
+          "detail": "Farmer, livestock buyer & shipper, Linn Grove School Board director"
         },
         {
           "type": "Death",
@@ -34418,7 +34418,7 @@ window.FAMILY_DATA = {
     },
     "S9": {
       "id": "S9",
-      "title": "Newspaper Archives & Barnes Township Cemetery Records for Hans Hanson (d. 1915) and Rachel Bergeson (1867-1954)",
+      "title": "Aurelia Sentinel & Earlville Leader Obituaries (Oct 1915) & Barnes Township Cemetery Records for Hans Ole Hanson (1859-1915) and Rachel Bergeson (1867-1954)",
       "pub": "NewspaperArchive / FamilySearch / Genealogy Trails",
       "note": "",
       "recordIds": [
