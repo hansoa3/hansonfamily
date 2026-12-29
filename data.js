@@ -45362,12 +45362,1045 @@ window.FAMILY_DATA = {
       ],
       "relatedBios": [
         "david-beck",
-        "sylvester-horton"
+        "sylvester-horton",
+        "johann-jacob-brumbach",
+        "mathias-myers",
+        "george-d-albright"
       ],
       "sourceIds": [
         "S34",
         "S56",
         "S49"
+      ]
+    },
+    {
+      "slug": "jane-shuart-dunning",
+      "kind": "bio",
+      "personId": "I65",
+      "title": "Jane (Shuart) Dunning",
+      "subtitle": "Free Methodist evangelist, 16-year superintendent of New York City's Providence Mission & 1881 author (1823–1890)",
+      "branch": "parsons",
+      "era": "1823 – 1890",
+      "image": "media/artifacts/damon-college.jpg",
+      "imageCaption": "Jane (Shuart) Dunning served sixteen years leading Providence Rescue Mission in New York City before retiring near her son-in-law's Orleans Seminary in Nebraska.",
+      "lead": "Jane (Shuart) Dunning (November 27, 1823 – December 26, 1890) was a trailblazing 19th-century Free Methodist lay preacher, urban social reformer, and published author. For roughly sixteen years she established and directed Providence Mission in New York City — ministering to the sick, destitute, and African-American community of post-Civil War Manhattan — and chronicled her work in her 1881 book, Brands from the Burning.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "November 27, 1823 · Crystal Run, Orange Co., NY"
+        },
+        {
+          "label": "Died",
+          "value": "December 26, 1890 (aged 67) · Burlington, Des Moines Co., IA"
+        },
+        {
+          "label": "Buried",
+          "value": "Orleans Cemetery, Orleans, Harlan Co., NE"
+        },
+        {
+          "label": "Occupation",
+          "value": "Free Methodist evangelist, rescue mission superintendent, author"
+        },
+        {
+          "label": "Published Work",
+          "value": "Brands from the Burning (1881)"
+        },
+        {
+          "label": "Spouse",
+          "value": "Rhesa Hall Dunning (1813–1890, m. 1847)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "binghamton-and-family",
+          "heading": "Orange County Roots, Binghamton & Rhesa Hall Dunning",
+          "paragraphs": [
+            "Born November 27, 1823 in Crystal Run, Orange County, New York to James Shuart (1791–1880) and Mary Elizabeth Sofer (1793–1870), Jane married Connecticut-born Rhesa Hall Dunning (1813–1890) in 1847. Living in Binghamton, New York and Wayne County, Pennsylvania (with Rhesa also appearing in the 1867 California Great Registers during the post-Gold Rush era), the Dunnings became early pillars of the newly organized Free Methodist Church.",
+            "During early Binghamton revivals led by Free Methodist founder B. T. Roberts, their daughter Frances Ellen ('Frankie') Dunning experienced a dramatic conversion; she later married Rev. Charles Milton Damon in 1869, uniting two deeply literary and activist families."
+          ]
+        },
+        {
+          "id": "providence-mission-nyc",
+          "heading": "Sixteen Years at Providence Mission & Brands from the Burning (1881)",
+          "paragraphs": [
+            "Moving into urban mission work in Manhattan, Jane Dunning founded and served for approximately sixteen years as superintendent of Providence Mission in New York City. Working alongside sympathetic physicians such as Dr. Sabine and Free Methodist supporters of Jerry McAuley's Water Street Mission, she cared for impoverished families, the sick, and New York's African-American community at a time when very few women held executive leadership in urban ministry.",
+            "In 1881 she published Brands from the Burning: An Account of a Work among the Sick and Destitute in Connection with Providence Mission, New York City — making your family home to TWO published 19th-century authors in the Damon–Dunning line alongside Rev. Charles Milton Damon's 1900 Sketches and Incidents."
+          ],
+          "quote": {
+            "text": "Brands from the Burning: An Account of a Work among the Sick and Destitute in Connection with Providence Mission, New York City (1881).",
+            "cite": "Published memoir by Jane (Shuart) Dunning (1823–1890)"
+          }
+        },
+        {
+          "id": "orleans-nebraska",
+          "heading": "Final Years in Nebraska & Iowa",
+          "paragraphs": [
+            "In their final years, Rhesa and Jane Dunning moved west to Orleans, Harlan County, Nebraska — where their son-in-law Rev. Charles Milton Damon had founded Orleans Seminary in 1884. Rhesa died in September 1890, and Jane followed just three months later on December 26, 1890 in Burlington, Iowa, before being laid to rest beside him in Orleans Cemetery."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "second-great-awakening"
+      ],
+      "relatedBios": [
+        "charles-milton-damon",
+        "herbert-milton-damon"
+      ],
+      "sourceIds": [
+        "S22",
+        "S57"
+      ]
+    },
+    {
+      "slug": "louis-bolduc-elisabeth-hubert",
+      "kind": "bio",
+      "personId": "I327",
+      "title": "Louis Bolduc & Élisabeth Hubert",
+      "subtitle": "Carignan-Salières soldier, King's Attorney of Québec & Parisian Fille du Roi (c. 1648–1701)",
+      "branch": "albright",
+      "era": "c. 1648 – 1701",
+      "image": "media/places/bonavista.jpg",
+      "imageCaption": "New France along the St. Lawrence — where King's Attorney Louis Bolduc wed Fille du Roi Élisabeth Hubert in August 1668 before Governor de Courcelle and Intendant Jean Talon.",
+      "lead": "Louis Bolduc (c. 1648 – c. 1701) and Élisabeth (Isabelle) Hubert (c. 1651 – bef. 1701) were a high-profile Parisian couple in 17th-century New France. Bolduc — son of a Rue Saint-Jacques master apothecary-grocer — arrived with the Carignan-Salières Regiment and rose to become King's Attorney (Procureur du Roi) for the Provost Court of Québec, while Hubert was a Fille du Roi ('King's Daughter') whose father was a prosecutor in the Parliament of Paris.",
+      "infobox": [
+        {
+          "label": "Louis Born",
+          "value": "c. 1648 · Saint-Benoît parish, Paris, France"
+        },
+        {
+          "label": "Élisabeth Born",
+          "value": "c. 1651 · Paris, France (arrived Sep 1667 on Le Saint-Louis de Dieppe)"
+        },
+        {
+          "label": "Married",
+          "value": "August 20, 1668 · Notre-Dame de Québec"
+        },
+        {
+          "label": "Contract Witnesses",
+          "value": "Governor Daniel de Rémy de Courcelle & Intendant Jean Talon"
+        },
+        {
+          "label": "Louis's Office",
+          "value": "Carignan-Salières Regiment; King's Attorney (Procureur du Roi)"
+        },
+        {
+          "label": "Descendants",
+          "value": "Bolduc dit St-Germain line of Saint-Joachim → Marguerite Bolduc"
+        }
+      ],
+      "sections": [
+        {
+          "id": "paris-to-quebec",
+          "heading": "Parisian Origins & Arrival in New France",
+          "paragraphs": [
+            "Louis Bolduc was born around 1648 in the parish of Saint-Benoît in Paris, son of master apothecary-grocer Pierre Bolduc (on Rue Saint-Jacques) and Gillette Pijart. Coming to New France as a soldier in Captain de Grandfontaine's company of the famed Carignan-Salières Regiment — the royal troops sent by King Louis XIV to secure the St. Lawrence valley — Bolduc remained in the colony to pursue law and administration.",
+            "Élisabeth Hubert (born c. 1651 in Paris, daughter of Claude Hubert, a prosecutor in the Parliament of Paris, and Isabelle Fontaine) crossed the Atlantic as one of Louis XIV's Filles du Roi, stepping ashore at Québec in September 1667 aboard Le Saint-Louis de Dieppe."
+          ]
+        },
+        {
+          "id": "1668-wedding",
+          "heading": "A Royal-Witnessed 1668 Wedding & Provost Court",
+          "paragraphs": [
+            "On August 8, 1668, Louis and Élisabeth signed their marriage contract before notary Jean Lecomte — an extraordinary document personally witnessed by New France's two highest officials, Governor Daniel de Rémy de Courcelle and Intendant Jean Talon. They married twelve days later on August 20, 1668 at Notre-Dame de Québec.",
+            "Bolduc went on to serve as King's Attorney (Procureur du Roi) for the Provost Court of Québec, making him one of the colony's most visible legal figures. Their son René Bolduc (born 1674 in Charlesbourg) married Marie-Anne Gravel (granddaughter of 1634 pioneer Zacharie Cloutier), anchoring the Bolduc dit St-Germain line of Saint-Joachim that eventually reached Ogle County, Illinois via Eliza Jane DeLair."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "founding-of-quebec"
+      ],
+      "relatedBios": [
+        "louis-hebert"
+      ],
+      "sourceIds": [
+        "S63",
+        "S52"
+      ]
+    },
+    {
+      "slug": "sigurd-olavsson-sneie",
+      "kind": "bio",
+      "personId": "I205",
+      "title": "Sigurd Olavsson Sneie ('Brattstaulbjønn')",
+      "subtitle": "Telemark's 'Bear of Brattstaul' at the Sneie crofter's farm, today's Eva Bull Holte Museum (c. 1800)",
+      "branch": "hanson",
+      "era": "c. 1800 – 1860s",
+      "image": "media/places/hjartdal.jpg",
+      "imageCaption": "Mountain valleys of Telemark, Norway — home of Sigurd Olavsson Sneie ('Brattstaulbjønn'), whose Sneie homestead in Åmotsdal still stands as the Eva Bull Holte Museum.",
+      "lead": "Sigurd Olavsson Sneie (born circa 1800 in Åmotsdal, Seljord, Telemark) was a rugged Norwegian mountain crofter remembered across local Telemark tradition by the unforgettable nickname 'Brattstaulbjønn' ('The Bear of Brattstaul'). Father of 1871 emigrant Halvor Sigurdsen Fonnli, Sigurd raised his family at the Sneie crofter's farm — a timber homestead that still stands today as the Eva Bull Holte Museum.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "c. 1800 · Sneie, Åmotsdal, Seljord, Telemark, Norway"
+        },
+        {
+          "label": "Nickname",
+          "value": "'Brattstaulbjønn' ('The Bear of Brattstaul')"
+        },
+        {
+          "label": "Homestead",
+          "value": "Sneie under Groven (now Eva Bull Holte Museum)"
+        },
+        {
+          "label": "Spouse",
+          "value": "Hæge Tovsdatter Primkleiv (m. June 18, 1821, Åmotsdal Church)"
+        },
+        {
+          "label": "Notable Son",
+          "value": "Halvor Sigurdsen Fonnli (1843–1899, emigrated 1871)"
+        },
+        {
+          "label": "Cause of Death",
+          "value": "Fell from a mountain cliff ('datt utivi ein fjellskrent')"
+        }
+      ],
+      "sections": [
+        {
+          "id": "bear-of-brattstaul",
+          "heading": "The Bear of Brattstaul & Life at Sneie",
+          "paragraphs": [
+            "High in the steep forested valley of Åmotsdal in Seljord, Telemark, mountain shielings (seter) like Brattstaul sat above the valley floor where crofters grazed livestock in summer. Sigurd Olavsson — son of Olav Sigurdsson Varen and Bergit Olavsdatter Sneie — earned the colorful Telemark nickname 'Brattstaulbjønn' ('The Bear of Brattstaul'), a testament to his mountain hardiness and local fame.",
+            "On June 18, 1821, Sigurd married Hæge Tovsdatter of Primkleiv at Åmotsdal Church (Digitalarkivet pv00000009476050). Together they raised a large family at Sneie under Groven, where their son Halvor was baptized on June 6, 1843."
+          ]
+        },
+        {
+          "id": "tragedy-and-museum",
+          "heading": "Tragic Mountain Fall & the Eva Bull Holte Museum",
+          "paragraphs": [
+            "Local Telemark farm histories record a poignant end for Brattstaulbjønn: he died tragically after falling from a steep mountain cliff ('datt utivi ein fjellskrent og slo seg ihæl').",
+            "Remarkably, the Sneie crofter's farm where Sigurd and Hæge raised Halvor survived into the modern era. In the 1950s, celebrated Norwegian painter Eva Bull Holte and her husband, industrialist Johan B. Holte, purchased Sneie, restored its traditional timber-framed buildings, and eventually opened the Eva Bull Holte Museum on the property — meaning descendants can still walk the exact hillside where Brattstaulbjønn lived."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "norway-1915-west"
+      ],
+      "relatedBios": [
+        "halvor-fonnli-anne-risvoll",
+        "hans-ole-hanson"
+      ],
+      "sourceIds": [
+        "S46",
+        "S48"
+      ]
+    },
+    {
+      "slug": "herbert-milton-damon",
+      "kind": "bio",
+      "personId": "I20",
+      "title": "Rev. Herbert Milton Damon & Edna Marietta Sherman",
+      "subtitle": "Free Methodist missionaries who sailed from New York to Berar, India (1909–1911)",
+      "branch": "parsons",
+      "era": "1875 – 1974",
+      "image": "media/artifacts/damon-college.jpg",
+      "imageCaption": "Greenville, Illinois & Orleans Seminary roots — before Rev. Herbert Milton Damon and Edna Marietta Sherman sailed for Berar, India in November 1909.",
+      "lead": "Reverend Herbert Milton Damon (c. 1875 – 1924) and Edna Marietta Sherman (September 28, 1882 – c. 1974) bridged three remarkable American streams: Free Methodist frontier education (through Herbert's father, Orleans Seminary founder Rev. Charles Milton Damon), double Mayflower Brewster descent (through Edna's Sherman line), and overseas missionary service in Berar, India (1909–1911).",
+      "infobox": [
+        {
+          "label": "Herbert",
+          "value": "c. 1875 – 1924 · Free Methodist minister & missionary"
+        },
+        {
+          "label": "Edna",
+          "value": "Sep 28, 1882 (Grand Ledge, MI) – c. 1974 · Brewster descendant"
+        },
+        {
+          "label": "Married",
+          "value": "1905 · Greenville, Bond Co., Illinois"
+        },
+        {
+          "label": "Overseas Mission",
+          "value": "Nov 1909 – 1911 · Berar, Maharashtra, India"
+        },
+        {
+          "label": "Daughter",
+          "value": "Clara Myrtle Damon (1911–1999, m. John McCoy Parsons)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "greenville-and-india",
+          "heading": "Greenville Wedding & Sailing for Berar, India (1909)",
+          "paragraphs": [
+            "Born around 1875 as the son of Rev. Charles Milton Damon and Frances Ellen Dunning (and grandson of NYC Providence Mission superintendent Jane Shuart Dunning), Herbert Milton Damon grew up immersed in Free Methodist colleges and revivals. In 1905, in Greenville, Illinois (home of Greenville College), he married Michigan-born Edna Marietta Sherman — daughter of Warren Sherman and Mary Marguerite Guilford, and documented in The Brewster Genealogy (1566–1907).",
+            "In November 1909, Herbert and Edna sailed from New York for Berar (in today's Maharashtra, central India), serving at the Free Methodist Church's Yeotmal/Berar mission station — adding an extraordinary 8,000-mile global arc to your family's migration map."
+          ]
+        },
+        {
+          "id": "cloverland-legacy",
+          "heading": "Return to America & Cloverland, Washington",
+          "paragraphs": [
+            "Returning to the United States, Herbert and Edna raised daughter Clara Myrtle Damon (1911–1999). Herbert passed away in 1924, while Edna lived to roughly 92 years old (c. 1974). Clara married wheat farmer John McCoy Parsons in Cloverland, Asotin County, Washington — becoming the mother of Grandpa Graeson Herbert Parsons, whose middle name directly honors his missionary grandfather."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "second-great-awakening",
+        "india-mission-1909"
+      ],
+      "relatedBios": [
+        "charles-milton-damon",
+        "jane-shuart-dunning",
+        "josiah-sherman"
+      ],
+      "sourceIds": [
+        "S11",
+        "S12",
+        "S22"
+      ]
+    },
+    {
+      "slug": "lauritz-larson",
+      "kind": "bio",
+      "personId": "I193",
+      "title": "Lauritz Larson (Laurits Larsen)",
+      "subtitle": "Pottery factory worker at Norway's famous Egersunds Fayancefabrik & father of 'Tilla' Larson (b. 1854)",
+      "branch": "hanson",
+      "era": "1854 – 1890s",
+      "image": "media/places/rogaland.jpg",
+      "imageCaption": "Coastal Rogaland, Norway — where Lauritz Larsen worked as a potterist at Egersunds Fayancefabrik before his daughter Mathilde Lovise 'Tilla' settled in Iowa.",
+      "lead": "Lauritz Larson — baptized Laurits Larsen on June 5, 1854 in Egersund, Rogaland — represents a rare industrial chapter in your overwhelmingly agrarian Norwegian ancestry. While nearly every other Norwegian branch farmed mountain or fjord homesteads, Lauritz worked as a Fabrikarbeider / Potterist at Egersund's renowned ceramic works, Egersunds Fayancefabrik, during its turbulent 1870s transition to fine white faience.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "March 21, 1854 · Egersund, Eigersund, Rogaland, Norway"
+        },
+        {
+          "label": "Baptized",
+          "value": "June 5, 1854 · Egersund Church (pd00000000811018)"
+        },
+        {
+          "label": "Occupation",
+          "value": "Pottery factory worker (Fabrikarbeider / Potterist)"
+        },
+        {
+          "label": "Parents",
+          "value": "Lars Thorsen & Marthe Endresdatter (m. 1846)"
+        },
+        {
+          "label": "Spouse",
+          "value": "Abigael Pedersdatter Hovland (m. March 18, 1875, Helleland)"
+        },
+        {
+          "label": "Daughter",
+          "value": "Mathilde Lovise 'Tilla' Larson (1876–c.1908, m. Ole S. Fonley)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "egersund-pottery",
+          "heading": "Egersunds Fayancefabrik & the 1876 Restructuring",
+          "paragraphs": [
+            "Born March 21, 1854 in Egersund to laborer Lars Thorsen and Marthe Endresdatter, Laurits grew up in the shadow of Egersunds Fayancefabrik — founded in 1847 by Johan Feyer to turn local Eigerøya clay into stoneware and, by the 1860s–70s, fine white faience decorated by English and Swedish master potters.",
+            "On March 18, 1875, Laurits married Abigael Pedersdatter (born 1853 at Hovland farm in nearby Helleland parish, daughter of farmer Peder Pedersen Hovland and Siri Eriksdatter). Living at Damsgaard in Egersund while Laurits worked as a Potterist, they welcomed daughter Mathilde Lovise 'Tilla' on October 29, 1876 — the exact year the factory weathered a dramatic bankruptcy and restructuring before reorganizing as a limited company in 1883."
+          ]
+        },
+        {
+          "id": "iowa-connection",
+          "heading": "From Egersund to Buena Vista County, Iowa",
+          "paragraphs": [
+            "Church registers record Laurits and Abigael baptizing children in Egersund through July 1887 before their family crossed the Atlantic to the Midwest. On October 24, 1901 in Buena Vista County, Iowa, their daughter Mathilde Lovise 'Tilla' Larson married Ole S. Fonley (son of Telemark emigrants Halvor Fonnli and Anne Risvoll), giving birth to Agnes Laurine Fonley — Grandma to Grandpa Jim Hanson's generation."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "egersund-industrial-norway",
+        "norway-1915-west"
+      ],
+      "relatedBios": [
+        "halvor-fonnli-anne-risvoll",
+        "hans-ole-hanson"
+      ],
+      "sourceIds": [
+        "S43",
+        "S47"
+      ]
+    },
+    {
+      "slug": "rufus-montague-cooley",
+      "kind": "bio",
+      "personId": "I215",
+      "title": "Rufus Montague Cooley",
+      "subtitle": "War of 1812 veteran & namesake of Cooley Cemetery in Ogle County, Illinois (1784–1873)",
+      "branch": "albright",
+      "era": "1784 – 1873",
+      "image": "media/places/ogle-il.jpg",
+      "imageCaption": "Pine Rock Township & Chana, Ogle County, Illinois — where War of 1812 veteran Rufus Montague Cooley pioneered and where Cooley Cemetery bears his name.",
+      "lead": "Rufus Montague Cooley (June 29, 1784 – September 1, 1873) was a Massachusetts-born War of 1812 veteran whose life traced the classic northern American frontier arc: from Sunderland, Massachusetts (descended from 1643 Springfield founder Ensign Benjamin Cooley and Revolutionary War soldier Martin Cooley) to Bradford County, Pennsylvania and finally Pine Rock Township, Ogle County, Illinois — where Cooley Cemetery still bears his name.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "June 29, 1784 · Sunderland, Franklin Co., MA"
+        },
+        {
+          "label": "Died",
+          "value": "September 1, 1873 (aged 89) · Pine Rock Twp, Ogle Co., IL"
+        },
+        {
+          "label": "Buried",
+          "value": "Cooley Cemetery, Chana, Ogle Co., IL"
+        },
+        {
+          "label": "Military Service",
+          "value": "War of 1812 veteran (Pension Application Index)"
+        },
+        {
+          "label": "Parents",
+          "value": "Martin Cooley (Rev. War) & Irena Montague"
+        },
+        {
+          "label": "Spouse",
+          "value": "Mary 'Polly' Horton (m. Sep 3, 1818, Bradford Co., PA)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "sunderland-tragedy",
+          "heading": "Sunderland Birth & War of 1812 Service",
+          "paragraphs": [
+            "Rufus Montague Cooley was born on June 29, 1784 in Sunderland, Massachusetts, the son of Revolutionary War soldier Martin Cooley (1754–1797) and Irena Montague (daughter of Deacon John Montague and Eunice Sikes). Tragedy marked his earliest weeks: his mother Irena died less than a month after his birth, on July 14/24, 1784.",
+            "Raised in western Massachusetts among descendants of Sunderland's original proprietors (Ensign Simon Cooley), Rufus served in the War of 1812 (documented in the federal War of 1812 Pension Application Index) before migrating to the Susquehanna Valley of Bradford County, Pennsylvania."
+          ]
+        },
+        {
+          "id": "bradford-to-ogle",
+          "heading": "Bradford County, PA to Cooley Cemetery, Illinois",
+          "paragraphs": [
+            "In Bradford County, Pennsylvania, Rufus married Mary 'Polly' Horton (on September 3, 1818). Their daughter Abigail Cooley married her first cousin Sylvester Horton in Sheshequin Township in 1839. Later in life, Rufus joined the migration of Bradford County Horton and Cooley relatives to Pine Rock Township near Chana in Ogle County, Illinois, living to age 89 before his death on September 1, 1873."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "revolution-and-1812",
+        "mayflower-plymouth"
+      ],
+      "relatedBios": [
+        "sylvester-horton"
+      ],
+      "sourceIds": [
+        "S50",
+        "S65"
+      ]
+    },
+    {
+      "slug": "mathias-myers",
+      "kind": "bio",
+      "personId": "I141",
+      "title": "Mathias Myers",
+      "subtitle": "American Civil War veteran from the Conococheague Brethren Valley to Polo, Illinois (1841–1919)",
+      "branch": "albright",
+      "era": "1841 – 1919",
+      "image": "media/places/hagerstown-pa.jpg",
+      "imageCaption": "From Welsh Run, Pennsylvania and Washington County, Maryland to Polo and Nachusa, Illinois — the Brethren corridor followed by Civil War veteran Mathias Myers.",
+      "lead": "Mathias Myers (January 10, 1841 – April 28, 1919) was a Pennsylvania-born Union Civil War veteran who carried the Church of the Brethren (German Baptist) heritage of Welsh Run, Pennsylvania and Washington County, Maryland west to Polo, Ogle County, Illinois — uniting with the Horton and Albright lines through his daughter Florence (Myers) Horton Travis.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "January 10, 1841 · Pennsylvania"
+        },
+        {
+          "label": "Died",
+          "value": "April 28, 1919 (aged 78) · Polo, Ogle Co., IL"
+        },
+        {
+          "label": "Buried",
+          "value": "Emmert (Dunkard / German Baptist) Cemetery, Nachusa, Lee Co., IL"
+        },
+        {
+          "label": "Military Service",
+          "value": "American Civil War veteran (IL Soldier Burial Places)"
+        },
+        {
+          "label": "Parents",
+          "value": "Peter Myers (1812–1888) & Susan Teach (1821–1886)"
+        },
+        {
+          "label": "Spouse",
+          "value": "Nancy Ellen Davis (daughter of Robert Davis & Elizabeth Mowery)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "brethren-roots",
+          "heading": "Conococheague Brethren Valley & Civil War Service",
+          "paragraphs": [
+            "Mathias Myers was born January 10, 1841 in southern Pennsylvania to Peter Myers (1812–1888) and Susan Teach (1821–1886) of Welsh Run — who rest at Broadfording Bible Brethren Cemetery near Hagerstown, Maryland, just miles from Johann Jacob Brumbach's 1750 homestead. Remarkably, both sides of Grandma Virginia (Albright) Hanson's family came out of this exact Brethren valley.",
+            "During the American Civil War, Mathias served in the Union ranks (verified in the Illinois Soldier Burial Places index, QVY9-98WC). Enumerated in Washington County, Maryland in 1870 with wife Nancy Ellen Davis, he moved west to Lincoln Township, Ogle County by 1880 and Palmyra Township, Lee County by 1900."
+          ]
+        },
+        {
+          "id": "polo-legacy",
+          "heading": "Polo Brethren Community & Legacy",
+          "paragraphs": [
+            "Mathias died in Polo, Ogle County on April 28, 1919, and was buried in Emmert Cemetery (the historic German Baptist / Dunkard burial ground near Nachusa, Lee County, Illinois). His daughter Florence Myers (1869–1946) married John A. Horton (grandson of fellow Civil War soldier Sylvester Horton) in May 1891, becoming the mother of Eva Mae (Horton) Albright and grandmother of Grandma Virginia."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "civil-war-ogle",
+        "palatine-brethren-valley"
+      ],
+      "relatedBios": [
+        "sylvester-horton",
+        "george-d-albright"
+      ],
+      "sourceIds": [
+        "S40",
+        "S49"
+      ]
+    },
+    {
+      "slug": "james-welborn-robert-parsons",
+      "kind": "bio",
+      "personId": "I55",
+      "title": "Robert Parsons & James W. Welborn",
+      "subtitle": "Builder of Grayson County's 1820s brick house & DAR Revolutionary War Patriot (1736–1846)",
+      "branch": "parsons",
+      "era": "1736 – 1846",
+      "image": "media/artifacts/parsons-virginia.jpg",
+      "imageCaption": "Grayson County, Virginia & Abbott's Creek, North Carolina — linking DAR Patriot James W. Welborn Sr. (1736–1811) with son-in-law Robert Parsons (1764–1846).",
+      "lead": "Two founding patriots anchor Grandpa Graeson Parsons's paternal Southern line: James W. Welborn Sr. (1736–1811), a DAR-recognized Revolutionary War Patriot (#A122093) who furnished supplies to the North Carolina Militia from Abbott's Creek, and his son-in-law Robert Parsons (1764–1846), who settled Mouth of Wilson in Grayson County, Virginia and built an 1820s two-story brick house that still stands today.",
+      "infobox": [
+        {
+          "label": "James W. Welborn",
+          "value": "1736 – 1811 · Abbott's Creek, Rowan Co., NC → Barren Co., KY"
+        },
+        {
+          "label": "DAR Patriot",
+          "value": "DAR Ancestor #A122093 (provisioned NC Militia)"
+        },
+        {
+          "label": "Robert Parsons",
+          "value": "Mar 30, 1764 (Sussex Co., VA) – Mar 6, 1846 (Grayson Co., VA)"
+        },
+        {
+          "label": "Robert's Spouse",
+          "value": "Anna Welborn (daughter of James W. Welborn & Mary Isabella Teague)"
+        },
+        {
+          "label": "Standing Landmark",
+          "value": "Robert Parsons 1820s Brick House (Virginia DHR #038-0006)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "welborn-patriot",
+          "heading": "James W. Welborn Sr. — Revolutionary War Patriot",
+          "paragraphs": [
+            "Farming along Abbott's Creek in Rowan County, North Carolina, James W. Welborn Sr. (1736–1811) married Mary Isabella Teague — proven by her father Moses Teague Sr.'s 1799 Rowan County will (extending back to 1693 colonial Maryland). During the American Revolution, Welborn furnished supplies and provisions to the North Carolina Militia, earning official recognition as DAR Patriot Ancestor #A122093 before later migrating to Barren County, Kentucky."
+          ]
+        },
+        {
+          "id": "parsons-brick-house",
+          "heading": "Robert Parsons & the 1820s Brick House at Mouth of Wilson",
+          "paragraphs": [
+            "Born March 30, 1764 (christened June 24, 1764 in Albemarle Parish, Sussex County, Virginia), Robert Parsons married James Welborn's daughter Anna Welborn and established a prominent farm at Mouth of Wilson in Grayson County, Virginia.",
+            "In the 1820s, when almost every Appalachian home was still built of hewn logs, Robert Parsons constructed a substantial brick dwelling — surveyed by the Virginia Department of Historic Resources as File #038-0006 — which still stands two centuries later. Robert died March 6, 1846 (leaving a will dated April 3, 1846) and rests in the Robert Parsons Family Cemetery alongside his famous son, Virginia Delegate John Welborn 'Black John' Parsons."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "revolution-and-1812",
+        "appalachian-blue-ridge"
+      ],
+      "relatedBios": [
+        "john-welborn-parsons"
+      ],
+      "sourceIds": [
+        "S20",
+        "S31",
+        "S32",
+        "S44"
+      ]
+    },
+    {
+      "slug": "johann-jacob-brumbach",
+      "kind": "bio",
+      "personId": "I136",
+      "title": "Johann Jacob Brumbach (Jacob Brumbaugh)",
+      "subtitle": "1750 Ship Nancy Palatine immigrant & patentee of 'Ill Will' in Maryland (c. 1726–1799)",
+      "branch": "albright",
+      "era": "c. 1726 – 1799",
+      "image": "media/artifacts/ship-emigrant.jpg",
+      "imageCaption": "18th-century Palatine emigrant vessels crossing to Philadelphia — Johann Jacob Brumbach stepped ashore from the ship Nancy on August 31, 1750.",
+      "lead": "Johann Jacob Brumbach — anglicized as Jacob Brumbaugh (c. 1726 – April 10, 1799) — was a Palatine German immigrant who landed in Philadelphia aboard the ship Nancy on August 31, 1750, signed the Pennsylvania colonial loyalty oath, and founded a major Church of the Brethren family in Washington County, Maryland on a land patent memorably named 'Ill Will.'",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "c. 1726 · Rhineland-Palatinate, Germany"
+        },
+        {
+          "label": "Arrival",
+          "value": "August 31, 1750 · Philadelphia (aboard the ship Nancy)"
+        },
+        {
+          "label": "Died",
+          "value": "April 10, 1799 (aged ~73) · Washington Co., Maryland"
+        },
+        {
+          "label": "Land Patent",
+          "value": "'Ill Will' tract near Hagerstown, MD"
+        },
+        {
+          "label": "Spouse",
+          "value": "Mary Elizabeth Angle (daughter of Heinrich Georg Engel)"
+        },
+        {
+          "label": "Descendants",
+          "value": "Brumbaugh → Kochendarfer → Albright (Morrison's Cove → Polo, IL)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ship-nancy-1750",
+          "heading": "The 1750 Voyage of the Ship Nancy",
+          "paragraphs": [
+            "At the height of 18th-century Palatine German migration to William Penn's tolerant colony, young Johann Jacob Brumbach sailed from Rotterdam via Cowes, England aboard the ship Nancy, arriving at Philadelphia on August 31, 1750. Like all adult male continental immigrants, he marched to the courthouse to sign the oath of allegiance to the British Crown."
+          ]
+        },
+        {
+          "id": "ill-will-maryland",
+          "heading": "The 'Ill Will' Patent & Brethren Legacy",
+          "paragraphs": [
+            "Moving southwest along the Great Wagon Road into the fertile Conococheague valley of Washington County, Maryland (near Hagerstown), Brumbach patented a tract carrying the colorful colonial survey name 'Ill Will' and married Mary Elizabeth Angle (daughter of German immigrant Heinrich Georg Engel).",
+            "His descendants — documented in Gaius Marcus Brumbaugh's classic 1913 Genealogy of the Brumbach Families — helped settle the Brethren enclave of Morrison's Cove, Pennsylvania, where granddaughter Mary Brumbaugh married Christian Kochendarfer, leading directly to George Albright Sr., John Henry Albright, and Grandma Virginia (Albright) Hanson."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "palatine-brethren-valley"
+      ],
+      "relatedBios": [
+        "david-beck",
+        "george-d-albright"
+      ],
+      "sourceIds": [
+        "S37",
+        "S34"
+      ]
+    },
+    {
+      "slug": "osmund-gudmundsen-stokka",
+      "kind": "bio",
+      "personId": "I114",
+      "title": "Lensmann Osmund Gudmundsen Stokka",
+      "subtitle": "17th-century royal bailiff & magistrate of Vats, Rogaland — your earliest titled Norwegian ancestor (c. 1658–1736)",
+      "branch": "hanson",
+      "era": "c. 1658 – 1736",
+      "image": "media/places/rogaland.jpg",
+      "imageCaption": "Vats & Skjold in Rogaland, Norway — where Lensmann Osmund Gudmundsen Stokka served as royal bailiff and magistrate.",
+      "lead": "Osmund Gudmundsen Stokka (c. 1658 – c. 1736) was a Dano-Norwegian royal bailiff and local magistrate (Lensmann) at the farm of Stokka in Vats, Rogaland, Norway. Anchoring the Ikdal and Aursland lineage chronicled in Jesse Hart Rosdail's 1947 Ikdal Family History, he stands alongside early-1600s Skjold farmers Gunnar Rasmusson Romsaland and Bård Osmundson Aukland at the deepest root of Grandpa Jim Hanson's Norwegian ancestry.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "c. 1658 · Stokka, Vats, Rogaland, Norway"
+        },
+        {
+          "label": "Died",
+          "value": "c. 1736 · Stokka, Vats, Rogaland, Norway"
+        },
+        {
+          "label": "Office",
+          "value": "Lensmann (Royal Bailiff & Local Magistrate) of Vats"
+        },
+        {
+          "label": "Notable Grandson",
+          "value": "Osmund Johannessen Ikdal (1722–1785, took Ikdal bruk 1 in 1763)"
+        },
+        {
+          "label": "Era",
+          "value": "Denmark–Norway Union (reigns of Christian V & Frederick IV)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "role-of-lensmann",
+          "heading": "Serving as Lensmann in 17th-Century Rogaland",
+          "paragraphs": [
+            "In 17th- and 18th-century Denmark–Norway, the Lensmann was the most influential local official in a rural parish — chosen from among the most respected freehold farmers to act as royal bailiff, tax collector, law officer, and intermediary between the Crown's district magistrate (fogd) and the farming community.",
+            "Seated at Stokka in Vats, Rogaland (just inland from the fjords of Skjold), Osmund Gudmundsen Stokka held that office across a pivotal generation spanning the late 1600s and early 1700s."
+          ]
+        },
+        {
+          "id": "ikdal-legacy",
+          "heading": "The Ikdal Patriarchal Line",
+          "paragraphs": [
+            "Through Osmund's son Johannes Osmundsen and grandson Osmund Johannessen Ikdal (1722–1785) — who acquired full freehold title to Ikdal bruk 1 ('Dalen') in Skjold in 1763 — the family became the namesake lineage of Jesse Hart Rosdail's 1947 volume The Ikdal Family History. Three generations later, Eli Serena Eriksdatter Aursland carried that Rogaland heritage across the Atlantic to Illinois, marrying her 3rd cousin John Hanson Osteinstad in 1858."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "norway-1915-west"
+      ],
+      "relatedBios": [
+        "hans-ole-hanson",
+        "halvor-fonnli-anne-risvoll"
+      ],
+      "sourceIds": [
+        "S33",
+        "S18"
+      ]
+    },
+    {
+      "slug": "george-d-albright",
+      "kind": "bio",
+      "personId": "I10",
+      "title": "George D. Albright",
+      "subtitle": "Born nine days after the March 14, 1888 Polo tragedy; lifelong Ogle County resident & father of Grandma Virginia (1888–1970)",
+      "branch": "albright",
+      "era": "1888 – 1970",
+      "image": "media/places/ogle-il.jpg",
+      "imageCaption": "Polo, Ogle County, Illinois — lifelong home of George D. Albright (1888–1970) and Eva Mae Horton (1891–1937).",
+      "lead": "George D. Albright (March 23, 1888 – January 30, 1970) was a lifelong resident of Polo, Ogle County, Illinois and the father of Grandma Virginia (Albright) Hanson. Born just nine days after his uncle George S. Albright was killed in a shocking March 14, 1888 attack on widowed Barbara Albright's farm northwest of Polo, George carried his slain uncle's name through more than eight decades of Ogle County life.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "March 23, 1888 · Polo, Ogle Co., Illinois"
+        },
+        {
+          "label": "Died",
+          "value": "January 30, 1970 (aged 81) · Ogle Co., Illinois"
+        },
+        {
+          "label": "Buried",
+          "value": "Fairmount Cemetery, Polo, Ogle Co., IL"
+        },
+        {
+          "label": "Parents",
+          "value": "John Henry Albright (1855–1931) & Margaret Elizabeth 'Maggie' Beck"
+        },
+        {
+          "label": "Spouse",
+          "value": "Eva Mae Horton (1891–1937)"
+        },
+        {
+          "label": "Daughter",
+          "value": "Virginia (Albright) Hanson (1928–2003)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "nine-days-in-polo",
+          "heading": "Nine Days in March 1888",
+          "paragraphs": [
+            "On March 14, 1888, tragedy shook the farming community four miles northwest of Polo, Illinois: a farmhand attacked the household of widowed Barbara (Kochendarfer) Albright and killed her son George S. Albright.",
+            "Just nine days later, on March 23, 1888, George's brother John Henry Albright and wife Maggie (Beck) welcomed a newborn son — naming him George D. Albright in unmistakable tribute to his fallen uncle."
+          ]
+        },
+        {
+          "id": "converging-lines",
+          "heading": "Uniting Four Ogle County Streams",
+          "paragraphs": [
+            "When George D. Albright married Eva Mae Horton (1891–1937), their marriage braided together four remarkable worlds that had all converged in Ogle County: the 1750 Ship Nancy Brethren valley (Albright/Brumbaugh/Myers), Dauphin County gunsmith David Beck, Civil War families Sylvester Horton and Mathias Myers, and 1617 Québec founder Louis Hébert (via Eva's grandmother Eliza Jane DeLair).",
+            "After Eva's untimely death in 1937 (when daughter Virginia was only nine years old), George remained anchored in Ogle County until his passing on January 30, 1970 at age 81, resting at Fairmount Cemetery in Polo."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "polo-tragedy-1888",
+        "palatine-brethren-valley"
+      ],
+      "relatedBios": [
+        "david-beck",
+        "mathias-myers",
+        "sylvester-horton"
+      ],
+      "sourceIds": [
+        "S34",
+        "S49",
+        "S56"
+      ]
+    },
+    {
+      "slug": "george-tulk-clara-davis",
+      "kind": "bio",
+      "personId": "I66",
+      "title": "George N. Tulk & Clarissa B. Davis",
+      "subtitle": "Newtown, Bonavista Bay parents of Grandma Lorraine — where three outport lines converged (1902–1994)",
+      "branch": "tulk",
+      "era": "1902 – 1994",
+      "image": "media/places/bonavista.jpg",
+      "imageCaption": "Newtown & Bonavista Bay, Newfoundland — lifelong coastal home of George N. Tulk (1902–1994) and Clarissa 'Clara' B. Davis (1910–1992).",
+      "lead": "George N. Tulk (1902 – December 22, 1994) and Clarissa 'Clara' B. Davis (1910 – 1992) were the Newtown, Bonavista Bay parents of Grandma Beatrice Lorraine (Tulk) Parsons and her six siblings. Born just across the coves from one another in Newtown and Pound Cove, George and Clara were second cousins — their marriage weaving together six generations of Pinchard's Island and Greenspond founding families.",
+      "infobox": [
+        {
+          "label": "George Born",
+          "value": "1902 · Newtown, Bonavista Bay, Newfoundland"
+        },
+        {
+          "label": "George Died",
+          "value": "December 22, 1994 (aged ~92) · Newfoundland"
+        },
+        {
+          "label": "Clara Born",
+          "value": "1910 · Pound Cove, Bonavista Bay, Newfoundland"
+        },
+        {
+          "label": "Clara Died",
+          "value": "1992 (aged ~82) · Newfoundland"
+        },
+        {
+          "label": "Kinship",
+          "value": "2nd cousins (both descended from James Tulk & Sarah Anne Keats)"
+        },
+        {
+          "label": "Daughter",
+          "value": "Beatrice Lorraine (Tulk) Parsons (b. 1935, Newtown, NL)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "newtown-and-pound-cove",
+          "heading": "Two Outport Coves, One Interwoven Heritage",
+          "paragraphs": [
+            "George N. Tulk was born in 1902 in Newtown (known as the 'Venice of Newfoundland' for its network of footbridges linking granite islands), the son of Martin Tulk (1873–1956) and Beatrice Ann Norris (1879–1922). Just a short boat ride away in Pound Cove, Clarissa 'Clara' B. Davis was born in 1910 to Gilbert Davis (1873–1949) and Susanna Norris (1881–1971).",
+            "Documented in Clifford Andrews's 1993 volume The Tulk Families, both George and Clara descended from James Tulk (b. 1810) and Sarah Anne Keats (1820–1907) — making them second cousins — while also connecting three separate times to Pinchard's Island pioneers John Norris Sr. and Ruth Chapman."
+          ]
+        },
+        {
+          "id": "raising-seven-children",
+          "heading": "Seven Children & the Bridge to Washington",
+          "paragraphs": [
+            "In Newtown, George and Clara raised seven children — including Beatrice Lorraine Tulk, born in 1935. Living through Newfoundland's transition from British Dominion to Confederation with Canada in 1949, they saw Lorraine travel to St. John's, meet U.S. Air Force airman Graeson Parsons, and carry Bonavista Bay's maritime grit 3,500 miles west to Washington state. Clara passed away in 1992 and George followed on December 22, 1994 at age 92."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "dorset-cod-trade"
+      ],
+      "relatedBios": [
+        "thomas-tulk",
+        "william-henry-frederick-davis"
+      ],
+      "sourceIds": [
+        "S23",
+        "S24"
+      ]
+    },
+    {
+      "slug": "polo-tragedy-1888",
+      "kind": "event",
+      "title": "The March 14, 1888 Polo Farm Tragedy",
+      "subtitle": "The shocking Ogle County attack that claimed George S. Albright — and gave George D. Albright his name nine days later",
+      "branch": "albright",
+      "era": "March 1888",
+      "image": "media/places/ogle-il.jpg",
+      "imageCaption": "Polo, Ogle County, Illinois — scene of the March 14, 1888 attack on widowed Barbara Albright's farm.",
+      "lead": "On March 14, 1888, a violent attack by a farmhand at widowed Barbara (Kochendarfer) Albright's farm four miles northwest of Polo, Illinois left her son George S. Albright dead and stunned Ogle County. Nine days later, on March 23, 1888, surviving brother John Henry Albright and wife Maggie (Beck) named their newborn baby boy George D. Albright in his uncle's memory.",
+      "infobox": [
+        {
+          "label": "Date",
+          "value": "March 14, 1888"
+        },
+        {
+          "label": "Location",
+          "value": "4 miles northwest of Polo, Ogle County, Illinois"
+        },
+        {
+          "label": "Victim",
+          "value": "George S. Albright (son of George Albright Sr. & Barbara Kochendarfer)"
+        },
+        {
+          "label": "Family Memorial",
+          "value": "Nephew George D. Albright born 9 days later (March 23, 1888)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "march-1888",
+          "heading": "The Attack & Nine Days Later",
+          "paragraphs": [
+            "After moving from Morrison's Cove, Pennsylvania to Ogle County, Illinois, George Albright Sr. and Barbara Kochendarfer built a prosperous farm northwest of Polo. Following George Sr.'s death, Barbara continued running the homestead with her grown children.",
+            "The March 14, 1888 killing of George S. Albright by a farmhand made headlines across northern Illinois. That John Henry Albright and Maggie Beck welcomed their own son just nine days later — and immediately gave him the name George — preserved the memory of that spring across generations down to Grandma Virginia (Albright) Hanson."
+          ]
+        }
+      ],
+      "affectedPeople": [
+        "I126",
+        "I127",
+        "I122",
+        "I123",
+        "I10",
+        "I2"
+      ],
+      "relatedBios": [
+        "george-d-albright",
+        "david-beck"
+      ],
+      "sourceIds": [
+        "S34"
+      ]
+    },
+    {
+      "slug": "egersund-industrial-norway",
+      "kind": "event",
+      "title": "Egersunds Fayancefabrik & Industrial Rogaland (1847–1887)",
+      "subtitle": "How Norway's iconic ceramic factory shaped the Larson family before their emigration to Iowa",
+      "branch": "hanson",
+      "era": "1847 – 1887",
+      "image": "media/places/rogaland.jpg",
+      "imageCaption": "Rogaland's coast — home to Egersunds Fayancefabrik, where Lauritz Larson worked as a potterist in the 1870s.",
+      "lead": "Founded in 1847 by Johan Fredrik Feyer along the Lunde River in Egersund, Egersunds Fayancefabrik grew into Norway's premier ceramic manufacturer for 132 years (1847–1979). Your great-great-grandfather Lauritz Larson worked inside its kilns as a Potterist during the dramatic 1870s transition to white faience — including the factory's 1876 bankruptcy year when his daughter 'Tilla' was born.",
+      "infobox": [
+        {
+          "label": "Founded",
+          "value": "1847 (as Egersunds Potteri by Johan Feyer)"
+        },
+        {
+          "label": "Location",
+          "value": "Egersund, Eigersund, Rogaland, Norway"
+        },
+        {
+          "label": "Key Shift",
+          "value": "1860s–70s transition from brown stoneware to white faience"
+        },
+        {
+          "label": "Today",
+          "value": "Preserved as Egersund Fayancemuseum (Dalane Folkemuseum)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "kilns-and-emigration",
+          "heading": "English Potters, 1876 Turmoil & Emigration",
+          "paragraphs": [
+            "After discovering rich clay on Eigerøya and studying pottery in Newcastle upon Tyne, Johan Feyer brought English and Swedish ceramicists to Egersund to train a local Norwegian workforce. In the 1870s, heavy modernization costs triggered a major 1876 bankruptcy and restructuring — right as newlyweds Laurits Larsen and Abigael Pedersdatter were raising young Mathilde Lovise 'Tilla' at Damsgaard.",
+            "Like many industrial workers in coastal Rogaland facing uncertain wages in the 1880s, Lauritz's family eventually joined the transatlantic crossing to Iowa, where Tilla married Ole S. Fonley in 1901."
+          ]
+        }
+      ],
+      "affectedPeople": [
+        "I195",
+        "I196",
+        "I197",
+        "I198",
+        "I193",
+        "I194",
+        "I192",
+        "I7",
+        "I6"
+      ],
+      "relatedBios": [
+        "lauritz-larson",
+        "halvor-fonnli-anne-risvoll"
+      ],
+      "sourceIds": [
+        "S43",
+        "S47"
+      ]
+    },
+    {
+      "slug": "revolution-and-1812",
+      "kind": "event",
+      "title": "The American Revolution & War of 1812 Across Your Family",
+      "subtitle": "Patriots and soldiers on both sides of the tree: James Sherman, Martin Cooley, James W. Welborn & Rufus Montague Cooley (1775–1815)",
+      "branch": "parsons",
+      "era": "1775 – 1815",
+      "image": "media/places/plymouth.jpg",
+      "imageCaption": "New England & the Piedmont — where four direct ancestors answered the call in the Revolutionary War and the War of 1812.",
+      "lead": "Between 1775 and 1815, at least four verified direct ancestors served the young United States in the American Revolution and the War of 1812 — spanning Rhode Island, Massachusetts, North Carolina, and Pennsylvania before their descendants met generations later in the Midwest and Pacific Northwest.",
+      "infobox": [
+        {
+          "label": "Conflicts",
+          "value": "American Revolutionary War (1775–83) & War of 1812 (1812–15)"
+        },
+        {
+          "label": "Rev. War Ancestors",
+          "value": "James Sherman (RI), Martin Cooley (MA), James W. Welborn (NC, DAR #A122093)"
+        },
+        {
+          "label": "War of 1812",
+          "value": "Rufus Montague Cooley (pensioned veteran, Sunderland MA → Ogle Co. IL)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "four-patriots",
+          "heading": "Four Verified Patriots & Veterans",
+          "paragraphs": [
+            "In New England, Rhode Island-born James Sherman (1762–1839) served as a Revolutionary War soldier before marrying double Mayflower descendant Ruth E. Brewster, while in Sunderland, Massachusetts, Martin Cooley (1754–1797) likewise served in the Revolution. Farther south on Abbott's Creek in Rowan County, North Carolina, James W. Welborn Sr. (1736–1811) provisioned the North Carolina Militia (DAR Patriot Ancestor #A122093).",
+            "A generation later, Martin Cooley's son Rufus Montague Cooley (1784–1873) served in the War of 1812 — linking your Revolutionary and 1812 heritage directly to Ogle County, Illinois."
+          ]
+        }
+      ],
+      "affectedPeople": [
+        "I32",
+        "I33",
+        "I221",
+        "I222",
+        "I59",
+        "I60",
+        "I215",
+        "I216"
+      ],
+      "relatedBios": [
+        "rufus-montague-cooley",
+        "james-welborn-robert-parsons",
+        "josiah-sherman"
+      ],
+      "sourceIds": [
+        "S13",
+        "S32",
+        "S44",
+        "S50",
+        "S65"
+      ]
+    },
+    {
+      "slug": "india-mission-1909",
+      "kind": "event",
+      "title": "The 1909–1911 Free Methodist Mission to Berar, India",
+      "subtitle": "An 8,000-mile journey from Greenville, Illinois to Maharashtra that shaped Clara Myrtle Damon's parents",
+      "branch": "parsons",
+      "era": "1909 – 1911",
+      "image": "media/artifacts/damon-college.jpg",
+      "imageCaption": "Free Methodist overseas missions connected Midwest colleges like Orleans Seminary and Greenville College directly to Berar, India.",
+      "lead": "At the turn of the 20th century, the Free Methodist Church established an ambitious overseas mission field in Berar (in central India's Maharashtra region) featuring orphanages, schools, and medical outreach. In November 1909, Rev. Herbert Milton Damon and Edna Marietta Sherman sailed from New York to join that mission — creating the farthest geographic reach on your entire family migration map.",
+      "infobox": [
+        {
+          "label": "Years",
+          "value": "November 1909 – 1911"
+        },
+        {
+          "label": "Destination",
+          "value": "Berar (Yeotmal region), Maharashtra, India"
+        },
+        {
+          "label": "Missionaries",
+          "value": "Rev. Herbert Milton Damon & Edna Marietta Sherman"
+        },
+        {
+          "label": "Home Base",
+          "value": "Greenville, Illinois & Orleans Seminary (Nebraska)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "berar-mission",
+          "heading": "From Midwest Campuses to Central India",
+          "paragraphs": [
+            "Emerging out of the same Free Methodist revival network that produced Jane (Shuart) Dunning's Providence Mission in New York City and Rev. Charles Milton Damon's Orleans Seminary in Nebraska, the Berar India mission drew young ordained graduates willing to cross two oceans.",
+            "Herbert Milton Damon and Edna Marietta Sherman departed New York in November 1909 for Berar — a chapter remembered fondly in family lore even after they returned to America and raised Clara Myrtle Damon in the Pacific Northwest."
+          ]
+        }
+      ],
+      "affectedPeople": [
+        "I20",
+        "I21",
+        "I13",
+        "I63",
+        "I64",
+        "I3"
+      ],
+      "relatedBios": [
+        "herbert-milton-damon",
+        "charles-milton-damon",
+        "jane-shuart-dunning"
+      ],
+      "sourceIds": [
+        "S11",
+        "S12",
+        "S22"
       ]
     }
   ],
