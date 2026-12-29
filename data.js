@@ -1,12 +1,12 @@
 // Auto-generated from tree.ged by scripts/build_site_data.py
 window.FAMILY_DATA = {
   "meta": {
-    "totalPeople": 379,
-    "totalFamilies": 171,
-    "totalSources": 65,
+    "totalPeople": 411,
+    "totalFamilies": 187,
+    "totalSources": 68,
     "totalArtifacts": 24,
     "totalGenerations": 13,
-    "totalFanSlots": 370,
+    "totalFanSlots": 406,
     "yearSpan": "1471 – 2017"
   },
   "branches": {
@@ -289,7 +289,13 @@ window.FAMILY_DATA = {
       "I95",
       "I96",
       "I252",
-      "I253"
+      "I253",
+      "I400",
+      "I401",
+      "I408",
+      "I409",
+      "I410",
+      "I411"
     ],
     "6": [
       "I86",
@@ -322,7 +328,11 @@ window.FAMILY_DATA = {
       "I344",
       "I345",
       "I358",
-      "I359"
+      "I359",
+      "I396",
+      "I397",
+      "I402",
+      "I403"
     ],
     "7": [
       "I112",
@@ -358,7 +368,13 @@ window.FAMILY_DATA = {
       "I372",
       "I373",
       "I378",
-      "I379"
+      "I379",
+      "I380",
+      "I381",
+      "I398",
+      "I399",
+      "I404",
+      "I405"
     ],
     "8": [
       "I114",
@@ -394,7 +410,11 @@ window.FAMILY_DATA = {
       "I362",
       "I363",
       "I374",
-      "I375"
+      "I375",
+      "I382",
+      "I383",
+      "I406",
+      "I407"
     ],
     "9": [
       "I38",
@@ -427,7 +447,11 @@ window.FAMILY_DATA = {
       "I364",
       "I365",
       "I376",
-      "I377"
+      "I377",
+      "I384",
+      "I385",
+      "I388",
+      "I389"
     ],
     "10": [
       "I40",
@@ -447,7 +471,11 @@ window.FAMILY_DATA = {
       "I366",
       "I367",
       "I368",
-      "I369"
+      "I369",
+      "I386",
+      "I387",
+      "I390",
+      "I391"
     ],
     "11": [
       "I42",
@@ -459,7 +487,11 @@ window.FAMILY_DATA = {
       "I337",
       "I338",
       "I370",
-      "I371"
+      "I371",
+      "I392",
+      "I393",
+      "I394",
+      "I395"
     ],
     "12": [
       "I48",
@@ -668,6 +700,22 @@ window.FAMILY_DATA = {
       "gen": 4,
       "idx": 2,
       "total": 16
+    },
+    {
+      "id": "I408",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 5,
+      "idx": 4,
+      "total": 32
+    },
+    {
+      "id": "I409",
+      "branch": "hanson",
+      "quad": 0,
+      "gen": 5,
+      "idx": 5,
+      "total": 32
     },
     {
       "id": "I83",
@@ -1230,6 +1278,22 @@ window.FAMILY_DATA = {
       "total": 16
     },
     {
+      "id": "I410",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 5,
+      "idx": 8,
+      "total": 32
+    },
+    {
+      "id": "I411",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 5,
+      "idx": 9,
+      "total": 32
+    },
+    {
       "id": "I245",
       "branch": "albright",
       "quad": 1,
@@ -1292,6 +1356,38 @@ window.FAMILY_DATA = {
       "gen": 6,
       "idx": 32,
       "total": 64
+    },
+    {
+      "id": "I404",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 7,
+      "idx": 64,
+      "total": 128
+    },
+    {
+      "id": "I406",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 128,
+      "total": 256
+    },
+    {
+      "id": "I407",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 129,
+      "total": 256
+    },
+    {
+      "id": "I405",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 7,
+      "idx": 65,
+      "total": 128
     },
     {
       "id": "I218",
@@ -1452,6 +1548,38 @@ window.FAMILY_DATA = {
       "gen": 6,
       "idx": 38,
       "total": 64
+    },
+    {
+      "id": "I404",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 7,
+      "idx": 76,
+      "total": 128
+    },
+    {
+      "id": "I406",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 152,
+      "total": 256
+    },
+    {
+      "id": "I407",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 8,
+      "idx": 153,
+      "total": 256
+    },
+    {
+      "id": "I405",
+      "branch": "albright",
+      "quad": 1,
+      "gen": 7,
+      "idx": 77,
+      "total": 128
     },
     {
       "id": "I218",
@@ -2614,6 +2742,22 @@ window.FAMILY_DATA = {
       "total": 32
     },
     {
+      "id": "I402",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 6,
+      "idx": 34,
+      "total": 64
+    },
+    {
+      "id": "I403",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 6,
+      "idx": 35,
+      "total": 64
+    },
+    {
       "id": "I258",
       "branch": "parsons",
       "quad": 2,
@@ -2758,6 +2902,22 @@ window.FAMILY_DATA = {
       "total": 16
     },
     {
+      "id": "I400",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 22,
+      "total": 32
+    },
+    {
+      "id": "I401",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 5,
+      "idx": 23,
+      "total": 32
+    },
+    {
       "id": "I21",
       "branch": "parsons",
       "quad": 2,
@@ -2796,6 +2956,134 @@ window.FAMILY_DATA = {
       "gen": 6,
       "idx": 48,
       "total": 64
+    },
+    {
+      "id": "I380",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 7,
+      "idx": 96,
+      "total": 128
+    },
+    {
+      "id": "I382",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 8,
+      "idx": 192,
+      "total": 256
+    },
+    {
+      "id": "I384",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 9,
+      "idx": 384,
+      "total": 512
+    },
+    {
+      "id": "I386",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 10,
+      "idx": 768,
+      "total": 1024
+    },
+    {
+      "id": "I387",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 10,
+      "idx": 769,
+      "total": 1024
+    },
+    {
+      "id": "I385",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 9,
+      "idx": 385,
+      "total": 512
+    },
+    {
+      "id": "I383",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 8,
+      "idx": 193,
+      "total": 256
+    },
+    {
+      "id": "I388",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 9,
+      "idx": 386,
+      "total": 512
+    },
+    {
+      "id": "I389",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 9,
+      "idx": 387,
+      "total": 512
+    },
+    {
+      "id": "I390",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 10,
+      "idx": 774,
+      "total": 1024
+    },
+    {
+      "id": "I392",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 11,
+      "idx": 1548,
+      "total": 2048
+    },
+    {
+      "id": "I393",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 11,
+      "idx": 1549,
+      "total": 2048
+    },
+    {
+      "id": "I391",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 10,
+      "idx": 775,
+      "total": 1024
+    },
+    {
+      "id": "I394",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 11,
+      "idx": 1550,
+      "total": 2048
+    },
+    {
+      "id": "I395",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 11,
+      "idx": 1551,
+      "total": 2048
+    },
+    {
+      "id": "I381",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 7,
+      "idx": 97,
+      "total": 128
     },
     {
       "id": "I33",
@@ -3028,6 +3316,38 @@ window.FAMILY_DATA = {
       "gen": 5,
       "idx": 29,
       "total": 32
+    },
+    {
+      "id": "I396",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 6,
+      "idx": 58,
+      "total": 64
+    },
+    {
+      "id": "I397",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 6,
+      "idx": 59,
+      "total": 64
+    },
+    {
+      "id": "I398",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 7,
+      "idx": 118,
+      "total": 128
+    },
+    {
+      "id": "I399",
+      "branch": "parsons",
+      "quad": 2,
+      "gen": 7,
+      "idx": 119,
+      "total": 128
     },
     {
       "id": "I27",
@@ -5686,7 +6006,9 @@ window.FAMILY_DATA = {
       "sources": [
         "S17"
       ],
-      "famc": [],
+      "famc": [
+        "F180"
+      ],
       "fams": [
         "F24"
       ],
@@ -5912,7 +6234,9 @@ window.FAMILY_DATA = {
       "sources": [
         "S14"
       ],
-      "famc": [],
+      "famc": [
+        "F172"
+      ],
       "fams": [
         "F16"
       ],
@@ -8636,7 +8960,9 @@ window.FAMILY_DATA = {
         "S57",
         "S22"
       ],
-      "famc": [],
+      "famc": [
+        "F182"
+      ],
       "fams": [
         "F33"
       ],
@@ -9964,7 +10290,9 @@ window.FAMILY_DATA = {
       "sources": [
         "S26"
       ],
-      "famc": [],
+      "famc": [
+        "F186"
+      ],
       "fams": [
         "F43"
       ],
@@ -19280,7 +19608,9 @@ window.FAMILY_DATA = {
       "sources": [
         "S50"
       ],
-      "famc": [],
+      "famc": [
+        "F184"
+      ],
       "fams": [
         "F89"
       ],
@@ -21430,7 +21760,9 @@ window.FAMILY_DATA = {
       "sources": [
         "S56"
       ],
-      "famc": [],
+      "famc": [
+        "F187"
+      ],
       "fams": [
         "F102"
       ],
@@ -22639,7 +22971,9 @@ window.FAMILY_DATA = {
       "sources": [
         "S57"
       ],
-      "famc": [],
+      "famc": [
+        "F183"
+      ],
       "fams": [
         "F105"
       ],
@@ -32042,6 +32376,2528 @@ window.FAMILY_DATA = {
         "label": "Proven",
         "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
       }
+    },
+    "I380": {
+      "id": "I380",
+      "name": "Benjamin Sherman",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1712",
+      "birthPlace": "South Kingstown, Washington, Rhode Island, USA",
+      "death": "1788",
+      "deathPlace": "South Kingstown, Washington, Rhode Island, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S66"
+      ],
+      "famc": [
+        "F173"
+      ],
+      "fams": [
+        "F172"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 7,
+      "note": "Son of Thomas Sherman and Lydia Wilcox; married his second cousin Mary Sherman around 1740. Father of Revolutionary War soldier James Sherman (1762-1839).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I380",
+            "I32",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1712",
+          "place": "South Kingstown, Washington, Rhode Island, USA",
+          "detail": "Born abt 1712 in South Kingstown, Washington, Rhode Island, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1740",
+          "place": "South Kingstown, Washington, Rhode Island, USA",
+          "detail": "Married Mary Sherman in South Kingstown, Washington, Rhode Island, USA",
+          "targetId": "I381"
+        },
+        {
+          "type": "Death",
+          "date": "1788",
+          "place": "South Kingstown, Washington, Rhode Island, USA",
+          "detail": "Passed away 1788 in South Kingstown, Washington, Rhode Island, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I381": {
+      "id": "I381",
+      "name": "Mary Sherman",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S66"
+      ],
+      "famc": [],
+      "fams": [
+        "F172"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 7,
+      "note": "Second cousin and wife of Benjamin Sherman (c. 1712-1788) of South Kingstown, RI.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I381",
+            "I32",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "abt 1740",
+          "place": "South Kingstown, Washington, Rhode Island, USA",
+          "detail": "Married Benjamin Sherman in South Kingstown, Washington, Rhode Island, USA",
+          "targetId": "I380"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I382": {
+      "id": "I382",
+      "name": "Thomas Sherman",
+      "nick": "",
+      "sex": "M",
+      "birth": "1658",
+      "birthPlace": "Portsmouth, Newport, Rhode Island, USA",
+      "death": "1719",
+      "deathPlace": "South Kingstown, Washington, Rhode Island, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S66"
+      ],
+      "famc": [
+        "F174"
+      ],
+      "fams": [
+        "F173"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 8,
+      "note": "Son of Peleg Sherman and Elizabeth Lawton. Married Lydia Wilcox (granddaughter of Mayflower passengers Francis Cooke & Richard Warren) on 26 May 1702 in Portsmouth, RI.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I382",
+            "I380",
+            "I32",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1658",
+          "place": "Portsmouth, Newport, Rhode Island, USA",
+          "detail": "Born 1658 in Portsmouth, Newport, Rhode Island, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "26 May 1702",
+          "place": "Portsmouth, Newport, Rhode Island, USA",
+          "detail": "Married Lydia Wilcox in Portsmouth, Newport, Rhode Island, USA",
+          "targetId": "I383"
+        },
+        {
+          "type": "Death",
+          "date": "1719",
+          "place": "South Kingstown, Washington, Rhode Island, USA",
+          "detail": "Passed away 1719 in South Kingstown, Washington, Rhode Island, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I383": {
+      "id": "I383",
+      "name": "Lydia Wilcox",
+      "nick": "",
+      "sex": "F",
+      "birth": "1679",
+      "birthPlace": "Portsmouth, Newport, Rhode Island, USA",
+      "death": "1756",
+      "deathPlace": "South Kingstown, Washington, Rhode Island, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S66"
+      ],
+      "famc": [
+        "F176"
+      ],
+      "fams": [
+        "F173"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 8,
+      "note": "Daughter of Daniel Wilcox and Elizabeth Cooke; granddaughter of 1620 Mayflower passengers John Cooke & Francis Cooke and Richard Warren! Married Thomas Sherman on 26 May 1702.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I383",
+            "I380",
+            "I32",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1679",
+          "place": "Portsmouth, Newport, Rhode Island, USA",
+          "detail": "Born 1679 in Portsmouth, Newport, Rhode Island, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "26 May 1702",
+          "place": "Portsmouth, Newport, Rhode Island, USA",
+          "detail": "Married Thomas Sherman in Portsmouth, Newport, Rhode Island, USA",
+          "targetId": "I382"
+        },
+        {
+          "type": "Death",
+          "date": "1756",
+          "place": "South Kingstown, Washington, Rhode Island, USA",
+          "detail": "Passed away 1756 in South Kingstown, Washington, Rhode Island, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I384": {
+      "id": "I384",
+      "name": "Peleg Sherman",
+      "nick": "",
+      "sex": "M",
+      "birth": "1638",
+      "birthPlace": "Portsmouth, Newport, Rhode Island, USA",
+      "death": "1719",
+      "deathPlace": "South Kingstown, Washington, Rhode Island, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S66"
+      ],
+      "famc": [
+        "F175"
+      ],
+      "fams": [
+        "F174"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 9,
+      "note": "Son of Rhode Island First Secretary Philip Sherman and Sarah Odding. Married Elizabeth Lawton on 25 Jul 1657.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I384",
+            "I382",
+            "I380",
+            "I32",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1638",
+          "place": "Portsmouth, Newport, Rhode Island, USA",
+          "detail": "Born 1638 in Portsmouth, Newport, Rhode Island, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "25 Jul 1657",
+          "place": "Portsmouth, Newport, Rhode Island, USA",
+          "detail": "Married Elizabeth Lawton in Portsmouth, Newport, Rhode Island, USA",
+          "targetId": "I385"
+        },
+        {
+          "type": "Death",
+          "date": "1719",
+          "place": "South Kingstown, Washington, Rhode Island, USA",
+          "detail": "Passed away 1719 in South Kingstown, Washington, Rhode Island, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I385": {
+      "id": "I385",
+      "name": "Elizabeth Lawton",
+      "nick": "",
+      "sex": "F",
+      "birth": "1637",
+      "birthPlace": "Portsmouth, Newport, Rhode Island, USA",
+      "death": "1720",
+      "deathPlace": "Rhode Island, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S66"
+      ],
+      "famc": [],
+      "fams": [
+        "F174"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 9,
+      "note": "Daughter of Thomas Lawton. Married Peleg Sherman on 25 Jul 1657.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I385",
+            "I382",
+            "I380",
+            "I32",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1637",
+          "place": "Portsmouth, Newport, Rhode Island, USA",
+          "detail": "Born 1637 in Portsmouth, Newport, Rhode Island, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "25 Jul 1657",
+          "place": "Portsmouth, Newport, Rhode Island, USA",
+          "detail": "Married Peleg Sherman in Portsmouth, Newport, Rhode Island, USA",
+          "targetId": "I384"
+        },
+        {
+          "type": "Death",
+          "date": "1720",
+          "place": "Rhode Island, USA",
+          "detail": "Passed away 1720 in Rhode Island, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I386": {
+      "id": "I386",
+      "name": "Philip Sherman",
+      "nick": "",
+      "sex": "M",
+      "birth": "1610",
+      "birthPlace": "Dedham, Essex, England",
+      "death": "1687",
+      "deathPlace": "Portsmouth, Newport, Rhode Island, USA",
+      "burial": "",
+      "occu": "1st General Recorder (Secretary) of Rhode Island & Portsmouth Founder",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S66"
+      ],
+      "famc": [],
+      "fams": [
+        "F175"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 10,
+      "note": "Baptized 1610 in Dedham, Essex, England; immigrated to Roxbury, MA and co-founded Portsmouth, Rhode Island, serving as the colony's first General Recorder (Secretary). Shared ancestor of Grandpa Graeson Parsons AND 27th U.S. Vice President James S. Sherman!",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 10,
+          "label": "8th great-grandfather",
+          "chain": [
+            "I386",
+            "I384",
+            "I382",
+            "I380",
+            "I32",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1610",
+          "place": "Dedham, Essex, England",
+          "detail": "Born 1610 in Dedham, Essex, England"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Sarah Odding",
+          "targetId": "I387"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "1st General Recorder (Secretary) of Rhode Island & Portsmouth Founder"
+        },
+        {
+          "type": "Death",
+          "date": "1687",
+          "place": "Portsmouth, Newport, Rhode Island, USA",
+          "detail": "Passed away 1687 in Portsmouth, Newport, Rhode Island, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I387": {
+      "id": "I387",
+      "name": "Sarah Odding",
+      "nick": "",
+      "sex": "F",
+      "birth": "1612",
+      "birthPlace": "England",
+      "death": "1681",
+      "deathPlace": "Portsmouth, Newport, Rhode Island, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S66"
+      ],
+      "famc": [],
+      "fams": [
+        "F175"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 10,
+      "note": "Stepdaughter of John Porter; wife of Rhode Island First Secretary Philip Sherman (1610-1687).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 10,
+          "label": "8th great-grandmother",
+          "chain": [
+            "I387",
+            "I384",
+            "I382",
+            "I380",
+            "I32",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1612",
+          "place": "England",
+          "detail": "Born 1612 in England"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Philip Sherman",
+          "targetId": "I386"
+        },
+        {
+          "type": "Death",
+          "date": "1681",
+          "place": "Portsmouth, Newport, Rhode Island, USA",
+          "detail": "Passed away 1681 in Portsmouth, Newport, Rhode Island, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I388": {
+      "id": "I388",
+      "name": "Daniel Wilcox",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1633",
+      "birthPlace": "England",
+      "death": "1702",
+      "deathPlace": "Tiverton, Newport, Rhode Island, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S66"
+      ],
+      "famc": [],
+      "fams": [
+        "F176"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 9,
+      "note": "Married Elizabeth Cooke (granddaughter of Mayflower passengers Francis Cooke and Richard Warren).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 9,
+          "label": "7th great-grandfather",
+          "chain": [
+            "I388",
+            "I383",
+            "I380",
+            "I32",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1633",
+          "place": "England",
+          "detail": "Born abt 1633 in England"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Elizabeth Cooke",
+          "targetId": "I389"
+        },
+        {
+          "type": "Death",
+          "date": "1702",
+          "place": "Tiverton, Newport, Rhode Island, USA",
+          "detail": "Passed away 1702 in Tiverton, Newport, Rhode Island, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I389": {
+      "id": "I389",
+      "name": "Elizabeth Cooke",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1644",
+      "birthPlace": "Plymouth, Plymouth Colony",
+      "death": "1715",
+      "deathPlace": "Tiverton, Newport, Rhode Island, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S66"
+      ],
+      "famc": [
+        "F177"
+      ],
+      "fams": [
+        "F176"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 9,
+      "note": "Daughter of 1620 Mayflower passenger John Cooke and Sarah Warren (daughter of Mayflower passenger Richard Warren).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 9,
+          "label": "7th great-grandmother",
+          "chain": [
+            "I389",
+            "I383",
+            "I380",
+            "I32",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "7th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1644",
+          "place": "Plymouth, Plymouth Colony",
+          "detail": "Born abt 1644 in Plymouth, Plymouth Colony"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Daniel Wilcox",
+          "targetId": "I388"
+        },
+        {
+          "type": "Death",
+          "date": "1715",
+          "place": "Tiverton, Newport, Rhode Island, USA",
+          "detail": "Passed away 1715 in Tiverton, Newport, Rhode Island, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I390": {
+      "id": "I390",
+      "name": "John Cooke",
+      "nick": "",
+      "sex": "M",
+      "birth": "1607",
+      "birthPlace": "Leiden, South Holland, Netherlands",
+      "death": "23 Nov 1695",
+      "deathPlace": "Dartmouth, Bristol, Massachusetts, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "1620",
+      "immiPlace": "Plymouth, Plymouth Colony",
+      "resi": "",
+      "sources": [
+        "S66"
+      ],
+      "famc": [
+        "F178"
+      ],
+      "fams": [
+        "F177"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 10,
+      "note": "1620 Mayflower passenger (sailed as a boy with his father Francis Cooke) and the last surviving male passenger of the Mayflower! Married Sarah Warren (daughter of Mayflower passenger Richard Warren).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 10,
+          "label": "8th great-grandfather",
+          "chain": [
+            "I390",
+            "I389",
+            "I383",
+            "I380",
+            "I32",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1607",
+          "place": "Leiden, South Holland, Netherlands",
+          "detail": "Born 1607 in Leiden, South Holland, Netherlands"
+        },
+        {
+          "type": "Immigration",
+          "date": "1620",
+          "place": "Plymouth, Plymouth Colony",
+          "detail": "Arrived 1620 at Plymouth, Plymouth Colony"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Sarah Warren",
+          "targetId": "I391"
+        },
+        {
+          "type": "Death",
+          "date": "23 Nov 1695",
+          "place": "Dartmouth, Bristol, Massachusetts, USA",
+          "detail": "Passed away 23 Nov 1695 in Dartmouth, Bristol, Massachusetts, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I391": {
+      "id": "I391",
+      "name": "Sarah Warren",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1614",
+      "birthPlace": "England",
+      "death": "aft 1696",
+      "deathPlace": "Dartmouth, Bristol, Massachusetts, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S66"
+      ],
+      "famc": [
+        "F179"
+      ],
+      "fams": [
+        "F177"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 10,
+      "note": "Daughter of 1620 Mayflower passenger Richard Warren and Elizabeth Walker; arrived aboard the ship Anne (1623) and married Mayflower passenger John Cooke.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 10,
+          "label": "8th great-grandmother",
+          "chain": [
+            "I391",
+            "I389",
+            "I383",
+            "I380",
+            "I32",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "8th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1614",
+          "place": "England",
+          "detail": "Born abt 1614 in England"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married John Cooke",
+          "targetId": "I390"
+        },
+        {
+          "type": "Death",
+          "date": "aft 1696",
+          "place": "Dartmouth, Bristol, Massachusetts, USA",
+          "detail": "Passed away aft 1696 in Dartmouth, Bristol, Massachusetts, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I392": {
+      "id": "I392",
+      "name": "Francis Cooke",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1583",
+      "birthPlace": "England",
+      "death": "7 Apr 1663",
+      "deathPlace": "Plymouth, Plymouth Colony",
+      "burial": "",
+      "occu": "",
+      "immi": "1620",
+      "immiPlace": "Plymouth, Plymouth Colony",
+      "resi": "",
+      "sources": [
+        "S66"
+      ],
+      "famc": [],
+      "fams": [
+        "F178"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 11,
+      "note": "1620 Mayflower passenger and signer of the Mayflower Compact! Sailed with young son John Cooke; wife Hester Mahieu joined him on the Anne in 1623.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 11,
+          "label": "9th great-grandfather",
+          "chain": [
+            "I392",
+            "I390",
+            "I389",
+            "I383",
+            "I380",
+            "I32",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "9th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1583",
+          "place": "England",
+          "detail": "Born abt 1583 in England"
+        },
+        {
+          "type": "Immigration",
+          "date": "1620",
+          "place": "Plymouth, Plymouth Colony",
+          "detail": "Arrived 1620 at Plymouth, Plymouth Colony"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Hester Mahieu",
+          "targetId": "I393"
+        },
+        {
+          "type": "Death",
+          "date": "7 Apr 1663",
+          "place": "Plymouth, Plymouth Colony",
+          "detail": "Passed away 7 Apr 1663 in Plymouth, Plymouth Colony"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I393": {
+      "id": "I393",
+      "name": "Hester Mahieu",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1585",
+      "birthPlace": "Canterbury, Kent, England",
+      "death": "aft 1666",
+      "deathPlace": "Plymouth, Plymouth Colony",
+      "burial": "",
+      "occu": "",
+      "immi": "1623",
+      "immiPlace": "Plymouth, Plymouth Colony",
+      "resi": "",
+      "sources": [
+        "S66"
+      ],
+      "famc": [],
+      "fams": [
+        "F178"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 11,
+      "note": "Walloon Huguenot wife of Mayflower Compact signer Francis Cooke; arrived at Plymouth aboard the ship Anne in 1623.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 11,
+          "label": "9th great-grandmother",
+          "chain": [
+            "I393",
+            "I390",
+            "I389",
+            "I383",
+            "I380",
+            "I32",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "9th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1585",
+          "place": "Canterbury, Kent, England",
+          "detail": "Born abt 1585 in Canterbury, Kent, England"
+        },
+        {
+          "type": "Immigration",
+          "date": "1623",
+          "place": "Plymouth, Plymouth Colony",
+          "detail": "Arrived 1623 at Plymouth, Plymouth Colony"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Francis Cooke",
+          "targetId": "I392"
+        },
+        {
+          "type": "Death",
+          "date": "aft 1666",
+          "place": "Plymouth, Plymouth Colony",
+          "detail": "Passed away aft 1666 in Plymouth, Plymouth Colony"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I394": {
+      "id": "I394",
+      "name": "Richard Warren",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1578",
+      "birthPlace": "England",
+      "death": "1628",
+      "deathPlace": "Plymouth, Plymouth Colony",
+      "burial": "",
+      "occu": "",
+      "immi": "1620",
+      "immiPlace": "Plymouth, Plymouth Colony",
+      "resi": "",
+      "sources": [
+        "S66"
+      ],
+      "famc": [],
+      "fams": [
+        "F179"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 11,
+      "note": "1620 Mayflower passenger and 12th signer of the Mayflower Compact! Prominent Plymouth Colony leader and ancestor of Presidents Ulysses S. Grant and Franklin D. Roosevelt.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 11,
+          "label": "9th great-grandfather",
+          "chain": [
+            "I394",
+            "I391",
+            "I389",
+            "I383",
+            "I380",
+            "I32",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "9th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1578",
+          "place": "England",
+          "detail": "Born abt 1578 in England"
+        },
+        {
+          "type": "Immigration",
+          "date": "1620",
+          "place": "Plymouth, Plymouth Colony",
+          "detail": "Arrived 1620 at Plymouth, Plymouth Colony"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Elizabeth Walker",
+          "targetId": "I395"
+        },
+        {
+          "type": "Death",
+          "date": "1628",
+          "place": "Plymouth, Plymouth Colony",
+          "detail": "Passed away 1628 in Plymouth, Plymouth Colony"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I395": {
+      "id": "I395",
+      "name": "Elizabeth Walker",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1580",
+      "birthPlace": "England",
+      "death": "2 Oct 1673",
+      "deathPlace": "Plymouth, Plymouth Colony",
+      "burial": "",
+      "occu": "",
+      "immi": "1623",
+      "immiPlace": "Plymouth, Plymouth Colony",
+      "resi": "",
+      "sources": [
+        "S66"
+      ],
+      "famc": [],
+      "fams": [
+        "F179"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 11,
+      "note": "Wife of Mayflower Compact signer Richard Warren; arrived at Plymouth aboard the ship Anne in 1623 with their five daughters.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 11,
+          "label": "9th great-grandmother",
+          "chain": [
+            "I395",
+            "I391",
+            "I389",
+            "I383",
+            "I380",
+            "I32",
+            "I30",
+            "I24",
+            "I22",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "9th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1580",
+          "place": "England",
+          "detail": "Born abt 1580 in England"
+        },
+        {
+          "type": "Immigration",
+          "date": "1623",
+          "place": "Plymouth, Plymouth Colony",
+          "detail": "Arrived 1623 at Plymouth, Plymouth Colony"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Richard Warren",
+          "targetId": "I394"
+        },
+        {
+          "type": "Death",
+          "date": "2 Oct 1673",
+          "place": "Plymouth, Plymouth Colony",
+          "detail": "Passed away 2 Oct 1673 in Plymouth, Plymouth Colony"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I396": {
+      "id": "I396",
+      "name": "William Miller",
+      "nick": "",
+      "sex": "M",
+      "birth": "15 Dec 1757",
+      "birthPlace": "Pittsfield, Berkshire, Massachusetts, USA",
+      "death": "30 Dec 1812",
+      "deathPlace": "Low Hampton, Washington, New York, USA",
+      "burial": "William Miller Cemetery, Low Hampton, Washington, New York, USA",
+      "occu": "Revolutionary War Soldier (Massachusetts Militia)",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S67"
+      ],
+      "famc": [],
+      "fams": [
+        "F180"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 6,
+      "note": "Served in the Massachusetts Militia during the American Revolution. Father of famed Adventist preacher William Miller (1782-1849) and Sylvia (Miller) Guilford.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I396",
+            "I29",
+            "I25",
+            "I23",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "15 Dec 1757",
+          "place": "Pittsfield, Berkshire, Massachusetts, USA",
+          "detail": "Born 15 Dec 1757 in Pittsfield, Berkshire, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "22 Mar 1781",
+          "place": "Pittsfield, Berkshire, Massachusetts, USA",
+          "detail": "Married Paulina Phelps in Pittsfield, Berkshire, Massachusetts, USA",
+          "targetId": "I397"
+        },
+        {
+          "type": "Vocation",
+          "date": "",
+          "place": "",
+          "detail": "Revolutionary War Soldier (Massachusetts Militia)"
+        },
+        {
+          "type": "Death",
+          "date": "30 Dec 1812",
+          "place": "Low Hampton, Washington, New York, USA",
+          "detail": "Passed away 30 Dec 1812 in Low Hampton, Washington, New York, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "William Miller Cemetery, Low Hampton, Washington, New York, USA",
+          "detail": "Buried at William Miller Cemetery, Low Hampton, Washington, New York, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I397": {
+      "id": "I397",
+      "name": "Paulina Phelps",
+      "nick": "",
+      "sex": "F",
+      "birth": "1 May 1764",
+      "birthPlace": "Pittsfield, Berkshire, Massachusetts, USA",
+      "death": "25 Jul 1835",
+      "deathPlace": "Low Hampton, Washington, New York, USA",
+      "burial": "William Miller Cemetery, Low Hampton, Washington, New York, USA",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S67"
+      ],
+      "famc": [
+        "F181"
+      ],
+      "fams": [
+        "F180"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 6,
+      "note": "Daughter of Rev. Elnathan Phelps and Eleanor Bridgeman. Married Capt. William Miller on 22 Mar 1781 in Pittsfield, MA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 6,
+          "label": "4th great-grandmother",
+          "chain": [
+            "I397",
+            "I29",
+            "I25",
+            "I23",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1 May 1764",
+          "place": "Pittsfield, Berkshire, Massachusetts, USA",
+          "detail": "Born 1 May 1764 in Pittsfield, Berkshire, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "22 Mar 1781",
+          "place": "Pittsfield, Berkshire, Massachusetts, USA",
+          "detail": "Married William Miller in Pittsfield, Berkshire, Massachusetts, USA",
+          "targetId": "I396"
+        },
+        {
+          "type": "Death",
+          "date": "25 Jul 1835",
+          "place": "Low Hampton, Washington, New York, USA",
+          "detail": "Passed away 25 Jul 1835 in Low Hampton, Washington, New York, USA"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "William Miller Cemetery, Low Hampton, Washington, New York, USA",
+          "detail": "Buried at William Miller Cemetery, Low Hampton, Washington, New York, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I398": {
+      "id": "I398",
+      "name": "Elnathan Phelps",
+      "nick": "",
+      "sex": "M",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S67"
+      ],
+      "famc": [],
+      "fams": [
+        "F181"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 7,
+      "note": "Minister of Pittsfield, MA; father of Paulina Phelps (1764-1835).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I398",
+            "I397",
+            "I29",
+            "I25",
+            "I23",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Eleanor Bridgeman",
+          "targetId": "I399"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I399": {
+      "id": "I399",
+      "name": "Eleanor Bridgeman",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S67"
+      ],
+      "famc": [],
+      "fams": [
+        "F181"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 7,
+      "note": "Wife of Rev. Elnathan Phelps and mother of Paulina Phelps.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I399",
+            "I397",
+            "I29",
+            "I25",
+            "I23",
+            "I21",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Elnathan Phelps",
+          "targetId": "I398"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I400": {
+      "id": "I400",
+      "name": "James Shuart",
+      "nick": "",
+      "sex": "M",
+      "birth": "1791",
+      "birthPlace": "Orange, New York, USA",
+      "death": "1880",
+      "deathPlace": "New York, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S67"
+      ],
+      "famc": [],
+      "fams": [
+        "F182"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 5,
+      "note": "Father of Free Methodist evangelist & NYC Providence Mission superintendent Jane (Shuart) Dunning (1823-1890).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I400",
+            "I65",
+            "I64",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1791",
+          "place": "Orange, New York, USA",
+          "detail": "Born 1791 in Orange, New York, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Mary Elizabeth Sofer",
+          "targetId": "I401"
+        },
+        {
+          "type": "Death",
+          "date": "1880",
+          "place": "New York, USA",
+          "detail": "Passed away 1880 in New York, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I401": {
+      "id": "I401",
+      "name": "Mary Elizabeth Sofer",
+      "nick": "",
+      "sex": "F",
+      "birth": "1793",
+      "birthPlace": "New York, USA",
+      "death": "1870",
+      "deathPlace": "New York, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S67"
+      ],
+      "famc": [],
+      "fams": [
+        "F182"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 5,
+      "note": "Wife of James Shuart and mother of Jane (Shuart) Dunning.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I401",
+            "I65",
+            "I64",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1793",
+          "place": "New York, USA",
+          "detail": "Born 1793 in New York, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married James Shuart",
+          "targetId": "I400"
+        },
+        {
+          "type": "Death",
+          "date": "1870",
+          "place": "New York, USA",
+          "detail": "Passed away 1870 in New York, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I402": {
+      "id": "I402",
+      "name": "Enoch Eaton",
+      "nick": "",
+      "sex": "M",
+      "birth": "1748",
+      "birthPlace": "Haverhill, Essex, Massachusetts, USA",
+      "death": "1820",
+      "deathPlace": "Haverhill, Essex, Massachusetts, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S67"
+      ],
+      "famc": [],
+      "fams": [
+        "F183"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 6,
+      "note": "Father of Debby Eaton (1788-1864) of Haverhill, MA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 6,
+          "label": "4th great-grandfather",
+          "chain": [
+            "I402",
+            "I260",
+            "I257",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandfather to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1748",
+          "place": "Haverhill, Essex, Massachusetts, USA",
+          "detail": "Born 1748 in Haverhill, Essex, Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Esther Williams",
+          "targetId": "I403"
+        },
+        {
+          "type": "Death",
+          "date": "1820",
+          "place": "Haverhill, Essex, Massachusetts, USA",
+          "detail": "Passed away 1820 in Haverhill, Essex, Massachusetts, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I403": {
+      "id": "I403",
+      "name": "Esther Williams",
+      "nick": "",
+      "sex": "F",
+      "birth": "1746",
+      "birthPlace": "Massachusetts, USA",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S67"
+      ],
+      "famc": [],
+      "fams": [
+        "F183"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "parsons",
+      "gen": 6,
+      "note": "Wife of Enoch Eaton and mother of Debby Eaton (1788-1864).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Graeson",
+          "anchorId": "I3",
+          "dist": 6,
+          "label": "4th great-grandmother",
+          "chain": [
+            "I403",
+            "I260",
+            "I257",
+            "I63",
+            "I20",
+            "I13",
+            "I3"
+          ]
+        }
+      ],
+      "relationSummary": "4th great-grandmother to Graeson",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1746",
+          "place": "Massachusetts, USA",
+          "detail": "Born 1746 in Massachusetts, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Enoch Eaton",
+          "targetId": "I402"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I404": {
+      "id": "I404",
+      "name": "Elijah Horton Sr.",
+      "nick": "",
+      "sex": "M",
+      "birth": "7 Aug 1739",
+      "birthPlace": "Peekskill, Westchester, New York, USA",
+      "death": "Aug 1821",
+      "deathPlace": "Sheshequin Township, Bradford, Pennsylvania, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S67"
+      ],
+      "famc": [
+        "F185"
+      ],
+      "fams": [
+        "F184"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 7,
+      "note": "Son of Richard Horton and Jemima Wright. Married Jemimah Currey around 1762 in Peekskill, NY before pioneering Sheshequin Twp, Bradford Co., PA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I404",
+            "I217",
+            "I213",
+            "I211",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        },
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 7,
+          "label": "5th great-grandfather",
+          "chain": [
+            "I404",
+            "I217",
+            "I216",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandfather (2 paths to Virginia)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "7 Aug 1739",
+          "place": "Peekskill, Westchester, New York, USA",
+          "detail": "Born 7 Aug 1739 in Peekskill, Westchester, New York, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1762",
+          "place": "Peekskill, Westchester, New York, USA",
+          "detail": "Married Jemimah Currey in Peekskill, Westchester, New York, USA",
+          "targetId": "I405"
+        },
+        {
+          "type": "Death",
+          "date": "Aug 1821",
+          "place": "Sheshequin Township, Bradford, Pennsylvania, USA",
+          "detail": "Passed away Aug 1821 in Sheshequin Township, Bradford, Pennsylvania, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I405": {
+      "id": "I405",
+      "name": "Jemimah Currey",
+      "nick": "Jemima Curry",
+      "sex": "F",
+      "birth": "abt 1744",
+      "birthPlace": "Westchester, New York, USA",
+      "death": "11 Mar 1825",
+      "deathPlace": "Sheshequin Township, Bradford, Pennsylvania, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S67"
+      ],
+      "famc": [],
+      "fams": [
+        "F184"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 7,
+      "note": "Married Elijah Horton Sr. around 1762 in Peekskill, NY.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I405",
+            "I217",
+            "I213",
+            "I211",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        },
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 7,
+          "label": "5th great-grandmother",
+          "chain": [
+            "I405",
+            "I217",
+            "I216",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "5th great-grandmother (2 paths to Virginia)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1744",
+          "place": "Westchester, New York, USA",
+          "detail": "Born abt 1744 in Westchester, New York, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "abt 1762",
+          "place": "Peekskill, Westchester, New York, USA",
+          "detail": "Married Elijah Horton Sr. in Peekskill, Westchester, New York, USA",
+          "targetId": "I404"
+        },
+        {
+          "type": "Death",
+          "date": "11 Mar 1825",
+          "place": "Sheshequin Township, Bradford, Pennsylvania, USA",
+          "detail": "Passed away 11 Mar 1825 in Sheshequin Township, Bradford, Pennsylvania, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I406": {
+      "id": "I406",
+      "name": "Richard Horton",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1721",
+      "birthPlace": "Rye, Westchester, New York, USA",
+      "death": "1773",
+      "deathPlace": "Peekskill, Westchester, New York, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S67"
+      ],
+      "famc": [],
+      "fams": [
+        "F185"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "Father of Elijah Horton Sr. (1739-1821). Note: Older published Horton genealogies link Richard to 1640 Southold, Long Island founder Barnabas Horton, though modern Y-DNA studies leave the intermediate link open, so parentage stops cleanly here.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I406",
+            "I404",
+            "I217",
+            "I213",
+            "I211",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        },
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandfather",
+          "chain": [
+            "I406",
+            "I404",
+            "I217",
+            "I216",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandfather (2 paths to Virginia)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1721",
+          "place": "Rye, Westchester, New York, USA",
+          "detail": "Born abt 1721 in Rye, Westchester, New York, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Jemima Wright",
+          "targetId": "I407"
+        },
+        {
+          "type": "Death",
+          "date": "1773",
+          "place": "Peekskill, Westchester, New York, USA",
+          "detail": "Passed away 1773 in Peekskill, Westchester, New York, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I407": {
+      "id": "I407",
+      "name": "Jemima Wright",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1721",
+      "birthPlace": "Westchester, New York, USA",
+      "death": "abt 1821",
+      "deathPlace": "Peekskill, Westchester, New York, USA",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S67"
+      ],
+      "famc": [],
+      "fams": [
+        "F185"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 8,
+      "note": "Wife of Richard Horton (c. 1721-1773) of Peekskill, NY.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I407",
+            "I404",
+            "I217",
+            "I213",
+            "I211",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        },
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 8,
+          "label": "6th great-grandmother",
+          "chain": [
+            "I407",
+            "I404",
+            "I217",
+            "I216",
+            "I212",
+            "I209",
+            "I140",
+            "I11",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "6th great-grandmother (2 paths to Virginia)",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1721",
+          "place": "Westchester, New York, USA",
+          "detail": "Born abt 1721 in Westchester, New York, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Richard Horton",
+          "targetId": "I406"
+        },
+        {
+          "type": "Death",
+          "date": "abt 1821",
+          "place": "Peekskill, Westchester, New York, USA",
+          "detail": "Passed away abt 1821 in Peekskill, Westchester, New York, USA"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I408": {
+      "id": "I408",
+      "name": "Nils Olsson Aursland",
+      "nick": "",
+      "sex": "M",
+      "birth": "abt 1770",
+      "birthPlace": "Skjold, Rogaland, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S68"
+      ],
+      "famc": [],
+      "fams": [
+        "F186"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 5,
+      "note": "Father of Erik Nilsson Tveit Aursland (1799-1884) of Tveit indre, Skjold, Rogaland.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I408",
+            "I82",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1770",
+          "place": "Skjold, Rogaland, Norway",
+          "detail": "Born abt 1770 in Skjold, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Inga Eriksdotter Aursland",
+          "targetId": "I409"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I409": {
+      "id": "I409",
+      "name": "Inga Eriksdotter Aursland",
+      "nick": "",
+      "sex": "F",
+      "birth": "abt 1772",
+      "birthPlace": "Skjold, Rogaland, Norway",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S68"
+      ],
+      "famc": [],
+      "fams": [
+        "F186"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "hanson",
+      "gen": 5,
+      "note": "Wife of Nils Olsson Aursland and mother of Erik Nilsson Tveit Aursland (1799-1884).",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Jim",
+          "anchorId": "I1",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I409",
+            "I82",
+            "I51",
+            "I14",
+            "I5",
+            "I1"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Jim",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1772",
+          "place": "Skjold, Rogaland, Norway",
+          "detail": "Born abt 1772 in Skjold, Rogaland, Norway"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Nils Olsson Aursland",
+          "targetId": "I408"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I410": {
+      "id": "I410",
+      "name": "George Henry Beck",
+      "nick": "",
+      "sex": "M",
+      "birth": "1758",
+      "birthPlace": "Nazareth, Northampton, Pennsylvania, USA",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S67"
+      ],
+      "famc": [],
+      "fams": [
+        "F187"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 5,
+      "note": "Moravian/German Beck family of Nazareth, Northampton Co., PA; father of Johan Henry Beck (1786-1855) and grandfather of gunsmith David Beck.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 5,
+          "label": "3rd great-grandfather",
+          "chain": [
+            "I410",
+            "I244",
+            "I124",
+            "I123",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandfather to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1758",
+          "place": "Nazareth, Northampton, Pennsylvania, USA",
+          "detail": "Born 1758 in Nazareth, Northampton, Pennsylvania, USA"
+        },
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married Maria Sybilla Wolff",
+          "targetId": "I411"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
+    },
+    "I411": {
+      "id": "I411",
+      "name": "Maria Sybilla Wolff",
+      "nick": "",
+      "sex": "F",
+      "birth": "",
+      "birthPlace": "",
+      "death": "",
+      "deathPlace": "",
+      "burial": "",
+      "occu": "",
+      "immi": "",
+      "immiPlace": "",
+      "resi": "",
+      "sources": [
+        "S67"
+      ],
+      "famc": [],
+      "fams": [
+        "F187"
+      ],
+      "siblings": [],
+      "isCollateral": false,
+      "branch": "albright",
+      "gen": 5,
+      "note": "Wife of George Henry Beck and mother of Johan Henry Beck (1786-1855) of Nazareth, PA.",
+      "mayflower": false,
+      "nlConvergence": false,
+      "paths": [
+        {
+          "anchor": "Virginia",
+          "anchorId": "I2",
+          "dist": 5,
+          "label": "3rd great-grandmother",
+          "chain": [
+            "I411",
+            "I244",
+            "I124",
+            "I123",
+            "I10",
+            "I2"
+          ]
+        }
+      ],
+      "relationSummary": "3rd great-grandmother to Virginia",
+      "portrait": "",
+      "artifactIds": [],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "Date unrecorded",
+          "place": "",
+          "detail": "Married George Henry Beck",
+          "targetId": "I410"
+        }
+      ],
+      "confidence": {
+        "grade": "A",
+        "label": "Proven",
+        "detail": "Verified by 2+ independent sources including primary records (vital registers, censuses, probate wills, ship oaths, peer-reviewed Mayflower lineage, or directly inspected archival scans)."
+      }
     }
   },
   "families": [
@@ -34351,6 +37207,208 @@ window.FAMILY_DATA = {
       "place": "",
       "note": "",
       "sources": []
+    },
+    {
+      "id": "F172",
+      "husb": "I380",
+      "wife": "I381",
+      "chil": [
+        "I32"
+      ],
+      "marr": "abt 1740",
+      "place": "South Kingstown, Washington, Rhode Island, USA",
+      "note": "",
+      "sources": [
+        "S66"
+      ]
+    },
+    {
+      "id": "F173",
+      "husb": "I382",
+      "wife": "I383",
+      "chil": [
+        "I380"
+      ],
+      "marr": "26 May 1702",
+      "place": "Portsmouth, Newport, Rhode Island, USA",
+      "note": "",
+      "sources": [
+        "S66"
+      ]
+    },
+    {
+      "id": "F174",
+      "husb": "I384",
+      "wife": "I385",
+      "chil": [
+        "I382"
+      ],
+      "marr": "25 Jul 1657",
+      "place": "Portsmouth, Newport, Rhode Island, USA",
+      "note": "",
+      "sources": [
+        "S66"
+      ]
+    },
+    {
+      "id": "F175",
+      "husb": "I386",
+      "wife": "I387",
+      "chil": [
+        "I384"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F176",
+      "husb": "I388",
+      "wife": "I389",
+      "chil": [
+        "I383"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F177",
+      "husb": "I390",
+      "wife": "I391",
+      "chil": [
+        "I389"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F178",
+      "husb": "I392",
+      "wife": "I393",
+      "chil": [
+        "I390"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F179",
+      "husb": "I394",
+      "wife": "I395",
+      "chil": [
+        "I391"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F180",
+      "husb": "I396",
+      "wife": "I397",
+      "chil": [
+        "I29"
+      ],
+      "marr": "22 Mar 1781",
+      "place": "Pittsfield, Berkshire, Massachusetts, USA",
+      "note": "",
+      "sources": [
+        "S67"
+      ]
+    },
+    {
+      "id": "F181",
+      "husb": "I398",
+      "wife": "I399",
+      "chil": [
+        "I397"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F182",
+      "husb": "I400",
+      "wife": "I401",
+      "chil": [
+        "I65"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F183",
+      "husb": "I402",
+      "wife": "I403",
+      "chil": [
+        "I260"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F184",
+      "husb": "I404",
+      "wife": "I405",
+      "chil": [
+        "I217"
+      ],
+      "marr": "abt 1762",
+      "place": "Peekskill, Westchester, New York, USA",
+      "note": "",
+      "sources": [
+        "S67"
+      ]
+    },
+    {
+      "id": "F185",
+      "husb": "I406",
+      "wife": "I407",
+      "chil": [
+        "I404"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F186",
+      "husb": "I408",
+      "wife": "I409",
+      "chil": [
+        "I82"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
+    },
+    {
+      "id": "F187",
+      "husb": "I410",
+      "wife": "I411",
+      "chil": [
+        "I244"
+      ],
+      "marr": "",
+      "place": "",
+      "note": "",
+      "sources": []
     }
   ],
   "sources": {
@@ -34896,6 +37954,27 @@ window.FAMILY_DATA = {
       "id": "S65",
       "title": "New England Great Migration & Colonial Vital Records (Scituate, Springfield, Sunderland, Boxford, Topsfield, Ipswich MA; Rindge NH; Springfield VT) — Cooley, Montague, Damon & Kimball Genealogies (1633-1835)",
       "pub": "Massachusetts Vital Records / The Cooley Genealogy / History of the Kimball Family / WikiTree",
+      "note": "",
+      "recordIds": []
+    },
+    "S66": {
+      "id": "S66",
+      "title": "Sherman Genealogy, Torrey's New England Marriages Prior to 1700 & General Society of Mayflower Descendants (Silver Books) — Philip Sherman (1610-1687), Lydia Wilcox, John & Francis Cooke, and Richard Warren (1620 Mayflower)",
+      "pub": "General Society of Mayflower Descendants / NEHGS / WikiTree Mayflower Project",
+      "note": "",
+      "recordIds": []
+    },
+    "S67": {
+      "id": "S67",
+      "title": "New England, New York & Pennsylvania Vital Records — Capt. William Miller & Paulina Phelps (Pittsfield MA / Low Hampton NY), James Shuart & Mary Sofer, Enoch Eaton & Esther Williams (Haverhill MA), Elijah & Richard Horton (Peekskill NY / Sheshequin PA), George Henry Beck (Nazareth PA)",
+      "pub": "Massachusetts Vital Records / FamilySearch / WikiTree",
+      "note": "",
+      "recordIds": []
+    },
+    "S68": {
+      "id": "S68",
+      "title": "Skjold Bygdebok & Rogaland Parish Registers — Nils Olsson Aursland & Inga Eriksdotter Aursland (Tveit indre, Skjold)",
+      "pub": "Skjold Gard og Ætt / Digitalarkivet",
       "note": "",
       "recordIds": []
     }
@@ -36826,6 +39905,220 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-plymouth-ma",
+      "name": "Plymouth, MA",
+      "region": "Plymouth Colony, Massachusetts",
+      "lat": 41.9584,
+      "lng": -70.6673,
+      "people": [
+        {
+          "id": "I390",
+          "roles": [
+            "Settled"
+          ],
+          "year": 1620,
+          "branch": "parsons"
+        },
+        {
+          "id": "I392",
+          "roles": [
+            "Settled",
+            "Died"
+          ],
+          "year": 1620,
+          "branch": "parsons"
+        },
+        {
+          "id": "I394",
+          "roles": [
+            "Settled",
+            "Died"
+          ],
+          "year": 1620,
+          "branch": "parsons"
+        },
+        {
+          "id": "I393",
+          "roles": [
+            "Settled",
+            "Died"
+          ],
+          "year": 1623,
+          "branch": "parsons"
+        },
+        {
+          "id": "I395",
+          "roles": [
+            "Settled",
+            "Died"
+          ],
+          "year": 1623,
+          "branch": "parsons"
+        },
+        {
+          "id": "I49",
+          "roles": [
+            "Died"
+          ],
+          "year": 1627,
+          "branch": "parsons"
+        },
+        {
+          "id": "I370",
+          "roles": [
+            "Settled",
+            "Married",
+            "Died"
+          ],
+          "year": 1633,
+          "branch": "parsons"
+        },
+        {
+          "id": "I42",
+          "roles": [
+            "Married"
+          ],
+          "year": 1634,
+          "branch": "parsons"
+        },
+        {
+          "id": "I43",
+          "roles": [
+            "Married"
+          ],
+          "year": 1634,
+          "branch": "parsons"
+        },
+        {
+          "id": "I371",
+          "roles": [
+            "Married"
+          ],
+          "year": 1644,
+          "branch": "parsons"
+        },
+        {
+          "id": "I389",
+          "roles": [
+            "Born"
+          ],
+          "year": 1644,
+          "branch": "parsons"
+        },
+        {
+          "id": "I48",
+          "roles": [
+            "Died"
+          ],
+          "year": 1644,
+          "branch": "parsons"
+        },
+        {
+          "id": "I368",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1654,
+          "branch": "parsons"
+        },
+        {
+          "id": "I47",
+          "roles": [
+            "Born"
+          ],
+          "year": 1684,
+          "branch": "parsons"
+        },
+        {
+          "id": "I364",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1688,
+          "branch": "parsons"
+        },
+        {
+          "id": "I365",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1692,
+          "branch": "parsons"
+        },
+        {
+          "id": "I362",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1716,
+          "branch": "parsons"
+        },
+        {
+          "id": "I36",
+          "roles": [
+            "Married"
+          ],
+          "year": 1735,
+          "branch": "parsons"
+        },
+        {
+          "id": "I37",
+          "roles": [
+            "Married"
+          ],
+          "year": 1735,
+          "branch": "parsons"
+        },
+        {
+          "id": "I34",
+          "roles": [
+            "Born"
+          ],
+          "year": 1741,
+          "branch": "parsons"
+        },
+        {
+          "id": "I363",
+          "roles": [
+            "Married"
+          ],
+          "year": 1741,
+          "branch": "parsons"
+        },
+        {
+          "id": "I358",
+          "roles": [
+            "Born"
+          ],
+          "year": 1760,
+          "branch": "parsons"
+        },
+        {
+          "id": "I360",
+          "roles": [
+            "Married"
+          ],
+          "year": 1761,
+          "branch": "parsons"
+        },
+        {
+          "id": "I361",
+          "roles": [
+            "Married"
+          ],
+          "year": 1761,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
       "id": "hm-pinchard-s-island-nl",
       "name": "Pinchard's Island, NL",
       "region": "Bonavista Bay, Newfoundland",
@@ -36997,164 +40290,155 @@ window.FAMILY_DATA = {
       ]
     },
     {
-      "id": "hm-plymouth-ma",
-      "name": "Plymouth, MA",
-      "region": "Plymouth Colony, Massachusetts",
-      "lat": 41.9584,
-      "lng": -70.6673,
+      "id": "hm-skjold-norway",
+      "name": "Skjold, Norway",
+      "region": "Rogaland, Norway",
+      "lat": 59.5126,
+      "lng": 5.5964,
       "people": [
         {
-          "id": "I49",
+          "id": "I341",
           "roles": [
-            "Died"
+            "Born"
           ],
-          "year": 1627,
-          "branch": "parsons"
+          "year": 1600,
+          "branch": "hanson"
         },
         {
-          "id": "I370",
+          "id": "I343",
           "roles": [
-            "Settled",
+            "Born"
+          ],
+          "year": 1600,
+          "branch": "hanson"
+        },
+        {
+          "id": "I342",
+          "roles": [
+            "Born"
+          ],
+          "year": 1605,
+          "branch": "hanson"
+        },
+        {
+          "id": "I339",
+          "roles": [
+            "Born",
             "Married",
             "Died"
-          ],
-          "year": 1633,
-          "branch": "parsons"
-        },
-        {
-          "id": "I42",
-          "roles": [
-            "Married"
           ],
           "year": 1634,
-          "branch": "parsons"
+          "branch": "hanson"
         },
         {
-          "id": "I43",
+          "id": "I340",
           "roles": [
-            "Married"
+            "Born",
+            "Married",
+            "Died"
           ],
           "year": 1634,
-          "branch": "parsons"
+          "branch": "hanson"
         },
         {
-          "id": "I371",
-          "roles": [
-            "Married"
-          ],
-          "year": 1644,
-          "branch": "parsons"
-        },
-        {
-          "id": "I48",
-          "roles": [
-            "Died"
-          ],
-          "year": 1644,
-          "branch": "parsons"
-        },
-        {
-          "id": "I368",
+          "id": "I273",
           "roles": [
             "Born",
             "Died"
           ],
-          "year": 1654,
-          "branch": "parsons"
+          "year": 1699,
+          "branch": "hanson"
         },
         {
-          "id": "I47",
+          "id": "I86",
           "roles": [
-            "Born"
+            "Married"
           ],
-          "year": 1684,
-          "branch": "parsons"
+          "year": 1751,
+          "branch": "hanson"
         },
         {
-          "id": "I364",
+          "id": "I87",
+          "roles": [
+            "Married"
+          ],
+          "year": 1751,
+          "branch": "hanson"
+        },
+        {
+          "id": "I269",
           "roles": [
             "Born",
             "Married",
+            "Buried"
+          ],
+          "year": 1758,
+          "branch": "hanson"
+        },
+        {
+          "id": "I274",
+          "roles": [
             "Died"
           ],
-          "year": 1688,
-          "branch": "parsons"
+          "year": 1764,
+          "branch": "hanson"
         },
         {
-          "id": "I365",
-          "roles": [
-            "Born",
-            "Married",
-            "Died"
-          ],
-          "year": 1692,
-          "branch": "parsons"
-        },
-        {
-          "id": "I362",
-          "roles": [
-            "Born",
-            "Married",
-            "Died"
-          ],
-          "year": 1716,
-          "branch": "parsons"
-        },
-        {
-          "id": "I36",
-          "roles": [
-            "Married"
-          ],
-          "year": 1735,
-          "branch": "parsons"
-        },
-        {
-          "id": "I37",
-          "roles": [
-            "Married"
-          ],
-          "year": 1735,
-          "branch": "parsons"
-        },
-        {
-          "id": "I34",
+          "id": "I408",
           "roles": [
             "Born"
           ],
-          "year": 1741,
-          "branch": "parsons"
+          "year": 1770,
+          "branch": "hanson"
         },
         {
-          "id": "I363",
-          "roles": [
-            "Married"
-          ],
-          "year": 1741,
-          "branch": "parsons"
-        },
-        {
-          "id": "I358",
+          "id": "I409",
           "roles": [
             "Born"
           ],
-          "year": 1760,
-          "branch": "parsons"
+          "year": 1772,
+          "branch": "hanson"
         },
         {
-          "id": "I360",
+          "id": "I270",
           "roles": [
             "Married"
           ],
-          "year": 1761,
-          "branch": "parsons"
+          "year": 1788,
+          "branch": "hanson"
         },
         {
-          "id": "I361",
+          "id": "I267",
+          "roles": [
+            "Married",
+            "Buried"
+          ],
+          "year": 1827,
+          "branch": "hanson"
+        },
+        {
+          "id": "I268",
           "roles": [
             "Married"
           ],
-          "year": 1761,
-          "branch": "parsons"
+          "year": 1827,
+          "branch": "hanson"
+        },
+        {
+          "id": "I272",
+          "roles": [
+            "Died"
+          ],
+          "year": 1848,
+          "branch": "hanson"
+        },
+        {
+          "id": "I271",
+          "roles": [
+            "Died"
+          ],
+          "year": 1865,
+          "branch": "hanson"
         }
       ]
     },
@@ -37588,143 +40872,6 @@ window.FAMILY_DATA = {
           ],
           "year": 1774,
           "branch": "albright"
-        }
-      ]
-    },
-    {
-      "id": "hm-skjold-norway",
-      "name": "Skjold, Norway",
-      "region": "Rogaland, Norway",
-      "lat": 59.5126,
-      "lng": 5.5964,
-      "people": [
-        {
-          "id": "I341",
-          "roles": [
-            "Born"
-          ],
-          "year": 1600,
-          "branch": "hanson"
-        },
-        {
-          "id": "I343",
-          "roles": [
-            "Born"
-          ],
-          "year": 1600,
-          "branch": "hanson"
-        },
-        {
-          "id": "I342",
-          "roles": [
-            "Born"
-          ],
-          "year": 1605,
-          "branch": "hanson"
-        },
-        {
-          "id": "I339",
-          "roles": [
-            "Born",
-            "Married",
-            "Died"
-          ],
-          "year": 1634,
-          "branch": "hanson"
-        },
-        {
-          "id": "I340",
-          "roles": [
-            "Born",
-            "Married",
-            "Died"
-          ],
-          "year": 1634,
-          "branch": "hanson"
-        },
-        {
-          "id": "I273",
-          "roles": [
-            "Born",
-            "Died"
-          ],
-          "year": 1699,
-          "branch": "hanson"
-        },
-        {
-          "id": "I86",
-          "roles": [
-            "Married"
-          ],
-          "year": 1751,
-          "branch": "hanson"
-        },
-        {
-          "id": "I87",
-          "roles": [
-            "Married"
-          ],
-          "year": 1751,
-          "branch": "hanson"
-        },
-        {
-          "id": "I269",
-          "roles": [
-            "Born",
-            "Married",
-            "Buried"
-          ],
-          "year": 1758,
-          "branch": "hanson"
-        },
-        {
-          "id": "I274",
-          "roles": [
-            "Died"
-          ],
-          "year": 1764,
-          "branch": "hanson"
-        },
-        {
-          "id": "I270",
-          "roles": [
-            "Married"
-          ],
-          "year": 1788,
-          "branch": "hanson"
-        },
-        {
-          "id": "I267",
-          "roles": [
-            "Married",
-            "Buried"
-          ],
-          "year": 1827,
-          "branch": "hanson"
-        },
-        {
-          "id": "I268",
-          "roles": [
-            "Married"
-          ],
-          "year": 1827,
-          "branch": "hanson"
-        },
-        {
-          "id": "I272",
-          "roles": [
-            "Died"
-          ],
-          "year": 1848,
-          "branch": "hanson"
-        },
-        {
-          "id": "I271",
-          "roles": [
-            "Died"
-          ],
-          "year": 1865,
-          "branch": "hanson"
         }
       ]
     },
@@ -38577,79 +41724,6 @@ window.FAMILY_DATA = {
       ]
     },
     {
-      "id": "hm-pound-cove-nl",
-      "name": "Pound Cove, NL",
-      "region": "Bonavista Bay, Newfoundland",
-      "lat": 49.1745,
-      "lng": -53.5535,
-      "people": [
-        {
-          "id": "I187",
-          "roles": [
-            "Born"
-          ],
-          "year": 1908,
-          "branch": "tulk"
-        },
-        {
-          "id": "I188",
-          "roles": [
-            "Born"
-          ],
-          "year": 1910,
-          "branch": "tulk"
-        },
-        {
-          "id": "I67",
-          "roles": [
-            "Born"
-          ],
-          "year": 1910,
-          "branch": "tulk"
-        },
-        {
-          "id": "I189",
-          "roles": [
-            "Born"
-          ],
-          "year": 1916,
-          "branch": "tulk"
-        },
-        {
-          "id": "I190",
-          "roles": [
-            "Born"
-          ],
-          "year": 1917,
-          "branch": "tulk"
-        },
-        {
-          "id": "I191",
-          "roles": [
-            "Born"
-          ],
-          "year": 1922,
-          "branch": "tulk"
-        },
-        {
-          "id": "I70",
-          "roles": [
-            "Died"
-          ],
-          "year": 1949,
-          "branch": "tulk"
-        },
-        {
-          "id": "I71",
-          "roles": [
-            "Died"
-          ],
-          "year": 1971,
-          "branch": "tulk"
-        }
-      ]
-    },
-    {
       "id": "hm-sheshequin-pa",
       "name": "Sheshequin, PA",
       "region": "Bradford County, Pennsylvania",
@@ -38723,6 +41797,22 @@ window.FAMILY_DATA = {
           "branch": "albright"
         },
         {
+          "id": "I404",
+          "roles": [
+            "Died"
+          ],
+          "year": 1821,
+          "branch": "albright"
+        },
+        {
+          "id": "I405",
+          "roles": [
+            "Died"
+          ],
+          "year": 1825,
+          "branch": "albright"
+        },
+        {
           "id": "I219",
           "roles": [
             "Died",
@@ -38730,6 +41820,79 @@ window.FAMILY_DATA = {
           ],
           "year": 1857,
           "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-pound-cove-nl",
+      "name": "Pound Cove, NL",
+      "region": "Bonavista Bay, Newfoundland",
+      "lat": 49.1745,
+      "lng": -53.5535,
+      "people": [
+        {
+          "id": "I187",
+          "roles": [
+            "Born"
+          ],
+          "year": 1908,
+          "branch": "tulk"
+        },
+        {
+          "id": "I188",
+          "roles": [
+            "Born"
+          ],
+          "year": 1910,
+          "branch": "tulk"
+        },
+        {
+          "id": "I67",
+          "roles": [
+            "Born"
+          ],
+          "year": 1910,
+          "branch": "tulk"
+        },
+        {
+          "id": "I189",
+          "roles": [
+            "Born"
+          ],
+          "year": 1916,
+          "branch": "tulk"
+        },
+        {
+          "id": "I190",
+          "roles": [
+            "Born"
+          ],
+          "year": 1917,
+          "branch": "tulk"
+        },
+        {
+          "id": "I191",
+          "roles": [
+            "Born"
+          ],
+          "year": 1922,
+          "branch": "tulk"
+        },
+        {
+          "id": "I70",
+          "roles": [
+            "Died"
+          ],
+          "year": 1949,
+          "branch": "tulk"
+        },
+        {
+          "id": "I71",
+          "roles": [
+            "Died"
+          ],
+          "year": 1971,
+          "branch": "tulk"
         }
       ]
     },
@@ -39240,6 +42403,126 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-portsmouth-ri",
+      "name": "Portsmouth, RI",
+      "region": "Newport County, Rhode Island",
+      "lat": 41.6023,
+      "lng": -71.2503,
+      "people": [
+        {
+          "id": "I385",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1637,
+          "branch": "parsons"
+        },
+        {
+          "id": "I384",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1638,
+          "branch": "parsons"
+        },
+        {
+          "id": "I382",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1658,
+          "branch": "parsons"
+        },
+        {
+          "id": "I383",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1679,
+          "branch": "parsons"
+        },
+        {
+          "id": "I387",
+          "roles": [
+            "Died"
+          ],
+          "year": 1681,
+          "branch": "parsons"
+        },
+        {
+          "id": "I386",
+          "roles": [
+            "Died"
+          ],
+          "year": 1687,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-south-kingstown-ri",
+      "name": "South Kingstown, RI",
+      "region": "Washington County, Rhode Island",
+      "lat": 41.4487,
+      "lng": -71.5256,
+      "people": [
+        {
+          "id": "I380",
+          "roles": [
+            "Born",
+            "Married",
+            "Died"
+          ],
+          "year": 1712,
+          "branch": "parsons"
+        },
+        {
+          "id": "I382",
+          "roles": [
+            "Died"
+          ],
+          "year": 1719,
+          "branch": "parsons"
+        },
+        {
+          "id": "I384",
+          "roles": [
+            "Died"
+          ],
+          "year": 1719,
+          "branch": "parsons"
+        },
+        {
+          "id": "I381",
+          "roles": [
+            "Married"
+          ],
+          "year": 1740,
+          "branch": "parsons"
+        },
+        {
+          "id": "I383",
+          "roles": [
+            "Died"
+          ],
+          "year": 1756,
+          "branch": "parsons"
+        },
+        {
+          "id": "I32",
+          "roles": [
+            "Born"
+          ],
+          "year": 1762,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
       "id": "hm-sunderland-ma",
       "name": "Sunderland, MA",
       "region": "Franklin County, Massachusetts",
@@ -39457,6 +42740,56 @@ window.FAMILY_DATA = {
           ],
           "year": 1783,
           "branch": "hanson"
+        }
+      ]
+    },
+    {
+      "id": "hm-peekskill-ny",
+      "name": "Peekskill, NY",
+      "region": "Westchester County, New York",
+      "lat": 41.2901,
+      "lng": -73.9204,
+      "people": [
+        {
+          "id": "I404",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1739,
+          "branch": "albright"
+        },
+        {
+          "id": "I405",
+          "roles": [
+            "Married"
+          ],
+          "year": 1762,
+          "branch": "albright"
+        },
+        {
+          "id": "I217",
+          "roles": [
+            "Born"
+          ],
+          "year": 1768,
+          "branch": "albright"
+        },
+        {
+          "id": "I406",
+          "roles": [
+            "Died"
+          ],
+          "year": 1773,
+          "branch": "albright"
+        },
+        {
+          "id": "I407",
+          "roles": [
+            "Died"
+          ],
+          "year": 1821,
+          "branch": "albright"
         }
       ]
     },
@@ -40335,6 +43668,41 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-low-hampton-ny",
+      "name": "Low Hampton, NY",
+      "region": "Washington County, New York",
+      "lat": 43.5242,
+      "lng": -73.2557,
+      "people": [
+        {
+          "id": "I396",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1812,
+          "branch": "parsons"
+        },
+        {
+          "id": "I25",
+          "roles": [
+            "Born"
+          ],
+          "year": 1813,
+          "branch": "parsons"
+        },
+        {
+          "id": "I397",
+          "roles": [
+            "Died",
+            "Buried"
+          ],
+          "year": 1835,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
       "id": "hm-montgomery-twp-pa",
       "name": "Montgomery Twp, PA",
       "region": "Franklin County, Pennsylvania",
@@ -41090,6 +44458,31 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-dartmouth-ma",
+      "name": "Dartmouth, MA",
+      "region": "Bristol County, Massachusetts",
+      "lat": 41.6304,
+      "lng": -70.9631,
+      "people": [
+        {
+          "id": "I390",
+          "roles": [
+            "Died"
+          ],
+          "year": 1695,
+          "branch": "parsons"
+        },
+        {
+          "id": "I391",
+          "roles": [
+            "Died"
+          ],
+          "year": 1696,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
       "id": "hm-deerfield-ma",
       "name": "Deerfield, MA",
       "region": "Franklin County, Massachusetts",
@@ -41215,6 +44608,32 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-haverhill-ma",
+      "name": "Haverhill, MA",
+      "region": "Essex County, Massachusetts",
+      "lat": 42.7762,
+      "lng": -71.0773,
+      "people": [
+        {
+          "id": "I402",
+          "roles": [
+            "Born",
+            "Died"
+          ],
+          "year": 1748,
+          "branch": "parsons"
+        },
+        {
+          "id": "I260",
+          "roles": [
+            "Born"
+          ],
+          "year": 1788,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
       "id": "hm-hjelmeland-norway",
       "name": "Hjelmeland, Norway",
       "region": "Rogaland, Norway",
@@ -41261,6 +44680,31 @@ window.FAMILY_DATA = {
           ],
           "year": 1648,
           "branch": "albright"
+        }
+      ]
+    },
+    {
+      "id": "hm-leiden-netherlands",
+      "name": "Leiden, Netherlands",
+      "region": "South Holland, Netherlands",
+      "lat": 52.1601,
+      "lng": 4.497,
+      "people": [
+        {
+          "id": "I390",
+          "roles": [
+            "Born"
+          ],
+          "year": 1607,
+          "branch": "parsons"
+        },
+        {
+          "id": "I42",
+          "roles": [
+            "Born"
+          ],
+          "year": 1611,
+          "branch": "parsons"
         }
       ]
     },
@@ -41387,6 +44831,31 @@ window.FAMILY_DATA = {
           ],
           "year": 1855,
           "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-nazareth-pa",
+      "name": "Nazareth, PA",
+      "region": "Northampton County, Pennsylvania",
+      "lat": 40.7404,
+      "lng": -75.3096,
+      "people": [
+        {
+          "id": "I410",
+          "roles": [
+            "Born"
+          ],
+          "year": 1758,
+          "branch": "albright"
+        },
+        {
+          "id": "I244",
+          "roles": [
+            "Born"
+          ],
+          "year": 1786,
+          "branch": "albright"
         }
       ]
     },
@@ -41539,6 +45008,33 @@ window.FAMILY_DATA = {
             "Married"
           ],
           "year": 1865,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-pittsfield-ma",
+      "name": "Pittsfield, MA",
+      "region": "Berkshire County, Massachusetts",
+      "lat": 42.4501,
+      "lng": -73.2454,
+      "people": [
+        {
+          "id": "I396",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1757,
+          "branch": "parsons"
+        },
+        {
+          "id": "I397",
+          "roles": [
+            "Born",
+            "Married"
+          ],
+          "year": 1764,
           "branch": "parsons"
         }
       ]
@@ -41820,6 +45316,31 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-tiverton-ri",
+      "name": "Tiverton, RI",
+      "region": "Newport County, Rhode Island",
+      "lat": 41.6259,
+      "lng": -71.2134,
+      "people": [
+        {
+          "id": "I388",
+          "roles": [
+            "Died"
+          ],
+          "year": 1702,
+          "branch": "parsons"
+        },
+        {
+          "id": "I389",
+          "roles": [
+            "Died"
+          ],
+          "year": 1715,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
       "id": "hm-topsfield-ma",
       "name": "Topsfield, MA",
       "region": "Essex County, Massachusetts",
@@ -42025,6 +45546,23 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-canterbury-kent-england",
+      "name": "Canterbury, Kent, England",
+      "region": "Kent, England",
+      "lat": 51.2802,
+      "lng": 1.0789,
+      "people": [
+        {
+          "id": "I393",
+          "roles": [
+            "Born"
+          ],
+          "year": 1585,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
       "id": "hm-carroll-county-md",
       "name": "Carroll County, MD",
       "region": "Maryland, USA",
@@ -42190,6 +45728,23 @@ window.FAMILY_DATA = {
             "Born"
           ],
           "year": 1823,
+          "branch": "parsons"
+        }
+      ]
+    },
+    {
+      "id": "hm-dedham-essex-england",
+      "name": "Dedham, Essex, England",
+      "region": "Essex, England",
+      "lat": 51.957,
+      "lng": 0.9922,
+      "people": [
+        {
+          "id": "I386",
+          "roles": [
+            "Born"
+          ],
+          "year": 1610,
           "branch": "parsons"
         }
       ]
@@ -42503,23 +46058,6 @@ window.FAMILY_DATA = {
       ]
     },
     {
-      "id": "hm-haverhill-ma",
-      "name": "Haverhill, MA",
-      "region": "Essex County, Massachusetts",
-      "lat": 42.7762,
-      "lng": -71.0773,
-      "people": [
-        {
-          "id": "I260",
-          "roles": [
-            "Born"
-          ],
-          "year": 1788,
-          "branch": "parsons"
-        }
-      ]
-    },
-    {
       "id": "hm-honesdale-pa",
       "name": "Honesdale, PA",
       "region": "Wayne County, Pennsylvania",
@@ -42605,23 +46143,6 @@ window.FAMILY_DATA = {
       ]
     },
     {
-      "id": "hm-leiden-netherlands",
-      "name": "Leiden, Netherlands",
-      "region": "South Holland, Netherlands",
-      "lat": 52.1601,
-      "lng": 4.497,
-      "people": [
-        {
-          "id": "I42",
-          "roles": [
-            "Born"
-          ],
-          "year": 1611,
-          "branch": "parsons"
-        }
-      ]
-    },
-    {
       "id": "hm-les-sables-d-olonne-france",
       "name": "Les Sables-d'Olonne, France",
       "region": "Poitou / Vendée, France",
@@ -42669,23 +46190,6 @@ window.FAMILY_DATA = {
           ],
           "year": 1814,
           "branch": "albright"
-        }
-      ]
-    },
-    {
-      "id": "hm-low-hampton-ny",
-      "name": "Low Hampton, NY",
-      "region": "Washington County, New York",
-      "lat": 43.5242,
-      "lng": -73.2557,
-      "people": [
-        {
-          "id": "I25",
-          "roles": [
-            "Born"
-          ],
-          "year": 1813,
-          "branch": "parsons"
         }
       ]
     },
@@ -42843,23 +46347,6 @@ window.FAMILY_DATA = {
       ]
     },
     {
-      "id": "hm-nazareth-pa",
-      "name": "Nazareth, PA",
-      "region": "Northampton County, Pennsylvania",
-      "lat": 40.7404,
-      "lng": -75.3096,
-      "people": [
-        {
-          "id": "I244",
-          "roles": [
-            "Born"
-          ],
-          "year": 1786,
-          "branch": "albright"
-        }
-      ]
-    },
-    {
       "id": "hm-new-enterprise-pa",
       "name": "New Enterprise, PA",
       "region": "Bedford County, Pennsylvania",
@@ -42889,23 +46376,6 @@ window.FAMILY_DATA = {
             "Born"
           ],
           "year": 1764,
-          "branch": "albright"
-        }
-      ]
-    },
-    {
-      "id": "hm-peekskill-ny",
-      "name": "Peekskill, NY",
-      "region": "Westchester County, New York",
-      "lat": 41.2901,
-      "lng": -73.9204,
-      "people": [
-        {
-          "id": "I217",
-          "roles": [
-            "Born"
-          ],
-          "year": 1768,
           "branch": "albright"
         }
       ]
@@ -43064,6 +46534,23 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hm-rye-ny",
+      "name": "Rye, NY",
+      "region": "Westchester County, New York",
+      "lat": 40.9807,
+      "lng": -73.6837,
+      "people": [
+        {
+          "id": "I406",
+          "roles": [
+            "Born"
+          ],
+          "year": 1721,
+          "branch": "albright"
+        }
+      ]
+    },
+    {
       "id": "hm-saint-ferr-ol-les-neiges-qc",
       "name": "Saint-Ferréol-les-Neiges, QC",
       "region": "Québec, Canada",
@@ -43197,23 +46684,6 @@ window.FAMILY_DATA = {
           ],
           "year": 1860,
           "branch": "albright"
-        }
-      ]
-    },
-    {
-      "id": "hm-south-kingstown-ri",
-      "name": "South Kingstown, RI",
-      "region": "Washington County, Rhode Island",
-      "lat": 41.4487,
-      "lng": -71.5256,
-      "people": [
-        {
-          "id": "I32",
-          "roles": [
-            "Born"
-          ],
-          "year": 1762,
-          "branch": "parsons"
         }
       ]
     },
