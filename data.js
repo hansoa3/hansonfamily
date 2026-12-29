@@ -44343,8 +44343,8 @@ window.FAMILY_DATA = {
       "subtitle": "Bradford County pioneer, Ogle County farmer & American Civil War casualty resting at Cave Hill National Cemetery (1814–1862)",
       "branch": "albright",
       "era": "1814 – 1862",
-      "image": "media/places/hagerstown-pa.jpg",
-      "imageCaption": "From Bradford County, Pennsylvania across the Illinois prairie to Louisville, Kentucky — where Sylvester Horton died during the Civil War in May 1862.",
+      "image": "media/wiki/cave-hill-cemetery.jpg",
+      "imageCaption": "Cave Hill National Cemetery in Louisville, Kentucky — where Union soldiers from Midwestern regiments, including Sylvester Horton (d. May 16, 1862), rest.",
       "lead": "Sylvester Horton (April 28, 1814 – May 16, 1862) was a Pennsylvania-born farmer who moved his family to Ogle County, Illinois on the eve of the American Civil War and died in Kentucky during the war's pivotal 1862 Western Theater campaign. He is buried at Cave Hill National Cemetery in Louisville, Kentucky, alongside thousands of Midwestern Union soldiers.",
       "infobox": [
         {
@@ -44556,8 +44556,8 @@ window.FAMILY_DATA = {
       "subtitle": "How the 1861–1865 conflict touched both sides of Grandma Virginia's Horton & Myers ancestry",
       "branch": "albright",
       "era": "1861 – 1865",
-      "image": "media/places/ogle-il.jpg",
-      "imageCaption": "Ogle County, Illinois — home to both Sylvester Horton's family and Civil War veteran Mathias Myers.",
+      "image": "media/wiki/cave-hill-cemetery.jpg",
+      "imageCaption": "Cave Hill National Cemetery in Louisville, Kentucky — Union burial ground for Western Theater soldiers including Sylvester Horton.",
       "lead": "When the American Civil War broke out in 1861, northern Illinois — especially Ogle County — answered President Lincoln's call in extraordinary numbers. Both halves of Eva Mae Horton's ancestry served in the Union cause: her paternal grandfather Sylvester Horton died in Kentucky in May 1862 and rests at Cave Hill National Cemetery, while her maternal grandfather Mathias Myers survived the war to settle among Polo's Church of the Brethren community.",
       "infobox": [
         {
@@ -44620,8 +44620,8 @@ window.FAMILY_DATA = {
       "subtitle": "From 1850s Rogaland & Telemark log cabins to the Panama-Pacific Exposition bucket-list trains of summer 1915",
       "branch": "hanson",
       "era": "1854 – 1915",
-      "image": "media/places/iowa-prairie.jpg",
-      "imageCaption": "Buena Vista County, Iowa — where Norwegian immigrant families from Rogaland and Telemark built farms before traveling west on the 1915 railroad excursions.",
+      "image": "media/wiki/ppie-1915-sf.jpg",
+      "imageCaption": "The 1915 Panama-Pacific International Exposition in San Francisco — the bucket-list World's Fair that drew Midwestern railroad excursion couples like Hans and Rachel Hanson west in summer 1915.",
       "lead": "Between 1854 and 1887, every branch of Grandpa Jim Hanson's ancestry crossed the North Atlantic from western and southern Norway (Skjold, Hjelmeland, Hardanger, Egersund, and Telemark) to northern Illinois and northwest Iowa. Within a single generation, children born in Illinois log cabins — like Hans Ole Hanson — had built prosperous Iowa towns and boarded transcontinental trains to see California's 1915 World's Fair.",
       "infobox": [
         {
@@ -44693,8 +44693,8 @@ window.FAMILY_DATA = {
       "subtitle": "Royal Apothecary of Paris & 1617 first permanent European farmer of Québec (1575–1627)",
       "branch": "albright",
       "era": "1575 – 1627",
-      "image": "media/places/bonavista.jpg",
-      "imageCaption": "North Atlantic & St. Lawrence waters crossed by Parisian apothecary Louis Hébert and Marie Rollet in 1617 — three years before the Mayflower.",
+      "image": "media/wiki/louis-hebert-1941.jpg",
+      "imageCaption": "The Monument to Louis Hébert in Québec City (1941 archival photograph) — honoring Canada's first permanent European settler and farmer (arrived 1617).",
       "lead": "Louis Hébert (1575 – January 25, 1627) was a Parisian apothecary and colonist celebrated as the first permanent European settler and farmer of Québec (New France). Arriving at Québec with his wife Marie Rollet and their children in 1617 at the urging of Samuel de Champlain — three full years before the 1620 Mayflower — Hébert cleared the first farmland atop Cap Diamant and became a founding patriarch of French Canada, honored today by a prominent bronze monument in Québec City.",
       "infobox": [
         {
@@ -45043,8 +45043,8 @@ window.FAMILY_DATA = {
       "subtitle": "Dauphin County Pennsylvania Dutch gunsmith & Ogle County, Illinois pioneer (1809–1873)",
       "branch": "albright",
       "era": "1809 – 1873",
-      "image": "media/places/ogle-il.jpg",
-      "imageCaption": "Brookville & Polo, Ogle County, Illinois — where Dauphin County gunsmith David Beck and Susanna Fagley settled with their large family in the 1850s.",
+      "image": "media/wiki/pa-long-rifle-met.jpg",
+      "imageCaption": "Historic Pennsylvania/Kentucky flintlock long rifle (Metropolitan Museum of Art) — representing the central Pennsylvania gunsmithing craft practiced by David Beck in Mifflin Township, Dauphin County.",
       "lead": "David Beck (January 25, 1809 – June 5, 1873) was a Pennsylvania Dutch gunsmith from Mifflin Township, Dauphin County, Pennsylvania who migrated westward with his wife Susanna Fagley and their twelve children to Ogle County, Illinois in the 1850s. Through his daughter Margaret Elizabeth 'Maggie' Beck (wife of John Henry Albright), David is a 3rd great-grandfather of Grandma Virginia (Albright) Hanson.",
       "infobox": [
         {
@@ -45108,8 +45108,8 @@ window.FAMILY_DATA = {
       "subtitle": "How three waves of 17th-century French colonists built New France — and converged into Grandma Virginia's DeLair (Allaire) line",
       "branch": "albright",
       "era": "1617 – 1768",
-      "image": "media/places/bonavista.jpg",
-      "imageCaption": "New France along the St. Lawrence — from 1617 Québec City to Sainte-Anne-de-Beaupré, Château-Richer, and Saint-Joachim.",
+      "image": "media/wiki/old-quebec-port.jpg",
+      "imageCaption": "Historic Lower Town & Port of Québec (1880s BAnQ photograph) — landing point for 1617 founder Louis Hébert, 1634 Perche pioneer Zacharie Cloutier, and 1667 Fille du Roi Élisabeth Hubert.",
       "lead": "Three years before the Mayflower reached Plymouth, French families began building permanent farms along the St. Lawrence River. Through Grandma Virginia's great-grandmother Eliza Jane DeLair ('Allaire'), your family descends from all three legendary chapters of 17th-century New France: 1617 pioneer Louis Hébert, 1634 Perche carpenter Zacharie Cloutier, and 1667 Fille du Roi Élisabeth Hubert.",
       "infobox": [
         {
@@ -45381,8 +45381,8 @@ window.FAMILY_DATA = {
       "subtitle": "Free Methodist evangelist, 16-year superintendent of New York City's Providence Mission & 1881 author (1823–1890)",
       "branch": "parsons",
       "era": "1823 – 1890",
-      "image": "media/artifacts/damon-college.jpg",
-      "imageCaption": "Jane (Shuart) Dunning served sixteen years leading Providence Rescue Mission in New York City before retiring near her son-in-law's Orleans Seminary in Nebraska.",
+      "image": "media/wiki/orleans-nebraska.jpg",
+      "imageCaption": "Orleans, Nebraska — where Jane (Shuart) Dunning and Rhesa Hall Dunning spent their final years near son-in-law Rev. Charles Milton Damon's Orleans Seminary and rest in Orleans Cemetery.",
       "lead": "Jane (Shuart) Dunning (November 27, 1823 – December 26, 1890) was a trailblazing 19th-century Free Methodist lay preacher, urban social reformer, and published author. For roughly sixteen years she established and directed Providence Mission in New York City — ministering to the sick, destitute, and African-American community of post-Civil War Manhattan — and chronicled her work in her 1881 book, Brands from the Burning.",
       "infobox": [
         {
@@ -45459,8 +45459,8 @@ window.FAMILY_DATA = {
       "subtitle": "Carignan-Salières soldier, King's Attorney of Québec & Parisian Fille du Roi (c. 1648–1701)",
       "branch": "albright",
       "era": "c. 1648 – 1701",
-      "image": "media/places/bonavista.jpg",
-      "imageCaption": "New France along the St. Lawrence — where King's Attorney Louis Bolduc wed Fille du Roi Élisabeth Hubert in August 1668 before Governor de Courcelle and Intendant Jean Talon.",
+      "image": "media/wiki/old-quebec-seminaire.jpg",
+      "imageCaption": "Old Québec Séminaire & Upper Town (1880s BAnQ photograph) — steps from Notre-Dame de Québec, where King's Attorney Louis Bolduc wed Fille du Roi Élisabeth Hubert in August 1668.",
       "lead": "Louis Bolduc (c. 1648 – c. 1701) and Élisabeth (Isabelle) Hubert (c. 1651 – bef. 1701) were a high-profile Parisian couple in 17th-century New France. Bolduc — son of a Rue Saint-Jacques master apothecary-grocer — arrived with the Carignan-Salières Regiment and rose to become King's Attorney (Procureur du Roi) for the Provost Court of Québec, while Hubert was a Fille du Roi ('King's Daughter') whose father was a prosecutor in the Parliament of Paris.",
       "infobox": [
         {
@@ -45525,8 +45525,8 @@ window.FAMILY_DATA = {
       "subtitle": "Telemark's 'Bear of Brattstaul' at the Sneie crofter's farm, today's Eva Bull Holte Museum (c. 1800)",
       "branch": "hanson",
       "era": "c. 1800 – 1860s",
-      "image": "media/places/hjartdal.jpg",
-      "imageCaption": "Mountain valleys of Telemark, Norway — home of Sigurd Olavsson Sneie ('Brattstaulbjønn'), whose Sneie homestead in Åmotsdal still stands as the Eva Bull Holte Museum.",
+      "image": "media/wiki/seljord-telemark.jpg",
+      "imageCaption": "Historic timber farmstead in Seljord, Telemark — the exact mountain municipality where Sigurd 'Brattstaulbjønn' Sneie raised his family at Sneie in Åmotsdal.",
       "lead": "Sigurd Olavsson Sneie (born circa 1800 in Åmotsdal, Seljord, Telemark) was a rugged Norwegian mountain crofter remembered across local Telemark tradition by the unforgettable nickname 'Brattstaulbjønn' ('The Bear of Brattstaul'). Father of 1871 emigrant Halvor Sigurdsen Fonnli, Sigurd raised his family at the Sneie crofter's farm — a timber homestead that still stands today as the Eva Bull Holte Museum.",
       "infobox": [
         {
@@ -45592,8 +45592,8 @@ window.FAMILY_DATA = {
       "subtitle": "Free Methodist missionaries who sailed from New York to Berar, India (1909–1911)",
       "branch": "parsons",
       "era": "1875 – 1974",
-      "image": "media/artifacts/damon-college.jpg",
-      "imageCaption": "Greenville, Illinois & Orleans Seminary roots — before Rev. Herbert Milton Damon and Edna Marietta Sherman sailed for Berar, India in November 1909.",
+      "image": "media/wiki/amravati-india.jpg",
+      "imageCaption": "Amravati in the historic Berar region of Maharashtra, India — where Rev. Herbert Milton Damon and Edna Marietta Sherman served as Free Methodist missionaries starting in November 1909.",
       "lead": "Reverend Herbert Milton Damon (c. 1875 – 1924) and Edna Marietta Sherman (September 28, 1882 – c. 1974) bridged three remarkable American streams: Free Methodist frontier education (through Herbert's father, Orleans Seminary founder Rev. Charles Milton Damon), double Mayflower Brewster descent (through Edna's Sherman line), and overseas missionary service in Berar, India (1909–1911).",
       "infobox": [
         {
@@ -45657,8 +45657,8 @@ window.FAMILY_DATA = {
       "subtitle": "Pottery factory worker at Norway's famous Egersunds Fayancefabrik & father of 'Tilla' Larson (b. 1854)",
       "branch": "hanson",
       "era": "1854 – 1890s",
-      "image": "media/places/rogaland.jpg",
-      "imageCaption": "Coastal Rogaland, Norway — where Lauritz Larsen worked as a potterist at Egersunds Fayancefabrik before his daughter Mathilde Lovise 'Tilla' settled in Iowa.",
+      "image": "media/wiki/egersund-pitcher.jpg",
+      "imageCaption": "Ceramic faience pitcher produced at Egersunds Fayancefabrik (National Museum of Norway) — the iconic Rogaland pottery works where Lauritz Larson worked as a potterist in the 1870s.",
       "lead": "Lauritz Larson — baptized Laurits Larsen on June 5, 1854 in Egersund, Rogaland — represents a rare industrial chapter in your overwhelmingly agrarian Norwegian ancestry. While nearly every other Norwegian branch farmed mountain or fjord homesteads, Lauritz worked as a Fabrikarbeider / Potterist at Egersund's renowned ceramic works, Egersunds Fayancefabrik, during its turbulent 1870s transition to fine white faience.",
       "infobox": [
         {
@@ -45724,8 +45724,8 @@ window.FAMILY_DATA = {
       "subtitle": "War of 1812 veteran & namesake of Cooley Cemetery in Ogle County, Illinois (1784–1873)",
       "branch": "albright",
       "era": "1784 – 1873",
-      "image": "media/places/ogle-il.jpg",
-      "imageCaption": "Pine Rock Township & Chana, Ogle County, Illinois — where War of 1812 veteran Rufus Montague Cooley pioneered and where Cooley Cemetery bears his name.",
+      "image": "media/wiki/war-of-1812.jpg",
+      "imageCaption": "19th-century War of 1812 engraving — representing the conflict in which Sunderland-born Rufus Montague Cooley (1784–1873) served before pioneering Pine Rock Township, Illinois.",
       "lead": "Rufus Montague Cooley (June 29, 1784 – September 1, 1873) was a Massachusetts-born War of 1812 veteran whose life traced the classic northern American frontier arc: from Sunderland, Massachusetts (descended from 1643 Springfield founder Ensign Benjamin Cooley and Revolutionary War soldier Martin Cooley) to Bradford County, Pennsylvania and finally Pine Rock Township, Ogle County, Illinois — where Cooley Cemetery still bears his name.",
       "infobox": [
         {
@@ -46238,8 +46238,8 @@ window.FAMILY_DATA = {
       "subtitle": "How Norway's iconic ceramic factory shaped the Larson family before their emigration to Iowa",
       "branch": "hanson",
       "era": "1847 – 1887",
-      "image": "media/places/rogaland.jpg",
-      "imageCaption": "Rogaland's coast — home to Egersunds Fayancefabrik, where Lauritz Larson worked as a potterist in the 1870s.",
+      "image": "media/wiki/egersund-fayancefabrik.png",
+      "imageCaption": "Historic photograph of Egersunds Fayancefabrik along the Lunde River in Egersund, Norway — where Lauritz Larson worked during the factory's 1870s transition to white faience.",
       "lead": "Founded in 1847 by Johan Fredrik Feyer along the Lunde River in Egersund, Egersunds Fayancefabrik grew into Norway's premier ceramic manufacturer for 132 years (1847–1979). Your great-great-grandfather Lauritz Larson worked inside its kilns as a Potterist during the dramatic 1870s transition to white faience — including the factory's 1876 bankruptcy year when his daughter 'Tilla' was born.",
       "infobox": [
         {
@@ -46296,8 +46296,8 @@ window.FAMILY_DATA = {
       "subtitle": "Patriots and soldiers on both sides of the tree: James Sherman, Martin Cooley, James W. Welborn & Rufus Montague Cooley (1775–1815)",
       "branch": "parsons",
       "era": "1775 – 1815",
-      "image": "media/places/plymouth.jpg",
-      "imageCaption": "New England & the Piedmont — where four direct ancestors answered the call in the Revolutionary War and the War of 1812.",
+      "image": "media/wiki/war-of-1812.jpg",
+      "imageCaption": "19th-century historical engraving of the War of 1812 — honoring your Revolutionary War and War of 1812 ancestors across New England and North Carolina.",
       "lead": "Between 1775 and 1815, at least four verified direct ancestors served the young United States in the American Revolution and the War of 1812 — spanning Rhode Island, Massachusetts, North Carolina, and Pennsylvania before their descendants met generations later in the Midwest and Pacific Northwest.",
       "infobox": [
         {
@@ -46353,8 +46353,8 @@ window.FAMILY_DATA = {
       "subtitle": "An 8,000-mile journey from Greenville, Illinois to Maharashtra that shaped Clara Myrtle Damon's parents",
       "branch": "parsons",
       "era": "1909 – 1911",
-      "image": "media/artifacts/damon-college.jpg",
-      "imageCaption": "Free Methodist overseas missions connected Midwest colleges like Orleans Seminary and Greenville College directly to Berar, India.",
+      "image": "media/wiki/amravati-india.jpg",
+      "imageCaption": "Historic Berar / Amravati, Maharashtra, India — destination of Rev. Herbert Milton Damon and Edna Marietta Sherman in November 1909.",
       "lead": "At the turn of the 20th century, the Free Methodist Church established an ambitious overseas mission field in Berar (in central India's Maharashtra region) featuring orphanages, schools, and medical outreach. In November 1909, Rev. Herbert Milton Damon and Edna Marietta Sherman sailed from New York to join that mission — creating the farthest geographic reach on your entire family migration map.",
       "infobox": [
         {
@@ -46765,8 +46765,8 @@ window.FAMILY_DATA = {
       "subtitle": "From Kvam in Hardanger via the 1857 Ryfylke 'Stakland' passport to Earlville, Illinois (1817–1932)",
       "branch": "hanson",
       "era": "1817 – 1932",
-      "image": "media/places/rogaland.jpg",
-      "imageCaption": "Hardanger & Skjold in western Norway — where Peder Olsen Frøstad baptized daughter Agathe (1842) before moving to Stakland and obtaining his April 15, 1857 emigration passport.",
+      "image": "media/wiki/hardangerfjord-1848.jpg",
+      "imageCaption": "Adolph Tidemand & Hans Gude, Bridal Procession on the Hardangerfjord (1848) — painted just six years after Peder Olsen Frøstad and Guro Sjursdatter Bergstø's 1842 wedding in Kvam, Hardanger.",
       "lead": "For decades, family records knew Grandma Rachel Bergeson's mother simply as 'Augusta Agatha Stockland' (August 2, 1842 – October 1932). Primary Digitalarkivet records cracked the exact origin of both her name and birthplace: she was baptized Agathe in Kvam, Hardanger to Peder Olsen Frøstad (c. 1817–1903) and Guro Sjursdatter Bergstø, moved as a child to the Stakland farm in Skjold, and sailed to Illinois after Peder received his April 15, 1857 Ryfylke emigration passport.",
       "infobox": [
         {
@@ -46833,8 +46833,8 @@ window.FAMILY_DATA = {
       "subtitle": "How the French-Canadian Allaire surname traveled from Québec via Ontario to Ogle County, Illinois (1810–1925)",
       "branch": "albright",
       "era": "1810 – 1925",
-      "image": "media/places/ogle-il.jpg",
-      "imageCaption": "Rochelle & Pine Rock Township, Ogle County, Illinois — where Ontario-born Eliza Jane DeLair ('Allaire') lived for seventy years after arriving in 1854.",
+      "image": "media/wiki/dunnville-ontario.jpg",
+      "imageCaption": "Historic Dunnville in Haldimand County, Ontario — birthplace of Eliza Jane DeLair (April 20, 1843) before her family moved across the border to Ogle County, Illinois in 1854.",
       "lead": "Benjamin DeLair (born 1810 in Haldimand County, Ontario; died before 1870 in Ogle County, Illinois) and his daughter Eliza Jane DeLair (April 20, 1843 – January 4, 1925) were the crucial geographic bridge who carried fifteen generations of Nouvelle-France heritage — from 1617 Québec founder Louis Hébert, Zacharie Cloutier, and Fille du Roi Élisabeth Hubert — out of Canada and into Grandma Virginia's Illinois prairie roots.",
       "infobox": [
         {
@@ -46903,8 +46903,8 @@ window.FAMILY_DATA = {
       "subtitle": "1634 Perche master carpenter & legendary patriarch of New France (c. 1590–1680)",
       "branch": "albright",
       "era": "c. 1590 – 1680",
-      "image": "media/places/bonavista.jpg",
-      "imageCaption": "Château-Richer & the Côte-de-Beaupré — where 1634 Perche pioneer Zacharie Cloutier built one of Québec's largest founding families.",
+      "image": "media/wiki/old-quebec-port.jpg",
+      "imageCaption": "Old Québec & the St. Lawrence waterfront (1880s BAnQ photograph) — where Perche master carpenter Zacharie Cloutier landed on June 4, 1634.",
       "lead": "Zacharie Cloutier (c. 1590 – 1677) and Xainte (Sainte) Dupont (c. 1595 – 1680) were master carpenter pioneers from Mortagne-au-Perche, France who arrived in Québec on June 4, 1634 — widely celebrated as the French-Canadian equivalent of Mayflower founders. Your family descends from Zacharie and Xainte TWICE through granddaughter Marie Cloutier (m. Jean Gravel), whose two daughters married into both the Bolduc and Simard/Allaire lines.",
       "infobox": [
         {
@@ -46969,8 +46969,8 @@ window.FAMILY_DATA = {
       "subtitle": "1633 Scituate Plymouth Colony pioneer & King Philip's War officer (c. 1621–1730)",
       "branch": "parsons",
       "era": "c. 1621 – 1730",
-      "image": "media/places/plymouth.jpg",
-      "imageCaption": "Plymouth Colony & Scituate, Massachusetts — where young John Damon arrived c. 1633 under uncle William Gilson and where son Lt. Zachariah Damon fought in King Philip's War.",
+      "image": "media/wiki/scituate-light.jpg",
+      "imageCaption": "Scituate, Massachusetts — coastal Plymouth Colony town settled by John Damon c. 1633 and defended by son Lt. Zachariah Damon in King Philip's War.",
       "lead": "John Damon (c. 1621 – bef. 1676) and his son Lieutenant Zachariah Damon (c. 1654 – 1730) founded the Scituate, Plymouth Colony Damon lineage that eventually produced Orleans Seminary founder Rev. Charles Milton Damon. Arriving around 1632–1633 under the guardianship of his maternal uncle William Gilson, John became a prominent Scituate landowner and sergeant — and is famously distinct from his Reading, Massachusetts contemporary (actor Matt Damon's ancestor).",
       "infobox": [
         {
@@ -47293,8 +47293,8 @@ window.FAMILY_DATA = {
       "subtitle": "The devastating New England conflict fought by Lt. Zachariah Damon alongside Scituate and Duxbury colonists",
       "branch": "parsons",
       "era": "1675 – 1676",
-      "image": "media/places/plymouth.jpg",
-      "imageCaption": "Plymouth Colony & Scituate — frontline towns during King Philip's War (1675–1676), where Lt. Zachariah Damon served in the colonial militia.",
+      "image": "media/wiki/scituate-light.jpg",
+      "imageCaption": "Scituate, Massachusetts — frontline Plymouth Colony town attacked in May 1676 during King Philip's War, where Lt. Zachariah Damon served.",
       "lead": "Fought from June 1675 to August 1676 between New England colonists and a coalition of Indigenous nations led by Wampanoag sachem Metacom ('King Philip'), King Philip's War was proportionally the deadliest conflict in American history. Your ancestor Lt. Zachariah Damon (c. 1654–1730) served in Scituate's militia during the war, right as raids burned homes along Scituate's Stockbridge Mill and threatened neighboring Plymouth and Duxbury.",
       "infobox": [
         {
@@ -47344,8 +47344,8 @@ window.FAMILY_DATA = {
       "subtitle": "How Louis Jean Baptiste & Benjamin Allaire left Québec for Haldimand County, Ontario before settling in Ogle County, Illinois",
       "branch": "albright",
       "era": "1799 – 1854",
-      "image": "media/places/ogle-il.jpg",
-      "imageCaption": "From Sainte-Anne-de-Beaupré, Québec through South Cayuga, Ontario to Pine Rock Township, Illinois — a 55-year Great Lakes migration.",
+      "image": "media/wiki/dunnville-ontario.jpg",
+      "imageCaption": "Historic Dunnville, Haldimand County, Ontario — the Upper Canada stopover between Sainte-Anne-de-Beaupré, Québec and Ogle County, Illinois.",
       "lead": "In the early 1800s, rapid population growth along the St. Lawrence River pushed thousands of French-Canadian families westward into Upper Canada (Ontario) and eventually across the border into Illinois, Michigan, and Wisconsin. Your Allaire family followed that exact Great Lakes highway — settling in South Cayuga, Haldimand County, Ontario before Benjamin Allaire ('DeLair') crossed into Ogle County, Illinois in 1854.",
       "infobox": [
         {
@@ -47396,8 +47396,8 @@ window.FAMILY_DATA = {
       "subtitle": "How U.S. Navy and Air Force service — and Newfoundland's 1949 Confederation — united four centuries of family journeys",
       "branch": "all",
       "era": "1947 – 1956",
-      "image": "media/places/asotin-wa.jpg",
-      "imageCaption": "From St. John's, Newfoundland and Oregon, Illinois to Northwood, Iowa and Cloverland, Washington — the postwar generation that braided all four families together.",
+      "image": "media/wiki/worth-county-courthouse.jpg",
+      "imageCaption": "Worth County Courthouse in Northwood, Iowa — where Navy veteran Jim Hanson served twenty years as County Treasurer after marrying Virginia Albright in 1952.",
       "lead": "For three centuries, your four ancestral streams — Norwegian fjord farms, Pennsylvania Brethren valleys, Plymouth/Virginia pioneers, and Bonavista Bay outports — traveled completely separate tracks. In the postwar decade following World War II and the Korean Conflict, military service and modern mobility brought them together in two marriages just four years apart: Jim Hanson & Virginia Albright (June 1952) and Graeson Parsons & Lorraine Tulk (c. 1955–56).",
       "infobox": [
         {
