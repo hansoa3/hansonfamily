@@ -43964,6 +43964,719 @@ window.FAMILY_DATA = {
       "targetId": "art-damon-book"
     }
   ],
+  "wikiArticles": [
+    {
+      "slug": "charles-milton-damon",
+      "kind": "bio",
+      "personId": "I63",
+      "title": "Rev. Charles Milton Damon",
+      "subtitle": "Free Methodist minister, educator, author & first President of Orleans Seminary (1846–1911)",
+      "branch": "parsons",
+      "era": "1846 – 1911",
+      "image": "media/artifacts/damon-college.jpg",
+      "imageCaption": "Orleans Seminary in Orleans, Nebraska (founded 1884 by Rev. Charles Milton Damon) — still operating today as Central Christian College of Kansas.",
+      "lead": "Reverend Charles Milton Damon (January 16, 1846 – August 21, 1911) was an American Free Methodist minister, revivalist, frontier educator, and memoirist. Born in western New York to deep colonial New England stock (descending from 1633 Scituate pioneer John Damon and Boxford's Kimball family), he became the founding first president of Orleans Seminary in Nebraska in 1884 — the institution that survives today as Central Christian College of Kansas — and preserved his frontier ministry in his 366-page 1900 autobiography, Sketches and Incidents.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "January 16, 1846 · Rushford, Allegany Co., NY"
+        },
+        {
+          "label": "Died",
+          "value": "August 21, 1911 (aged 65) · Portland, OR"
+        },
+        {
+          "label": "Buried",
+          "value": "Mount Pleasant Cemetery, Seattle, WA"
+        },
+        {
+          "label": "Occupation",
+          "value": "Free Methodist minister, college president, author"
+        },
+        {
+          "label": "Known for",
+          "value": "1st President of Orleans Seminary (1884); Sketches and Incidents (1900)"
+        },
+        {
+          "label": "Spouse",
+          "value": "Frances Ellen Dunning (m. 1869)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "early-life",
+          "heading": "Early Life & New England Roots",
+          "paragraphs": [
+            "Charles Milton Damon was born on January 16, 1846, in Rushford, Allegany County, New York, the son of Alfonso Warren Eaton Damon (1812–1870) and Emily Kimball (1814–1872). Western New York in the 1840s was the heart of the 'Burned-Over District,' a region famed for intense religious revivals, abolitionism, and frontier schooling.",
+            "Through his father, Damon descended directly from John Damon (c. 1621–1676), who arrived in Scituate, Plymouth Colony around 1633; through his mother, he carried the colonial Boxford, Massachusetts Kimball line and Edinburgh-born Elizabeth Seeton. In 1869, Charles married Frances Ellen Dunning (daughter of Rhesa Hall Dunning and Jane Shuart), beginning a partnership that carried them across the Midwest and eventually to the Pacific Northwest."
+          ]
+        },
+        {
+          "id": "orleans-seminary",
+          "heading": "Founding Orleans Seminary (1884)",
+          "paragraphs": [
+            "In 1884, Rev. Damon and his wife moved to the Republican River valley of south-central Nebraska to help establish Orleans Seminary in Orleans, Harlan County, under the Free Methodist Church. Serving as its first president, Damon helped build a coeducational Christian academy on the Great Plains at a time when Nebraska towns were barely a decade old.",
+            "Although the seminary later relocated to McPherson, Kansas (becoming Central College and today Central Christian College of Kansas), it remained continuously open — making Damon the founder of a college still teaching students more than 140 years later."
+          ],
+          "quote": {
+            "text": "Sketches and Incidents, or Reminiscences of Interest in the Life of the Author — published by the Free Methodist Publishing House in Chicago, 1900.",
+            "cite": "Title page of Rev. Charles Milton Damon's 366-page memoir"
+          }
+        },
+        {
+          "id": "writings-and-legacy",
+          "heading": "Autobiography, Eliza Suggs & Pacific Northwest Years",
+          "paragraphs": [
+            "In 1900, Damon published his 366-page autobiography, Sketches and Incidents, or Reminiscences of Interest in the Life of the Author (Free Methodist Publishing House, Chicago), chronicling his travels, frontier revivals, educational work, and theological essays. He also contributed an introduction to Eliza Suggs's remarkable 1906 autobiography, Shadow and Sunshine — the memoir of a disabled African American woman born to formerly enslaved parents in Nebraska.",
+            "His son, Rev. Herbert Milton Damon (1875–1924), followed directly in his ministerial footsteps, marrying Edna Marietta Sherman in Greenville, Illinois in 1905 and sailing in 1909 for Free Methodist missionary service in Berar, India. Charles Milton Damon died in Portland, Oregon on August 21, 1911, and was laid to rest at Mount Pleasant Cemetery in Seattle, Washington."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "second-great-awakening"
+      ],
+      "relatedBios": [
+        "irving-crosby-guilford"
+      ],
+      "sourceIds": [
+        "S22",
+        "S57",
+        "S65"
+      ]
+    },
+    {
+      "slug": "thomas-tulk",
+      "kind": "bio",
+      "personId": "I93",
+      "title": "Thomas Tulk",
+      "subtitle": "Dorset emigrant & founding patriarch of the Pinchard's Island Tulk family (c. 1780–aft. 1815)",
+      "branch": "tulk",
+      "era": "c. 1780 – aft. 1815",
+      "image": "media/places/dorset.jpg",
+      "imageCaption": "Dorset, England — staging coast for the migratory cod fishery that brought Thomas Tulk across the North Atlantic to Bonavista Bay around 1809.",
+      "lead": "Thomas Tulk (born circa 1780 in Dorset, England) was the founding immigrant patriarch of the Tulk family of Pinchard's Island and Newtown in Bonavista Bay, Newfoundland. Crossing the North Atlantic around 1809 during the peak of the Napoleonic-era cod fishery — likely through the Christchurch and Poole merchant firm of Sleat & Read — he established a coastal fishing family whose descendants intermarried across Bonavista Bay for six generations.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "c. 1780 · Dorset, England (likely Sherborne area)"
+        },
+        {
+          "label": "Migration",
+          "value": "c. 1809 · Dorset → Bonavista Bay, Newfoundland"
+        },
+        {
+          "label": "Merchant Firm",
+          "value": "Associated with Sleat & Read (Christchurch / Poole)"
+        },
+        {
+          "label": "Spouse",
+          "value": "Mary Brown"
+        },
+        {
+          "label": "Notable Son",
+          "value": "James Tulk (b. 1810, m. Sarah Anne Keats)"
+        },
+        {
+          "label": "Kinship Note",
+          "value": "Appears twice in Grandma Lorraine's pedigree (via sons & daughters of James Tulk)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "dorset-origins",
+          "heading": "Dorset Origins & the 1809 Crossing",
+          "paragraphs": [
+            "For more than two centuries, the seasonal cod fishery of northeastern Newfoundland was powered by young West Countrymen from Dorset, Hampshire, and Devon. Shipping firms based in Poole and Christchurch — notably Moses Sleat and Thomas Read ('Sleat & Read'), who operated major fishing premises and mercantile stores at Greenspond — recruited young men each spring to work the summer catch.",
+            "During the Napoleonic Wars (1803–1815), Atlantic crossings grew hazardous and year-round residency in Newfoundland surged. According to Clifford Andrews's 1993 genealogy The Tulk Families, Thomas Tulk (born around 1780 in Dorset, with Sherborne parish links cited in family research) arrived in Bonavista Bay around 1809 and stayed permanently rather than returning to England."
+          ]
+        },
+        {
+          "id": "pinchards-island",
+          "heading": "Life on Pinchard's Island & Lasting Legacy",
+          "paragraphs": [
+            "Thomas Tulk and his wife Mary Brown settled on Pinchard's Island, a rugged granite outport just off the north shore of Bonavista Bay where cod traps, sealing berths, and small wooden fishing stages sustained a tight-knit community of only a few hundred people.",
+            "Their son James Tulk (born 1810) married Sarah Anne Keats (1820–1907) at Greenspond on October 26, 1836, and raised fifteen children in Newtown. Because Bonavista Bay outports were accessible only by boat, James and Sarah Anne's descendants intermarried across neighboring coves — making Grandma Beatrice Lorraine (Tulk) Parsons a double descendant of Thomas Tulk and Mary Brown through both her father George N. Tulk and her mother Clara B. Davis."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "dorset-cod-trade"
+      ],
+      "relatedBios": [
+        "william-henry-frederick-davis"
+      ],
+      "sourceIds": [
+        "S23"
+      ]
+    },
+    {
+      "slug": "william-henry-frederick-davis",
+      "kind": "bio",
+      "personId": "I74",
+      "title": "William Henry Frederick Davis",
+      "subtitle": "Poole ship's mate, Pinchard's Island lay reader & center of the 1853 stained-glass controversy (c. 1789–1856)",
+      "branch": "tulk",
+      "era": "c. 1789 – 1856",
+      "image": "media/artifacts/newfoundland-church.jpg",
+      "imageCaption": "Greenspond Mission, Bonavista Bay — where Anglican Bishop Edward Feild visited Pinchard's Island in September 1853 and recorded the famous boarded-up memorial window honoring Sarah Davis.",
+      "lead": "William Henry Frederick Davis (c. 1789 – January 18, 1856) was an English-born mariner, fisherman, and Anglican lay reader who sailed out of Poole, Dorset as a ship's mate before settling permanently on Pinchard's Island in Bonavista Bay, Newfoundland. A leading figure in building the island's early school and church life, his family became the center of one of Newfoundland's most memorable 19th-century church stories when Bishop Edward Feild arrived in 1853 to find a stained-glass window honoring Davis's wife Sarah completely boarded over.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "c. 1789 · Ringwood, Hampshire/Dorset, England"
+        },
+        {
+          "label": "Died",
+          "value": "January 18, 1856 · Pinchard's Island, Bonavista Bay, NL"
+        },
+        {
+          "label": "Occupation",
+          "value": "Ship's mate (out of Poole), fisherman, Anglican lay reader"
+        },
+        {
+          "label": "Spouse",
+          "value": "Sarah Aley"
+        },
+        {
+          "label": "Known for",
+          "value": "Pinchard's Island church/school leadership & 1853 Bishop Feild window episode"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ringwood-to-bonavista",
+          "heading": "From Ringwood & Poole to Pinchard's Island",
+          "paragraphs": [
+            "Born around 1789 in Ringwood (on the Hampshire–Dorset border just inland from Poole and Christchurch), William Henry Frederick Davis went to sea as a young man, serving as a ship's mate on vessels trading out of Poole in the Newfoundland cod fishery.",
+            "Like his contemporary Thomas Tulk, Davis put down permanent roots on Pinchard's Island in Bonavista Bay during the early 1800s. Alongside his wife Sarah Aley, he raised a large outport family — including son Isaac George Davis — whose descendants remained anchored in Pinchard's Island, Pound Cove, and Newtown for generations."
+          ]
+        },
+        {
+          "id": "lay-reader-1853",
+          "heading": "Lay Reader & the 1853 Stained Glass Controversy",
+          "paragraphs": [
+            "With clergymen stationed miles away across open water at Greenspond, remote outports depended on literate settlers to lead Sunday prayers, teach children, and organize church construction. Historical records of the Greenspond Mission identify William Davis as a key lay reader and local organizer behind Pinchard's Island's mid-19th-century church and school (later consecrated as St. Matthew's Church in 1857).",
+            "In September 1853, when Church of England Bishop Edward Feild sailed into Bonavista Bay on his episcopal visitation aboard the church ship Hawk, he discovered an extraordinary local dispute: a stained-glass memorial window honoring Sarah Davis had been completely boarded up by dissatisfied parishioners."
+          ],
+          "quote": {
+            "text": "Bishop Edward Feild arrived on Pinchard's Island in September 1853 to find the stained glass window honoring Sarah Davis completely boarded up 'in opposition to the wishes of the people.'",
+            "cite": "The Greenspond Letter (Winter 2006), citing Bishop Feild's 1853 visitation journal"
+          }
+        },
+        {
+          "id": "legacy",
+          "heading": "Death & Descendants",
+          "paragraphs": [
+            "William Henry Frederick Davis died on Pinchard's Island on January 18, 1856, at roughly 67 years of age. Through his son Isaac George Davis and grandson Gilbert Davis (1873–1949), his line joined the Norris and Tulk families of Newtown — making him a direct 3rd great-grandfather of Grandma Beatrice Lorraine (Tulk) Parsons."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "dorset-cod-trade"
+      ],
+      "relatedBios": [
+        "thomas-tulk"
+      ],
+      "sourceIds": [
+        "S24",
+        "S23"
+      ]
+    },
+    {
+      "slug": "hans-ole-hanson",
+      "kind": "bio",
+      "personId": "I14",
+      "title": "Hans Ole Hanson",
+      "subtitle": "Storesund log-cabin pioneer, Linn Grove livestock dealer, school board director & 1915 California traveler (1859–1915)",
+      "branch": "hanson",
+      "era": "1859 – 1915",
+      "image": "media/records/rec-ikdal-p195-1947.jpg",
+      "imageCaption": "Original 1947 page 195 from Jesse Hart Rosdail's The Ikdal Family History recounting Hans Ole Hanson's birth in the Storesund log cabin, marriage to Rachel Bergeson, and summer 1915 California trip.",
+      "lead": "Hans Ole 'H. O.' Hanson (April 1, 1859 – October 26, 1915) was a first-generation Norwegian-American farmer, livestock buyer and shipper, and school board director in Linn Grove, Buena Vista County, Iowa. Born inside the Storesund log cabin near Baker, Illinois to newly arrived Rogaland emigrants John Hanson Osteinstad and Eli Serena Aursland (themselves 3rd cousins through 1663 Skjold patriarch Bard Sjursen Bjordal), Hans made a memorable bucket-list trip to California in the summer of 1915 just months before his sudden death.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "April 1, 1859 · Storesund log cabin, Baker/Leland, LaSalle Co., IL"
+        },
+        {
+          "label": "Died",
+          "value": "October 26, 1915 (aged 56) · Linn Grove, Buena Vista Co., IA"
+        },
+        {
+          "label": "Buried",
+          "value": "Barnes Township Cemetery, Linn Grove, IA"
+        },
+        {
+          "label": "Occupation",
+          "value": "Farmer, livestock buyer & shipper, Linn Grove School Board director"
+        },
+        {
+          "label": "Spouse",
+          "value": "Rachel Bergeson (m. Feb 1889)"
+        },
+        {
+          "label": "Children",
+          "value": "Amy, Pearl, Fremont (d. 1913), Jennie, Hiram Royal Hanson"
+        }
+      ],
+      "sections": [
+        {
+          "id": "log-cabin-youth",
+          "heading": "Born in the Storesund Log Cabin (1859)",
+          "paragraphs": [
+            "Hans Ole Hanson was born on April 1, 1859, inside the rustic Storesund log cabin near Baker and Leland in LaSalle County, Illinois — one of the earliest Norwegian prairie settlements in the Midwest. He was the eldest child of Eli Serena Eriksdatter Aursland's second marriage, to fellow Skjold, Rogaland emigrant John Hanson Osteinstad (baptized Johannes Hanssen Mehuus in 1827).",
+            "Growing up in a tight-knit Norwegian enclave in northern Illinois, Hans married a neighbor girl from just east of the Storesund place in February 1889: Rachel Bergeson (1867–1954), eldest daughter of Ole Bergeson Uhr (from Årdal by the Årdalsfjord) and Augusta Agatha Stockland (baptized in Kvam, Hardanger in 1842)."
+          ]
+        },
+        {
+          "id": "iowa-farming-and-civic-life",
+          "heading": "Iowa Prairies, Livestock Trade & School Board",
+          "paragraphs": [
+            "Immediately after their February 1889 wedding, Hans and Rachel moved west to northwest Iowa, purchasing 80 acres three miles south of Linn Grove in Buena Vista County where their oldest child was born. From 1891 to 1900 they farmed ten miles west of Humboldt near the town of Pioneer (where their second and third children were born) before returning permanently to a farm two miles from Linn Grove.",
+            "When Hans's health began to fail, he rented out the farm, built a comfortable house in the town of Linn Grove, and transitioned into buying and shipping livestock. Well respected across Buena Vista County, he also served on the Linn Grove school board of directors. Tragedy struck the family on July 18, 1913, with the death of their son Fremont."
+          ]
+        },
+        {
+          "id": "california-1915",
+          "heading": "The Summer 1915 California Trip & Sudden Passing",
+          "paragraphs": [
+            "Despite his fragile health, in the summer of 1915 — the year of San Francisco's Panama-Pacific International Exposition and special Midwest railroad excursions — Hans and Rachel joined three or four other Linn Grove couples on a sightseeing journey to California. Writing in 1947, family historian Jesse Hart Rosdail singled out the trip for special praise.",
+            "The trip proved to be Hans's final adventure. On Tuesday morning, October 26, 1915, just months after returning to Iowa, Hans was suddenly stricken with heart trouble while walking on the street in Linn Grove. Carried home, he survived only about seventeen minutes, leaving behind Rachel, daughters Amy, Pearl, and Jennie, and his 10-year-old son Hiram Royal Hanson (father of Grandpa Jim Hanson)."
+          ],
+          "quote": {
+            "text": "In the summer of 1915 Hans and Rachel and three or four other couples from Linn Grove went to California on a sight seeing trip. For this trip they are to be commended. Far too many of our forefathers passed on without taking advantage of opportunities for seeing the West — a land which affords the greatest variety of natural scenery to be found on the globe.",
+            "cite": "Jesse Hart Rosdail, The Ikdal Family History (1947), pp. 195–196"
+          }
+        }
+      ],
+      "relatedEvents": [
+        "norway-1915-west"
+      ],
+      "relatedBios": [],
+      "sourceIds": [
+        "S9",
+        "S18",
+        "S26",
+        "S60",
+        "S62"
+      ]
+    },
+    {
+      "slug": "irving-crosby-guilford",
+      "kind": "bio",
+      "personId": "I25",
+      "title": "Irving Crosby Guilford",
+      "subtitle": "The 17-year-old nephew whose August 1831 horseback ride launched William Miller's preaching (1813–1897)",
+      "branch": "parsons",
+      "era": "1813 – 1897",
+      "image": "media/artifacts/william-miller.jpg",
+      "imageCaption": "William Miller (1782–1849) — Irving Crosby Guilford's uncle, whose public preaching ministry began after Irving's 16-mile ride to Low Hampton, New York in August 1831.",
+      "lead": "Irving Crosby Guilford (September 14, 1813 – July 7, 1897) was a New York-born farmer and Michigan pioneer who occupies a celebrated footnote in American religious history. As a 17-year-old in August 1831, Guilford rode sixteen miles on horseback to Low Hampton, New York to invite his uncle William Miller to preach — arriving roughly thirty minutes after Miller had privately vowed to God that he would speak publicly only if an unsolicited invitation came.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "September 14, 1813 · Low Hampton, Washington Co., NY"
+        },
+        {
+          "label": "Died",
+          "value": "July 7, 1897 (aged 83) · Oneida, Eaton Co., MI"
+        },
+        {
+          "label": "Parents",
+          "value": "Silas Franklin Guilford & Sylvia Miller"
+        },
+        {
+          "label": "Famous Relative",
+          "value": "Nephew of preacher William Miller (1782–1849)"
+        },
+        {
+          "label": "Known for",
+          "value": "August 1831 16-mile horseback ride launching Miller's public ministry"
+        },
+        {
+          "label": "Spouse",
+          "value": "Marritta Reynolds"
+        }
+      ],
+      "sections": [
+        {
+          "id": "1831-ride",
+          "heading": "The August 1831 Horseback Ride",
+          "paragraphs": [
+            "Born in Low Hampton, Washington County, New York on September 14, 1813, Irving Crosby Guilford was the son of Silas Franklin Guilford and Sylvia Miller — sister of Baptist farmer and Bible student William Miller (1782–1849). For years, Miller had quietly studied biblical prophecy and felt an intense inner conviction to share his conclusions publicly, yet hesitated out of shyness and fear of ridicule.",
+            "In August 1831, Miller made a solemn private covenant with God: he would not push himself forward, but if someone invited him to preach on his own initiative, he would accept it as a divine call. According to Miller's own memoirs and standard histories of the Adventist movement, within about thirty minutes of that vow, young Irving Guilford rode up to the Low Hampton doorstep after traveling sixteen miles from Dresden, New York — carrying a message from his father asking Uncle William to fill in at their local Baptist church the next day."
+          ],
+          "quote": {
+            "text": "The very next day, August 14, 1831, William Miller delivered his first public sermon — sparking the Second Great Awakening's Millerite movement and, ultimately, the Seventh-day Adventist and Advent Christian denominations.",
+            "cite": "Adventist historical accounts (David L. Rowe / William Miller Memoirs)"
+          }
+        },
+        {
+          "id": "michigan-years",
+          "heading": "Westward to Eaton County, Michigan",
+          "paragraphs": [
+            "Irving Crosby Guilford married Marritta Reynolds and later joined the great mid-19th-century migration from upstate New York to central Michigan, settling in Oneida Township, Eaton County (near Grand Ledge). There, his daughter Mary Marguerite Guilford — a music teacher — married Warren Sherman (grandson of coverlet-weaving minister Rev. Josiah Sherman and 6th cousin to future U.S. Vice President James S. Sherman).",
+            "Through that marriage, Irving's line joined both the double Mayflower Brewster lineage and the Free Methodist Damon family. Irving lived to age 83, dying in Oneida, Michigan on July 7, 1897."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "second-great-awakening"
+      ],
+      "relatedBios": [
+        "charles-milton-damon"
+      ],
+      "sourceIds": [
+        "S17",
+        "S22"
+      ]
+    },
+    {
+      "slug": "sylvester-horton",
+      "kind": "bio",
+      "personId": "I211",
+      "title": "Sylvester Horton",
+      "subtitle": "Bradford County pioneer, Ogle County farmer & American Civil War casualty resting at Cave Hill National Cemetery (1814–1862)",
+      "branch": "albright",
+      "era": "1814 – 1862",
+      "image": "media/places/hagerstown-pa.jpg",
+      "imageCaption": "From Bradford County, Pennsylvania across the Illinois prairie to Louisville, Kentucky — where Sylvester Horton died during the Civil War in May 1862.",
+      "lead": "Sylvester Horton (April 28, 1814 – May 16, 1862) was a Pennsylvania-born farmer who moved his family to Ogle County, Illinois on the eve of the American Civil War and died in Kentucky during the war's pivotal 1862 Western Theater campaign. He is buried at Cave Hill National Cemetery in Louisville, Kentucky, alongside thousands of Midwestern Union soldiers.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "April 28, 1814 · Sheshequin Twp, Bradford Co., PA"
+        },
+        {
+          "label": "Died",
+          "value": "May 16, 1862 (aged 48) · Kentucky (Civil War)"
+        },
+        {
+          "label": "Buried",
+          "value": "Cave Hill National Cemetery, Louisville, KY"
+        },
+        {
+          "label": "Parents",
+          "value": "Isaac Snyder Horton & Hannah Elliott"
+        },
+        {
+          "label": "Spouse",
+          "value": "Abigail Cooley (1st cousin, m. 1839)"
+        },
+        {
+          "label": "Son",
+          "value": "Charles Horton (1842–1925, m. Eliza Jane DeLair)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "pennsylvania-roots",
+          "heading": "Susquehanna Valley Roots & Cousin Marriage",
+          "paragraphs": [
+            "Sylvester Horton was born on April 28, 1814, in Sheshequin Township, Bradford County, Pennsylvania — along the upper Susquehanna River valley where New England and Pennsylvania frontier families mingled. He was the son of Isaac Snyder Horton and Hannah Elliott, and grandson of Elijah M. Horton Jr. and Pamela Milly Ogden.",
+            "In 1839, Sylvester married his first cousin Abigail Cooley in Sheshequin Township. Abigail was the daughter of War of 1812 veteran Rufus Montague Cooley (1784–1873) and Mary 'Polly' Horton — bringing deep 1643 Springfield, Massachusetts Cooley and Sunderland Montague ancestry into the Horton line. Their son Charles Horton was born in Pennsylvania in 1842."
+          ]
+        },
+        {
+          "id": "ogle-and-civil-war",
+          "heading": "Ogle County, Illinois & the 1862 Kentucky Campaign",
+          "paragraphs": [
+            "By 1860, Sylvester and Abigail had relocated westward to Ogle County, Illinois — the same northern Illinois prairie where the Albright, Beck, Myers, and DeLair (Allaire) families were simultaneously putting down roots. When the Civil War erupted in April 1861, Ogle County sent waves of volunteers south into Kentucky and Tennessee.",
+            "Sylvester died on May 16, 1862, in Kentucky — right in the midst of the brutal spring 1862 Western Theater campaign (the weeks following Shiloh and the siege of Corinth, when Louisville's sprawling military hospitals overflowed with wounded and fever-stricken Midwestern troops). He was laid to rest at Cave Hill National Cemetery in Louisville, Kentucky."
+          ]
+        },
+        {
+          "id": "descendants",
+          "heading": "Legacy in Ogle County",
+          "paragraphs": [
+            "Just eighteen months after Sylvester's death, on November 25, 1863, his son Charles Horton married Ontario-born Eliza Jane DeLair ('Allaire' — descendant of 1617 Québec founder Louis Hébert) in Ogle County. Their son John A. Horton married Florence Myers (daughter of fellow Civil War veteran Mathias Myers), uniting two Ogle County Civil War families as great-grandparents of Grandma Virginia (Albright) Hanson."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "civil-war-ogle"
+      ],
+      "relatedBios": [],
+      "sourceIds": [
+        "S49",
+        "S50",
+        "S65"
+      ]
+    },
+    {
+      "slug": "dorset-cod-trade",
+      "kind": "event",
+      "title": "The Dorset–Newfoundland Cod Trade & Outport Life",
+      "subtitle": "How West Country merchants, Poole fishing fleets, and Bonavista Bay's granite islands shaped the Tulk, Davis & Norris lines (1770–1955)",
+      "branch": "tulk",
+      "era": "1770 – 1955",
+      "image": "media/places/bonavista.jpg",
+      "imageCaption": "Bonavista Bay, Newfoundland — granite headlands and coastal fishing coves settled by Dorset and Hampshire mariners.",
+      "lead": "For over two centuries, the Atlantic cod fishery linked southern English ports like Poole, Ringwood, and Christchurch directly to the rocky outports of Bonavista Bay, Newfoundland. During the Napoleonic Wars (1803–1815), seasonal English fishermen shifted to permanent year-round settlement — bringing ancestors Thomas Tulk, William Henry Frederick Davis, and John Norris Sr. to Pinchard's Island.",
+      "infobox": [
+        {
+          "label": "Region",
+          "value": "Dorset & Hampshire (England) ↔ Bonavista Bay (Newfoundland)"
+        },
+        {
+          "label": "Peak Settlement",
+          "value": "1770 – 1825 (Napoleonic War boom)"
+        },
+        {
+          "label": "Key Outports",
+          "value": "Pinchard's Island, Greenspond, Newtown, Pound Cove"
+        },
+        {
+          "label": "Merchant Firms",
+          "value": "Sleat & Read (Christchurch/Poole), Garland, Lester"
+        },
+        {
+          "label": "Demographic Effect",
+          "value": "Small island populations (~170–350) created deep outport kinship webs"
+        }
+      ],
+      "sections": [
+        {
+          "id": "migratory-to-resident",
+          "heading": "From Seasonal Ships to Year-Round Outports",
+          "paragraphs": [
+            "Throughout the 1700s, British policy treated Newfoundland as a floating fishing station rather than a colony. Each spring, West Country merchant houses — including Moses Sleat and Thomas Read of Christchurch and Poole — recruited young English sailors and servants to fish the cod banks, cure saltfish on wooden flakes, and sail home in autumn.",
+            "The Napoleonic Wars disrupted European fisheries and drove saltfish prices sky-high while making transatlantic wartime crossings dangerous. Hundreds of Dorset and Hampshire men — including Thomas Tulk (arriving c. 1809) and Poole ship's mate William Henry Frederick Davis — chose to build homes, marry locally, and overwinter on sheltered outer islands like Pinchard's Island and Greenspond."
+          ]
+        },
+        {
+          "id": "outport-kinship",
+          "heading": "Church Visitations & Outport Pedigree Collapse",
+          "paragraphs": [
+            "Life on an island of 200 to 350 residents meant neighbors depended on one another for survival — hauling cod traps, cutting winter firewood on the mainland, building St. Matthew's Church under lay reader William Davis, and weathering storms when Bishop Edward Feild visited by boat in 1853.",
+            "It also produced classic outport 'pedigree collapse': over three generations, the Tulk, Davis, Norris, and Keats families wove together so closely that Grandma Lorraine's parents, George N. Tulk and Clara B. Davis, were second cousins — and Lorraine descends at least three separate times from Pinchard's Island pioneers John Norris Sr. and Ruth Chapman."
+          ]
+        }
+      ],
+      "affectedPeople": [
+        "I93",
+        "I74",
+        "I100",
+        "I101",
+        "I80",
+        "I81",
+        "I68",
+        "I70",
+        "I66",
+        "I67",
+        "I4"
+      ],
+      "relatedBios": [
+        "thomas-tulk",
+        "william-henry-frederick-davis"
+      ],
+      "sourceIds": [
+        "S23",
+        "S24"
+      ]
+    },
+    {
+      "slug": "second-great-awakening",
+      "kind": "event",
+      "title": "The Second Great Awakening, William Miller & Frontier Seminaries",
+      "subtitle": "How upstate New York's 'Burned-Over District' shaped the Guilford, Sherman & Damon families (1831–1911)",
+      "branch": "parsons",
+      "era": "1831 – 1911",
+      "image": "media/artifacts/william-miller.jpg",
+      "imageCaption": "Revivalism in 19th-century New York and the Midwest sparked both the Millerite movement (1831) and Free Methodist frontier colleges like Orleans Seminary (1884).",
+      "lead": "Few forces shaped Grandpa Graeson Parsons's maternal ancestry more deeply than the 19th-century evangelical revivals of upstate New York's 'Burned-Over District.' Across three generations, this religious ferment touched your family directly — from Irving Crosby Guilford's 1831 horseback ride and Rev. Josiah Sherman's Michigan circuit preaching to Rev. Charles Milton Damon's 1884 founding of Orleans Seminary and Rev. Herbert Milton Damon's 1909 mission to India.",
+      "infobox": [
+        {
+          "label": "Era",
+          "value": "1831 – 1911"
+        },
+        {
+          "label": "Core Corridor",
+          "value": "Upstate New York → Michigan → Illinois → Nebraska → India"
+        },
+        {
+          "label": "Key Movements",
+          "value": "Millerite / Adventist Awakening (1831); Free Methodist Church (1860)"
+        },
+        {
+          "label": "Enduring Institution",
+          "value": "Orleans Seminary (1884) → Central Christian College of Kansas"
+        }
+      ],
+      "sections": [
+        {
+          "id": "burned-over-district",
+          "heading": "Upstate New York's Revival Corridor",
+          "paragraphs": [
+            "In the decades following the opening of the Erie Canal (1825), western and northern New York experienced wave after wave of camp meetings, temperance drives, abolitionist societies, and new denominations. Historian Whitney Cross nicknamed it the 'Burned-Over District' because the fires of revival had swept across it so many times.",
+            "Your ancestors lived right inside that corridor: Irving Crosby Guilford in Washington County (where his 1831 ride launched Uncle William Miller's public preaching), Rev. Josiah Sherman weaving signed Jacquard coverlets in Mt. Morris and Portage before preaching on the Michigan frontier, and young Charles Milton Damon growing up in Rushford, Allegany County."
+          ]
+        },
+        {
+          "id": "free-methodist-frontier",
+          "heading": "Free Methodism, Abolition & Frontier Education",
+          "paragraphs": [
+            "Founded in western New York in 1860 on strict anti-slavery, egalitarian ('free pews'), and holiness principles, the Free Methodist Church rapidly planted academies and seminaries across the Midwest. Rev. Charles Milton Damon carried that mission onto the Nebraska plains as first president of Orleans Seminary (1884), while his son Herbert married Edna Marietta Sherman in Greenville, Illinois (home of Greenville College) before sailing to Berar, India in 1909."
+          ]
+        }
+      ],
+      "affectedPeople": [
+        "I25",
+        "I29",
+        "I30",
+        "I24",
+        "I63",
+        "I64",
+        "I20",
+        "I21",
+        "I13"
+      ],
+      "relatedBios": [
+        "irving-crosby-guilford",
+        "charles-milton-damon"
+      ],
+      "sourceIds": [
+        "S17",
+        "S22",
+        "S57"
+      ]
+    },
+    {
+      "slug": "civil-war-ogle",
+      "kind": "event",
+      "title": "The American Civil War & Ogle County's Soldiers",
+      "subtitle": "How the 1861–1865 conflict touched both sides of Grandma Virginia's Horton & Myers ancestry",
+      "branch": "albright",
+      "era": "1861 – 1865",
+      "image": "media/places/ogle-il.jpg",
+      "imageCaption": "Ogle County, Illinois — home to both Sylvester Horton's family and Civil War veteran Mathias Myers.",
+      "lead": "When the American Civil War broke out in 1861, northern Illinois — especially Ogle County — answered President Lincoln's call in extraordinary numbers. Both halves of Eva Mae Horton's ancestry served in the Union cause: her paternal grandfather Sylvester Horton died in Kentucky in May 1862 and rests at Cave Hill National Cemetery, while her maternal grandfather Mathias Myers survived the war to settle among Polo's Church of the Brethren community.",
+      "infobox": [
+        {
+          "label": "Era",
+          "value": "1861 – 1865"
+        },
+        {
+          "label": "Home Front",
+          "value": "Ogle County, Illinois (Polo, Pine Rock, Rochelle)"
+        },
+        {
+          "label": "Key Theater",
+          "value": "Western Theater (Kentucky, Tennessee, Mississippi River)"
+        },
+        {
+          "label": "National Cemetery",
+          "value": "Cave Hill National Cemetery, Louisville, KY"
+        }
+      ],
+      "sections": [
+        {
+          "id": "western-theater-1862",
+          "heading": "Spring 1862 & Louisville's Military Hospitals",
+          "paragraphs": [
+            "Ogle County regiments — including the famed 15th Illinois Infantry and later 92nd Illinois Mounted Infantry — fought overwhelmingly in the Western Theater across Kentucky, Tennessee, and Georgia. During the spring of 1862, following Fort Donelson, Shiloh, and the advance on Corinth, disease (typhoid, pneumonia, dysentery) killed far more soldiers than battlefield fire.",
+            "Louisville, Kentucky served as the Union's primary hospital and logistics hub on the Ohio River. When Sylvester Horton died in Kentucky on May 16, 1862, at age 48, he was interred in the soldiers' section of Louisville's Cave Hill National Cemetery."
+          ]
+        },
+        {
+          "id": "returning-home",
+          "heading": "Two Civil War Families Converge in Polo",
+          "paragraphs": [
+            "While Sylvester never returned to Ogle County, Pennsylvania-born Mathias Myers (1841–1919) survived his Civil War service, married Nancy Ellen Davis, and settled in the Brethren farming community around Polo. A generation later, in May 1891, Sylvester's grandson John A. Horton married Mathias's daughter Florence Myers — uniting both Civil War lineages in the parents of Eva Mae (Horton) Albright."
+          ]
+        }
+      ],
+      "affectedPeople": [
+        "I211",
+        "I212",
+        "I209",
+        "I141",
+        "I142",
+        "I140",
+        "I125",
+        "I11",
+        "I2"
+      ],
+      "relatedBios": [
+        "sylvester-horton"
+      ],
+      "sourceIds": [
+        "S49",
+        "S50"
+      ]
+    },
+    {
+      "slug": "norway-1915-west",
+      "kind": "event",
+      "title": "Norwegian Prairie Pioneers & the 1915 California Excursions",
+      "subtitle": "From 1850s Rogaland & Telemark log cabins to the Panama-Pacific Exposition bucket-list trains of summer 1915",
+      "branch": "hanson",
+      "era": "1854 – 1915",
+      "image": "media/places/iowa-prairie.jpg",
+      "imageCaption": "Buena Vista County, Iowa — where Norwegian immigrant families from Rogaland and Telemark built farms before traveling west on the 1915 railroad excursions.",
+      "lead": "Between 1854 and 1887, every branch of Grandpa Jim Hanson's ancestry crossed the North Atlantic from western and southern Norway (Skjold, Hjelmeland, Hardanger, Egersund, and Telemark) to northern Illinois and northwest Iowa. Within a single generation, children born in Illinois log cabins — like Hans Ole Hanson — had built prosperous Iowa towns and boarded transcontinental trains to see California's 1915 World's Fair.",
+      "infobox": [
+        {
+          "label": "Migration Wave",
+          "value": "1854 – 1887 (Rogaland, Hardanger & Telemark → IL & IA)"
+        },
+        {
+          "label": "Key Ships",
+          "value": "S/S Hero (Wilson Line, 1871) & North Sea emigrant brigs"
+        },
+        {
+          "label": "Midwest Hubs",
+          "value": "Baker/Leland (LaSalle Co., IL) & Linn Grove (Buena Vista Co., IA)"
+        },
+        {
+          "label": "1915 Milestone",
+          "value": "Panama-Pacific International Exposition (San Francisco)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "atlantic-to-prairie",
+          "heading": "From Fjords to the Storesund Log Cabin",
+          "paragraphs": [
+            "In the 1850s, land scarcity in western Norway pushed young farmers from Skjold, Årdal, and Hardanger toward the Fox River and LaSalle County Norwegian settlements in Illinois. John Hanson Osteinstad and Eli Serena Aursland arrived in the mid-1850s, Peder Olsen Frøstad ('Stockland') received his Ryfylke emigration passport in April 1857, and Ole Bergeson Uhr left Årdal around 1858.",
+            "A second wave followed in the 1870s: Halvor Sigurdsen Fonnli and Anne Olsdatter Risvoll married in Sauland/Hjartdal on April 20, 1871 and boarded the Wilson Line steamship S/S Hero before homesteading in Stephenson County, Illinois and Linn Grove, Iowa."
+          ]
+        },
+        {
+          "id": "1915-excursions",
+          "heading": "The Summer of 1915: Seeing the West by Rail",
+          "paragraphs": [
+            "By 1915, San Francisco's Panama-Pacific International Exposition (celebrating the opening of the Panama Canal and the city's rebirth after the 1906 earthquake) and San Diego's Panama-California Exposition sparked a nationwide travel boom. Starting in March 1915, transcontinental railroads slashed round-trip excursion fares from Iowa to California.",
+            "For small-town Midwestern couples like Hans Ole Hanson and Rachel Bergeson — who traveled west that summer with three or four neighboring Linn Grove couples — it was a once-in-a-lifetime journey across the Rockies to the Pacific coast. Because Hans passed away unexpectedly just months later in October 1915, the trip became a cherished chapter in family memory."
+          ]
+        }
+      ],
+      "affectedPeople": [
+        "I50",
+        "I51",
+        "I16",
+        "I17",
+        "I14",
+        "I15",
+        "I8",
+        "I9",
+        "I192",
+        "I5",
+        "I6",
+        "I1"
+      ],
+      "relatedBios": [
+        "hans-ole-hanson"
+      ],
+      "sourceIds": [
+        "S9",
+        "S18",
+        "S26",
+        "S60",
+        "S62"
+      ]
+    }
+  ],
   "auditSummary": {
     "date": "December 2026",
     "framework": "Board for Certification of Genealogists (BCG) Genealogical Proof Standard",

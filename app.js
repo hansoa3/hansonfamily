@@ -7,7 +7,7 @@
   const DATA = window.FAMILY_DATA;
   if (!DATA) return;
 
-  const { meta, branches, genLabels, genOrder, fanSlots, people, families, sources, artifacts, journeys, heatmapPlaces = [], timeline, chronicle, dedication, discoveries, auditSummary } = DATA;
+  const { meta, branches, genLabels, genOrder, fanSlots, people, families, sources, artifacts, journeys, heatmapPlaces = [], timeline, chronicle, dedication, discoveries, wikiArticles = [], auditSummary } = DATA;
 
   // Quick relationship indexes
   const parentsOf = {};
@@ -26,6 +26,8 @@
   });
 
   const artifactsById = Object.fromEntries(artifacts.map((a) => [a.id, a]));
+  const wikiBySlug = Object.fromEntries(wikiArticles.map((w) => [w.slug, w]));
+  const wikiByPersonId = Object.fromEntries(wikiArticles.filter((w) => w.personId).map((w) => [w.personId, w]));
 
   // Application State
   const state = {
@@ -63,6 +65,11 @@
     artView: "gallery", // "gallery" | "index"
     artFilter: "all", // "all" | "artifact" | "record"
     lbIndex: 0,
+    // Wiki state
+    wikiSlug: null,
+    wikiKind: "all", // "all" | "bio" | "event"
+    wikiBranch: "all",
+    wikiQuery: "",
     lbZoom: 1,
     lbInfoOpen: true,
     // Timeline state
@@ -170,18 +177,26 @@
   }
 
   function navigate(view, opts = {}) {
-    const valid = ["home", "discoveries", "tree", "map", "artifacts", "timeline", "chronicle"];
+    if (typeof view === "string" && view.startsWith("wiki/")) {
+      opts = { ...opts, wikiSlug: view.slice(5) };
+      view = "wiki";
+    }
+    const valid = ["home", "discoveries", "tree", "map", "artifacts", "timeline", "chronicle", "wiki"];
     if (!valid.includes(view)) view = "home";
     state.view = view;
-    trackView(view);
+    if (view === "wiki") {
+      state.wikiSlug = opts.wikiSlug && wikiBySlug[opts.wikiSlug] ? opts.wikiSlug : null;
+    }
+    trackView(view === "wiki" && state.wikiSlug ? `wiki/${state.wikiSlug}` : view);
     stopTourPlayback();
     hideTooltip();
 
     document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === `view-${view}`));
     document.querySelectorAll(".dock-item").forEach((d) => d.classList.toggle("active", d.dataset.nav === view));
 
-    if (window.location.hash !== `#${view}`) {
-      history.replaceState(null, "", `#${view}`);
+    const targetHash = view === "wiki" && state.wikiSlug ? `#wiki/${state.wikiSlug}` : `#${view}`;
+    if (window.location.hash !== targetHash) {
+      history.replaceState(null, "", targetHash);
     }
 
     // Close place sheet when leaving map
@@ -245,6 +260,11 @@
       if (opts.discoveryId) {
         setTimeout(() => document.getElementById(opts.discoveryId)?.scrollIntoView({ behavior: "smooth" }), 50);
       }
+    } else if (view === "wiki") {
+      closeProfileSheet();
+      renderWikiView();
+      const el = document.getElementById("view-wiki");
+      if (el) el.scrollTop = 0;
     }
   }
 
@@ -2147,7 +2167,16 @@
       </details>
     `;
 
+    const wikiArt = wikiByPersonId[p.id];
+    const wikiBannerHTML = wikiArt
+      ? `<div class="prof-wiki-banner">
+           <span>Full Encyclopedia Biography Available</span>
+           <button class="btn-dark" style="padding:5px 11px;font-size:12px" data-open-wiki="${esc(wikiArt.slug)}">Read Wiki →</button>
+         </div>`
+      : "";
+
     const storyTabHTML = `
+      ${wikiBannerHTML}
       ${pathsHTML}
       ${p.note ? `<p class="prof-bio">${esc(p.note)}</p>` : ""}
       ${artStripHTML}
@@ -3166,6 +3195,283 @@
   }
 
   // =========================================================================
+  // VIEW 8: FAMILY ENCYCLOPEDIA & WIKI (Wikipedia-Inspired Layout)
+  // =========================================================================
+  function renderWikiView() {
+    const container = document.getElementById("wikiContainer");
+    if (!container) return;
+
+    if (state.wikiSlug && wikiBySlug[state.wikiSlug]) {
+      renderWikiArticle(container, wikiBySlug[state.wikiSlug]);
+      return;
+    }
+
+    const q = (state.wikiQuery || "").trim().toLowerCase();
+    const filtered = wikiArticles.filter((a) => {
+      if (state.wikiKind !== "all" && a.kind !== state.wikiKind) return false;
+      if (state.wikiBranch !== "all" && a.branch !== state.wikiBranch) return false;
+      if (q) {
+        const hay = `${a.title} ${a.subtitle} ${a.lead} ${(a.era || "")}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    const bios = filtered.filter((a) => a.kind === "bio");
+    const events = filtered.filter((a) => a.kind === "event");
+
+    const cardHTML = (a) => `
+      <button class="wiki-card" data-open-wiki="${esc(a.slug)}">
+        ${a.image ? `<img class="wiki-card-img" src="${esc(a.image)}" alt="${esc(a.title)}" loading="lazy" />` : ""}
+        <div class="wiki-card-body">
+          <div class="wiki-card-kicker">
+            <span class="swatch-dot" style="background:${branchAccent(a.branch)}"></span>
+            <span class="wiki-kind-tag ${a.kind === "event" ? "event" : ""}">${a.kind === "event" ? "Historical Event" : "Biography"}</span>
+            <span>${esc(a.era || "")}</span>
+          </div>
+          <h3 class="wiki-card-title">${esc(a.title)}</h3>
+          <p class="wiki-card-lead">${esc(a.lead)}</p>
+        </div>
+      </button>
+    `;
+
+    container.innerHTML = `
+      <header class="wiki-header">
+        <div class="wiki-eyebrow">Hanson · Parsons Encyclopedia</div>
+        <h1>Family History Wiki</h1>
+        <p class="wiki-header-sub">
+          In-depth biographies of notable ancestors paired with the historical events, migrations, and worlds they lived through.
+        </p>
+      </header>
+
+      <div class="wiki-toolbar">
+        <div class="wiki-filter-group">
+          <button class="wiki-pill ${state.wikiKind === "all" ? "active" : ""}" data-wiki-kind="all">All (${wikiArticles.length})</button>
+          <button class="wiki-pill ${state.wikiKind === "bio" ? "active" : ""}" data-wiki-kind="bio">Biographies (${wikiArticles.filter((w) => w.kind === "bio").length})</button>
+          <button class="wiki-pill ${state.wikiKind === "event" ? "active" : ""}" data-wiki-kind="event">Historical Events (${wikiArticles.filter((w) => w.kind === "event").length})</button>
+        </div>
+        <div class="wiki-filter-group">
+          ${["all", "hanson", "albright", "parsons", "tulk"]
+            .map((b) => `<button class="wiki-pill ${state.wikiBranch === b ? "active" : ""}" data-wiki-branch="${b}">${esc(branches[b]?.short || b)}</button>`)
+            .join("")}
+        </div>
+        <input id="wikiSearchInput" class="wiki-search-input" type="search" placeholder="Filter wiki articles…" value="${esc(state.wikiQuery || "")}" />
+      </div>
+
+      ${
+        !filtered.length
+          ? `<p style="color:var(--ink-3);font-size:15px;padding:24px 0">No wiki articles match that filter yet.</p>`
+          : ""
+      }
+
+      ${
+        bios.length
+          ? `<div class="wiki-section-heading">Ancestor Biographies (${bios.length})</div>
+             <div class="wiki-grid">${bios.map(cardHTML).join("")}</div>`
+          : ""
+      }
+
+      ${
+        events.length
+          ? `<div class="wiki-section-heading">Historical Context &amp; Events (${events.length})</div>
+             <div class="wiki-grid">${events.map(cardHTML).join("")}</div>`
+          : ""
+      }
+    `;
+
+    container.querySelectorAll("[data-wiki-kind]").forEach((btn) =>
+      btn.addEventListener("click", () => {
+        state.wikiKind = btn.dataset.wikiKind;
+        renderWikiView();
+      })
+    );
+    container.querySelectorAll("[data-wiki-branch]").forEach((btn) =>
+      btn.addEventListener("click", () => {
+        state.wikiBranch = btn.dataset.wikiBranch;
+        renderWikiView();
+      })
+    );
+    const searchEl = document.getElementById("wikiSearchInput");
+    if (searchEl) {
+      searchEl.addEventListener("input", (e) => {
+        state.wikiQuery = e.target.value;
+        const pos = e.target.selectionStart;
+        renderWikiView();
+        const next = document.getElementById("wikiSearchInput");
+        if (next) {
+          next.focus();
+          next.setSelectionRange(pos, pos);
+        }
+      });
+    }
+  }
+
+  function renderWikiArticle(container, a) {
+    const person = a.personId ? people[a.personId] : null;
+    const conf = person ? person.confidence || { grade: "B", label: "Strong", detail: "" } : null;
+    const relEvents = (a.relatedEvents || []).map((s) => wikiBySlug[s]).filter(Boolean);
+    const relBios = (a.relatedBios || []).map((s) => wikiBySlug[s]).filter(Boolean);
+    const affected = (a.affectedPeople || []).map((pid) => people[pid]).filter(Boolean);
+    const refs = (a.sourceIds || []).map((sid) => sources[sid]).filter(Boolean);
+
+    const tocItems = [
+      ...(a.sections || []).map((s) => ({ id: `wiki-sec-${s.id}`, label: s.heading })),
+      ...(relEvents.length ? [{ id: "wiki-sec-events", label: "Historical Context" }] : []),
+      ...(affected.length ? [{ id: "wiki-sec-affected", label: "Family Members Who Lived Through This" }] : []),
+      ...(refs.length ? [{ id: "wiki-sec-refs", label: "Primary Sources & References" }] : []),
+    ];
+
+    container.innerHTML = `
+      <div class="wiki-breadcrumb">
+        <button class="wiki-pill" data-open-wiki="">← All Wiki Articles</button>
+        <div class="wiki-card-kicker">
+          <span class="swatch-dot" style="background:${branchAccent(a.branch)}"></span>
+          <span class="wiki-kind-tag ${a.kind === "event" ? "event" : ""}">${a.kind === "event" ? "Historical Event" : "Ancestor Biography"}</span>
+          <span>${esc(branches[a.branch]?.label || "")}</span>
+        </div>
+      </div>
+
+      <header class="wiki-article-header">
+        <h1>${esc(a.title)}</h1>
+        <p class="wiki-article-sub">${esc(a.subtitle || "")}</p>
+      </header>
+
+      <div class="wiki-article-layout">
+        <article class="wiki-main">
+          <p class="wiki-lead">${esc(a.lead)}</p>
+
+          ${
+            tocItems.length > 1
+              ? `<nav class="wiki-toc" aria-label="Contents">
+                   <div class="wiki-toc-title">Contents</div>
+                   <ol>
+                     ${tocItems.map((it) => `<li><a href="#${esc(it.id)}" data-wiki-toc="${esc(it.id)}">${esc(it.label)}</a></li>`).join("")}
+                   </ol>
+                 </nav>`
+              : ""
+          }
+
+          ${(a.sections || [])
+            .map(
+              (s) => `
+            <section class="wiki-section" id="wiki-sec-${esc(s.id)}">
+              <h2>${esc(s.heading)}</h2>
+              ${(s.paragraphs || []).map((p) => `<p>${esc(p)}</p>`).join("")}
+              ${
+                s.quote
+                  ? `<blockquote class="book-quote">
+                       <p>“${esc(s.quote.text)}”</p>
+                       <footer>— ${esc(s.quote.cite)}</footer>
+                     </blockquote>`
+                  : ""
+              }
+            </section>`
+            )
+            .join("")}
+
+          ${
+            relEvents.length
+              ? `<section class="wiki-section" id="wiki-sec-events">
+                   <h2>Historical Context</h2>
+                   <div class="wiki-chip-row">
+                     ${relEvents
+                       .map(
+                         (ev) => `<button class="person-chip-light" data-open-wiki="${esc(ev.slug)}"><span class="swatch-dot" style="background:${branchAccent(ev.branch)}"></span><strong>Event:</strong> ${esc(ev.title)} →</button>`
+                       )
+                       .join("")}
+                   </div>
+                 </section>`
+              : ""
+          }
+
+          ${
+            relBios.length
+              ? `<section class="wiki-section">
+                   <h2>Related Biographies</h2>
+                   <div class="wiki-chip-row">
+                     ${relBios
+                       .map(
+                         (rb) => `<button class="person-chip-light" data-open-wiki="${esc(rb.slug)}"><span class="swatch-dot" style="background:${branchAccent(rb.branch)}"></span>${esc(rb.title)} →</button>`
+                       )
+                       .join("")}
+                   </div>
+                 </section>`
+              : ""
+          }
+
+          ${
+            affected.length
+              ? `<section class="wiki-section" id="wiki-sec-affected">
+                   <h2>Family Members Who Lived Through This</h2>
+                   <div class="wiki-chip-row">
+                     ${affected
+                       .map((p) => {
+                         const wb = wikiByPersonId[p.id];
+                         return wb
+                           ? `<button class="person-chip-light" data-open-wiki="${esc(wb.slug)}"><span class="swatch-dot" style="background:${branchAccent(p.branch)}"></span>${esc(p.name)} <em>(Wiki Bio)</em></button>`
+                           : `<button class="person-chip-light" data-jump-tree-person="${p.id}"><span class="swatch-dot" style="background:${branchAccent(p.branch)}"></span>${esc(p.name)}</button>`;
+                       })
+                       .join("")}
+                   </div>
+                 </section>`
+              : ""
+          }
+
+          ${
+            refs.length
+              ? `<section class="wiki-section" id="wiki-sec-refs">
+                   <h2>Primary Sources &amp; References</h2>
+                   <ol class="wiki-ref-list">
+                     ${refs
+                       .map(
+                         (src) => `<li><strong>${esc(src.title)}</strong>${src.publ ? ` — <em>${esc(src.publ)}</em>` : ""}</li>`
+                       )
+                       .join("")}
+                   </ol>
+                 </section>`
+              : ""
+          }
+        </article>
+
+        <aside class="wiki-infobox" aria-label="Quick Facts">
+          <div class="wiki-infobox-head">
+            <div class="wiki-infobox-name">${esc(a.title)}</div>
+            <div class="wiki-infobox-era">${esc(a.era || "")}</div>
+          </div>
+          ${a.image ? `<img class="wiki-infobox-img" src="${esc(a.image)}" alt="${esc(a.title)}" />` : ""}
+          ${a.imageCaption ? `<div class="wiki-infobox-cap">${esc(a.imageCaption)}</div>` : ""}
+          <table class="wiki-infobox-table">
+            <tbody>
+              ${(a.infobox || [])
+                .map((row) => `<tr><th>${esc(row.label)}</th><td>${esc(row.value)}</td></tr>`)
+                .join("")}
+              ${
+                conf
+                  ? `<tr><th>Audit Grade</th><td><span class="conf-badge grade-${esc(conf.grade)}">● Grade ${esc(conf.grade)} · ${esc(conf.label)}</span></td></tr>`
+                  : ""
+              }
+            </tbody>
+          </table>
+          ${
+            person
+              ? `<div class="wiki-infobox-actions">
+                   <button class="btn-dark" style="width:100%" data-jump-tree-person="${person.id}">View in Family Tree →</button>
+                 </div>`
+              : ""
+          }
+        </aside>
+      </div>
+    `;
+
+    container.querySelectorAll("[data-wiki-toc]").forEach((link) =>
+      link.addEventListener("click", (e) => {
+        e.preventDefault();
+        document.getElementById(link.dataset.wikiToc)?.scrollIntoView({ behavior: "smooth" });
+      })
+    );
+  }
+
+  // =========================================================================
   // INTERACTIVE "HOW ARE WE RELATED?" CONNECTION FINDER
   // =========================================================================
   const CONN_PRESETS = [
@@ -3516,6 +3822,12 @@
         navigate("tree", { personId: connJump.dataset.connJump });
         return;
       }
+      const openWiki = e.target.closest("[data-open-wiki]");
+      if (openWiki) {
+        const slug = openWiki.dataset.openWiki || null;
+        navigate("wiki", { wikiSlug: slug });
+        return;
+      }
     });
 
     // Connection Finder controls
@@ -3588,7 +3900,8 @@
 
     window.addEventListener("hashchange", () => {
       const h = (window.location.hash || "#home").replace("#", "");
-      if (h !== state.view) navigate(h);
+      const curHash = state.view === "wiki" && state.wikiSlug ? `wiki/${state.wikiSlug}` : state.view;
+      if (h !== curHash) navigate(h);
     });
 
     window.addEventListener("resize", () => {
