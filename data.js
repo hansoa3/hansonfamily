@@ -44036,7 +44036,8 @@ window.FAMILY_DATA = {
         "second-great-awakening"
       ],
       "relatedBios": [
-        "irving-crosby-guilford"
+        "irving-crosby-guilford",
+        "josiah-sherman"
       ],
       "sourceIds": [
         "S22",
@@ -44252,7 +44253,9 @@ window.FAMILY_DATA = {
       "relatedEvents": [
         "norway-1915-west"
       ],
-      "relatedBios": [],
+      "relatedBios": [
+        "halvor-fonnli-anne-risvoll"
+      ],
       "sourceIds": [
         "S9",
         "S18",
@@ -44324,7 +44327,8 @@ window.FAMILY_DATA = {
         "second-great-awakening"
       ],
       "relatedBios": [
-        "charles-milton-damon"
+        "charles-milton-damon",
+        "josiah-sherman"
       ],
       "sourceIds": [
         "S17",
@@ -44394,9 +44398,13 @@ window.FAMILY_DATA = {
         }
       ],
       "relatedEvents": [
-        "civil-war-ogle"
+        "civil-war-ogle",
+        "palatine-brethren-valley"
       ],
-      "relatedBios": [],
+      "relatedBios": [
+        "david-beck",
+        "louis-hebert"
+      ],
       "sourceIds": [
         "S49",
         "S50",
@@ -44666,7 +44674,8 @@ window.FAMILY_DATA = {
         "I1"
       ],
       "relatedBios": [
-        "hans-ole-hanson"
+        "hans-ole-hanson",
+        "halvor-fonnli-anne-risvoll"
       ],
       "sourceIds": [
         "S9",
@@ -44674,6 +44683,691 @@ window.FAMILY_DATA = {
         "S26",
         "S60",
         "S62"
+      ]
+    },
+    {
+      "slug": "louis-hebert",
+      "kind": "bio",
+      "personId": "I321",
+      "title": "Louis Hébert",
+      "subtitle": "Royal Apothecary of Paris & 1617 first permanent European farmer of Québec (1575–1627)",
+      "branch": "albright",
+      "era": "1575 – 1627",
+      "image": "media/places/bonavista.jpg",
+      "imageCaption": "North Atlantic & St. Lawrence waters crossed by Parisian apothecary Louis Hébert and Marie Rollet in 1617 — three years before the Mayflower.",
+      "lead": "Louis Hébert (1575 – January 25, 1627) was a Parisian apothecary and colonist celebrated as the first permanent European settler and farmer of Québec (New France). Arriving at Québec with his wife Marie Rollet and their children in 1617 at the urging of Samuel de Champlain — three full years before the 1620 Mayflower — Hébert cleared the first farmland atop Cap Diamant and became a founding patriarch of French Canada, honored today by a prominent bronze monument in Québec City.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "1575 · Paris, France"
+        },
+        {
+          "label": "Died",
+          "value": "January 25, 1627 (aged ~52) · Québec, New France"
+        },
+        {
+          "label": "Occupation",
+          "value": "Apothecary & first permanent European farmer in Québec"
+        },
+        {
+          "label": "Arrival",
+          "value": "1617 · Québec (with Samuel de Champlain)"
+        },
+        {
+          "label": "Spouse",
+          "value": "Marie Rollet (1580–1649)"
+        },
+        {
+          "label": "Notable Descendant",
+          "value": "Son Guillaume Hébert m. Hélène Desportes (1st European child born in Québec)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "paris-to-acadia",
+          "heading": "Parisian Apothecary & Early Expeditions",
+          "paragraphs": [
+            "Born in Paris in 1575 to Nicolas Hébert (apothecary to Queen Catherine de' Medici) and Jacqueline Pajot, Louis trained as an apothecary and spice merchant on the Rue Saint-Honoré. Drawn by botany and New World exploration, he first sailed to Acadia (Port-Royal, Nova Scotia) in 1606 alongside Samuel de Champlain, studying Indigenous medicinal plants and cultivating experimental gardens.",
+            "After English raiders destroyed Port-Royal in 1613, Hébert returned briefly to Paris. When Champlain sought dependable families willing to put down permanent agricultural roots at his struggling fur-trading post in Québec, he turned directly to his friend Louis Hébert."
+          ]
+        },
+        {
+          "id": "1617-quebec",
+          "heading": "Founding Québec's First Farm (1617–1627)",
+          "paragraphs": [
+            "Selling his Paris house and apothecary shop, Hébert sailed in 1617 with his wife Marie Rollet and their three children — Anne, Guillemette, and young Guillaume. Clearing timber by hand with pick and spade (without a plow for years) on the heights of Upper Town Québec, Hébert proved that European families could sustain themselves on Canadian soil rather than relying on annual supply ships from France.",
+            "In 1623, King Louis XIII granted Hébert the first seigneurial land title in New France (the fief of Sault-au-Matelot), and Champlain appointed him King's Attorney (procureur du roi) to administer colonial justice. Hébert died on January 25, 1627, following a fall on the ice — leaving Marie Rollet to continue caring for colonial and Indigenous children."
+          ]
+        },
+        {
+          "id": "your-chain",
+          "heading": "The 15-Generation Chain Into Your Family",
+          "paragraphs": [
+            "Louis Hébert's son Guillaume (c. 1614–1639) married Hélène Desportes (c. 1620–1675) — historically celebrated as the first European child born in New France. Their daughter Françoise Hébert married Montmagny pioneer Guillaume Fournier, leading through the Fontaine, Allaire, Bolduc, and Simard families of Sainte-Anne-de-Beaupré and Saint-Joachim to Benjamin Allaire ('DeLair') and Eliza Jane DeLair (1843–1925) of Ogle County, Illinois — making Grandma Virginia (Albright) Hanson a direct descendant of Québec's 1617 founder."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "founding-of-quebec"
+      ],
+      "relatedBios": [
+        "sylvester-horton",
+        "william-brewster"
+      ],
+      "sourceIds": [
+        "S63",
+        "S52",
+        "S51"
+      ]
+    },
+    {
+      "slug": "william-brewster",
+      "kind": "bio",
+      "personId": "I48",
+      "title": "Elder William Brewster",
+      "subtitle": "Scrooby Manor postmaster, Leiden underground printer & 1620 Mayflower Pilgrim leader (c. 1566–1644)",
+      "branch": "parsons",
+      "era": "c. 1566 – 1644",
+      "image": "media/artifacts/mayflower.jpg",
+      "imageCaption": "William Halsall, The Mayflower in Plymouth Harbor (1882). Elder William Brewster, wife Mary, and young son Love sailed aboard her in 1620.",
+      "lead": "Elder William Brewster (c. 1566 – April 10, 1644) was the spiritual leader, ruling elder, and chief intellectual architect of the Plymouth Colony Pilgrims. A Cambridge-educated former diplomatic aide and postmaster at Scrooby Manor, Brewster sheltered the persecuted Separatist congregation in England, ran an underground Puritan printing press in Leiden, signed the 1620 Mayflower Compact, and is your verified double 12th great-grandfather through Grandpa Graeson Parsons.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "c. 1566 · Scrooby, Nottinghamshire, England"
+        },
+        {
+          "label": "Died",
+          "value": "April 10, 1644 (aged ~78) · Plymouth, Plymouth Colony"
+        },
+        {
+          "label": "Ship",
+          "value": "Mayflower (1620) — Signer of the Mayflower Compact"
+        },
+        {
+          "label": "Roles",
+          "value": "Postmaster of Scrooby Manor; Leiden printer; Ruling Elder of Plymouth"
+        },
+        {
+          "label": "Spouse",
+          "value": "Mary (c. 1569–1627)"
+        },
+        {
+          "label": "Double Descent",
+          "value": "Reunited in 1761 by 2nd cousins William Brewster VI & Olive Morgan"
+        }
+      ],
+      "sections": [
+        {
+          "id": "scrooby-and-leiden",
+          "heading": "Scrooby Manor & Underground Printing in Leiden",
+          "paragraphs": [
+            "Born around 1566 in Nottinghamshire, William Brewster matriculated at Peterhouse, Cambridge and served under Queen Elizabeth's Secretary of State William Davison before succeeding his father as bailiff and royal postmaster at Scrooby Manor on the Great North Road.",
+            "Beginning around 1606, Brewster opened Scrooby Manor's rooms for secret worship by the Separatist congregation led by John Robinson and young William Bradford. Arrested and fined during their 1607 escape attempt, Brewster led the congregation into eleven years of exile in Leiden, Holland (1609–1620). There he taught English to university students and operated the clandestine 'Choir Alley Press' — printing banned religious tracts smuggled into England until King James I's agents hunted him into hiding."
+          ]
+        },
+        {
+          "id": "mayflower-plymouth",
+          "heading": "The 1620 Mayflower & Plymouth Colony",
+          "paragraphs": [
+            "In September 1620, Brewster — then in his fifties, one of the oldest passengers — boarded the Mayflower alongside his wife Mary and young sons Love (c. 1611–1650) and Wrestling. On November 11, 1620, off Cape Cod, he was the fourth signer of the Mayflower Compact.",
+            "During Plymouth's devastating first winter, when half the colonists perished, Brewster and Miles Standish were among the handful of healthy men who nursed the sick, chopped wood, and kept the settlement alive. With pastor John Robinson still in Holland, Brewster served as Plymouth's sole ruling elder and preacher for more than two decades, amassing a remarkable 400-volume library before his death on April 10, 1644."
+          ]
+        },
+        {
+          "id": "double-descent",
+          "heading": "Two Independent Paths to Graeson Parsons",
+          "paragraphs": [
+            "Your family descends from Elder William Brewster twice through his son Love Brewster (1611–1650) and grandson Deacon William Brewster (c. 1645–1723) of Duxbury, Massachusetts. Two of Deacon William's children — Benjamin Brewster and Hannah Brewster (m. Joseph Alden) — branched into separate lines that reunited in Preston, Connecticut on November 4, 1761, when second cousins William Brewster VI and Olive Morgan married. Their daughter Ruth E. Brewster married Revolutionary War soldier James Sherman, carrying both Mayflower lines directly to Grandpa Graeson Parsons."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "mayflower-plymouth"
+      ],
+      "relatedBios": [
+        "josiah-sherman",
+        "louis-hebert"
+      ],
+      "sourceIds": [
+        "S16",
+        "S13"
+      ]
+    },
+    {
+      "slug": "josiah-sherman",
+      "kind": "bio",
+      "personId": "I30",
+      "title": "Rev. Josiah Sherman",
+      "subtitle": "Western New York Jacquard coverlet weaver & Michigan frontier Methodist preacher (1800–1881)",
+      "branch": "parsons",
+      "era": "1800 – 1881",
+      "image": "media/artifacts/coverlet.jpg",
+      "imageCaption": "1830s–40s western New York indigo-and-white Jacquard weaving. Rev. Josiah Sherman wove his own name, town, and date into the cornerblocks of his coverlets — pieces preserved in museums today.",
+      "lead": "Reverend Josiah Sherman (May 26, 1800 – November 11, 1881) was an American master Jacquard weaver, farmer, and Methodist Episcopal local preacher whose handwoven, signed wool-and-cotton coverlets from western New York survive in American museum collections today. Son of Revolutionary War soldier James Sherman and double Mayflower descendant Ruth E. Brewster, Josiah later cleared frontier timberland in Ingham County, Michigan.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "May 26, 1800 · Rome, Oneida Co., NY"
+        },
+        {
+          "label": "Died",
+          "value": "November 11, 1881 (aged 81) · Wheatfield, Ingham Co., MI"
+        },
+        {
+          "label": "Occupation",
+          "value": "Master Jacquard coverlet weaver, Methodist Episcopal preacher, farmer"
+        },
+        {
+          "label": "Parents",
+          "value": "James Sherman (Rev. War) & Ruth E. Brewster (2× Mayflower)"
+        },
+        {
+          "label": "Famous Cousin",
+          "value": "5th cousin 1× removed to 27th U.S. Vice President James S. Sherman"
+        }
+      ],
+      "sections": [
+        {
+          "id": "weaving-craft",
+          "heading": "Signed Jacquard Coverlets in Western New York",
+          "paragraphs": [
+            "Born in Rome, Oneida County, New York in 1800 (just fifteen miles from Utica, home of his Sherman cousins who produced 27th U.S. Vice President James S. Sherman), Josiah Sherman mastered one of the most technically demanding folk arts of early 19th-century America: professional Jacquard-loom coverlet weaving.",
+            "Working in Mount Morris and Portage in Livingston County, New York during the 1830s and 1840s, Sherman used punch-card Jacquard loom mechanisms to weave intricate indigo-and-natural-white floral and architectural patterns for paying clients — signing his name, village, client initials, and year directly into the woven cornerblock."
+          ],
+          "quote": {
+            "text": "WEAVING OF ALL KINDS AT PORTAGE, NY, BY J. SHERMAN FOR R. S. B. AD 1846",
+            "cite": "Surviving woven cornerblock signature by Rev. Josiah Sherman"
+          }
+        },
+        {
+          "id": "michigan-frontier",
+          "heading": "Michigan Frontier Preacher & Legacy",
+          "paragraphs": [
+            "As factory-woven textiles began replacing handloom weavers in the late 1840s, Josiah Sherman moved west with his family to central Michigan, settling in Wheatfield Township, Ingham County. There he farmed and served as a Methodist Episcopal local preacher until his death at age 81 on November 11, 1881.",
+            "His grandson Warren Sherman (born 1855 — the exact same year as his 6th cousin VP James S. Sherman) married music teacher Mary Marguerite Guilford (daughter of Irving Crosby Guilford), uniting the Brewster, Sherman, Guilford, and Damon lineages."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "second-great-awakening",
+        "mayflower-plymouth"
+      ],
+      "relatedBios": [
+        "william-brewster",
+        "irving-crosby-guilford",
+        "charles-milton-damon"
+      ],
+      "sourceIds": [
+        "S13",
+        "S16"
+      ]
+    },
+    {
+      "slug": "john-welborn-parsons",
+      "kind": "bio",
+      "personId": "I53",
+      "title": "John Welborn 'Black John' Parsons",
+      "subtitle": "Grayson County patriarch, miller & Virginia House of Delegates representative (1818–1900)",
+      "branch": "parsons",
+      "era": "1818 – 1900",
+      "image": "media/places/grayson-va.jpg",
+      "imageCaption": "Mouth of Wilson, Grayson County, Virginia — where John Welborn 'Black John' Parsons grew up in his father's 1820s brick house and farmed along Wilson Creek.",
+      "lead": "John Welborn 'Black John' Parsons (June 9, 1818 – July 31, 1900) was a larger-than-life Blue Ridge farmer, miller, and Reconstruction-era Virginia state legislator from Mouth of Wilson in Grayson County, Virginia. Famous across Appalachian folklore for playing hooky as a boy until his first wife taught him to read — and for fathering an estimated twenty to thirty-five children across six wives and partners — he nonetheless rose to represent Grayson County in the Virginia House of Delegates (1865–1867).",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "June 9, 1818 · Grayson County, Virginia"
+        },
+        {
+          "label": "Died",
+          "value": "July 31, 1900 (aged 82) · Mouth of Wilson, Grayson Co., VA"
+        },
+        {
+          "label": "Buried",
+          "value": "Robert Parsons Family Cemetery, Mouth of Wilson, VA"
+        },
+        {
+          "label": "Nickname",
+          "value": "'Black John' / 'Black Johnny'"
+        },
+        {
+          "label": "Public Office",
+          "value": "Virginia House of Delegates (1865–1866 & 1866–1867)"
+        },
+        {
+          "label": "Parents",
+          "value": "Robert Parsons (1764–1846) & Anna Welborn"
+        }
+      ],
+      "sections": [
+        {
+          "id": "brick-house-boyhood",
+          "heading": "Boyhood in the 1820s Brick House & Nickname",
+          "paragraphs": [
+            "Born June 9, 1818 in Grayson County, Virginia, John Welborn Parsons was the son of pioneer landowner Robert Parsons (1764–1846) — builder of one of Grayson County's earliest surviving brick dwellings (Virginia DHR #038-0006) — and Anna Welborn (granddaughter of Rowan County, NC pioneer Moses Teague Sr.).",
+            "Local Grayson County tradition records that John earned the lifelong nickname 'Black John' (or 'Black Johnny') because he tanned extraordinarily dark working outdoors in the mountain sun. By family account, he played hooky constantly as a boy and never learned to read in school — until his first wife, Catherine Cox, patiently taught him after their marriage."
+          ]
+        },
+        {
+          "id": "legislator-and-patriarch",
+          "heading": "Virginia House of Delegates & Prolific Patriarch",
+          "paragraphs": [
+            "Despite his late start with reading, Parsons became a shrewd farmer, miller, and influential county leader. In the turbulent aftermath of the Civil War, Grayson County voters elected him to the Virginia House of Delegates, where he served in both the 1865–1866 and 1866–1867 sessions.",
+            "Equally famous in Grayson County memory was his sprawling family: across at least six wives and partners — including Catherine Cox, Rosamund Anderson, Narcissus Canzada Davis (your direct 3rd great-grandmother), Nancy Elizabeth Spencer, Elizabeth E. Franklin, and Nancy Elizabeth DeBoard — 'Black John' fathered somewhere between 20 and 35+ children. His son Charles Thomas Parsons (1872–1957) married neighbor Alice Edna Halsey and joined the Blue Ridge migration west to Cloverland, Washington's 'Virginia Colony.'"
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "appalachian-blue-ridge"
+      ],
+      "relatedBios": [],
+      "sourceIds": [
+        "S19",
+        "S44"
+      ]
+    },
+    {
+      "slug": "halvor-fonnli-anne-risvoll",
+      "kind": "bio",
+      "personId": "I8",
+      "title": "Halvor Fonnli & Anne Risvoll",
+      "subtitle": "Telemark's 1471 timber loft & Sneie Museum pioneers who sailed aboard S/S Hero (1843–1927)",
+      "branch": "hanson",
+      "era": "1843 – 1927",
+      "image": "media/artifacts/risvolloftet.jpg",
+      "imageCaption": "Risvolloftet in Hjartdal, Telemark — dendrochronologically dated to 1471 (Riksantikvaren ID 86724), originally standing on Anne Olsdatter Risvoll's childhood farm.",
+      "lead": "Halvor Sigurdsen Fonnli (1843–1899) and Anne Olsdatter Risvoll (1845–1927) were Norwegian emigrants from the mountain valleys of Telemark whose childhood homesteads are both preserved heritage landmarks still standing today: Halvor was born at the Sneie crofter's farm in Åmotsdal (now the Eva Bull Holte Museum), while Anne grew up beside Risvolloftet — a medieval notched-pine timber loft built in 1471, twenty-one years before Columbus reached the Americas.",
+      "infobox": [
+        {
+          "label": "Halvor Born",
+          "value": "bapt. June 6, 1843 · Sneie, Åmotsdal, Seljord, Telemark"
+        },
+        {
+          "label": "Anne Born",
+          "value": "Dec 23, 1845 (bapt. Jan 1, 1846) · Risvoll, Hjartdal, Telemark"
+        },
+        {
+          "label": "Married",
+          "value": "April 20, 1871 · Sauland / Hjartdal, Telemark (Digitalarkivet)"
+        },
+        {
+          "label": "Emigration",
+          "value": "1871 · Sailed aboard Wilson Line S/S Hero"
+        },
+        {
+          "label": "Settlement",
+          "value": "Rock Run, Stephenson Co., IL → Brooke Twp / Linn Grove, IA"
+        },
+        {
+          "label": "Standing Landmarks",
+          "value": "1471 Risvolloftet (ID 86724) & Sneie / Eva Bull Holte Museum"
+        }
+      ],
+      "sections": [
+        {
+          "id": "two-telemark-landmarks",
+          "heading": "Two Standing Telemark Landmarks",
+          "paragraphs": [
+            "Halvor Sigurdsen was baptized June 6, 1843 in Seljord, Telemark (Digitalarkivet pd00000036360537), the son of Sigurd Olavsson Sneie ('Brattstaulbjønn') and Hæge Tovsdatter Primkleiv. He was born at Sneie under Groven in Åmotsdal — a picturesque hillside crofter's farm that remarkably still stands today as the Eva Bull Holte Museum.",
+            "Anne Olsdatter Risvoll (baptized January 1, 1846 in Hjartdal, pd00000037319276) was the daughter of Ole Johannesen Risvold (1806–1863) and Anne Olsdatter Haatvedt. On her childhood farm stood Risvolloftet, an extraordinary medieval timber storehouse officially dated to 1471 (Norwegian Cultural Heritage ID 86724), relocated to Hjartdal Church around 1860 while Anne was a teenager."
+          ]
+        },
+        {
+          "id": "ss-hero-to-iowa",
+          "heading": "1871 Wedding, S/S Hero & Iowa Homestead",
+          "paragraphs": [
+            "Having taken the farm name Fonnli in Hjartdal, Halvor married Anne Olsdatter Risvoll on April 20, 1871 in Sauland/Hjartdal (pv00000011256677). Almost immediately after their wedding, the newlyweds joined the peak Norwegian emigration wave, sailing across the North Sea and Atlantic aboard the Wilson Line steamship S/S Hero.",
+            "Settling first at Rock Run in Stephenson County, Illinois (anglicizing their surname to 'Fonley'), they moved west around 1879 to homestead in Brooke Township near Linn Grove, Buena Vista County, Iowa. Their son Ole S. Fonley married Egersund-born Mathilde Lovise 'Tilla' Larson, and their daughter Agnes Laurine Fonley married Hiram Royal Hanson in 1927 — parents of Grandpa Jim Hanson."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "norway-1915-west"
+      ],
+      "relatedBios": [
+        "hans-ole-hanson"
+      ],
+      "sourceIds": [
+        "S5",
+        "S28",
+        "S45",
+        "S46"
+      ]
+    },
+    {
+      "slug": "david-beck",
+      "kind": "bio",
+      "personId": "I124",
+      "title": "David Beck",
+      "subtitle": "Dauphin County Pennsylvania Dutch gunsmith & Ogle County, Illinois pioneer (1809–1873)",
+      "branch": "albright",
+      "era": "1809 – 1873",
+      "image": "media/places/ogle-il.jpg",
+      "imageCaption": "Brookville & Polo, Ogle County, Illinois — where Dauphin County gunsmith David Beck and Susanna Fagley settled with their large family in the 1850s.",
+      "lead": "David Beck (January 25, 1809 – June 5, 1873) was a Pennsylvania Dutch gunsmith from Mifflin Township, Dauphin County, Pennsylvania who migrated westward with his wife Susanna Fagley and their twelve children to Ogle County, Illinois in the 1850s. Through his daughter Margaret Elizabeth 'Maggie' Beck (wife of John Henry Albright), David is a 3rd great-grandfather of Grandma Virginia (Albright) Hanson.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "January 25, 1809 · Dauphin County, PA (bapt. Feb 19, 1809, Schuylkill Co.)"
+        },
+        {
+          "label": "Died",
+          "value": "June 5, 1873 (aged 64) · Brookville, Ogle Co., IL"
+        },
+        {
+          "label": "Buried",
+          "value": "Brookville United Methodist Cemetery, Ogle Co., IL"
+        },
+        {
+          "label": "Occupation",
+          "value": "Gunsmith (Mifflin Twp, Dauphin Co., PA) & farmer"
+        },
+        {
+          "label": "Parents",
+          "value": "Johan Henry Beck (1786–1855) & Susanna Grunzweig"
+        },
+        {
+          "label": "Spouse",
+          "value": "Susanna Fagley (1817–1895, m. 1836, Dauphin Co., PA)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "pa-gunsmith",
+          "heading": "Lykens Valley Roots & Gunsmithing Trade",
+          "paragraphs": [
+            "Born January 25, 1809, David Beck was christened on February 19, 1809 at Summer Hill St. Paul's Church in Wayne Township, Schuylkill County, Pennsylvania, the son of Johan Henry Beck (1786–1855, born in Nazareth, Northampton County) and Susanna Grunzweig. Dauphin County estate deeds (1845–1848, 'John H. Beck heirs to Jonas Beck') confirm David of Mifflin Township as one of his father's heirs.",
+            "In 1836, David married Susanna Fagley (1817–1895) in Dauphin County. On the 1850 U.S. Census for Mifflin Township (just south of Lykens and Berrysburg, in the heart of Pennsylvania long-rifle country), David's occupation is recorded as Gunsmith — a skilled metalworking and woodworking craft prized across central Pennsylvania."
+          ]
+        },
+        {
+          "id": "ogle-county-migration",
+          "heading": "Westward to Buffalo Township & Brookville, Illinois",
+          "paragraphs": [
+            "During the 1850s, David and Susanna joined the wave of Pennsylvania Dutch and Brethren families migrating to northern Illinois, appearing in Buffalo Township, Ogle County in 1860 and Eagle Point / Brookville in 1870. Together they raised twelve children.",
+            "David died on June 5, 1873 and was buried in Brookville United Methodist Cemetery, where Susanna joined him in April 1895. Five years after David's passing, on April 9, 1878, their daughter Margaret Elizabeth 'Maggie' Beck married John Henry Albright in Ogle County — uniting the Beck gunsmith line with the 1750 Ship Nancy Brumbach/Albright heritage."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "palatine-brethren-valley"
+      ],
+      "relatedBios": [
+        "sylvester-horton"
+      ],
+      "sourceIds": [
+        "S34",
+        "S56"
+      ]
+    },
+    {
+      "slug": "founding-of-quebec",
+      "kind": "event",
+      "title": "The 1617 Founding of Québec, Perche Pioneers & the Filles du Roi",
+      "subtitle": "How three waves of 17th-century French colonists built New France — and converged into Grandma Virginia's DeLair (Allaire) line",
+      "branch": "albright",
+      "era": "1617 – 1768",
+      "image": "media/places/bonavista.jpg",
+      "imageCaption": "New France along the St. Lawrence — from 1617 Québec City to Sainte-Anne-de-Beaupré, Château-Richer, and Saint-Joachim.",
+      "lead": "Three years before the Mayflower reached Plymouth, French families began building permanent farms along the St. Lawrence River. Through Grandma Virginia's great-grandmother Eliza Jane DeLair ('Allaire'), your family descends from all three legendary chapters of 17th-century New France: 1617 pioneer Louis Hébert, 1634 Perche carpenter Zacharie Cloutier, and 1667 Fille du Roi Élisabeth Hubert.",
+      "infobox": [
+        {
+          "label": "Era",
+          "value": "1617 – 1768 (Nouvelle-France)"
+        },
+        {
+          "label": "Core Parishes",
+          "value": "Québec City, Sainte-Anne-de-Beaupré, Château-Richer, Saint-Joachim"
+        },
+        {
+          "label": "French Origins",
+          "value": "Paris, Mortagne-au-Perche, Rouen, Poitou, Nantes, La Rochelle"
+        },
+        {
+          "label": "Kinship Pattern",
+          "value": "Triple pedigree collapse (Simard, Gravel/Cloutier, Poulin)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "three-waves",
+          "heading": "1617 Founders, 1634 Perche Carpenters & King's Daughters",
+          "paragraphs": [
+            "First came Parisian apothecary Louis Hébert and Marie Rollet (1617), whose son Guillaume married Hélène Desportes — celebrated as the first European child born in Québec. Next came the Perche migration of 1634, led by master carpenter Zacharie Cloutier (c. 1590–1677) and Xainte Dupont from Mortagne-au-Perche, followed by Rouen carpenter Claude Poulin (1639) and Poitou immigrant Jean Allaire.",
+            "In the 1660s, King Louis XIV transformed New France by dispatching both the Carignan-Salières Regiment and roughly 800 Filles du Roi ('King's Daughters') with royal dowries. Among them were Carignan soldier and King's Attorney Louis Bolduc and Parisian Fille du Roi Élisabeth Hubert — whose August 8, 1668 marriage contract was witnessed by Governor de Courcelle and Intendant Jean Talon!"
+          ]
+        },
+        {
+          "id": "st-lawrence-to-illinois",
+          "heading": "Triple Convergence & Journey to Illinois",
+          "paragraphs": [
+            "Over 150 years along the Côte-de-Beaupré, your Québec lines wove three separate cousin convergences through Noël Simard dit Lombrette, Jean Gravel & Marie Cloutier, and Claude Poulin & Jeanne Mercier. After 1800, Louis Jean Baptiste Allaire moved west to South Cayuga, Ontario, where his son Benjamin anglicized the surname to 'DeLair' before moving to Ogle County, Illinois in 1854."
+          ]
+        }
+      ],
+      "affectedPeople": [
+        "I321",
+        "I322",
+        "I320",
+        "I311",
+        "I312",
+        "I327",
+        "I328",
+        "I323",
+        "I305",
+        "I227",
+        "I225",
+        "I223",
+        "I210"
+      ],
+      "relatedBios": [
+        "louis-hebert",
+        "sylvester-horton"
+      ],
+      "sourceIds": [
+        "S63",
+        "S52",
+        "S51"
+      ]
+    },
+    {
+      "slug": "mayflower-plymouth",
+      "kind": "event",
+      "title": "The 1620 Mayflower Voyage & Great Migration New England",
+      "subtitle": "From Scrooby Manor and Plymouth Colony (1620) to Scituate (1633), Ipswich (1634) & Springfield (1643)",
+      "branch": "parsons",
+      "era": "1620 – 1684",
+      "image": "media/artifacts/mayflower.jpg",
+      "imageCaption": "Plymouth Colony & the 1620–1643 Great Migration — launching the Brewster, Damon, Kimball, and Cooley lines.",
+      "lead": "Between 1620 and 1643, a wave of English Separatists and Puritans crossed the Atlantic to build New England's earliest towns. Your family connects directly to at least four of those founding settlements: Plymouth (Elder William Brewster, 1620), Scituate (John Damon, c. 1633), Ipswich/Boxford (the Kimball line), and Springfield (Ensign Benjamin Cooley, by 1643).",
+      "infobox": [
+        {
+          "label": "Era",
+          "value": "1620 – 1643 (Pilgrim & Puritan Great Migration)"
+        },
+        {
+          "label": "Founding Towns",
+          "value": "Plymouth (1620), Scituate (1633), Ipswich (1634), Springfield (1643)"
+        },
+        {
+          "label": "Double Descent",
+          "value": "Elder William Brewster (reunited 1761 in Preston, CT)"
+        },
+        {
+          "label": "Colonial Conflicts",
+          "value": "King Philip's War (Lt. Zachariah Damon, 1675–76)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "plymouth-to-springfield",
+          "heading": "Four Founding Colonies Across Massachusetts",
+          "paragraphs": [
+            "When the Mayflower anchored off Cape Cod in November 1620, Elder William Brewster, wife Mary, and young son Love helped anchor Plymouth Colony through its brutal first winter. Just twelve years later, young John Damon (c. 1621–1676) arrived in neighboring Scituate under the care of his uncle William Gilson — founding the Scituate Damon line whose son Lt. Zachariah Damon fought in King Philip's War.",
+            "Further north and west, Corporal John Kimball's family took root in Ipswich and Boxford (later intermarrying with Edinburgh native Elizabeth Seeton), while weaver Ensign Benjamin Cooley helped establish Springfield on the Connecticut River by 1643 — founding the Cooley line that later met the Hortons in Bradford County, Pennsylvania and Ogle County, Illinois."
+          ]
+        }
+      ],
+      "affectedPeople": [
+        "I48",
+        "I49",
+        "I42",
+        "I34",
+        "I35",
+        "I32",
+        "I30",
+        "I370",
+        "I368",
+        "I354",
+        "I350",
+        "I376"
+      ],
+      "relatedBios": [
+        "william-brewster",
+        "josiah-sherman",
+        "charles-milton-damon"
+      ],
+      "sourceIds": [
+        "S16",
+        "S65",
+        "S13"
+      ]
+    },
+    {
+      "slug": "appalachian-blue-ridge",
+      "kind": "event",
+      "title": "Blue Ridge Settlement & the 'Virginia Colony' of Cloverland, Washington",
+      "subtitle": "How Grayson County, Virginia families carved out the Blue Ridge — and transplanted an entire community 2,500 miles west (1795–1936)",
+      "branch": "parsons",
+      "era": "1795 – 1936",
+      "image": "media/places/asotin-wa.jpg",
+      "imageCaption": "Asotin County & Cloverland, Washington — nicknamed the 'Virginia Colony' by Grayson County, Virginia families who migrated west in the 1890s.",
+      "lead": "Grandpa Graeson Herbert Parsons's very first name is a living tribute to Grayson County, Virginia — the high Blue Ridge valley along Wilson Creek where Robert Parsons built his 1820s brick house, Long Island pioneer Moses Halsey settled, and 'Black John' Parsons served in the Virginia legislature before his son Charles Thomas Parsons joined an organized Blue Ridge migration to Cloverland, Washington.",
+      "infobox": [
+        {
+          "label": "Origin Valley",
+          "value": "Mouth of Wilson, Grayson Co., VA & Alleghany/Ashe Co., NC"
+        },
+        {
+          "label": "Destination",
+          "value": "Cloverland & Asotin County, Washington ('Virginia Colony')"
+        },
+        {
+          "label": "Migration Peak",
+          "value": "1890s – 1910s"
+        },
+        {
+          "label": "Standing Landmark",
+          "value": "Robert Parsons 1820s Brick House (Virginia DHR #038-0006)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "mouth-of-wilson",
+          "heading": "Carving Farms Along the Virginia–North Carolina Border",
+          "paragraphs": [
+            "In the 1790s, families from Tidewater Virginia (Robert Parsons & Eleanor Hines of Sussex County), colonial Maryland (the Teagues), and even Long Island, New York (Moses Halsey, b. 1760) converged in the cool mountain valleys of Grayson County, Virginia and neighboring Ashe and Alleghany Counties, North Carolina.",
+            "Here Robert Parsons raised a two-story brick home that still stands two centuries later, his son John Welborn 'Black John' Parsons served in the Virginia House of Delegates, and Robert McCoy Halsey raised Alice Edna Halsey (who married Charles Thomas Parsons in 1893)."
+          ]
+        },
+        {
+          "id": "virginia-colony-wa",
+          "heading": "The 'Virginia Colony' in Asotin County, Washington",
+          "paragraphs": [
+            "In the 1890s and early 1900s, dozens of interconnected Grayson County families — Parsonses, Halseys, and neighbors — boarded trains bound for the wheat-covered plateaus above the Snake River in Asotin County, Washington. So many Virginians settled around Cloverland that locals nicknamed it the 'Virginia Colony' — where John McCoy Parsons married Clara Myrtle Damon and welcomed Graeson Herbert Parsons in 1936."
+          ]
+        }
+      ],
+      "affectedPeople": [
+        "I55",
+        "I56",
+        "I53",
+        "I54",
+        "I237",
+        "I231",
+        "I18",
+        "I19",
+        "I12",
+        "I13",
+        "I3"
+      ],
+      "relatedBios": [
+        "john-welborn-parsons"
+      ],
+      "sourceIds": [
+        "S19",
+        "S44",
+        "S55"
+      ]
+    },
+    {
+      "slug": "palatine-brethren-valley",
+      "kind": "event",
+      "title": "The 1750 Ship Nancy & the Conococheague Brethren Valley",
+      "subtitle": "How German Baptist (Church of the Brethren) pioneers linked Hagerstown, Morrison's Cove & Dauphin County directly to Polo, Illinois (1750–1946)",
+      "branch": "albright",
+      "era": "1750 – 1946",
+      "image": "media/places/hagerstown-pa.jpg",
+      "imageCaption": "Hagerstown, Maryland & southern Pennsylvania — heart of the Conococheague Brethren corridor where both halves of Grandma Virginia's ancestry took root.",
+      "lead": "One of the most striking patterns in your family tree is that BOTH halves of Grandma Virginia (Albright) Hanson's ancestry — the Albright/Brumbaugh/Kochendarfer/Beck line and the Myers/Teach line — came out of the exact same German Baptist (Church of the Brethren) corridor straddling Hagerstown, Maryland and southern Pennsylvania before reuniting generations later in Polo, Illinois.",
+      "infobox": [
+        {
+          "label": "Anchor Arrival",
+          "value": "August 31, 1750 · Ship Nancy (Philadelphia)"
+        },
+        {
+          "label": "PA/MD Corridor",
+          "value": "Hagerstown (MD), Welsh Run, Morrison's Cove & Dauphin Co. (PA)"
+        },
+        {
+          "label": "Illinois Hub",
+          "value": "Polo, Brookville & Buffalo Twp, Ogle County, IL"
+        },
+        {
+          "label": "Faith Tradition",
+          "value": "Church of the Brethren (German Baptist / Dunkers)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ship-nancy-and-cove",
+          "heading": "From the Rhineland to Morrison's Cove & Dauphin County",
+          "paragraphs": [
+            "On August 31, 1750, Palatine German immigrant Johann Jacob Brumbach (c. 1726–1799) stepped off the ship Nancy in Philadelphia, signed the colonial loyalty oath, and patented a Maryland tract near Hagerstown memorably named 'Ill Will.' His descendants joined the Brethren farming communities of Morrison's Cove, Pennsylvania (George Albright, Christian Kochendarfer), while nearby in Welsh Run, Peter Myers and Susan Teach were laid to rest at Broadfording Bible Brethren Cemetery.",
+            "Just northeast across the Susquehanna in Dauphin County's Lykens Valley, Pennsylvania Dutch gunsmith David Beck and Susanna Fagley raised twelve children before joining the same westward migration."
+          ]
+        },
+        {
+          "id": "polo-convergence",
+          "heading": "Convergence in Polo & the March 1888 Tragedy",
+          "paragraphs": [
+            "Starting in the 1850s, these Brethren and Pennsylvania Dutch families settled side by side around Polo and Brookville in Ogle County, Illinois. There John Henry Albright married gunsmith David Beck's daughter Maggie (1878); when tragedy struck widowed Barbara Albright's farm on March 14, 1888 and killed George S. Albright, John Henry and Maggie named their newborn son George D. Albright nine days later — who grew up to marry Eva Mae Horton and become Grandma Virginia's father."
+          ]
+        }
+      ],
+      "affectedPeople": [
+        "I136",
+        "I137",
+        "I128",
+        "I126",
+        "I124",
+        "I243",
+        "I143",
+        "I144",
+        "I141",
+        "I122",
+        "I10",
+        "I2"
+      ],
+      "relatedBios": [
+        "david-beck",
+        "sylvester-horton"
+      ],
+      "sourceIds": [
+        "S34",
+        "S56",
+        "S49"
       ]
     }
   ],
