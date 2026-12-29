@@ -47342,11 +47342,11 @@ window.FAMILY_DATA = {
   "discoveries": [
     {
       "id": "disc-mayflower",
-      "kicker": "1620 · Double Descent",
-      "title": "Twice Back to the Mayflower (Plus a U.S. Vice President Cousin)",
+      "kicker": "1620 · Six Mayflower Passengers",
+      "title": "Six Mayflower Passengers (Plus a U.S. Vice President Cousin)",
       "branch": "parsons",
       "image": "media/artifacts/mayflower.jpg",
-      "text": "Grandpa Graeson descends from Mayflower passenger Elder William Brewster TWICE — through 2nd cousins William Brewster (1741–1821) and Olive Morgan (1737–1775). And through Ruth Brewster's husband James Sherman, your family also shares Rhode Island founder Philip Sherman (1610–1687) with 27th U.S. Vice President James S. Sherman (1909–1912, under President William Howard Taft) — making Warren Sherman and VP Sherman 6th cousins born the exact same year (1855).",
+      "text": "Grandpa Graeson descends from SIX verified 1620 Mayflower passengers: Elder William, Mary & Love Brewster TWICE (reunited in 1761 by 2nd cousins William Brewster VI & Olive Morgan) — PLUS Francis Cooke, John Cooke (last surviving male passenger!), and Richard Warren through James Sherman's Rhode Island grandmother Lydia Wilcox! And through Rhode Island First Secretary Philip Sherman (1610–1687), your family shares a direct ancestor with 27th U.S. Vice President James S. Sherman (1909–1912, under President Taft).",
       "actionLabel": "Inspect Mayflower artifact & story →",
       "actionType": "artifact",
       "targetId": "art-brewster-chair",
@@ -48683,6 +48683,10 @@ window.FAMILY_DATA = {
         "I48",
         "I49",
         "I42",
+        "I392",
+        "I390",
+        "I394",
+        "I386",
         "I34",
         "I35",
         "I32",
@@ -48695,11 +48699,14 @@ window.FAMILY_DATA = {
       ],
       "relatedBios": [
         "william-brewster",
+        "cooke-and-warren-mayflower",
+        "philip-sherman",
         "josiah-sherman",
         "charles-milton-damon"
       ],
       "sourceIds": [
         "S16",
+        "S66",
         "S65",
         "S13"
       ]
@@ -50922,6 +50929,135 @@ window.FAMILY_DATA = {
         "S6",
         "S23",
         "S24"
+      ]
+    },
+    {
+      "slug": "philip-sherman",
+      "kind": "bio",
+      "personId": "I386",
+      "title": "Philip Sherman",
+      "subtitle": "Founder & 1st General Recorder (Secretary) of Rhode Island — shared ancestor with 27th U.S. Vice President James S. Sherman (1610–1687)",
+      "branch": "parsons",
+      "era": "1610 – 1687",
+      "image": "media/artifacts/diagram-vp-sherman.svg",
+      "imageCaption": "Verified lineage diagram from Rhode Island's 1st General Recorder Philip Sherman (1610–1687) to both 27th U.S. Vice President James S. Sherman and Grandpa Graeson Parsons.",
+      "lead": "Philip Sherman (baptized 1610 in Dedham, Essex, England; died 1687 in Portsmouth, Rhode Island) was a Puritan dissenter, co-founder of Portsmouth, Rhode Island alongside Anne Hutchinson, and the first General Recorder (Secretary) of the Colony of Rhode Island. Through his son Peleg Sherman, he is both your direct 10th great-grandfather and the shared colonial ancestor linking Grandpa Graeson Parsons to 27th U.S. Vice President James Schoolcraft Sherman (1909–1912).",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "1610 · Dedham, Essex, England"
+        },
+        {
+          "label": "Died",
+          "value": "1687 (aged ~77) · Portsmouth, Newport Co., Rhode Island"
+        },
+        {
+          "label": "Public Office",
+          "value": "1st General Recorder (Secretary) of Rhode Island; Portsmouth co-founder"
+        },
+        {
+          "label": "Spouse",
+          "value": "Sarah Odding (1612–1681, stepdaughter of John Porter)"
+        },
+        {
+          "label": "Famous Descendant",
+          "value": "27th U.S. Vice President James S. Sherman (under President Taft)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "roxbury-to-portsmouth",
+          "heading": "From Dedham, England to Founding Rhode Island",
+          "paragraphs": [
+            "Baptized in Dedham, Essex, England in 1610, Philip Sherman immigrated to Roxbury, Massachusetts in 1633 and married Sarah Odding. During the Antinomian Controversy of 1637–1638, Philip sided with religious dissident Anne Hutchinson, was disarmed by Massachusetts Bay authorities, and joined the small band of exiles who purchased Aquidneck Island from Narragansett sachems to found Portsmouth, Rhode Island.",
+            "A man of sharp legal and administrative skill, Philip served as Portsmouth's first town clerk and as the first General Recorder (Secretary) of the Colony of Rhode Island — helping draft its earliest colonial charters and records."
+          ]
+        },
+        {
+          "id": "vp-sherman-and-mayflower",
+          "heading": "Connecting VP James S. Sherman & Three More Mayflower Passengers",
+          "paragraphs": [
+            "Philip and Sarah's son Peleg Sherman (1638–1719) married Elizabeth Lawton in 1657, and their son Thomas Sherman (1658–1719) married Lydia Wilcox in 1702 — bringing Mayflower passengers Francis Cooke, John Cooke, and Richard Warren directly into the Sherman line. Two generations later, Revolutionary War soldier James Sherman (1762–1839) married double Brewster descendant Ruth E. Brewster, uniting six Mayflower passengers in one family tree.",
+            "Meanwhile, another branch of Philip Sherman's descendants moved to Utica, New York — producing 27th U.S. Vice President James Schoolcraft Sherman (born 1855, the exact same year as his 6th cousin Warren Sherman, who lived just fifteen miles away in Rome, NY)."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "mayflower-plymouth",
+        "revolution-and-1812"
+      ],
+      "relatedBios": [
+        "cooke-and-warren-mayflower",
+        "josiah-sherman",
+        "william-brewster"
+      ],
+      "sourceIds": [
+        "S66",
+        "S13"
+      ]
+    },
+    {
+      "slug": "cooke-and-warren-mayflower",
+      "kind": "bio",
+      "personId": "I392",
+      "title": "Francis Cooke, John Cooke & Richard Warren",
+      "subtitle": "Three additional 1620 Mayflower passengers uncovered through Thomas Sherman & Lydia Wilcox (1578–1695)",
+      "branch": "parsons",
+      "era": "1578 – 1695",
+      "image": "media/artifacts/mayflower.jpg",
+      "imageCaption": "William Halsall, The Mayflower in Plymouth Harbor (1882) — carrying SIX of your verified ancestors: William, Mary & Love Brewster, Francis & John Cooke, and Richard Warren.",
+      "lead": "Tracing Revolutionary War soldier James Sherman back into Rhode Island uncovered an extraordinary genealogical bonus: through Thomas Sherman's 1702 marriage to Lydia Wilcox (daughter of Daniel Wilcox and Elizabeth Cooke), Grandpa Graeson Parsons descends from THREE MORE 1620 Mayflower passengers — Mayflower Compact signers Francis Cooke (c. 1583–1663) and Richard Warren (c. 1578–1628), plus Francis's son John Cooke (1607–1695), the last surviving male passenger of the Mayflower.",
+      "infobox": [
+        {
+          "label": "Francis Cooke",
+          "value": "c. 1583 – Apr 7, 1663 · Mayflower Compact signer; m. Hester Mahieu"
+        },
+        {
+          "label": "John Cooke",
+          "value": "1607 (Leiden) – Nov 23, 1695 (Dartmouth, MA) · Last surviving male passenger"
+        },
+        {
+          "label": "Richard Warren",
+          "value": "c. 1578 – 1628 · 12th signer of Mayflower Compact; m. Elizabeth Walker"
+        },
+        {
+          "label": "1623 Reunion",
+          "value": "Wives Hester Mahieu & Elizabeth Walker arrived on the ship Anne (1623)"
+        },
+        {
+          "label": "Bridge to You",
+          "value": "John Cooke + Sarah Warren → Elizabeth Cooke → Lydia Wilcox → Sherman"
+        }
+      ],
+      "sections": [
+        {
+          "id": "cooke-father-and-son",
+          "heading": "Francis Cooke & John Cooke — From Leiden to Dartmouth",
+          "paragraphs": [
+            "Like Elder William Brewster, Francis Cooke (c. 1583–1663) lived among the English Separatist exiles in Leiden, Holland, where he married Walloon Huguenot Hester Mahieu and baptized son John Cooke in 1607. In 1620, Francis and thirteen-year-old John sailed aboard the Mayflower (Francis signing the Mayflower Compact), while Hester and the younger children followed aboard the ship Anne in 1623.",
+            "Young John Cooke grew into one of Plymouth Colony's most notable figures — serving as a deputy to the General Court, becoming a Baptist minister in Dartmouth, Massachusetts, and outliving every other male Mayflower passenger until his death on November 23, 1695 at age 88."
+          ]
+        },
+        {
+          "id": "richard-warren-and-union",
+          "heading": "Richard Warren & Six Mayflower Passengers in One Tree",
+          "paragraphs": [
+            "London merchant Richard Warren (c. 1578–1628) sailed alone on the 1620 Mayflower as the twelfth signer of the Mayflower Compact and took part in the First Encounter exploring Cape Cod. His wife Elizabeth Walker and their five daughters joined him aboard the Anne in 1623. (Warren's descendants later included U.S. Presidents Ulysses S. Grant and Franklin D. Roosevelt.)",
+            "When Mayflower passenger John Cooke married Richard Warren's daughter Sarah Warren, they united two Pilgrim families — whose granddaughter Lydia Wilcox married Thomas Sherman in Portsmouth, Rhode Island in 1702. Combined with your double descent from Elder William, Mary, and Love Brewster, Grandpa Graeson Parsons descends from six verified 1620 Mayflower passengers."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "mayflower-plymouth"
+      ],
+      "relatedBios": [
+        "william-brewster",
+        "philip-sherman",
+        "josiah-sherman"
+      ],
+      "sourceIds": [
+        "S66",
+        "S16"
       ]
     }
   ],
