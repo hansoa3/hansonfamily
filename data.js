@@ -46402,6 +46402,1057 @@ window.FAMILY_DATA = {
         "S12",
         "S22"
       ]
+    },
+    {
+      "slug": "james-allen-hanson",
+      "kind": "bio",
+      "personId": "I1",
+      "title": "James Allen 'Jim' Hanson",
+      "subtitle": "U.S. Navy veteran, barber & 20-year Worth County Treasurer of Northwood, Iowa (1930–2008)",
+      "branch": "hanson",
+      "era": "1930 – 2008",
+      "image": "media/family/jim-hanson.jpg",
+      "imageCaption": "James Allen 'Jim' Hanson (1930–2008) — born in Linn Grove, Iowa, Navy veteran of the Korean Conflict, and longtime Worth County Treasurer in Northwood.",
+      "lead": "James Allen 'Jim' Hanson (February 7, 1930 – November 2, 2008) was a U.S. Navy veteran of the Korean Conflict, barber, and public servant who served twenty years as Worth County Treasurer in Northwood, Iowa. Born in Linn Grove as the second of eight children of Hiram Royal Hanson and Agnes Laurine Fonley, Jim united four distinct Norwegian streams — Skjold, Årdal, Hardanger/Egersund, and Telemark — and built a 51-year marriage with Registered Nurse Virginia Albright.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "February 7, 1930 · Linn Grove, Buena Vista Co., Iowa"
+        },
+        {
+          "label": "Died",
+          "value": "November 2, 2008 (aged 78) · Northwood, Worth Co., Iowa"
+        },
+        {
+          "label": "Buried",
+          "value": "London Deer Creek Cemetery, rural Northwood, IA"
+        },
+        {
+          "label": "Military Service",
+          "value": "U.S. Navy (Korean Conflict, 1947–1951)"
+        },
+        {
+          "label": "Career",
+          "value": "Barber; Worth County Treasurer (20 years)"
+        },
+        {
+          "label": "Parents",
+          "value": "Hiram Royal Hanson (1905–1954) & Agnes Laurine Fonley (1906–2000)"
+        },
+        {
+          "label": "Spouse",
+          "value": "Virginia Albright (1928–2003, m. June 1952, Oregon, IL)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "linn-grove-and-navy",
+          "heading": "Linn Grove Boyhood & U.S. Navy Service (1947–1951)",
+          "paragraphs": [
+            "Born February 7, 1930 in Linn Grove, Buena Vista County, Iowa — documented right on page 48 of Jesse Hart Rosdail's 1947 Ikdal Family History as child #2 of Hiram Royal Hanson and Agnes Laurine Fonley — Jim grew up surrounded by the deep Norwegian-American prairie community built by his grandparents Hans Ole Hanson, Rachel Bergeson, Ole S. Fonley, and Mathilde 'Tilla' Larson.",
+            "In 1947, at age seventeen, Jim enlisted in the United States Navy, serving through 1951 during the Korean Conflict era."
+          ]
+        },
+        {
+          "id": "northwood-career-and-family",
+          "heading": "Marriage to Virginia Albright & Twenty Years as County Treasurer",
+          "paragraphs": [
+            "In June 1952, in Oregon, Ogle County, Illinois, Jim married Registered Nurse Virginia Albright of Polo — joining his Norwegian-Iowa roots with Virginia's Pennsylvania Brethren, Civil War, and 1617 Québec heritage. Settling in Northwood, Worth County, Iowa, Jim worked as a barber before earning his neighbors' trust at the ballot box, serving two decades as Worth County Treasurer.",
+            "After Virginia's death on November 2, 2003, Jim lived five more years in Northwood before passing away on November 2, 2008 — five years to the exact calendar day after Virginia — and rests beside her at London Deer Creek Cemetery."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "postwar-marriages-1950s",
+        "norway-1915-west"
+      ],
+      "relatedBios": [
+        "virginia-albright-hanson",
+        "hans-ole-hanson",
+        "john-hanson-osteinstad"
+      ],
+      "sourceIds": [
+        "S2",
+        "S18"
+      ]
+    },
+    {
+      "slug": "virginia-albright-hanson",
+      "kind": "bio",
+      "personId": "I2",
+      "title": "Virginia (Albright) Hanson",
+      "subtitle": "Registered Nurse from Polo, Illinois & matriarch of Northwood, Iowa (1928–2003)",
+      "branch": "albright",
+      "era": "1928 – 2003",
+      "image": "media/places/ogle-il.jpg",
+      "imageCaption": "Polo, Ogle County, Illinois — hometown of Virginia (Albright) Hanson (1928–2003) before her marriage to Jim Hanson and half-century in Northwood, Iowa.",
+      "lead": "Virginia (Albright) Hanson (March 25, 1928 – November 2, 2003) was a Registered Nurse born in Polo, Ogle County, Illinois who married U.S. Navy veteran Jim Hanson in June 1952 and made Northwood, Worth County, Iowa her home for more than fifty years. Behind her quiet Midwest upbringing stood one of the most surprisingly diverse lineages in the entire archive — uniting 1750 Palatine Brethren, a Dauphin County gunsmith, two Civil War veterans, and 1617 Québec founder Louis Hébert.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "March 25, 1928 · Polo, Ogle Co., Illinois"
+        },
+        {
+          "label": "Died",
+          "value": "November 2, 2003 (aged 75) · Northwood, Worth Co., Iowa"
+        },
+        {
+          "label": "Buried",
+          "value": "London Deer Creek Cemetery, rural Northwood, IA"
+        },
+        {
+          "label": "Profession",
+          "value": "Registered Nurse"
+        },
+        {
+          "label": "Parents",
+          "value": "George D. Albright (1888–1970) & Eva Mae Horton (1891–1937)"
+        },
+        {
+          "label": "Spouse",
+          "value": "James Allen 'Jim' Hanson (1930–2008, m. June 1952, Oregon, IL)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "polo-childhood",
+          "heading": "Polo Childhood & Nursing Career",
+          "paragraphs": [
+            "Born March 25, 1928 in Polo, Ogle County, Illinois to George D. Albright (1888–1970) and Eva Mae Horton (1891–1937), Virginia lost her mother at just nine years old in 1937. Raised in Polo's close-knit community (with grandmother Florence Myers Horton Travis living right in town until 1946), Virginia pursued a career in healthcare and became a Registered Nurse."
+          ]
+        },
+        {
+          "id": "northwood-and-heritage",
+          "heading": "Half a Century in Northwood & Hidden Ancestry",
+          "paragraphs": [
+            "In June 1952, Virginia married Jim Hanson in Oregon, Illinois, moving north to Northwood, Worth County, Iowa where they built their home and family over the next fifty-one years. Virginia passed away on November 2, 2003 at age 75 and rests at London Deer Creek Cemetery.",
+            "Genealogical research into Virginia's Ogle County roots uncovered an extraordinary tapestry: her father's Albright–Brumbaugh–Beck line traced to the 1750 ship Nancy and Dauphin County gunsmith David Beck, while her mother's Horton–Myers–DeLair line connected to Civil War veterans Sylvester Horton and Mathias Myers, 1643 Springfield founder Benjamin Cooley, and — through great-grandmother Eliza Jane DeLair ('Allaire') — 1617 Québec founder Louis Hébert and Fille du Roi Élisabeth Hubert."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "postwar-marriages-1950s",
+        "palatine-brethren-valley",
+        "founding-of-quebec"
+      ],
+      "relatedBios": [
+        "james-allen-hanson",
+        "george-d-albright",
+        "eliza-jane-delair",
+        "louis-hebert"
+      ],
+      "sourceIds": [
+        "S1",
+        "S34",
+        "S49"
+      ]
+    },
+    {
+      "slug": "graeson-herbert-parsons",
+      "kind": "bio",
+      "personId": "I3",
+      "title": "Graeson Herbert Parsons",
+      "subtitle": "Cloverland wheat-hills native, U.S. Air Force airman & Washington farmer (1936–2017)",
+      "branch": "parsons",
+      "era": "1936 – 2017",
+      "image": "media/family/graeson-parsons.jpg",
+      "imageCaption": "Graeson Herbert Parsons (1936–2017) — born in Cloverland, Washington, stationed with the U.S. Air Force in St. John's, Newfoundland, and lifelong Washington family patriarch.",
+      "lead": "Graeson Herbert Parsons (November 19, 1936 – July 31, 2017) was born in the wheat hills of Cloverland, Asotin County, Washington — a town nicknamed the 'Virginia Colony' by Blue Ridge migrants. His very name honored both halves of his ancestry: Grayson County, Virginia on his father's side and missionary grandfather Rev. Herbert Milton Damon on his mother's. While stationed with the U.S. Air Force in St. John's, Newfoundland in the mid-1950s, he met Beatrice Lorraine Tulk, bridging 3,500 miles.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "November 19, 1936 · Cloverland, Asotin Co., Washington"
+        },
+        {
+          "label": "Died",
+          "value": "July 31, 2017 (aged 80)"
+        },
+        {
+          "label": "Buried",
+          "value": "Lake Cemetery, Cloverland, Asotin Co., WA"
+        },
+        {
+          "label": "Military Service",
+          "value": "U.S. Air Force (joined 1954; stationed St. John's, NL)"
+        },
+        {
+          "label": "Career",
+          "value": "Farmer, dairy worker, Potlatch Corp"
+        },
+        {
+          "label": "Parents",
+          "value": "John McCoy Parsons (1900–1976) & Clara Myrtle Damon (1911–1999)"
+        },
+        {
+          "label": "Spouse",
+          "value": "Beatrice Lorraine Tulk (b. 1935, Newtown, NL)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "cloverland-roots",
+          "heading": "Cloverland's 'Virginia Colony' & a Name Full of History",
+          "paragraphs": [
+            "Born November 19, 1936 in Cloverland, Asotin County, Washington to wheat farmer John McCoy Parsons and Clara Myrtle Damon, Graeson grew up in the plateau farming community established by transplanted Grayson County, Virginia families. On his father's side he descended from Virginia Delegate 'Black John' Parsons, 1820s brick-house builder Robert Parsons, and Long Island pioneer Moses Halsey; on his mother's side he carried a verified double descent from 1620 Mayflower Elder William Brewster, a 6th-cousin tie to 27th U.S. Vice President James S. Sherman, and Free Methodist educators Charles and Herbert Damon."
+          ]
+        },
+        {
+          "id": "air-force-and-washington",
+          "heading": "U.S. Air Force in Newfoundland & Return to Washington",
+          "paragraphs": [
+            "Enlisting in the United States Air Force in 1954, Graeson was stationed at Pepperrell Air Force Base in St. John's, Newfoundland — where he met Beatrice Lorraine Tulk of Newtown, Bonavista Bay. Marrying Lorraine and bringing her home to Washington state, Graeson worked as a farmer, dairy worker, and with Potlatch Corporation, raising his family in the Pacific Northwest before his passing on July 31, 2017 and burial at Lake Cemetery in Cloverland."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "postwar-marriages-1950s",
+        "appalachian-blue-ridge",
+        "mayflower-plymouth"
+      ],
+      "relatedBios": [
+        "beatrice-lorraine-tulk",
+        "john-welborn-parsons",
+        "william-brewster",
+        "herbert-milton-damon"
+      ],
+      "sourceIds": [
+        "S6",
+        "S16",
+        "S19"
+      ]
+    },
+    {
+      "slug": "beatrice-lorraine-tulk",
+      "kind": "bio",
+      "personId": "I4",
+      "title": "Beatrice Lorraine (Tulk) Parsons",
+      "subtitle": "Born in Newtown, Bonavista Bay — bridging six generations of Newfoundland outports to Washington (b. 1935)",
+      "branch": "tulk",
+      "era": "b. 1935",
+      "image": "media/places/bonavista.jpg",
+      "imageCaption": "Bonavista Bay, Newfoundland — birthplace of Beatrice Lorraine (Tulk) Parsons, whose ancestry weaves together six generations of Pinchard's Island and Newtown families.",
+      "lead": "Beatrice Lorraine (Tulk) Parsons (born 1935 in Newtown, Bonavista Bay, Newfoundland) grew up in one of Newfoundland's most historic coastal fishing communities before meeting U.S. Air Force airman Graeson Herbert Parsons in St. John's in the mid-1950s and relocating 3,500 miles west to Washington state. Her ancestry represents a textbook portrait of Bonavista Bay outport kinship — descending twice from James Tulk & Sarah Anne Keats and three separate times from Pinchard's Island pioneers John Norris Sr. and Ruth Chapman.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "1935 · Newtown, Bonavista Bay, Newfoundland"
+        },
+        {
+          "label": "Parents",
+          "value": "George N. Tulk (1902–1994) & Clarissa 'Clara' B. Davis (1910–1992)"
+        },
+        {
+          "label": "Early Records",
+          "value": "1935 NL Census (age 4 months, Newtown) & 1945 NL Census"
+        },
+        {
+          "label": "Spouse",
+          "value": "Graeson Herbert Parsons (1936–2017)"
+        },
+        {
+          "label": "Migration",
+          "value": "Newtown → St. John's, NL → Cloverland / Washington state"
+        }
+      ],
+      "sections": [
+        {
+          "id": "newtown-childhood",
+          "heading": "Growing Up in Newtown, Bonavista Bay",
+          "paragraphs": [
+            "Recorded at four months old in the 1935 Newfoundland Census and again in the 1945 Census in Newtown, Bonavista Bay, Beatrice Lorraine Tulk was one of seven children born to George N. Tulk and Clarissa 'Clara' B. Davis. Growing up in an era when Newtown was a self-reliant island fishing community connected by wooden footbridges and coastal schooners, she witnessed Newfoundland's historic 1949 entry into Confederation with Canada as a teenager."
+          ]
+        },
+        {
+          "id": "st-johns-to-washington",
+          "heading": "St. John's Romance & 3,500 Miles West",
+          "paragraphs": [
+            "Moving to St. John's as a young woman, Lorraine met Graeson Herbert Parsons — an American airman stationed there with the U.S. Air Force. Their marriage linked the rugged North Atlantic granite of Bonavista Bay directly to the wheat plateaus of Asotin County, Washington, carrying the stories of the Tulk, Davis, Norris, and Keats families across an entire continent."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "postwar-marriages-1950s",
+        "dorset-cod-trade"
+      ],
+      "relatedBios": [
+        "graeson-herbert-parsons",
+        "george-tulk-clara-davis",
+        "james-tulk-sarah-keats",
+        "thomas-tulk"
+      ],
+      "sourceIds": [
+        "S23",
+        "S24"
+      ]
+    },
+    {
+      "slug": "john-hanson-osteinstad",
+      "kind": "bio",
+      "personId": "I50",
+      "title": "John Hanson Osteinstad & Eli Serena Aursland",
+      "subtitle": "Direct paternal Hanson emigrants & 3rd cousins from Skjold, Rogaland who built their home in LaSalle County, Illinois (1826–1907)",
+      "branch": "hanson",
+      "era": "1826 – 1907",
+      "image": "media/places/rogaland.jpg",
+      "imageCaption": "Skjold, Rogaland, Norway — homeland of both John Hanson Osteinstad (b. 1826 at Mehus/Østenstad) and his 3rd cousin Eli Serena Eriksdatter Aursland.",
+      "lead": "John Hanson Osteinstad (born December 24, 1826 at Mehus, Skjold, Rogaland; died February 7, 1907 in Illinois) and Eli Serena Eriksdatter Aursland (born at Aursland, Skjold) are your direct paternal Hanson immigrant ancestors. Digitalarkivet and Skjold bygdebok research revealed an extraordinary twist: they were 3rd cousins back in Norway — both descending from 1663 Skjold patriarch Bard Sjursen Bjordal — before emigrating in the 1850s and marrying near Baker, LaSalle County, Illinois in December 1858.",
+      "infobox": [
+        {
+          "label": "John Born",
+          "value": "Dec 24, 1826 (bapt. Jan 14, 1827) · Mehus/Østenstad, Skjold, Rogaland"
+        },
+        {
+          "label": "John Died",
+          "value": "February 7, 1907 (aged 80) · LaSalle Co., Illinois"
+        },
+        {
+          "label": "John's Parents",
+          "value": "Hans Roaldsen Østenstad (1799–1866) & Anna Holgersdatter Mehuus"
+        },
+        {
+          "label": "Eli Serena",
+          "value": "Born Aursland, Skjold; descended from Lensmann Osmund Stokka (1658)"
+        },
+        {
+          "label": "Married",
+          "value": "December 18, 1858 · Near Baker, LaSalle Co., Illinois"
+        },
+        {
+          "label": "Kinship Discovery",
+          "value": "3rd cousins — both descended from Bard Sjursen Bjordal (1663–1736)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "skjold-cousins",
+          "heading": "Two Skjold Farms & a 3rd-Cousin Convergence",
+          "paragraphs": [
+            "Baptized Johannes Hanssen Mehuus on January 14, 1827 in Skjold parish (Digitalarkivet pd00000036130916, p. 53 #5), John was the son of freehold farmer Hans Roaldsen Østenstad (1799–1866) and Anna Holgersdatter Mehuus (1804–aft. 1865). Through his grandfather Roald Sjursen Østenstad (m. Stavanger Domkirken-baptized Anna Johanna Kronborg) and great-grandfather Sjur Bårdson Bjordal (1699–1764), John descended directly from Bard Sjursen Bjordal (c. 1663–1736) and early-1600s farmers Gunnar Rasmusson Romsaland and Bård Osmundson Aukland.",
+            "Just across the parish at Aursland grew up Eli Serena Eriksdatter Aursland — granddaughter of the Ikdal lineage (Lensmann Osmund Gudmundsen Stokka, c. 1658) AND descendant of Bard Sjursen Bjordal's daughter Siri Bårdsdatter Bjordal, making John and Eli Serena 3rd cousins."
+          ]
+        },
+        {
+          "id": "storesund-log-cabin",
+          "heading": "Emigration & the Storesund Log Cabin (1854–1907)",
+          "paragraphs": [
+            "Eli Serena first emigrated with husband Ole Nelson Storesund (from the Avaldsnes/Karmøy area) to LaSalle County, Illinois, where they built the Storesund log cabin near Baker. Following Ole's death, she married fellow Skjold emigrant John Hanson Osteinstad (who had arrived around 1854) on December 18, 1858.",
+            "Four months later, on April 1, 1859, their eldest son Hans Ole Hanson was born inside that same Storesund log cabin, followed by Ira Hanson and Anna Matilda (who married Peder Egeland). John lived to age 80 in Illinois, dying February 7, 1907."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "lasalle-norwegian-1850s",
+        "norway-1915-west"
+      ],
+      "relatedBios": [
+        "hans-ole-hanson",
+        "osmund-gudmundsen-stokka",
+        "peder-stockland-augusta"
+      ],
+      "sourceIds": [
+        "S18",
+        "S26",
+        "S60",
+        "S61",
+        "S64"
+      ]
+    },
+    {
+      "slug": "peder-stockland-augusta",
+      "kind": "bio",
+      "personId": "I17",
+      "title": "Peder Olsen Frøstad & Augusta Agatha Stockland",
+      "subtitle": "From Kvam in Hardanger via the 1857 Ryfylke 'Stakland' passport to Earlville, Illinois (1817–1932)",
+      "branch": "hanson",
+      "era": "1817 – 1932",
+      "image": "media/places/rogaland.jpg",
+      "imageCaption": "Hardanger & Skjold in western Norway — where Peder Olsen Frøstad baptized daughter Agathe (1842) before moving to Stakland and obtaining his April 15, 1857 emigration passport.",
+      "lead": "For decades, family records knew Grandma Rachel Bergeson's mother simply as 'Augusta Agatha Stockland' (August 2, 1842 – October 1932). Primary Digitalarkivet records cracked the exact origin of both her name and birthplace: she was baptized Agathe in Kvam, Hardanger to Peder Olsen Frøstad (c. 1817–1903) and Guro Sjursdatter Bergstø, moved as a child to the Stakland farm in Skjold, and sailed to Illinois after Peder received his April 15, 1857 Ryfylke emigration passport.",
+      "infobox": [
+        {
+          "label": "Peder Born",
+          "value": "c. 1817 · Frøstad, Kvam, Hardanger (d. 1903, LaSalle Co., IL)"
+        },
+        {
+          "label": "Guro Born",
+          "value": "c. 1811 · Bergstø, Kvam, Hardanger (m. May 22, 1842)"
+        },
+        {
+          "label": "Augusta Born",
+          "value": "August 2, 1842 · Frøstad, Kvam (bapt. Aug 14, 1842)"
+        },
+        {
+          "label": "1857 Passport",
+          "value": "April 15, 1857 · Ryfylke Bailiff (age 39, res. Stakland, Skjold)"
+        },
+        {
+          "label": "Augusta's Spouse",
+          "value": "Ole Bergeson Uhr (m. 1863, Earlville, IL)"
+        },
+        {
+          "label": "Augusta Died",
+          "value": "October 1932 (aged 90) · LaSalle Co., Illinois"
+        }
+      ],
+      "sections": [
+        {
+          "id": "hardanger-to-stakland",
+          "heading": "Kvam, Hardanger & the Origin of 'Stockland'",
+          "paragraphs": [
+            "On May 22, 1842 in Kvam parish along the Hardangerfjord (Digitalarkivet pv00000008772102, p. 94 #17), Peder Olsen Frøstad (son of Ole Olsen) married Guro Sjursdatter Bergstø (daughter of Sjur Kittelsen). Less than three months later, their daughter Agathe was born on August 2, 1842 and baptized on August 14, 1842 (pd00000040330715, p. 43 #37) — matching her 1932 Earlville Leader obituary to the exact day.",
+            "During Augusta's childhood, the family moved south to the farm of Stakland (Stokland) in Skjold, Rogaland. On April 15, 1857, the Ryfylke bailiff issued a passport for North America (pe00000000238478) to 'Peder Olsen, age 39, residence Stakland, tinglag Skjold' — explaining definitively how the family became 'Stockland' in America."
+          ]
+        },
+        {
+          "id": "earlville-and-bergeson",
+          "heading": "LaSalle County & Ninety Years of Life",
+          "paragraphs": [
+            "Settling near Baker and Earlville in LaSalle County, Illinois (right beside the Storesund log cabin!), Augusta married fellow Rogaland emigrant Ole Bergeson Uhr (from Årdal in Hjelmeland) in Earlville in 1863. Together they raised six children — including eldest daughter Rachel Bergeson, who married next-door neighbor Hans Ole Hanson in 1889. Augusta lived to age 90, passing away in October 1932."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "lasalle-norwegian-1850s",
+        "norway-1915-west"
+      ],
+      "relatedBios": [
+        "john-hanson-osteinstad",
+        "hans-ole-hanson"
+      ],
+      "sourceIds": [
+        "S27",
+        "S62",
+        "S18"
+      ]
+    },
+    {
+      "slug": "eliza-jane-delair",
+      "kind": "bio",
+      "personId": "I210",
+      "title": "Benjamin & Eliza Jane DeLair (Allaire)",
+      "subtitle": "How the French-Canadian Allaire surname traveled from Québec via Ontario to Ogle County, Illinois (1810–1925)",
+      "branch": "albright",
+      "era": "1810 – 1925",
+      "image": "media/places/ogle-il.jpg",
+      "imageCaption": "Rochelle & Pine Rock Township, Ogle County, Illinois — where Ontario-born Eliza Jane DeLair ('Allaire') lived for seventy years after arriving in 1854.",
+      "lead": "Benjamin DeLair (born 1810 in Haldimand County, Ontario; died before 1870 in Ogle County, Illinois) and his daughter Eliza Jane DeLair (April 20, 1843 – January 4, 1925) were the crucial geographic bridge who carried fifteen generations of Nouvelle-France heritage — from 1617 Québec founder Louis Hébert, Zacharie Cloutier, and Fille du Roi Élisabeth Hubert — out of Canada and into Grandma Virginia's Illinois prairie roots.",
+      "infobox": [
+        {
+          "label": "Benjamin",
+          "value": "b. 1810, Haldimand Co., ON – d. bef. 1870, Pine Rock Twp, IL"
+        },
+        {
+          "label": "Benjamin's Parents",
+          "value": "Louis Jean Baptiste Allaire (1769–1860) & Marguerite Bolduc"
+        },
+        {
+          "label": "Eliza Jane Born",
+          "value": "April 20, 1843 · Dunnville, Haldimand Co., Ontario"
+        },
+        {
+          "label": "Immigration",
+          "value": "1854 · Haldimand Co., Ontario → Pine Rock Twp, Ogle Co., IL"
+        },
+        {
+          "label": "Eliza's Spouse",
+          "value": "Charles Horton (1842–1925, m. Nov 25, 1863, Ogle Co., IL)"
+        },
+        {
+          "label": "Eliza Died",
+          "value": "January 4, 1925 (aged 81) · Rochelle, Ogle Co., IL"
+        }
+      ],
+      "sections": [
+        {
+          "id": "allaire-to-delair",
+          "heading": "From Allaire in Québec to DeLair in Ontario & Illinois",
+          "paragraphs": [
+            "Benjamin's father, Louis Jean Baptiste Allaire (baptized April 30, 1769 at Sainte-Anne-de-Beaupré, Québec), married Marguerite Bolduc at Saint-Joachim in January 1799 before moving west along the Great Lakes to South Cayuga in Haldimand County, Ontario (where he is buried at South Cayuga Baptist Cemetery).",
+            "Born in Haldimand County in 1810, Benjamin married Ontario-born Margaret McDonald (c. 1808–bef. 1880), appearing on 1837 and 1852 Haldimand deeds and the 1851 South Cayuga Canadian Census. In 1854, Benjamin and Margaret brought eleven-year-old Eliza Jane (born April 20, 1843 in Dunnville, Ontario) across the border to Pine Rock Township, Ogle County, Illinois — anglicizing the French surname 'Allaire' (or 'Dallaire') to 'DeLair' / 'Delare.'"
+          ]
+        },
+        {
+          "id": "horton-marriage",
+          "heading": "Marriage to Charles Horton & Sixty Years in Ogle County",
+          "paragraphs": [
+            "On November 25, 1863 in Ogle County, Eliza Jane married Charles Horton (son of Civil War casualty Sylvester Horton, who had died in Kentucky just eighteen months earlier). Recorded as 'Eliza Jane Delare' on son John A. Horton's May 1891 marriage record, she and Charles farmed Pine Rock Township for decades before both passed away in 1925 and were laid to rest at Lawnridge Cemetery in Rochelle, Illinois."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "ontario-quebec-midwest",
+        "founding-of-quebec"
+      ],
+      "relatedBios": [
+        "louis-hebert",
+        "zacharie-cloutier",
+        "sylvester-horton",
+        "virginia-albright-hanson"
+      ],
+      "sourceIds": [
+        "S51",
+        "S52",
+        "S49"
+      ]
+    },
+    {
+      "slug": "zacharie-cloutier",
+      "kind": "bio",
+      "personId": "I311",
+      "title": "Zacharie Cloutier & Xainte Dupont",
+      "subtitle": "1634 Perche master carpenter & legendary patriarch of New France (c. 1590–1680)",
+      "branch": "albright",
+      "era": "c. 1590 – 1680",
+      "image": "media/places/bonavista.jpg",
+      "imageCaption": "Château-Richer & the Côte-de-Beaupré — where 1634 Perche pioneer Zacharie Cloutier built one of Québec's largest founding families.",
+      "lead": "Zacharie Cloutier (c. 1590 – 1677) and Xainte (Sainte) Dupont (c. 1595 – 1680) were master carpenter pioneers from Mortagne-au-Perche, France who arrived in Québec on June 4, 1634 — widely celebrated as the French-Canadian equivalent of Mayflower founders. Your family descends from Zacharie and Xainte TWICE through granddaughter Marie Cloutier (m. Jean Gravel), whose two daughters married into both the Bolduc and Simard/Allaire lines.",
+      "infobox": [
+        {
+          "label": "Zacharie Born",
+          "value": "c. 1590 · Mortagne-au-Perche, Orne, France"
+        },
+        {
+          "label": "Xainte Born",
+          "value": "c. 1595 · France (joined Zacharie in Québec in 1635)"
+        },
+        {
+          "label": "Arrival",
+          "value": "June 4, 1634 · Québec (Perche Migration)"
+        },
+        {
+          "label": "Occupation",
+          "value": "Master Carpenter (Maître Charpentier)"
+        },
+        {
+          "label": "Died",
+          "value": "Zacharie 1677; Xainte 1680 · Château-Richer, Québec"
+        },
+        {
+          "label": "Double Descent",
+          "value": "Appears twice via sisters Geneviève & Marie-Anne Gravel"
+        }
+      ],
+      "sections": [
+        {
+          "id": "perche-1634",
+          "heading": "The 1634 Perche Migration to Beauport & Château-Richer",
+          "paragraphs": [
+            "In early 1634, apothecary Robert Giffard recruited skilled artisans from the Perche region of Normandy to build New France's first true seigneurie at Beauport. Among his very first recruits was master carpenter Zacharie Cloutier, who sailed with his eldest son Zacharie Jr. (1617–1708) and landed at Québec on June 4, 1634 — joined by wife Xainte Dupont and their remaining children in 1635.",
+            "A fiercely independent builder who helped frame early churches and manor houses along the Côte-de-Beaupré, Zacharie later settled at Château-Richer, living to nearly ninety years old."
+          ]
+        },
+        {
+          "id": "double-cloutier-link",
+          "heading": "Twice in Your Québec Tree",
+          "paragraphs": [
+            "Zacharie Jr. returned briefly to La Rochelle, France to marry Madeleine Émard on April 14, 1648, and their daughter Marie Cloutier (c. 1659–1704) married Jean Gravel at Château-Richer in 1684. Two of Marie's daughters — Marie-Anne Gravel (m. René Bolduc) and Geneviève Gravel (m. Jean Simard) — both became your direct ancestors, giving Grandma Virginia a double descent from Zacharie Cloutier."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "founding-of-quebec"
+      ],
+      "relatedBios": [
+        "louis-hebert",
+        "louis-bolduc-elisabeth-hubert",
+        "eliza-jane-delair"
+      ],
+      "sourceIds": [
+        "S63"
+      ]
+    },
+    {
+      "slug": "john-and-zachariah-damon",
+      "kind": "bio",
+      "personId": "I370",
+      "title": "John Damon & Lt. Zachariah Damon",
+      "subtitle": "1633 Scituate Plymouth Colony pioneer & King Philip's War officer (c. 1621–1730)",
+      "branch": "parsons",
+      "era": "c. 1621 – 1730",
+      "image": "media/places/plymouth.jpg",
+      "imageCaption": "Plymouth Colony & Scituate, Massachusetts — where young John Damon arrived c. 1633 under uncle William Gilson and where son Lt. Zachariah Damon fought in King Philip's War.",
+      "lead": "John Damon (c. 1621 – bef. 1676) and his son Lieutenant Zachariah Damon (c. 1654 – 1730) founded the Scituate, Plymouth Colony Damon lineage that eventually produced Orleans Seminary founder Rev. Charles Milton Damon. Arriving around 1632–1633 under the guardianship of his maternal uncle William Gilson, John became a prominent Scituate landowner and sergeant — and is famously distinct from his Reading, Massachusetts contemporary (actor Matt Damon's ancestor).",
+      "infobox": [
+        {
+          "label": "John Born",
+          "value": "c. 1621 · England (arrived Scituate c. 1632–1633)"
+        },
+        {
+          "label": "John Died",
+          "value": "bef. 1676 · Scituate, Plymouth Colony"
+        },
+        {
+          "label": "John's Spouse",
+          "value": "Katherine Merritt (m. June 1644, Scituate)"
+        },
+        {
+          "label": "Lt. Zachariah",
+          "value": "c. 1654 – 1730 · King Philip's War soldier & Conihasset Partner"
+        },
+        {
+          "label": "Zachariah's Spouse",
+          "value": "Martha Woodworth"
+        },
+        {
+          "label": "Disambiguation",
+          "value": "Scituate John Damon (yours) ≠ Reading John Damon (Matt Damon's)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "scituate-1633",
+          "heading": "The 'Men of Kent' in Scituate (1633)",
+          "paragraphs": [
+            "Around 1632–1633, orphaned siblings John and Hannah Damon crossed from Kent, England to Plymouth Colony under the care of their uncle William Gilson, one of Scituate's founding 'Men of Kent.' Inheriting Gilson's estate on Kent Street, John Damon married Katherine Merritt in June 1644 and served as a miller, landowner, and militia sergeant.",
+            "Because a second immigrant named John Damon (baptized January 1621 in Faversham, Kent) settled in Reading, Massachusetts around 1635 (the ancestor of actor Matt Damon), older books frequently conflated the two men — modern genealogy keeps your Scituate John Damon strictly distinct."
+          ]
+        },
+        {
+          "id": "king-philips-war",
+          "heading": "Lt. Zachariah Damon & King Philip's War (1675–1676)",
+          "paragraphs": [
+            "Born around 1654 in Scituate, son Zachariah Damon served as a militia soldier and officer during King Philip's War (1675–1676), when Wampanoag raids burned parts of Scituate itself. Later a respected Conihasset Partner (land proprietor), Zachariah married Martha Woodworth and passed the Scituate homestead through three generations of Daniel Damons before Dimmick Damon Sr. moved north to Vermont."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "king-philips-war",
+        "mayflower-plymouth"
+      ],
+      "relatedBios": [
+        "charles-milton-damon",
+        "william-brewster"
+      ],
+      "sourceIds": [
+        "S65",
+        "S57"
+      ]
+    },
+    {
+      "slug": "moses-and-robert-halsey",
+      "kind": "bio",
+      "personId": "I237",
+      "title": "Moses Halsey & Robert McCoy Halsey",
+      "subtitle": "From Long Island, New York to Mouth of Wilson, Grayson County, Virginia (1760–1909)",
+      "branch": "parsons",
+      "era": "1760 – 1909",
+      "image": "media/places/grayson-va.jpg",
+      "imageCaption": "Mouth of Wilson & Wilson Creek, Grayson County, Virginia — settled by Long Island-born Moses Halsey (1760) and farmed by grandson Robert McCoy Halsey (1844–1909).",
+      "lead": "Moses Halsey (March 23, 1760 – c. 1856) made one of the most unexpected colonial migrations in your tree — traveling south from Long Island, New York to pioneer Mouth of Wilson in Grayson County, Virginia. Two generations later, his grandson Robert McCoy Halsey (1844–1909) farmed Wilson Creek right beside the Parsons family, passing his middle name directly to Grandpa Graeson's father, John McCoy Parsons.",
+      "infobox": [
+        {
+          "label": "Moses Born",
+          "value": "March 23, 1760 · Long Island, New York"
+        },
+        {
+          "label": "Moses Died",
+          "value": "c. 1856 (aged ~96) · Mouth of Wilson, Grayson Co., VA"
+        },
+        {
+          "label": "Moses's Spouse",
+          "value": "Margaret C. McMeans (m. c. 1787)"
+        },
+        {
+          "label": "Robert McCoy",
+          "value": "June 10, 1844 – March 2, 1909 · Wilson Creek, Grayson Co., VA"
+        },
+        {
+          "label": "Robert's Spouse",
+          "value": "Lucy Jane Young (1843–1924, m. Oct 15, 1865, Piney Creek, NC)"
+        },
+        {
+          "label": "Daughter",
+          "value": "Alice Edna Halsey (1875–1902, m. Charles Thomas Parsons)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "long-island-to-grayson",
+          "heading": "From Long Island to the Blue Ridge (1760–1856)",
+          "paragraphs": [
+            "Born on Long Island, New York on March 23, 1760, Moses Halsey married Margaret C. McMeans around 1787 and settled deep in the Blue Ridge along Wilson Creek at Mouth of Wilson, Grayson County, Virginia — right beside Robert Parsons. Living to roughly 96 years old (dying c. 1856/57), Moses became patriarch of one of Grayson County's largest mountain families."
+          ]
+        },
+        {
+          "id": "robert-mccoy-halsey",
+          "heading": "Robert McCoy Halsey & the 'McCoy' Namesake",
+          "paragraphs": [
+            "Moses's grandson Robert McCoy Halsey (born June 10, 1844, son of Robert 'Bobby' Halsey and Mary Ann 'Polly' Allen) married Lucy Jane Young on October 15, 1865 in neighboring Piney Creek, Alleghany County, North Carolina (daughter of painter Jesse Young and Marion McMillan). Their daughter Alice Edna Halsey (1875–1902) married Charles Thomas Parsons in 1893 — naming their son John McCoy Parsons (1900–1976) after her father before Alice's heartbreakingly early passing at age 26."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "appalachian-blue-ridge"
+      ],
+      "relatedBios": [
+        "john-welborn-parsons",
+        "james-welborn-robert-parsons",
+        "graeson-herbert-parsons"
+      ],
+      "sourceIds": [
+        "S53",
+        "S54"
+      ]
+    },
+    {
+      "slug": "james-tulk-sarah-keats",
+      "kind": "bio",
+      "personId": "I80",
+      "title": "James Tulk & Sarah Anne Keats",
+      "subtitle": "Newtown patriarch & matriarch of fifteen children at the center of Bonavista Bay's pedigree collapse (1810–1907)",
+      "branch": "tulk",
+      "era": "1810 – 1907",
+      "image": "media/artifacts/diagram-tulk-convergence.svg",
+      "imageCaption": "Outport convergence diagram showing how James Tulk (b. 1810) and Sarah Anne Keats (1820–1907) appear twice in Grandma Lorraine's ancestry through both son Robert and daughter Dinah.",
+      "lead": "James Tulk (born 1810 on Pinchard's Island, Bonavista Bay) and Sarah Anne Keats (c. 1820 – 1907) married at Greenspond on October 26, 1836 and raised fifteen children in Newtown, Newfoundland. Through both their son Robert Tulk and their daughter Dinah Tulk, James and Sarah Anne sit at the exact center of Grandma Lorraine's double Tulk and triple Norris outport convergence.",
+      "infobox": [
+        {
+          "label": "James Born",
+          "value": "1810 · Pinchard's Island, Bonavista Bay, NL"
+        },
+        {
+          "label": "Sarah Anne",
+          "value": "c. 1820 – 1907 · Daughter of Robert Keats & Mahala Norris"
+        },
+        {
+          "label": "Married",
+          "value": "October 26, 1836 · Greenspond Anglican Parish, NL"
+        },
+        {
+          "label": "Children",
+          "value": "15 children raised in Newtown, Bonavista Bay"
+        },
+        {
+          "label": "Double Descent",
+          "value": "Great-grandparents of BOTH George N. Tulk & Clara B. Davis"
+        }
+      ],
+      "sections": [
+        {
+          "id": "fifteen-children-newtown",
+          "heading": "Greenspond Wedding & Fifteen Children in Newtown",
+          "paragraphs": [
+            "Eldest son of Dorset emigrant Thomas Tulk and Mary Brown, James Tulk was born on Pinchard's Island in 1810. On October 26, 1836, he married Sarah Anne Keats (daughter of Robert Keats and Mahala Norris, and granddaughter of Pinchard's Island founders John Norris Sr. and Ruth Chapman) in the Anglican parish church at Greenspond.",
+            "Settling at Newtown across the tickle, James and Sarah Anne raised an astonishing fifteen children — helping turn Newtown into one of Bonavista Bay's liveliest fishing outports."
+          ]
+        },
+        {
+          "id": "two-converging-paths",
+          "heading": "Two Paths to Grandma Lorraine",
+          "paragraphs": [
+            "Their son Robert Tulk (1837–1876, m. Hannah Hefferton) became grandfather to George N. Tulk (1902–1994), while their daughter Dinah Tulk (1843–1902, m. her 1st cousin once removed David Norris in 1862) became grandmother to Clarissa 'Clara' B. Davis (1910–1992). When George and Clara married in Newtown, they united both branches of James and Sarah Anne's remarkable family."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "dorset-cod-trade"
+      ],
+      "relatedBios": [
+        "thomas-tulk",
+        "george-tulk-clara-davis",
+        "beatrice-lorraine-tulk"
+      ],
+      "sourceIds": [
+        "S23",
+        "S24"
+      ]
+    },
+    {
+      "slug": "william-brewster-vi-olive-morgan",
+      "kind": "bio",
+      "personId": "I34",
+      "title": "William Brewster (VI) & Olive Morgan",
+      "subtitle": "The 2nd cousins whose November 1761 Preston, Connecticut wedding reunited two independent Mayflower paths (1737–1821)",
+      "branch": "parsons",
+      "era": "1737 – 1821",
+      "image": "media/artifacts/brewster-chair.jpg",
+      "imageCaption": "Elder William Brewster's 17th-century chair at Pilgrim Hall Museum — two independent lines from Brewster reunited when 2nd cousins William Brewster VI and Olive Morgan wed in 1761.",
+      "lead": "William Brewster VI (August 13, 1741 – July 10, 1821) and Olive Morgan (May 8, 1737 – 1775) are the exact colonial couple who gave Grandpa Graeson Parsons a verified DOUBLE descent from 1620 Mayflower passenger Elder William Brewster. Born as second cousins descending from sibling grandchildren of Love Brewster in Duxbury, Massachusetts, their November 4, 1761 marriage in Preston, Connecticut braided both Pilgrim lines back together.",
+      "infobox": [
+        {
+          "label": "William Born",
+          "value": "August 13, 1741 · Pembroke, Plymouth Co., Massachusetts"
+        },
+        {
+          "label": "William Died",
+          "value": "July 10, 1821 (aged 79) · Rome, Oneida Co., New York"
+        },
+        {
+          "label": "Olive Born",
+          "value": "May 8, 1737 · Preston, New London Co., Connecticut (d. 1775)"
+        },
+        {
+          "label": "Married",
+          "value": "November 4, 1761 · Preston, Connecticut"
+        },
+        {
+          "label": "Kinship",
+          "value": "2nd cousins (both great-grandchildren of Deacon William Brewster of Duxbury)"
+        },
+        {
+          "label": "Daughter",
+          "value": "Ruth E. Brewster (m. Revolutionary War soldier James Sherman)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "two-mayflower-paths",
+          "heading": "How Two Mayflower Paths Split — and Reunited in 1761",
+          "paragraphs": [
+            "In Duxbury, Massachusetts, Elder William Brewster's grandson Deacon William Brewster (c. 1645–1723) raised both a son (Benjamin Brewster) and a daughter (Hannah Brewster, who married Joseph Alden). Over the next two generations, Benjamin's line moved to Pembroke, Massachusetts (producing William Brewster VI in 1741), while Hannah's line settled in Preston, Connecticut (producing Olive Morgan in 1737).",
+            "On November 4, 1761 in Preston, Connecticut, second cousins William and Olive married — creating an audited double descent documented in Emma C. Brewster Jones's classic 1908 Brewster Genealogy."
+          ]
+        },
+        {
+          "id": "rome-new-york",
+          "heading": "Moving West to Rome, New York",
+          "paragraphs": [
+            "After Olive's passing in 1775, William Brewster VI later joined the post-Revolutionary migration into upstate New York, living to age 79 in Rome, Oneida County — the exact town where his daughter Ruth E. Brewster and Revolutionary War veteran husband James Sherman welcomed coverlet-weaving son Rev. Josiah Sherman in 1800."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "mayflower-plymouth",
+        "revolution-and-1812"
+      ],
+      "relatedBios": [
+        "william-brewster",
+        "josiah-sherman"
+      ],
+      "sourceIds": [
+        "S15",
+        "S16",
+        "S13"
+      ]
+    },
+    {
+      "slug": "lasalle-norwegian-1850s",
+      "kind": "event",
+      "title": "The 1850s LaSalle County Norwegian Settlement (Baker & Leland, IL)",
+      "subtitle": "How Skjold, Årdal, and Hardanger emigrants converged in one northern Illinois township before pioneering Iowa (1854–1889)",
+      "branch": "hanson",
+      "era": "1854 – 1889",
+      "image": "media/records/rec-ikdal-p195-1947.jpg",
+      "imageCaption": "Baker & Leland in LaSalle County, Illinois — where the Storesund log cabin stood and where the Osteinstad, Aursland, Bergeson, and Stockland families all met.",
+      "lead": "Before Linn Grove, Iowa ever existed in your family story, every paternal branch of Grandpa Jim Hanson's family first converged in a single northern Illinois prairie corridor around Baker, Leland, and Earlville in LaSalle County — the famous Fox River Norwegian settlement area where John Hanson Osteinstad, Eli Serena Aursland, Ole Bergeson Uhr, and Peder & Augusta Stockland all became neighbors.",
+      "infobox": [
+        {
+          "label": "Era",
+          "value": "1854 – 1889"
+        },
+        {
+          "label": "Illinois Towns",
+          "value": "Baker, Leland & Earlville (LaSalle County, IL)"
+        },
+        {
+          "label": "Norwegian Origins",
+          "value": "Skjold, Hjelmeland/Årdal (Rogaland) & Kvam (Hardanger)"
+        },
+        {
+          "label": "Landmark",
+          "value": "The Storesund Log Cabin (birthplace of Hans Ole Hanson, 1859)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "fox-river-hub",
+          "heading": "Why Four Rogaland & Hardanger Families Landed in One Township",
+          "paragraphs": [
+            "Founded by Cleng Peerson and the 1825 sloopers in the 1830s, LaSalle County's Fox River valley became the mother colony of Norwegian America. Letters home to western Norway drew relatives straight to the same few square miles near Baker and Leland: Eli Serena Aursland and John Hanson Osteinstad (~1854), Peder Olsen Frøstad/Stockland and daughter Augusta (1857 passport), and Ole Bergeson Uhr (~1858).",
+            "Living on adjacent sections, Augusta Stockland married Ole Bergeson in Earlville (1863), and their daughter Rachel Bergeson grew up just east of the Storesund log cabin — marrying neighbor Hans Ole Hanson in February 1889 before carrying the whole lineage west to Linn Grove, Iowa."
+          ]
+        }
+      ],
+      "affectedPeople": [
+        "I50",
+        "I51",
+        "I275",
+        "I276",
+        "I16",
+        "I17",
+        "I14",
+        "I15"
+      ],
+      "relatedBios": [
+        "john-hanson-osteinstad",
+        "peder-stockland-augusta",
+        "hans-ole-hanson"
+      ],
+      "sourceIds": [
+        "S18",
+        "S26",
+        "S27",
+        "S60",
+        "S62"
+      ]
+    },
+    {
+      "slug": "king-philips-war",
+      "kind": "event",
+      "title": "King Philip's War (1675–1676) in Plymouth Colony",
+      "subtitle": "The devastating New England conflict fought by Lt. Zachariah Damon alongside Scituate and Duxbury colonists",
+      "branch": "parsons",
+      "era": "1675 – 1676",
+      "image": "media/places/plymouth.jpg",
+      "imageCaption": "Plymouth Colony & Scituate — frontline towns during King Philip's War (1675–1676), where Lt. Zachariah Damon served in the colonial militia.",
+      "lead": "Fought from June 1675 to August 1676 between New England colonists and a coalition of Indigenous nations led by Wampanoag sachem Metacom ('King Philip'), King Philip's War was proportionally the deadliest conflict in American history. Your ancestor Lt. Zachariah Damon (c. 1654–1730) served in Scituate's militia during the war, right as raids burned homes along Scituate's Stockbridge Mill and threatened neighboring Plymouth and Duxbury.",
+      "infobox": [
+        {
+          "label": "Dates",
+          "value": "June 1675 – August 1676"
+        },
+        {
+          "label": "Theater",
+          "value": "Plymouth Colony, Massachusetts Bay & Connecticut River Valley"
+        },
+        {
+          "label": "Direct Ancestors",
+          "value": "Lt. Zachariah Damon (Scituate), Deacon William Brewster (Duxbury), Daniel Cooley (Springfield)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "scituate-and-springfield",
+          "heading": "Both Ends of Massachusetts Under Siege",
+          "paragraphs": [
+            "In the spring of 1676, fighting reached the very doorsteps of your colonial ancestors on both sides of Massachusetts: in western Massachusetts, Springfield (home of Ensign Benjamin Cooley and son Daniel Cooley) was partially burned in October 1675, while on the South Shore, Scituate (home of John Damon and Lt. Zachariah Damon) was attacked in May 1676.",
+            "Zachariah Damon's wartime militia service and survival allowed the Scituate Damon family to rebuild as Conihasset land partners — eventually sending descendants north to Vermont, western New York, and Nebraska."
+          ]
+        }
+      ],
+      "affectedPeople": [
+        "I370",
+        "I368",
+        "I354",
+        "I352",
+        "I40",
+        "I38"
+      ],
+      "relatedBios": [
+        "john-and-zachariah-damon",
+        "william-brewster"
+      ],
+      "sourceIds": [
+        "S65",
+        "S16"
+      ]
+    },
+    {
+      "slug": "ontario-quebec-midwest",
+      "kind": "event",
+      "title": "Upper Canada & the French-Canadian Migration to the Midwest (1799–1854)",
+      "subtitle": "How Louis Jean Baptiste & Benjamin Allaire left Québec for Haldimand County, Ontario before settling in Ogle County, Illinois",
+      "branch": "albright",
+      "era": "1799 – 1854",
+      "image": "media/places/ogle-il.jpg",
+      "imageCaption": "From Sainte-Anne-de-Beaupré, Québec through South Cayuga, Ontario to Pine Rock Township, Illinois — a 55-year Great Lakes migration.",
+      "lead": "In the early 1800s, rapid population growth along the St. Lawrence River pushed thousands of French-Canadian families westward into Upper Canada (Ontario) and eventually across the border into Illinois, Michigan, and Wisconsin. Your Allaire family followed that exact Great Lakes highway — settling in South Cayuga, Haldimand County, Ontario before Benjamin Allaire ('DeLair') crossed into Ogle County, Illinois in 1854.",
+      "infobox": [
+        {
+          "label": "Era",
+          "value": "1799 – 1854"
+        },
+        {
+          "label": "Route",
+          "value": "Sainte-Anne-de-Beaupré, QC → South Cayuga / Dunnville, ON → Ogle Co., IL"
+        },
+        {
+          "label": "Surname Shift",
+          "value": "Allaire / Alair → DeLair / Delare"
+        }
+      ],
+      "sections": [
+        {
+          "id": "great-lakes-corridor",
+          "heading": "South Cayuga, Ontario to Ogle County, Illinois",
+          "paragraphs": [
+            "After marrying Marguerite Bolduc in Saint-Joachim in January 1799, Louis Jean Baptiste Allaire moved west to Haldimand County on the northern shore of Lake Erie, where his son Benjamin was born in 1810 and appeared on 1837 and 1852 Ontario land deeds. As fertile prairie land opened in northern Illinois in the 1850s, Benjamin and Ontario-born wife Margaret McDonald moved their family to Pine Rock Township, Ogle County in 1854 — where daughter Eliza Jane DeLair married Charles Horton in 1863."
+          ]
+        }
+      ],
+      "affectedPeople": [
+        "I225",
+        "I226",
+        "I223",
+        "I224",
+        "I210",
+        "I209",
+        "I140"
+      ],
+      "relatedBios": [
+        "eliza-jane-delair",
+        "louis-hebert",
+        "zacharie-cloutier"
+      ],
+      "sourceIds": [
+        "S51",
+        "S52"
+      ]
+    },
+    {
+      "slug": "postwar-marriages-1950s",
+      "kind": "event",
+      "title": "Postwar America & Newfoundland: Two Marriages Across a Continent (1952–1956)",
+      "subtitle": "How U.S. Navy and Air Force service — and Newfoundland's 1949 Confederation — united four centuries of family journeys",
+      "branch": "all",
+      "era": "1947 – 1956",
+      "image": "media/places/asotin-wa.jpg",
+      "imageCaption": "From St. John's, Newfoundland and Oregon, Illinois to Northwood, Iowa and Cloverland, Washington — the postwar generation that braided all four families together.",
+      "lead": "For three centuries, your four ancestral streams — Norwegian fjord farms, Pennsylvania Brethren valleys, Plymouth/Virginia pioneers, and Bonavista Bay outports — traveled completely separate tracks. In the postwar decade following World War II and the Korean Conflict, military service and modern mobility brought them together in two marriages just four years apart: Jim Hanson & Virginia Albright (June 1952) and Graeson Parsons & Lorraine Tulk (c. 1955–56).",
+      "infobox": [
+        {
+          "label": "Era",
+          "value": "1947 – 1956 (Postwar & Korean Conflict Era)"
+        },
+        {
+          "label": "Marriage 1",
+          "value": "Jim Hanson & Virginia Albright · June 1952, Oregon, IL → Northwood, IA"
+        },
+        {
+          "label": "Marriage 2",
+          "value": "Graeson Parsons & Lorraine Tulk · St. John's, NL → Cloverland, WA"
+        },
+        {
+          "label": "Historical Backdrop",
+          "value": "Newfoundland Confederation (1949); U.S. Pepperrell AFB in St. John's"
+        }
+      ],
+      "sections": [
+        {
+          "id": "two-postwar-bridges",
+          "heading": "From Military Service to Lifelong Homes",
+          "paragraphs": [
+            "After serving in the U.S. Navy from 1947 to 1951, Linn Grove native Jim Hanson married Polo Registered Nurse Virginia Albright in Oregon, Illinois in June 1952, building a 51-year life in Northwood, Iowa where Jim served twenty years as Worth County Treasurer.",
+            "Meanwhile, just three years after Newfoundland joined Canada in 1949, Cloverland, Washington native Graeson Parsons enlisted in the U.S. Air Force (1954) and received orders to St. John's, Newfoundland — where he met Newtown-born Beatrice Lorraine Tulk. Bringing Lorraine 3,500 miles west to Washington state completed a continental bridge linking Bonavista Bay, Virginia's Blue Ridge, and the 1620 Mayflower."
+          ]
+        }
+      ],
+      "affectedPeople": [
+        "I1",
+        "I2",
+        "I3",
+        "I4",
+        "I5",
+        "I6",
+        "I10",
+        "I12",
+        "I13",
+        "I66",
+        "I67"
+      ],
+      "relatedBios": [
+        "james-allen-hanson",
+        "virginia-albright-hanson",
+        "graeson-herbert-parsons",
+        "beatrice-lorraine-tulk"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S6",
+        "S23",
+        "S24"
+      ]
     }
   ],
   "auditSummary": {
