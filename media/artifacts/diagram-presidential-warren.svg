@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1080" width="1200" height="1080">
+  <defs>
+    <style>
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .sans  { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono  { font-family: ui-monospace, Menlo, Consolas, monospace; }
+    </style>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1E1A15" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Warm Archival Parchment Background & Museum Border -->
+  <rect width="1200" height="1080" fill="#F8F5EE"/>
+  <rect x="20" y="20" width="1160" height="1040" rx="14" fill="#FFFDF8" stroke="#D4C9B6" stroke-width="1.5"/>
+  <rect x="28" y="28" width="1144" height="1024" rx="10" fill="none" stroke="#E8DFCF" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="600" y="64" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#867D71">MAYFLOWER · RICHARD WARREN PRESIDENTIAL LINEAGE · 1620 – 2017</text>
+  <text x="600" y="100" text-anchor="middle" class="serif" font-size="29" fill="#1E1A15">Connection to Presidents Ulysses S. Grant &amp; Franklin D. Roosevelt</text>
+  <text x="600" y="124" text-anchor="middle" class="serif" font-style="italic" font-size="15" fill="#544D43">How Grandpa Graeson Parsons, the 18th U.S. President &amp; the 32nd U.S. President all descend from 1620 Mayflower passenger Richard Warren</text>
+  <line x1="200" y1="142" x2="1000" y2="142" stroke="#E3DACB" stroke-width="1"/>
+
+  <!-- Shared Root Ancestor: Richard Warren -->
+  <g filter="url(#cardShadow)">
+    <rect x="310" y="158" width="580" height="64" rx="12" fill="#1E1A15"/>
+    <text x="600" y="184" text-anchor="middle" class="serif" font-size="17.5" font-weight="bold" fill="#FFFDF8">Richard Warren (c. 1578–1628) &amp; Elizabeth Walker</text>
+    <text x="600" y="206" text-anchor="middle" class="sans" font-size="11.5" fill="#D8CFC0">1620 Mayflower Passenger &amp; 12th Signer of the Mayflower Compact · Plymouth Colony</text>
+  </g>
+
+  <!-- Main Branching Paths from Richard Warren -->
+  <path d="M 600 222 L 600 238 C 600 252, 405 246, 405 266" fill="none" stroke="#8E6F46" stroke-width="2.2"/>
+  <path d="M 600 222 L 600 238 C 600 252, 955 246, 955 266" fill="none" stroke="#4A6A87" stroke-width="2.2"/>
+
+  <!-- Left Shared Presidential Trunk: Nathaniel Warren -> Mercy Warren & Jonathan Delano -->
+  <g filter="url(#cardShadow)">
+    <rect x="235" y="266" width="340" height="48" rx="9" fill="#FAF5EB" stroke="#C6A46C" stroke-width="1.3"/>
+    <text x="405" y="287" text-anchor="middle" class="serif" font-size="14" font-weight="bold" fill="#1E1A15">Nathaniel Warren (1624–1667)</text>
+    <text x="405" y="304" text-anchor="middle" class="sans" font-size="11" fill="#6B5E4E">m. Sarah Walker · Plymouth, MA</text>
+  </g>
+  <line x1="405" y1="314" x2="405" y2="332" stroke="#8E6F46" stroke-width="2"/>
+  <g filter="url(#cardShadow)">
+    <rect x="235" y="332" width="340" height="48" rx="9" fill="#FAF5EB" stroke="#C6A46C" stroke-width="1.3"/>
+    <text x="405" y="353" text-anchor="middle" class="serif" font-size="14" font-weight="bold" fill="#1E1A15">Mercy Warren (1653–1727)</text>
+    <text x="405" y="370" text-anchor="middle" class="sans" font-size="11" fill="#6B5E4E">m. Lt. Jonathan Delano (1647–1720) · Dartmouth, MA</text>
+  </g>
+
+  <!-- Split from Mercy Warren into Grant (col 1) and FDR (col 2) -->
+  <path d="M 405 380 L 405 396 C 405 408, 225 402, 225 422" fill="none" stroke="#8E6F46" stroke-width="2"/>
+  <path d="M 405 380 L 405 396 C 405 408, 585 402, 585 422" fill="none" stroke="#7A5A6E" stroke-width="2"/>
+
+  <!-- Column Headers -->
+  <text x="225" y="416" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#8E6F46">GRANT LINE (5TH GREAT-GRANDSON)</text>
+  <text x="585" y="416" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#7A5A6E">FDR LINE (6TH GREAT-GRANDSON)</text>
+  <text x="955" y="256" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#4A6A87">YOUR FAMILY (9TH GREAT-GRANDSON)</text>
+
+  <!-- Vertical Spines -->
+  <line x1="225" y1="428" x2="225" y2="758" stroke="#8E6F46" stroke-width="2"/>
+  <line x1="585" y1="428" x2="585" y2="830" stroke="#7A5A6E" stroke-width="2"/>
+  <line x1="955" y1="266" x2="955" y2="938" stroke="#4A6A87" stroke-width="2"/>
+
+  <!-- ==================== COLUMN 1: ULYSSES S. GRANT ==================== -->
+  <g filter="url(#cardShadow)">
+    <rect x="75" y="428" width="300" height="46" rx="8" fill="#FFFDF8" stroke="#D4C9B6" stroke-width="1.2"/>
+    <text x="225" y="448" text-anchor="middle" class="serif" font-size="13.5" font-weight="bold" fill="#1E1A15">Jonathan Delano Jr. (1680–1765)</text>
+    <text x="225" y="464" text-anchor="middle" class="sans" font-size="10.8" fill="#6B6258">m. Amy Hatch · Tolland, CT</text>
+  </g>
+  <g filter="url(#cardShadow)">
+    <rect x="75" y="492" width="300" height="46" rx="8" fill="#FFFDF8" stroke="#D4C9B6" stroke-width="1.2"/>
+    <text x="225" y="512" text-anchor="middle" class="serif" font-size="13.5" font-weight="bold" fill="#1E1A15">Susanna Delano (1707–1785)</text>
+    <text x="225" y="528" text-anchor="middle" class="sans" font-size="10.8" fill="#6B6258">m. Noah Grant Jr. (1708–1756)</text>
+  </g>
+  <g filter="url(#cardShadow)">
+    <rect x="75" y="556" width="300" height="46" rx="8" fill="#FFFDF8" stroke="#D4C9B6" stroke-width="1.2"/>
+    <text x="225" y="576" text-anchor="middle" class="serif" font-size="13.5" font-weight="bold" fill="#1E1A15">Noah Grant III (1736–1819)</text>
+    <text x="225" y="592" text-anchor="middle" class="sans" font-size="10.8" fill="#6B6258">Rev. War veteran · m. Rachel Kelly</text>
+  </g>
+  <g filter="url(#cardShadow)">
+    <rect x="75" y="620" width="300" height="46" rx="8" fill="#FFFDF8" stroke="#D4C9B6" stroke-width="1.2"/>
+    <text x="225" y="640" text-anchor="middle" class="serif" font-size="13.5" font-weight="bold" fill="#1E1A15">Jesse Root Grant (1794–1873)</text>
+    <text x="225" y="656" text-anchor="middle" class="sans" font-size="10.8" fill="#6B6258">m. Hannah Simpson · Ohio</text>
+  </g>
+  <g filter="url(#cardShadow)">
+    <rect x="65" y="694" width="320" height="74" rx="11" fill="#7C5E36"/>
+    <text x="225" y="718" text-anchor="middle" class="mono" font-size="10" font-weight="700" letter-spacing="1.4" fill="#F4E4C4">18TH U.S. PRESIDENT (1869–1877)</text>
+    <text x="225" y="741" text-anchor="middle" class="serif" font-size="17" font-weight="bold" fill="#FFFDF8">Ulysses S. Grant (1822–1885)</text>
+    <text x="225" y="758" text-anchor="middle" class="sans" font-size="11" fill="#EFE4CE">6th Cousin 4× Removed to Graeson Parsons</text>
+  </g>
+
+  <!-- ==================== COLUMN 2: FRANKLIN D. ROOSEVELT ==================== -->
+  <g filter="url(#cardShadow)">
+    <rect x="435" y="428" width="300" height="46" rx="8" fill="#FFFDF8" stroke="#D4C9B6" stroke-width="1.2"/>
+    <text x="585" y="448" text-anchor="middle" class="serif" font-size="13.5" font-weight="bold" fill="#1E1A15">Thomas Delano (1704–1778)</text>
+    <text x="585" y="464" text-anchor="middle" class="sans" font-size="10.8" fill="#6B6258">m. Jean Peckham (1727) · Dartmouth, MA</text>
+  </g>
+  <g filter="url(#cardShadow)">
+    <rect x="435" y="492" width="300" height="46" rx="8" fill="#FFFDF8" stroke="#D4C9B6" stroke-width="1.2"/>
+    <text x="585" y="512" text-anchor="middle" class="serif" font-size="13.5" font-weight="bold" fill="#1E1A15">Capt. Ephraim Delano (1733–1815)</text>
+    <text x="585" y="528" text-anchor="middle" class="sans" font-size="10.8" fill="#6B6258">Rev. War · m. Elizabeth Cushman</text>
+  </g>
+  <g filter="url(#cardShadow)">
+    <rect x="435" y="556" width="300" height="46" rx="8" fill="#FFFDF8" stroke="#D4C9B6" stroke-width="1.2"/>
+    <text x="585" y="576" text-anchor="middle" class="serif" font-size="13.5" font-weight="bold" fill="#1E1A15">Capt. Warren Delano I (1779–1866)</text>
+    <text x="585" y="592" text-anchor="middle" class="sans" font-size="10.8" fill="#6B6258">Fairhaven sea captain &amp; merchant</text>
+  </g>
+  <g filter="url(#cardShadow)">
+    <rect x="435" y="620" width="300" height="46" rx="8" fill="#FFFDF8" stroke="#D4C9B6" stroke-width="1.2"/>
+    <text x="585" y="640" text-anchor="middle" class="serif" font-size="13.5" font-weight="bold" fill="#1E1A15">Warren Delano Jr. (1809–1898)</text>
+    <text x="585" y="656" text-anchor="middle" class="sans" font-size="10.8" fill="#6B6258">China Trade merchant · m. Catherine Lyman</text>
+  </g>
+  <g filter="url(#cardShadow)">
+    <rect x="435" y="684" width="300" height="46" rx="8" fill="#FFFDF8" stroke="#D4C9B6" stroke-width="1.2"/>
+    <text x="585" y="704" text-anchor="middle" class="serif" font-size="13.5" font-weight="bold" fill="#1E1A15">Sara Delano (1854–1941)</text>
+    <text x="585" y="720" text-anchor="middle" class="sans" font-size="10.8" fill="#6B6258">m. James Roosevelt I · Hyde Park, NY</text>
+  </g>
+  <g filter="url(#cardShadow)">
+    <rect x="425" y="758" width="320" height="74" rx="11" fill="#6A4C5E"/>
+    <text x="585" y="782" text-anchor="middle" class="mono" font-size="10" font-weight="700" letter-spacing="1.4" fill="#F3DCE8">32ND U.S. PRESIDENT (1933–1945)</text>
+    <text x="585" y="805" text-anchor="middle" class="serif" font-size="17" font-weight="bold" fill="#FFFDF8">Franklin D. Roosevelt (1882–1945)</text>
+    <text x="585" y="822" text-anchor="middle" class="sans" font-size="11" fill="#EAD6E0">7th Cousin 3× Removed to Graeson Parsons</text>
+  </g>
+
+  <!-- ==================== COLUMN 3: YOUR FAMILY (PARSONS / SHERMAN) ==================== -->
+  <g filter="url(#cardShadow)">
+    <rect x="795" y="266" width="320" height="46" rx="8" fill="#F2F6FA" stroke="#8CA6BE" stroke-width="1.3"/>
+    <text x="955" y="286" text-anchor="middle" class="serif" font-size="13.5" font-weight="bold" fill="#1E1A15">Sarah Warren (c. 1614–aft. 1696)</text>
+    <text x="955" y="302" text-anchor="middle" class="sans" font-size="10.8" fill="#4A6A87">m. John Cooke (1620 Mayflower passenger!)</text>
+  </g>
+  <g filter="url(#cardShadow)">
+    <rect x="795" y="328" width="320" height="44" rx="8" fill="#FFFDF8" stroke="#C5D3E0" stroke-width="1.2"/>
+    <text x="955" y="347" text-anchor="middle" class="serif" font-size="13.2" font-weight="bold" fill="#1E1A15">Elizabeth Cooke (c. 1644–1715)</text>
+    <text x="955" y="363" text-anchor="middle" class="sans" font-size="10.5" fill="#6B6258">m. Daniel Wilcox · Tiverton, RI</text>
+  </g>
+  <g filter="url(#cardShadow)">
+    <rect x="795" y="388" width="320" height="44" rx="8" fill="#FFFDF8" stroke="#C5D3E0" stroke-width="1.2"/>
+    <text x="955" y="407" text-anchor="middle" class="serif" font-size="13.2" font-weight="bold" fill="#1E1A15">Lydia Wilcox (1679–1756)</text>
+    <text x="955" y="423" text-anchor="middle" class="sans" font-size="10.5" fill="#6B6258">m. Thomas Sherman (1702) · Portsmouth, RI</text>
+  </g>
+  <g filter="url(#cardShadow)">
+    <rect x="795" y="448" width="320" height="44" rx="8" fill="#FFFDF8" stroke="#C5D3E0" stroke-width="1.2"/>
+    <text x="955" y="467" text-anchor="middle" class="serif" font-size="13.2" font-weight="bold" fill="#1E1A15">Benjamin Sherman (c. 1712–1788)</text>
+    <text x="955" y="483" text-anchor="middle" class="sans" font-size="10.5" fill="#6B6258">m. Mary Sherman · South Kingstown, RI</text>
+  </g>
+  <g filter="url(#cardShadow)">
+    <rect x="795" y="508" width="320" height="44" rx="8" fill="#FFFDF8" stroke="#C5D3E0" stroke-width="1.2"/>
+    <text x="955" y="527" text-anchor="middle" class="serif" font-size="13.2" font-weight="bold" fill="#1E1A15">James Sherman (1762–1839)</text>
+    <text x="955" y="543" text-anchor="middle" class="sans" font-size="10.5" fill="#6B6258">Rev. War · m. Ruth E. Brewster (2× Mayflower)</text>
+  </g>
+  <g filter="url(#cardShadow)">
+    <rect x="795" y="568" width="320" height="44" rx="8" fill="#FFFDF8" stroke="#C5D3E0" stroke-width="1.2"/>
+    <text x="955" y="587" text-anchor="middle" class="serif" font-size="13.2" font-weight="bold" fill="#1E1A15">Rev. Josiah Sherman (1800–1881)</text>
+    <text x="955" y="603" text-anchor="middle" class="sans" font-size="10.5" fill="#6B6258">Coverlet weaver · Rome, NY → Ingham, MI</text>
+  </g>
+  <g filter="url(#cardShadow)">
+    <rect x="795" y="628" width="320" height="44" rx="8" fill="#FFFDF8" stroke="#C5D3E0" stroke-width="1.2"/>
+    <text x="955" y="647" text-anchor="middle" class="serif" font-size="13.2" font-weight="bold" fill="#1E1A15">William Sherman (1827–1908)</text>
+    <text x="955" y="663" text-anchor="middle" class="sans" font-size="10.5" fill="#6B6258">m. Charlotte Esther Cobb · Michigan</text>
+  </g>
+  <g filter="url(#cardShadow)">
+    <rect x="795" y="688" width="320" height="44" rx="8" fill="#FFFDF8" stroke="#C5D3E0" stroke-width="1.2"/>
+    <text x="955" y="707" text-anchor="middle" class="serif" font-size="13.2" font-weight="bold" fill="#1E1A15">Warren Sherman (1855–1931)</text>
+    <text x="955" y="723" text-anchor="middle" class="sans" font-size="10.5" fill="#6B6258">m. Mary Marguerite Guilford · Michigan</text>
+  </g>
+  <g filter="url(#cardShadow)">
+    <rect x="795" y="748" width="320" height="44" rx="8" fill="#FFFDF8" stroke="#C5D3E0" stroke-width="1.2"/>
+    <text x="955" y="767" text-anchor="middle" class="serif" font-size="13.2" font-weight="bold" fill="#1E1A15">Edna Marietta Sherman (1882–1974)</text>
+    <text x="955" y="783" text-anchor="middle" class="sans" font-size="10.5" fill="#6B6258">m. Rev. Herbert Milton Damon</text>
+  </g>
+  <g filter="url(#cardShadow)">
+    <rect x="795" y="808" width="320" height="44" rx="8" fill="#FFFDF8" stroke="#C5D3E0" stroke-width="1.2"/>
+    <text x="955" y="827" text-anchor="middle" class="serif" font-size="13.2" font-weight="bold" fill="#1E1A15">Clara Myrtle Damon (1911–1999)</text>
+    <text x="955" y="843" text-anchor="middle" class="sans" font-size="10.5" fill="#6B6258">m. John McCoy Parsons · Cloverland, WA</text>
+  </g>
+  <g filter="url(#cardShadow)">
+    <rect x="785" y="874" width="340" height="72" rx="11" fill="#4A6A87"/>
+    <text x="955" y="897" text-anchor="middle" class="mono" font-size="10" font-weight="700" letter-spacing="1.4" fill="#DCE8F3">YOUR MATERNAL GRANDFATHER</text>
+    <text x="955" y="920" text-anchor="middle" class="serif" font-size="17" font-weight="bold" fill="#FFFDF8">Graeson Herbert Parsons (1936–2017)</text>
+    <text x="955" y="937" text-anchor="middle" class="sans" font-size="11" fill="#E3EDF6">6× Mayflower Descendant · Cloverland, WA</text>
+  </g>
+
+  <!-- Summary Callout Box in Bottom-Left Space -->
+  <g filter="url(#cardShadow)">
+    <rect x="65" y="866" width="680" height="80" rx="11" fill="#FBF5E8" stroke="#D4C2A1" stroke-width="1.2"/>
+    <text x="405" y="891" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#7C5E36">VERIFIED PRESIDENTIAL &amp; VICE PRESIDENTIAL KINSHIP SUMMARY</text>
+    <text x="405" y="914" text-anchor="middle" class="sans" font-size="12.5" fill="#2E2923">• Ulysses S. Grant (18th President) — 6th Cousin 4× Removed to Graeson (via Richard Warren)</text>
+    <text x="405" y="934" text-anchor="middle" class="sans" font-size="12.5" fill="#2E2923">• Franklin D. Roosevelt (32nd President) — 7th Cousin 3× Removed to Graeson (via Richard Warren)</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="600" y="1028" text-anchor="middle" class="sans" font-size="11" fill="#867D71">Sources: General Society of Mayflower Descendants (Richard Warren &amp; Francis Cooke Silver Books) · Sherman Genealogy · FamousKin · Hanson · Parsons Family Archive</text>
+</svg>

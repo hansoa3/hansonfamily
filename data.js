@@ -4,7 +4,7 @@ window.FAMILY_DATA = {
     "totalPeople": 411,
     "totalFamilies": 187,
     "totalSources": 68,
-    "totalArtifacts": 24,
+    "totalArtifacts": 25,
     "totalGenerations": 13,
     "totalFanSlots": 406,
     "yearSpan": "1471 – 2017"
@@ -3951,6 +3951,7 @@ window.FAMILY_DATA = {
       "portrait": "media/family/graeson-parsons.jpg",
       "artifactIds": [
         "art-vp-sherman",
+        "art-presidential-warren",
         "rec-grayson-survey"
       ],
       "events": [
@@ -4758,6 +4759,7 @@ window.FAMILY_DATA = {
       "portrait": "",
       "artifactIds": [
         "art-vp-sherman",
+        "art-presidential-warren",
         "rec-damon-suggs",
         "rec-damon-sketches-1900"
       ],
@@ -5428,7 +5430,8 @@ window.FAMILY_DATA = {
       "relationSummary": "Grandmother to Graeson",
       "portrait": "",
       "artifactIds": [
-        "art-vp-sherman"
+        "art-vp-sherman",
+        "art-presidential-warren"
       ],
       "events": [
         {
@@ -5504,7 +5507,8 @@ window.FAMILY_DATA = {
       "relationSummary": "Great-grandfather to Graeson",
       "portrait": "",
       "artifactIds": [
-        "art-vp-sherman"
+        "art-vp-sherman",
+        "art-presidential-warren"
       ],
       "events": [
         {
@@ -5669,7 +5673,8 @@ window.FAMILY_DATA = {
       "relationSummary": "2nd great-grandfather to Graeson",
       "portrait": "",
       "artifactIds": [
-        "art-vp-sherman"
+        "art-vp-sherman",
+        "art-presidential-warren"
       ],
       "events": [
         {
@@ -6106,6 +6111,7 @@ window.FAMILY_DATA = {
       "artifactIds": [
         "art-sherman-coverlets",
         "art-vp-sherman",
+        "art-presidential-warren",
         "rec-brewster-sherman"
       ],
       "events": [
@@ -6268,6 +6274,7 @@ window.FAMILY_DATA = {
       "portrait": "",
       "artifactIds": [
         "art-vp-sherman",
+        "art-presidential-warren",
         "rec-brewster-sherman"
       ],
       "events": [
@@ -32427,7 +32434,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "5th great-grandfather to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "art-presidential-warren"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -32570,7 +32579,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "6th great-grandfather to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "art-presidential-warren"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -32649,7 +32660,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "6th great-grandmother to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "art-presidential-warren"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -33129,7 +33142,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "7th great-grandmother to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "art-presidential-warren"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -33210,7 +33225,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "8th great-grandfather to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "art-presidential-warren"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -33297,7 +33314,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "8th great-grandmother to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "art-presidential-warren"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -33549,7 +33568,9 @@ window.FAMILY_DATA = {
       ],
       "relationSummary": "9th great-grandfather to Graeson",
       "portrait": "",
-      "artifactIds": [],
+      "artifactIds": [
+        "art-presidential-warren"
+      ],
       "events": [
         {
           "type": "Birth",
@@ -37521,6 +37542,7 @@ window.FAMILY_DATA = {
       "recordIds": [
         "art-sherman-coverlets",
         "art-vp-sherman",
+        "art-presidential-warren",
         "rec-brewster-sherman"
       ]
     },
@@ -37550,6 +37572,7 @@ window.FAMILY_DATA = {
       "note": "",
       "recordIds": [
         "art-brewster-chair",
+        "art-presidential-warren",
         "rec-brewster-home"
       ]
     },
@@ -37962,7 +37985,9 @@ window.FAMILY_DATA = {
       "title": "Sherman Genealogy, Torrey's New England Marriages Prior to 1700 & General Society of Mayflower Descendants (Silver Books) — Philip Sherman (1610-1687), Lydia Wilcox, John & Francis Cooke, and Richard Warren (1620 Mayflower)",
       "pub": "General Society of Mayflower Descendants / NEHGS / WikiTree Mayflower Project",
       "note": "",
-      "recordIds": []
+      "recordIds": [
+        "art-presidential-warren"
+      ]
     },
     "S67": {
       "id": "S67",
@@ -38494,6 +38519,59 @@ window.FAMILY_DATA = {
         {
           "label": "U.S. Senate Biography — James S. Sherman",
           "url": "https://www.senate.gov/about/officers-staff/vice-president/VP_James_Sherman.htm"
+        }
+      ]
+    },
+    {
+      "id": "art-presidential-warren",
+      "kind": "artifact",
+      "refCode": "MAYFLOWER · PRESIDENTIAL COUSINS",
+      "sourceIds": [
+        "S66",
+        "S16",
+        "S13"
+      ],
+      "title": "Presidential Cousins: Ulysses S. Grant & Franklin D. Roosevelt",
+      "subtitle": "18th & 32nd U.S. Presidents · Shared 1620 Mayflower ancestor Richard Warren (c. 1578–1628)",
+      "category": "Lineage Diagram",
+      "era": "1620–2017",
+      "location": "Plymouth, MA → Dartmouth & Portsmouth, RI → Washington, D.C.",
+      "branch": "parsons",
+      "image": "media/artifacts/diagram-presidential-warren.svg",
+      "secondaryImage": "media/artifacts/pres-fdr.jpg",
+      "secondaryCaption": "Franklin Delano Roosevelt (1882–1945), 32nd U.S. President (1933 portrait) — 7th cousin 3× removed to Grandpa Graeson Parsons via Mayflower passenger Richard Warren.",
+      "imageCaption": "Verified 3-branch lineage diagram mapping how 18th U.S. President Ulysses S. Grant, 32nd U.S. President Franklin D. Roosevelt, and Grandpa Graeson Parsons all descend from 1620 Mayflower Compact signer Richard Warren. Click zoom to inspect every generation.",
+      "personIds": [
+        "I394",
+        "I391",
+        "I390",
+        "I389",
+        "I383",
+        "I382",
+        "I380",
+        "I32",
+        "I30",
+        "I24",
+        "I22",
+        "I21",
+        "I13",
+        "I3"
+      ],
+      "summary": "Through Thomas Sherman's 1702 marriage to Lydia Wilcox (granddaughter of Mayflower passengers John Cooke and Sarah Warren), Grandpa Graeson Parsons descends directly from 1620 Mayflower Compact signer Richard Warren (c. 1578–1628). Through Richard Warren's son Nathaniel and granddaughter Mercy Warren (m. Lt. Jonathan Delano), that exact same Pilgrim ancestor connects your family to BOTH 18th U.S. President Ulysses S. Grant (6th cousin 4× removed to Graeson) AND 32nd U.S. President Franklin D. Roosevelt (7th cousin 3× removed to Graeson).",
+      "callouts": [
+        {
+          "title": "Ulysses S. Grant (18th President)",
+          "detail": "5th great-grandson of Richard Warren via Jonathan Delano Jr. & Susanna Delano (m. Noah Grant Jr.) — 6th cousin to your ancestor Rev. Josiah Sherman and 6th cousin 4× removed to Graeson."
+        },
+        {
+          "title": "Franklin D. Roosevelt (32nd President)",
+          "detail": "6th great-grandson of Richard Warren via Thomas Delano → Capt. Ephraim Delano → Warren Delano I & Jr. → Sara Delano — 7th cousin to Warren Sherman and 7th cousin 3× removed to Graeson."
+        }
+      ],
+      "links": [
+        {
+          "label": "Mayflower Society — Richard Warren",
+          "url": "https://themayflowersociety.org/passenger-profile/passenger-profiles/the-warren-family/"
         }
       ]
     },
@@ -47363,6 +47441,28 @@ window.FAMILY_DATA = {
       }
     },
     {
+      "id": "disc-presidents",
+      "kicker": "1620 · Presidential Cousins",
+      "title": "Cousins to Presidents Ulysses S. Grant & Franklin D. Roosevelt",
+      "branch": "parsons",
+      "image": "media/artifacts/pres-grant.jpg",
+      "text": "Discovering Lydia Wilcox (wife of Thomas Sherman, m. 1702) in your Sherman line didn't just add three more 1620 Mayflower passengers (Francis Cooke, John Cooke & Richard Warren) — it also revealed verified presidential kinship! Through 12th Mayflower Compact signer Richard Warren (c. 1578–1628), Grandpa Graeson Parsons is 6th cousin 4× removed to 18th U.S. President Ulysses S. Grant AND 7th cousin 3× removed to 32nd U.S. President Franklin D. Roosevelt.",
+      "actionLabel": "Inspect Presidential Lineage Diagram →",
+      "actionType": "artifact",
+      "targetId": "art-presidential-warren",
+      "spotlight": {
+        "image": "media/artifacts/pres-fdr.jpg",
+        "kicker": "Two U.S. Presidents · 1869–1877 & 1933–1945",
+        "title": "Ulysses S. Grant & Franklin Delano Roosevelt",
+        "text": "Both Grant (via Jonathan Delano Jr. → Susanna Delano → Noah Grant) and FDR (via Thomas Delano → Warren Delano → Sara Delano) descend from Richard Warren's granddaughter Mercy Warren — while your family descends from Richard Warren's daughter Sarah Warren and Mayflower passenger John Cooke!"
+      },
+      "diagram": {
+        "image": "media/artifacts/diagram-presidential-warren.svg",
+        "caption": "Verified 3-column lineage diagram from 1620 Mayflower passenger Richard Warren (c. 1578–1628) to Ulysses S. Grant, Franklin D. Roosevelt, and Grandpa Graeson Parsons. Click diagram to zoom in full screen.",
+        "artifactId": "art-presidential-warren"
+      }
+    },
+    {
       "id": "disc-risvolloftet",
       "kicker": "1471 · Telemark, Norway",
       "title": "A 550-Year-Old Building Still Standing From Anne Risvoll's Farm",
@@ -48699,7 +48799,9 @@ window.FAMILY_DATA = {
       ],
       "relatedBios": [
         "william-brewster",
-        "cooke-and-warren-mayflower",
+        "francis-cooke",
+        "john-cooke",
+        "richard-warren",
         "philip-sherman",
         "josiah-sherman",
         "charles-milton-damon"
@@ -50984,10 +51086,13 @@ window.FAMILY_DATA = {
       ],
       "relatedEvents": [
         "mayflower-plymouth",
+        "presidential-cousins-warren",
         "revolution-and-1812"
       ],
       "relatedBios": [
-        "cooke-and-warren-mayflower",
+        "francis-cooke",
+        "john-cooke",
+        "richard-warren",
         "josiah-sherman",
         "william-brewster"
       ],
@@ -50997,53 +51102,56 @@ window.FAMILY_DATA = {
       ]
     },
     {
-      "slug": "cooke-and-warren-mayflower",
+      "slug": "francis-cooke",
       "kind": "bio",
       "personId": "I392",
-      "title": "Francis Cooke, John Cooke & Richard Warren",
-      "subtitle": "Three additional 1620 Mayflower passengers uncovered through Thomas Sherman & Lydia Wilcox (1578–1695)",
+      "title": "Francis Cooke",
+      "subtitle": "Leiden Separatist exile, 1620 Mayflower passenger & signer of the Mayflower Compact (c. 1583–1663)",
       "branch": "parsons",
-      "era": "1578 – 1695",
+      "era": "c. 1583 – 1663",
       "image": "media/artifacts/mayflower.jpg",
-      "imageCaption": "William Halsall, The Mayflower in Plymouth Harbor (1882) — carrying SIX of your verified ancestors: William, Mary & Love Brewster, Francis & John Cooke, and Richard Warren.",
-      "lead": "Tracing Revolutionary War soldier James Sherman back into Rhode Island uncovered an extraordinary genealogical bonus: through Thomas Sherman's 1702 marriage to Lydia Wilcox (daughter of Daniel Wilcox and Elizabeth Cooke), Grandpa Graeson Parsons descends from THREE MORE 1620 Mayflower passengers — Mayflower Compact signers Francis Cooke (c. 1583–1663) and Richard Warren (c. 1578–1628), plus Francis's son John Cooke (1607–1695), the last surviving male passenger of the Mayflower.",
+      "imageCaption": "William Halsall, The Mayflower in Plymouth Harbor (1882) — carrying Francis Cooke and his thirteen-year-old son John Cooke in 1620.",
+      "lead": "Francis Cooke (c. 1583 – April 7, 1663) was an English woolcomber, Leiden Separatist, 1620 Mayflower passenger, and seventeenth signer of the Mayflower Compact. Sailing aboard the Mayflower with his young son John Cooke — while his Walloon Huguenot wife Hester Mahieu and younger children followed on the ship Anne in 1623 — Francis lived to age 80 in Plymouth Colony and enters your family tree through granddaughter Elizabeth Cooke and great-granddaughter Lydia Wilcox (wife of Thomas Sherman).",
       "infobox": [
         {
-          "label": "Francis Cooke",
-          "value": "c. 1583 – Apr 7, 1663 · Mayflower Compact signer; m. Hester Mahieu"
+          "label": "Born",
+          "value": "c. 1583 · England"
         },
         {
-          "label": "John Cooke",
-          "value": "1607 (Leiden) – Nov 23, 1695 (Dartmouth, MA) · Last surviving male passenger"
+          "label": "Died",
+          "value": "April 7, 1663 (aged ~80) · Plymouth, Plymouth Colony"
         },
         {
-          "label": "Richard Warren",
-          "value": "c. 1578 – 1628 · 12th signer of Mayflower Compact; m. Elizabeth Walker"
+          "label": "Ship",
+          "value": "Mayflower (1620) — 17th Signer of the Mayflower Compact"
         },
         {
-          "label": "1623 Reunion",
-          "value": "Wives Hester Mahieu & Elizabeth Walker arrived on the ship Anne (1623)"
+          "label": "Exile",
+          "value": "Leiden, Holland (married Hester Mahieu in 1603)"
         },
         {
-          "label": "Bridge to You",
-          "value": "John Cooke + Sarah Warren → Elizabeth Cooke → Lydia Wilcox → Sherman"
+          "label": "Spouse",
+          "value": "Hester Mahieu (Walloon Huguenot; arrived 1623 on the Anne)"
+        },
+        {
+          "label": "Notable Son",
+          "value": "John Cooke (1607–1695, Mayflower passenger)"
         }
       ],
       "sections": [
         {
-          "id": "cooke-father-and-son",
-          "heading": "Francis Cooke & John Cooke — From Leiden to Dartmouth",
+          "id": "leiden-and-mayflower",
+          "heading": "Leiden Exile & the 1620 Crossing",
           "paragraphs": [
-            "Like Elder William Brewster, Francis Cooke (c. 1583–1663) lived among the English Separatist exiles in Leiden, Holland, where he married Walloon Huguenot Hester Mahieu and baptized son John Cooke in 1607. In 1620, Francis and thirteen-year-old John sailed aboard the Mayflower (Francis signing the Mayflower Compact), while Hester and the younger children followed aboard the ship Anne in 1623.",
-            "Young John Cooke grew into one of Plymouth Colony's most notable figures — serving as a deputy to the General Court, becoming a Baptist minister in Dartmouth, Massachusetts, and outliving every other male Mayflower passenger until his death on November 23, 1695 at age 88."
+            "A woolcomber by trade, Francis Cooke lived among the English religious exiles in Leiden, Holland even before Elder William Brewster's Scrooby congregation arrived. In June 1603 in Leiden, Francis married Hester Mahieu, a French-speaking Walloon Huguenot from Canterbury whose family had fled religious persecution in the Spanish Netherlands.",
+            "In 1620, Francis boarded the Mayflower with his thirteen-year-old son John Cooke, signing the Mayflower Compact off Cape Cod in November 1620. During Plymouth's first winter he survived the sickness and helped defend the infant settlement; three years later, in July 1623, Hester arrived aboard the ship Anne with their younger children to reunite the family."
           ]
         },
         {
-          "id": "richard-warren-and-union",
-          "heading": "Richard Warren & Six Mayflower Passengers in One Tree",
+          "id": "plymouth-patriarch",
+          "heading": "Forty-Three Years in Plymouth Colony",
           "paragraphs": [
-            "London merchant Richard Warren (c. 1578–1628) sailed alone on the 1620 Mayflower as the twelfth signer of the Mayflower Compact and took part in the First Encounter exploring Cape Cod. His wife Elizabeth Walker and their five daughters joined him aboard the Anne in 1623. (Warren's descendants later included U.S. Presidents Ulysses S. Grant and Franklin D. Roosevelt.)",
-            "When Mayflower passenger John Cooke married Richard Warren's daughter Sarah Warren, they united two Pilgrim families — whose granddaughter Lydia Wilcox married Thomas Sherman in Portsmouth, Rhode Island in 1702. Combined with your double descent from Elder William, Mary, and Love Brewster, Grandpa Graeson Parsons descends from six verified 1620 Mayflower passengers."
+            "Francis Cooke served Plymouth Colony as a highway surveyor, juror, and land divider, living to see his grandchildren grow up across Plymouth and Dartmouth before his death on April 7, 1663. Through his son John Cooke (m. Sarah Warren) and granddaughter Elizabeth Cooke (m. Daniel Wilcox), his lineage joined the Rhode Island Sherman family — adding Francis Cooke to Elder William Brewster and Richard Warren among Grandpa Graeson Parsons's six Mayflower ancestors."
           ]
         }
       ],
@@ -51051,12 +51159,230 @@ window.FAMILY_DATA = {
         "mayflower-plymouth"
       ],
       "relatedBios": [
+        "john-cooke",
+        "richard-warren",
         "william-brewster",
+        "philip-sherman"
+      ],
+      "sourceIds": [
+        "S66",
+        "S16"
+      ]
+    },
+    {
+      "slug": "john-cooke",
+      "kind": "bio",
+      "personId": "I390",
+      "title": "John Cooke",
+      "subtitle": "1620 Mayflower boy passenger, Dartmouth founder & last surviving male passenger of the Mayflower (1607–1695)",
+      "branch": "parsons",
+      "era": "1607 – 1695",
+      "image": "media/places/plymouth.jpg",
+      "imageCaption": "Plymouth Colony & Dartmouth, Massachusetts — where 1620 Mayflower boy passenger John Cooke lived to age 88 as the last surviving male Pilgrim of the voyage.",
+      "lead": "John Cooke (baptized 1607 in Leiden, Holland; died November 23, 1695 in Dartmouth, Massachusetts) sailed aboard the Mayflower in 1620 at age thirteen alongside his father Francis Cooke — and outlived every other male passenger of the voyage, passing away seventy-five years after the landing at Plymouth Rock. His 1634 marriage to Sarah Warren (daughter of Mayflower passenger Richard Warren) united two Pilgrim houses directly in Grandpa Graeson Parsons's Sherman lineage.",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "1607 · Leiden, South Holland, Netherlands"
+        },
+        {
+          "label": "Died",
+          "value": "November 23, 1695 (aged 88) · Dartmouth, Bristol Co., MA"
+        },
+        {
+          "label": "Ship",
+          "value": "Mayflower (1620, age 13) — Last surviving male passenger"
+        },
+        {
+          "label": "Parents",
+          "value": "Francis Cooke (Mayflower) & Hester Mahieu (Anne, 1623)"
+        },
+        {
+          "label": "Spouse",
+          "value": "Sarah Warren (daughter of Mayflower passenger Richard Warren)"
+        },
+        {
+          "label": "Roles",
+          "value": "Plymouth General Court Deputy; Dartmouth co-founder & Baptist minister"
+        }
+      ],
+      "sections": [
+        {
+          "id": "boy-on-mayflower",
+          "heading": "Boyhood on the Mayflower & Marriage to Sarah Warren",
+          "paragraphs": [
+            "Baptized in Leiden in 1607, John Cooke crossed the Atlantic in 1620 as a thirteen-year-old boy with his father Francis Cooke — surviving the harrowing first winter in Plymouth while awaiting his mother Hester Mahieu's arrival on the Anne in 1623.",
+            "In 1634, John married Sarah Warren, daughter of fellow Mayflower Compact signer Richard Warren and Elizabeth Walker. Together they raised five daughters — including Elizabeth Cooke, who married Daniel Wilcox and became mother of Lydia Wilcox (wife of Thomas Sherman)."
+          ]
+        },
+        {
+          "id": "dartmouth-and-longevity",
+          "heading": "Religious Dissent, Dartmouth & Last Surviving Male Pilgrim",
+          "paragraphs": [
+            "An independent thinker who served as a deacon in Plymouth and deputy to the General Court, John Cooke later embraced Baptist principles and became one of the original purchasers and founders of Dartmouth, Massachusetts (modern Fairhaven/New Bedford area), where he preached for decades and survived King Philip's War (1675–1676).",
+            "When John Cooke died on November 23, 1695 at age 88, he was the very last surviving male passenger of the 1620 Mayflower voyage — remembered today by a bronze memorial tablet in Fairhaven, Massachusetts."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "mayflower-plymouth",
+        "king-philips-war"
+      ],
+      "relatedBios": [
+        "francis-cooke",
+        "richard-warren",
+        "philip-sherman",
+        "william-brewster"
+      ],
+      "sourceIds": [
+        "S66",
+        "S16"
+      ]
+    },
+    {
+      "slug": "richard-warren",
+      "kind": "bio",
+      "personId": "I394",
+      "title": "Richard Warren",
+      "subtitle": "1620 Mayflower Compact signer & shared ancestor with Presidents Ulysses S. Grant and Franklin D. Roosevelt (c. 1578–1628)",
+      "branch": "parsons",
+      "era": "c. 1578 – 1628",
+      "image": "media/artifacts/diagram-presidential-warren.svg",
+      "imageCaption": "Verified lineage diagram from 1620 Mayflower Compact signer Richard Warren (c. 1578–1628) to Ulysses S. Grant, Franklin D. Roosevelt, and Grandpa Graeson Parsons.",
+      "lead": "Richard Warren (c. 1578 – 1628) was a London merchant, 1620 Mayflower passenger, and twelfth signer of the Mayflower Compact who helped lead the early exploration of Cape Cod and the founding of Plymouth Colony. Through his daughter Sarah Warren (who married Mayflower passenger John Cooke), Richard Warren is Grandpa Graeson Parsons's 9th great-grandfather — AND your shared ancestor with two U.S. Presidents: Ulysses S. Grant (18th President) and Franklin D. Roosevelt (32nd President).",
+      "infobox": [
+        {
+          "label": "Born",
+          "value": "c. 1578 · England (merchant of London)"
+        },
+        {
+          "label": "Died",
+          "value": "1628 (aged ~50) · Plymouth, Plymouth Colony"
+        },
+        {
+          "label": "Ship",
+          "value": "Mayflower (1620) — 12th Signer of the Mayflower Compact"
+        },
+        {
+          "label": "Spouse",
+          "value": "Elizabeth Walker (c. 1580–1673; arrived 1623 on the Anne)"
+        },
+        {
+          "label": "Your Daughter Line",
+          "value": "Sarah Warren (m. Mayflower passenger John Cooke)"
+        },
+        {
+          "label": "Presidential Cousins",
+          "value": "Ulysses S. Grant (6th c. 4× rem.) & FDR (7th c. 3× rem. to Graeson)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "first-encounter-1620",
+          "heading": "The Mayflower, First Encounter & Family Reunion (1623)",
+          "paragraphs": [
+            "Unlike the Leiden Separatists, Richard Warren was one of the 'Strangers' — a London merchant who joined the Mayflower venture in England, leaving his wife Elizabeth Walker and their five young daughters behind until the colony was established. On November 11, 1620, he signed the Mayflower Compact as its twelfth signer, and he joined Captain Miles Standish's small shallop party that explored Cape Cod and fought the 'First Encounter' before landing at Plymouth.",
+            "In July 1623, Elizabeth Walker arrived aboard the ship Anne with all five daughters (including your ancestor Sarah Warren). Richard and Elizabeth had two sons in Plymouth — Nathaniel and Joseph — before Richard's death in 1628. Elizabeth outlived him by forty-five years, dying in 1673 as one of Plymouth's most respected matriarchs."
+          ]
+        },
+        {
+          "id": "grant-and-fdr",
+          "heading": "Shared Ancestor With Presidents Grant & Franklin D. Roosevelt",
+          "paragraphs": [
+            "While your family descends from Richard Warren's daughter Sarah Warren (m. John Cooke → Elizabeth Cooke → Lydia Wilcox → Thomas Sherman → Graeson Parsons), Richard's son Nathaniel Warren (1624–1667) and granddaughter Mercy Warren (m. Lt. Jonathan Delano) produced BOTH 18th U.S. President Ulysses S. Grant (via Jonathan Delano Jr. → Susanna Delano → Noah Grant Jr. → Noah Grant III → Jesse Root Grant → Ulysses S. Grant) AND 32nd U.S. President Franklin D. Roosevelt (via Thomas Delano → Capt. Ephraim Delano → Capt. Warren Delano I → Warren Delano Jr. → Sara Delano → FDR).",
+            "That makes Ulysses S. Grant a 6th cousin 4× removed to Grandpa Graeson Parsons (and 6th cousin to coverlet weaver Rev. Josiah Sherman!), and Franklin D. Roosevelt a 7th cousin 3× removed to Graeson (and 7th cousin to Warren Sherman!)."
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "presidential-cousins-warren",
+        "mayflower-plymouth"
+      ],
+      "relatedBios": [
+        "john-cooke",
+        "francis-cooke",
+        "philip-sherman",
+        "william-brewster"
+      ],
+      "sourceIds": [
+        "S66",
+        "S16"
+      ]
+    },
+    {
+      "slug": "presidential-cousins-warren",
+      "kind": "event",
+      "title": "Presidential & Vice Presidential Cousins: Grant, FDR & VP Sherman",
+      "subtitle": "How two 17th-century colonial ancestors — Richard Warren (1620) and Philip Sherman (1610) — link your tree to two U.S. Presidents and a Vice President",
+      "branch": "parsons",
+      "era": "1610 – 1945",
+      "image": "media/artifacts/diagram-presidential-warren.svg",
+      "imageCaption": "Verified lineage diagram mapping your Richard Warren connection to 18th U.S. President Ulysses S. Grant and 32nd U.S. President Franklin D. Roosevelt.",
+      "lead": "Through Grandpa Graeson Parsons's Sherman lineage, two verified 17th-century New England founders connect your family tree directly to three figures in the White House: 18th U.S. President Ulysses S. Grant (1869–1877), 32nd U.S. President Franklin D. Roosevelt (1933–1945), and 27th U.S. Vice President James Schoolcraft Sherman (1909–1912, under President William Howard Taft).",
+      "infobox": [
+        {
+          "label": "Ulysses S. Grant",
+          "value": "18th President · 6th cousin 4× rem. to Graeson (via Richard Warren)"
+        },
+        {
+          "label": "Franklin D. Roosevelt",
+          "value": "32nd President · 7th cousin 3× rem. to Graeson (via Richard Warren)"
+        },
+        {
+          "label": "James S. Sherman",
+          "value": "27th Vice President · 6th cousin 3× rem. to Graeson (via Philip Sherman)"
+        },
+        {
+          "label": "Shared Anchors",
+          "value": "Richard Warren (1620 Mayflower) & Philip Sherman (1st Secretary of RI)"
+        }
+      ],
+      "sections": [
+        {
+          "id": "richard-warren-presidents",
+          "heading": "Two U.S. Presidents Through Richard Warren (1620 Mayflower)",
+          "paragraphs": [
+            "When Thomas Sherman married Lydia Wilcox in Portsmouth, Rhode Island on May 26, 1702, he joined your Sherman line directly to Mayflower passenger Richard Warren (c. 1578–1628) through daughter Sarah Warren and her husband John Cooke. Through Richard Warren's son Nathaniel Warren and granddaughter Mercy Warren (who married Lt. Jonathan Delano in Dartmouth), two brothers branched into American presidential history:",
+            "• Ulysses S. Grant (1822–1885): Descended from Jonathan Delano Jr. → Susanna Delano (m. Noah Grant Jr.) → Noah Grant III → Jesse Root Grant → Ulysses S. Grant — making the Civil War General and 18th President a 6th cousin to your ancestor Rev. Josiah Sherman (1800–1881) and 6th cousin 4× removed to Grandpa Graeson Parsons.",
+            "• Franklin Delano Roosevelt (1882–1945): Descended from Thomas Delano → Capt. Ephraim Delano → Capt. Warren Delano I → Warren Delano Jr. → Sara Delano → FDR — making the 32nd President a 7th cousin to Warren Sherman (1855–1931) and 7th cousin 3× removed to Grandpa Graeson Parsons."
+          ]
+        },
+        {
+          "id": "vp-sherman-link",
+          "heading": "Vice President James S. Sherman Through Philip Sherman",
+          "paragraphs": [
+            "On the paternal Sherman side of that exact same marriage, Rhode Island's first General Recorder Philip Sherman (1610–1687) is the shared ancestor of both Grandpa Graeson Parsons and 27th U.S. Vice President James Schoolcraft Sherman (1855–1912) — who was born the exact same year (1855) as his 6th cousin Warren Sherman, just fifteen miles apart in Oneida County, New York."
+          ]
+        }
+      ],
+      "affectedPeople": [
+        "I394",
+        "I395",
+        "I391",
+        "I390",
+        "I389",
+        "I383",
+        "I386",
+        "I382",
+        "I380",
+        "I32",
+        "I30",
+        "I24",
+        "I22",
+        "I21",
+        "I13",
+        "I3"
+      ],
+      "relatedBios": [
+        "richard-warren",
+        "john-cooke",
+        "francis-cooke",
         "philip-sherman",
         "josiah-sherman"
       ],
       "sourceIds": [
         "S66",
+        "S13",
         "S16"
       ]
     }

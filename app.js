@@ -3104,9 +3104,9 @@
     book.innerHTML = `
       <header class="book-cover-head">
         <div class="hero-kicker">Start Here · Highlights of the Archive</div>
-        <h1>Seven Remarkable Discoveries</h1>
+        <h1>Eight Remarkable Discoveries</h1>
         <p style="font-family:var(--serif);font-style:italic;font-size:17px;color:var(--ink-3);margin:0">
-          Seven standout stories uncovered across four centuries of primary records, standing buildings, and museum collections
+          Eight standout stories uncovered across four centuries of primary records, standing buildings, and museum collections
         </p>
       </header>
       ${list
