@@ -2152,7 +2152,7 @@
         <div>
           <h2 class="prof-name">${esc(p.name)}</h2>
           <div class="prof-sub">${esc(p.relationSummary)}${shortYears(p) ? " · " + shortYears(p) : ""}</div>
-          <span class="conf-badge grade-${esc(conf.grade)}" title="${esc(conf.detail)}">● Grade ${esc(conf.grade)} · ${esc(conf.label)}</span>
+          <span class="conf-badge grade-${esc(conf.grade)}" title="${esc(conf.detail)}">Grade ${esc(conf.grade)} · ${esc(conf.label)}</span>
         </div>
       </div>
       <div class="sheet-tabs">
@@ -2329,27 +2329,64 @@
     const active = getActiveHeatmapPlaces();
     if (!active.length) return;
     const z = leafletMap.getZoom();
-    const zoomScale = Math.max(0.75, Math.min(1.85, 0.58 + z * 0.14));
+    const zoomScale = Math.max(0.7, Math.min(1.65, 0.55 + z * 0.13));
 
-    ctx.globalCompositeOperation = "multiply";
-    active.forEach((loc) => {
+    // Draw largest rings first so smaller nearby towns stay crisp and legible on top
+    const ordered = [...active].sort((a, b) => b.count - a.count);
+    ordered.forEach((loc) => {
       const pt = leafletMap.latLngToContainerPoint([loc.lat, loc.lng]);
       if (pt.x < -120 || pt.y < -120 || pt.x > size.x + 120 || pt.y > size.y + 120) return;
-      const weight = Math.min(1, Math.log1p(loc.count) / Math.log1p(20));
-      const r = (24 + weight * 46) * zoomScale;
-      const alphaCore = 0.28 + weight * 0.44;
+      const r = Math.min(64, (11 + Math.sqrt(loc.count) * 8.2) * zoomScale);
+      const isSel = loc.id === state.selectedHeatId;
 
-      const g = ctx.createRadialGradient(pt.x, pt.y, 0, pt.x, pt.y, r);
-      g.addColorStop(0, `rgba(176, 68, 34, ${Math.min(0.76, alphaCore * 1.1)})`);
-      g.addColorStop(0.32, `rgba(214, 126, 44, ${alphaCore * 0.72})`);
-      g.addColorStop(0.68, `rgba(232, 178, 92, ${alphaCore * 0.34})`);
-      g.addColorStop(1, "rgba(232, 178, 92, 0)");
-      ctx.fillStyle = g;
+      const palette =
+        loc.count >= 12
+          ? { fill: "rgba(154, 61, 36, 0.13)", stroke: "rgba(154, 61, 36, 0.72)", inner: "rgba(154, 61, 36, 0.42)", lw: 1.35 }
+          : loc.count >= 4
+          ? { fill: "rgba(140, 98, 43, 0.12)", stroke: "rgba(140, 98, 43, 0.66)", inner: "rgba(140, 98, 43, 0.40)", lw: 1.15 }
+          : { fill: "rgba(120, 105, 84, 0.10)", stroke: "rgba(120, 105, 84, 0.52)", inner: null, lw: 1.0 };
+
+      // Crisp proportional fill + solid survey ring
+      ctx.setLineDash([]);
+      ctx.fillStyle = palette.fill;
+      ctx.strokeStyle = palette.stroke;
+      ctx.lineWidth = palette.lw;
       ctx.beginPath();
       ctx.arc(pt.x, pt.y, r, 0, Math.PI * 2);
       ctx.fill();
+      ctx.stroke();
+
+      // Secondary dashed concentric ring for warm/hot clusters
+      if (loc.count >= 4 && palette.inner) {
+        ctx.setLineDash([3, 3]);
+        ctx.strokeStyle = palette.inner;
+        ctx.lineWidth = 0.85;
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, r * 0.64, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+
+      // Tight inner solid ring for major ancestral hubs
+      if (loc.count >= 12 && palette.inner) {
+        ctx.setLineDash([]);
+        ctx.strokeStyle = palette.inner;
+        ctx.lineWidth = 0.75;
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, r * 0.38, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+
+      // Crisp iron-gall halo around currently selected place
+      if (isSel) {
+        ctx.setLineDash([]);
+        ctx.strokeStyle = "#221D17";
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, r + 3, 0, Math.PI * 2);
+        ctx.stroke();
+      }
     });
-    ctx.globalCompositeOperation = "source-over";
+    ctx.setLineDash([]);
   }
 
   function focusHeatPlace(locId) {
@@ -2953,7 +2990,7 @@
                 (st) => `
               <div class="audit-tier-card">
                 <div class="audit-tier-head">
-                  <span class="conf-badge grade-${st.grade}" style="margin-top:0">● Grade ${esc(st.grade)} · ${esc(st.label)}</span>
+                  <span class="conf-badge grade-${st.grade}" style="margin-top:0">Grade ${esc(st.grade)} · ${esc(st.label)}</span>
                   <span class="audit-tier-pct">${st.pct}% (${st.count})</span>
                 </div>
                 <p>${esc(st.desc)}</p>
@@ -3548,7 +3585,7 @@
                 .join("")}
               ${
                 conf
-                  ? `<tr><th>Audit Grade</th><td><span class="conf-badge grade-${esc(conf.grade)}">● Grade ${esc(conf.grade)} · ${esc(conf.label)}</span></td></tr>`
+                  ? `<tr><th>Audit Grade</th><td><span class="conf-badge grade-${esc(conf.grade)}">Grade ${esc(conf.grade)} · ${esc(conf.label)}</span></td></tr>`
                   : ""
               }
             </tbody>
