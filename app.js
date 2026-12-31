@@ -32,6 +32,8 @@
   // Application State
   const state = {
     view: "home",
+    lastStoryView: "discoveries",
+    lastArchiveView: "wiki",
     // Home atlas animation
     homeHoverBranch: null,
     homeAnimFrame: null,
@@ -67,6 +69,7 @@
     lbIndex: 0,
     // Wiki state
     wikiSlug: null,
+    wikiViewMode: "featured", // "featured" | "index"
     wikiKind: "all", // "all" | "bio" | "event"
     wikiBranch: "all",
     wikiQuery: "",
@@ -181,9 +184,15 @@
       opts = { ...opts, wikiSlug: view.slice(5) };
       view = "wiki";
     }
+    if (view === "stories") view = state.lastStoryView || "discoveries";
+    if (view === "archive") view = state.lastArchiveView || "wiki";
+    const storyViews = ["discoveries", "chronicle", "timeline"];
+    const archiveViews = ["wiki", "artifacts"];
     const valid = ["home", "discoveries", "tree", "map", "artifacts", "timeline", "chronicle", "wiki"];
     if (!valid.includes(view)) view = "home";
     state.view = view;
+    if (storyViews.includes(view)) state.lastStoryView = view;
+    if (archiveViews.includes(view)) state.lastArchiveView = view;
     if (view === "wiki") {
       state.wikiSlug = opts.wikiSlug && wikiBySlug[opts.wikiSlug] ? opts.wikiSlug : null;
     }
@@ -192,7 +201,13 @@
     hideTooltip();
 
     document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === `view-${view}`));
-    document.querySelectorAll(".dock-item").forEach((d) => d.classList.toggle("active", d.dataset.nav === view));
+    const activeDock = storyViews.includes(view)
+      ? "stories"
+      : archiveViews.includes(view)
+      ? "archive"
+      : view;
+    document.querySelectorAll(".dock-item").forEach((d) => d.classList.toggle("active", d.dataset.nav === activeDock));
+    document.getElementById("openConnectBtn")?.classList.toggle("hidden", view !== "tree");
 
     const targetHash = view === "wiki" && state.wikiSlug ? `#wiki/${state.wikiSlug}` : `#${view}`;
     if (window.location.hash !== targetHash) {
@@ -557,95 +572,42 @@
         stopTourPlayback();
         fitMapBounds();
       });
-    } else if (state.view === "artifacts") {
-      const nArt = artifacts.filter((a) => a.kind !== "record").length;
-      const nRec = artifacts.filter((a) => a.kind === "record").length;
+    } else if (["discoveries", "chronicle", "timeline"].includes(state.view)) {
       tc.classList.remove("hidden");
       tc.innerHTML = `
         <div class="glass-pill ctrl-pill">
-          <button class="ctrl-btn ${state.artFilter === "all" ? "active" : ""}" data-art-filter="all">All (${artifacts.length})</button>
-          <button class="ctrl-btn ${state.artFilter === "record" ? "active" : ""}" data-art-filter="record">Primary Records (${nRec})</button>
-          <button class="ctrl-btn ${state.artFilter === "artifact" ? "active" : ""}" data-art-filter="artifact">Artifacts &amp; Places (${nArt})</button>
-          <span class="ctrl-sep"></span>
-          <button class="ctrl-btn ${state.artView === "gallery" ? "active" : ""}" data-art-mode="gallery">Blog</button>
-          <button class="ctrl-btn ${state.artView === "index" ? "active" : ""}" data-art-mode="index">Catalog</button>
+          <button class="ctrl-btn ${state.view === "discoveries" ? "active" : ""}" data-switch-view="discoveries">Discoveries (${(discoveries || []).length})</button>
+          <button class="ctrl-btn ${state.view === "chronicle" ? "active" : ""}" data-switch-view="chronicle">Chronicle</button>
+          <button class="ctrl-btn ${state.view === "timeline" ? "active" : ""}" data-switch-view="timeline">Timeline</button>
         </div>`;
-      tc.querySelectorAll("[data-art-filter]").forEach((b) =>
-        b.addEventListener("click", () => {
-          state.artFilter = b.dataset.artFilter;
-          renderContextualChrome();
-          renderArtifactsView();
-        })
+      tc.querySelectorAll("[data-switch-view]").forEach((b) =>
+        b.addEventListener("click", () => navigate(b.dataset.switchView))
       );
-      tc.querySelectorAll("[data-art-mode]").forEach((b) =>
-        b.addEventListener("click", () => {
-          state.artView = b.dataset.artMode;
-          renderContextualChrome();
-          renderArtifactsView();
-        })
-      );
-    } else if (state.view === "timeline") {
+      if (state.view === "chronicle") {
+        br.classList.remove("hidden");
+        br.innerHTML = `
+          <div class="glass-pill ctrl-pill">
+            <button class="ctrl-btn" id="chroniclePrintBtn" title="Print keepsake booklet">⎙ Print Booklet</button>
+          </div>`;
+        document.getElementById("chroniclePrintBtn")?.addEventListener("click", () => window.print());
+      } else if (state.view === "discoveries") {
+        br.classList.remove("hidden");
+        br.innerHTML = `
+          <div class="glass-pill ctrl-pill">
+            <button class="ctrl-btn" id="discPrintBtn" title="Print discoveries booklet">⎙ Print Highlights</button>
+          </div>`;
+        document.getElementById("discPrintBtn")?.addEventListener("click", () => window.print());
+      }
+    } else if (["wiki", "artifacts"].includes(state.view)) {
       tc.classList.remove("hidden");
       tc.innerHTML = `
         <div class="glass-pill ctrl-pill">
-          ${Object.entries(branches)
-            .map(
-              ([k, b]) => `<button class="ctrl-btn ${state.tlBranch === k ? "active" : ""}" data-tl-f="${k}">${esc(b.short)}</button>`
-            )
-            .join("")}
+          <button class="ctrl-btn ${state.view === "wiki" ? "active" : ""}" data-switch-view="wiki">Wiki (${wikiArticles.length})</button>
+          <button class="ctrl-btn ${state.view === "artifacts" ? "active" : ""}" data-switch-view="artifacts">Artifacts &amp; Scans (${artifacts.length})</button>
         </div>`;
-      tc.querySelectorAll("[data-tl-f]").forEach((b) =>
-        b.addEventListener("click", () => {
-          state.tlBranch = b.dataset.tlF;
-          renderContextualChrome();
-          renderTimelineView();
-        })
+      tc.querySelectorAll("[data-switch-view]").forEach((b) =>
+        b.addEventListener("click", () => navigate(b.dataset.switchView))
       );
-    } else if (state.view === "chronicle") {
-      tc.classList.remove("hidden");
-      tc.innerHTML = `
-        <div class="glass-pill ctrl-pill">
-          ${chronicle
-            .map(
-              (ch, i) => `<button class="ctrl-btn" data-jump-ch="${ch.id}">${ch.number.replace("Chapter ", "")}. ${esc(ch.subtitle.split(",")[0].replace("The ", ""))}</button>`
-            )
-            .join("")}
-          <span class="ctrl-sep"></span>
-          <button class="ctrl-btn" data-jump-ch="chronicle-audit">Audit</button>
-        </div>`;
-      tc.querySelectorAll("[data-jump-ch]").forEach((b) =>
-        b.addEventListener("click", () => {
-          document.getElementById(b.dataset.jumpCh)?.scrollIntoView({ behavior: "smooth" });
-        })
-      );
-      br.classList.remove("hidden");
-      br.innerHTML = `
-        <div class="glass-pill ctrl-pill">
-          <button class="ctrl-btn" id="chroniclePrintBtn" title="Print keepsake booklet">⎙ Print Booklet</button>
-        </div>`;
-      document.getElementById("chroniclePrintBtn")?.addEventListener("click", () => window.print());
-    } else if (state.view === "discoveries") {
-      const shortLabels = ["Mayflower", "Risvolloftet", "Polo 1888", "Newfoundland", "Coverlets", "College"];
-      tc.classList.remove("hidden");
-      tc.innerHTML = `
-        <div class="glass-pill ctrl-pill">
-          ${(discoveries || [])
-            .map(
-              (d, i) => `<button class="ctrl-btn" data-jump-disc="${d.id}">${i + 1}. ${esc(shortLabels[i] || d.title.split(" ")[0])}</button>`
-            )
-            .join("")}
-        </div>`;
-      tc.querySelectorAll("[data-jump-disc]").forEach((b) =>
-        b.addEventListener("click", () => {
-          document.getElementById(b.dataset.jumpDisc)?.scrollIntoView({ behavior: "smooth" });
-        })
-      );
-      br.classList.remove("hidden");
-      br.innerHTML = `
-        <div class="glass-pill ctrl-pill">
-          <button class="ctrl-btn" id="discPrintBtn" title="Print discoveries booklet">⎙ Print Highlights</button>
-        </div>`;
-      document.getElementById("discPrintBtn")?.addEventListener("click", () => window.print());
     }
   }
 
@@ -2615,6 +2577,34 @@
   // VIEW 4: EDITORIAL BLOG-STYLE ARTIFACTS & PRIMARY RECORDS + DARK LIGHTBOX
   // =========================================================================
   function renderArtifactsView() {
+    const toolbar = document.getElementById("artifactsToolbar");
+    if (toolbar) {
+      const nArt = artifacts.filter((a) => a.kind !== "record").length;
+      const nRec = artifacts.filter((a) => a.kind === "record").length;
+      toolbar.innerHTML = `
+        <div class="wiki-filter-group">
+          <button class="wiki-pill ${state.artFilter === "all" ? "active" : ""}" data-art-filter="all">All (${artifacts.length})</button>
+          <button class="wiki-pill ${state.artFilter === "record" ? "active" : ""}" data-art-filter="record">Primary Records (${nRec})</button>
+          <button class="wiki-pill ${state.artFilter === "artifact" ? "active" : ""}" data-art-filter="artifact">Artifacts &amp; Places (${nArt})</button>
+        </div>
+        <div class="wiki-filter-group">
+          <button class="wiki-pill ${state.artView === "gallery" ? "active" : ""}" data-art-mode="gallery">Blog</button>
+          <button class="wiki-pill ${state.artView === "index" ? "active" : ""}" data-art-mode="index">Catalog</button>
+        </div>`;
+      toolbar.querySelectorAll("[data-art-filter]").forEach((b) =>
+        b.addEventListener("click", () => {
+          state.artFilter = b.dataset.artFilter;
+          renderArtifactsView();
+        })
+      );
+      toolbar.querySelectorAll("[data-art-mode]").forEach((b) =>
+        b.addEventListener("click", () => {
+          state.artView = b.dataset.artMode;
+          renderArtifactsView();
+        })
+      );
+    }
+
     const gal = document.getElementById("artifactsGallery");
     const idx = document.getElementById("artifactsIndex");
     gal.classList.toggle("hidden", state.artView !== "gallery");
@@ -2800,6 +2790,24 @@
   // VIEW 5: SWISS-EDITORIAL TIMELINE
   // =========================================================================
   function renderTimelineView() {
+    const toolbar = document.getElementById("timelineToolbar");
+    if (toolbar) {
+      toolbar.innerHTML = `
+        <div class="wiki-filter-group">
+          ${Object.entries(branches)
+            .map(
+              ([k, b]) => `<button class="wiki-pill ${state.tlBranch === k ? "active" : ""}" data-tl-f="${k}">${esc(b.short)}</button>`
+            )
+            .join("")}
+        </div>`;
+      toolbar.querySelectorAll("[data-tl-f]").forEach((b) =>
+        b.addEventListener("click", () => {
+          state.tlBranch = b.dataset.tlF;
+          renderTimelineView();
+        })
+      );
+    }
+
     const items = timeline.filter((t) => state.tlBranch === "all" || t.branch === state.tlBranch || t.branch === "all");
     document.getElementById("timelineRows").innerHTML = items
       .map(
@@ -2969,7 +2977,15 @@
   // SPOTLIGHT COMMAND PALETTE (⌘K)
   // =========================================================================
   function buildSearchIndex() {
-    const items = [];
+    const items = [
+      {
+        type: "Tool",
+        id: "connect",
+        title: "☍ How Are We Related? (Connection Finder)",
+        sub: "Trace exact bloodline paths between any two family members",
+        hay: "connect relationship how are we related cousin path lineage bloodline tool",
+      },
+    ];
     Object.values(people).forEach((p) => {
       items.push({
         type: "Ancestor",
@@ -2977,6 +2993,15 @@
         title: p.name + (p.nick ? ` “${p.nick}”` : ""),
         sub: `${p.relationSummary}${shortYears(p) ? " · " + shortYears(p) : ""}${p.birthPlace ? " · " + p.birthPlace : ""}`,
         hay: `${p.name} ${p.nick} ${p.birthPlace} ${p.deathPlace} ${p.note} ${p.occu}`.toLowerCase(),
+      });
+    });
+    wikiArticles.forEach((w) => {
+      items.push({
+        type: "Wiki",
+        id: w.slug,
+        title: w.title,
+        sub: `${w.kind === "event" ? "Historical Event" : "Biography"}${w.era ? " · " + w.era : ""}${w.subtitle ? " · " + w.subtitle : ""}`,
+        hay: `${w.title} ${w.subtitle || ""} ${w.lead || ""} ${w.era || ""} wiki encyclopedia`.toLowerCase(),
       });
     });
     artifacts.forEach((a) => {
@@ -3031,10 +3056,12 @@
   function updateCmdResults(q) {
     const term = q.trim().toLowerCase();
     const matches = term
-      ? SEARCH_INDEX.filter((it) => it.hay.includes(term)).slice(0, 18)
+      ? SEARCH_INDEX.filter((it) => it.hay.includes(term)).slice(0, 20)
       : [
-          ...["I48", "I30", "I9", "I55", "I63", "I100", "I125", "I136"].map((id) => SEARCH_INDEX.find((x) => x.type === "Ancestor" && x.id === id)).filter(Boolean),
-          ...SEARCH_INDEX.filter((x) => x.type === "Artifact").slice(0, 4),
+          ...SEARCH_INDEX.filter((x) => x.type === "Tool" && x.id === "connect"),
+          ...["I48", "I30", "I9", "I55", "I63", "I100"].map((id) => SEARCH_INDEX.find((x) => x.type === "Ancestor" && x.id === id)).filter(Boolean),
+          ...["louis-hebert", "william-brewster", "presidential-cousins-warren"].map((slug) => SEARCH_INDEX.find((x) => x.type === "Wiki" && x.id === slug)).filter(Boolean),
+          ...SEARCH_INDEX.filter((x) => x.type === "Artifact").slice(0, 3),
         ];
     state.cmdMatches = matches;
     state.cmdSelected = 0;
@@ -3077,6 +3104,10 @@
       setTimeout(() => focusTourStop(Number(idx)), 120);
     } else if (m.type === "Chapter") {
       navigate("chronicle", { chapterId: m.id });
+    } else if (m.type === "Wiki") {
+      navigate("wiki", { wikiSlug: m.id });
+    } else if (m.type === "Tool" && m.id === "connect") {
+      openConnectModal();
     }
   }
 
@@ -3206,7 +3237,20 @@
       return;
     }
 
+    const FEATURED_WIKI_SLUGS = [
+      "james-allen-hanson",
+      "virginia-albright-hanson",
+      "graeson-herbert-parsons",
+      "beatrice-lorraine-tulk",
+      "louis-hebert",
+      "william-brewster",
+      "hans-ole-hanson",
+      "richard-warren",
+    ];
+    const featuredArticles = FEATURED_WIKI_SLUGS.map((slug) => wikiBySlug[slug]).filter(Boolean);
+
     const q = (state.wikiQuery || "").trim().toLowerCase();
+    const isUnfiltered = !q && state.wikiKind === "all" && state.wikiBranch === "all";
     const filtered = wikiArticles.filter((a) => {
       if (state.wikiKind !== "all" && a.kind !== state.wikiKind) return false;
       if (state.wikiBranch !== "all" && a.branch !== state.wikiBranch) return false;
@@ -3219,6 +3263,8 @@
 
     const bios = filtered.filter((a) => a.kind === "bio");
     const events = filtered.filter((a) => a.kind === "event");
+    const biosAZ = [...bios].sort((a, b) => a.title.localeCompare(b.title));
+    const eventsAZ = [...events].sort((a, b) => a.title.localeCompare(b.title));
 
     const cardHTML = (a) => `
       <button class="wiki-card" data-open-wiki="${esc(a.slug)}">
@@ -3235,6 +3281,69 @@
       </button>
     `;
 
+    const azRowHTML = (a) => `
+      <button class="wiki-az-row" data-open-wiki="${esc(a.slug)}">
+        <span class="swatch-dot" style="background:${branchAccent(a.branch)}"></span>
+        <span class="wiki-az-main">
+          <span class="wiki-az-title">${esc(a.title)}</span>
+          ${a.subtitle ? `<span class="wiki-az-sub">${esc(truncate(a.subtitle, 72))}</span>` : ""}
+        </span>
+        ${a.era ? `<span class="wiki-az-era">${esc(a.era)}</span>` : ""}
+      </button>
+    `;
+
+    let bodyHTML = "";
+    if (!filtered.length) {
+      bodyHTML = `<p style="color:var(--ink-3);font-size:15px;padding:24px 0">No wiki articles match that filter yet.</p>`;
+    } else if (state.wikiViewMode === "featured" && isUnfiltered) {
+      bodyHTML = `
+        <div class="wiki-section-heading">Start Here — Featured Highlights (${featuredArticles.length})</div>
+        <div class="wiki-grid">${featuredArticles.map(cardHTML).join("")}</div>
+        ${
+          biosAZ.length
+            ? `<div class="wiki-section-heading">Complete Directory · Ancestor Biographies (A–Z) (${biosAZ.length})</div>
+               <div class="wiki-az-grid">${biosAZ.map(azRowHTML).join("")}</div>`
+            : ""
+        }
+        ${
+          eventsAZ.length
+            ? `<div class="wiki-section-heading">Complete Directory · Historical Context &amp; Events (A–Z) (${eventsAZ.length})</div>
+               <div class="wiki-az-grid">${eventsAZ.map(azRowHTML).join("")}</div>`
+            : ""
+        }
+      `;
+    } else if (state.wikiViewMode === "index") {
+      bodyHTML = `
+        ${
+          biosAZ.length
+            ? `<div class="wiki-section-heading">Biographies (A–Z) (${biosAZ.length})</div>
+               <div class="wiki-az-grid">${biosAZ.map(azRowHTML).join("")}</div>`
+            : ""
+        }
+        ${
+          eventsAZ.length
+            ? `<div class="wiki-section-heading">Historical Events (A–Z) (${eventsAZ.length})</div>
+               <div class="wiki-az-grid">${eventsAZ.map(azRowHTML).join("")}</div>`
+            : ""
+        }
+      `;
+    } else {
+      bodyHTML = `
+        ${
+          bios.length
+            ? `<div class="wiki-section-heading">Ancestor Biographies (${bios.length})</div>
+               <div class="wiki-grid">${bios.map(cardHTML).join("")}</div>`
+            : ""
+        }
+        ${
+          events.length
+            ? `<div class="wiki-section-heading">Historical Context &amp; Events (${events.length})</div>
+               <div class="wiki-grid">${events.map(cardHTML).join("")}</div>`
+            : ""
+        }
+      `;
+    }
+
     container.innerHTML = `
       <header class="wiki-header">
         <div class="wiki-eyebrow">Hanson · Parsons Encyclopedia</div>
@@ -3245,6 +3354,10 @@
       </header>
 
       <div class="wiki-toolbar">
+        <div class="wiki-filter-group">
+          <button class="wiki-pill ${state.wikiViewMode === "featured" ? "active" : ""}" data-wiki-view="featured">Highlights</button>
+          <button class="wiki-pill ${state.wikiViewMode === "index" ? "active" : ""}" data-wiki-view="index">A–Z Index</button>
+        </div>
         <div class="wiki-filter-group">
           <button class="wiki-pill ${state.wikiKind === "all" ? "active" : ""}" data-wiki-kind="all">All (${wikiArticles.length})</button>
           <button class="wiki-pill ${state.wikiKind === "bio" ? "active" : ""}" data-wiki-kind="bio">Biographies (${wikiArticles.filter((w) => w.kind === "bio").length})</button>
@@ -3258,27 +3371,15 @@
         <input id="wikiSearchInput" class="wiki-search-input" type="search" placeholder="Filter wiki articles…" value="${esc(state.wikiQuery || "")}" />
       </div>
 
-      ${
-        !filtered.length
-          ? `<p style="color:var(--ink-3);font-size:15px;padding:24px 0">No wiki articles match that filter yet.</p>`
-          : ""
-      }
-
-      ${
-        bios.length
-          ? `<div class="wiki-section-heading">Ancestor Biographies (${bios.length})</div>
-             <div class="wiki-grid">${bios.map(cardHTML).join("")}</div>`
-          : ""
-      }
-
-      ${
-        events.length
-          ? `<div class="wiki-section-heading">Historical Context &amp; Events (${events.length})</div>
-             <div class="wiki-grid">${events.map(cardHTML).join("")}</div>`
-          : ""
-      }
+      ${bodyHTML}
     `;
 
+    container.querySelectorAll("[data-wiki-view]").forEach((btn) =>
+      btn.addEventListener("click", () => {
+        state.wikiViewMode = btn.dataset.wikiView;
+        renderWikiView();
+      })
+    );
     container.querySelectorAll("[data-wiki-kind]").forEach((btn) =>
       btn.addEventListener("click", () => {
         state.wikiKind = btn.dataset.wikiKind;

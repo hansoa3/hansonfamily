@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
-  <link rel="stylesheet" href="styles.css?v=20261228i" />
+  <link rel="stylesheet" href="styles.css?v=20261231a" />
 </head>
 <body>
 
@@ -39,13 +39,10 @@
   <!-- Bottom-Left Floating Navigation Dock -->
   <nav class="glass-dock chrome-bl" aria-label="Primary navigation">
     <a href="#home" class="dock-item active" data-nav="home">Home</a>
-    <a href="#discoveries" class="dock-item" data-nav="discoveries">Discoveries</a>
     <a href="#tree" class="dock-item" data-nav="tree">Tree</a>
     <a href="#map" class="dock-item" data-nav="map">Places</a>
-    <a href="#artifacts" class="dock-item" data-nav="artifacts">Artifacts</a>
-    <a href="#timeline" class="dock-item" data-nav="timeline">Timeline</a>
-    <a href="#chronicle" class="dock-item" data-nav="chronicle">Chronicle</a>
-    <a href="#wiki" class="dock-item" data-nav="wiki">Wiki</a>
+    <a href="#discoveries" class="dock-item" data-nav="stories">Stories</a>
+    <a href="#wiki" class="dock-item" data-nav="archive">Archive</a>
   </nav>
 
   <!-- Bottom-Right Contextual Floating Controls -->
@@ -74,9 +71,7 @@
       <div id="homeBranchPills" class="home-branches"></div>
       <div class="hero-cta-row">
         <button class="btn-dark" data-go="tree">Explore Family Tree →</button>
-        <button class="btn-glass" data-go="discoveries">✦ 8 Discoveries</button>
-        <button class="btn-glass" data-go="map">Places Map</button>
-        <button class="btn-glass" data-go="chronicle">Chronicle</button>
+        <button class="btn-glass" data-go="discoveries">Read the Stories →</button>
       </div>
     </div>
   </section>
@@ -149,6 +144,7 @@
         <h1>Artifacts &amp; Primary Records</h1>
         <p>Physical objects, standing landmarks, and direct scans from the 1750–1993 archival books and state surveys that verify every connection in this tree. Click any plate to zoom in full screen.</p>
       </header>
+      <div id="artifactsToolbar" class="subview-toolbar"></div>
       <div id="artifactsGallery" class="artifacts-blog"></div>
       <div id="artifactsIndex" class="artifacts-index hidden"></div>
     </div>
@@ -162,6 +158,7 @@
         <h1>Timeline</h1>
         <p>Twenty defining moments across five centuries — connecting medieval Telemark, Plymouth Colony, colonial Virginia, Pennsylvania Brethren valleys, and Bonavista Bay.</p>
       </header>
+      <div id="timelineToolbar" class="subview-toolbar"></div>
       <div id="timelineRows" class="swiss-timeline"></div>
     </div>
   </section>
@@ -233,7 +230,7 @@
     <div class="cmd-modal glass-card">
       <div class="cmd-input-row">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="cmdInput" type="text" placeholder="Jump to any ancestor, town, artifact, or chapter..." autocomplete="off" />
+        <input id="cmdInput" type="text" placeholder="Search ancestors, wiki articles, places, or artifacts..." autocomplete="off" />
         <button id="cmdClose" class="cmd-esc">ESC</button>
       </div>
       <div id="cmdResults" class="cmd-results"></div>
@@ -269,8 +266,8 @@
   </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <script src="data.js?v=20261228i"></script>
-  <script src="app.js?v=20261228i"></script>
+  <script src="data.js?v=20261231a"></script>
+  <script src="app.js?v=20261231a"></script>
   <script data-goatcounter="https://hansoa3.goatcounter.com/count"
           async src="//gc.zgo.at/count.js"></script>
 </body>
